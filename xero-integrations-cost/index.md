@@ -46,7 +46,7 @@ Not for any of the 10 integrations here: each one works on Xero's cheapest plan 
 
 ## Which Xero plans include API access and webhooks?
 
-On the plans these integrations need: Early (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Xero's documentation. Xero prices are flat monthly prices per organisation, re-checked Nov 3, 2026. [Every Xero plan's API access, limits and webhooks →](https://stackcostmatrix.com/xero-api-access/)
+On the plans these integrations need: Early (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Xero's documentation. Xero prices are flat monthly prices per organisation, re-checked Nov 28, 2026. [Every Xero plan's API access, limits and webhooks →](https://stackcostmatrix.com/xero-api-access/)
 
 Which Xero plans include API access and webhooks?
 

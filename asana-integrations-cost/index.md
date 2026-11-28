@@ -46,7 +46,7 @@ Image: [Asana integration costs summary: 10 integrations priced, from $134.90 to
 
 ## Which Asana plans include API access and webhooks?
 
-On the plans these integrations need: Starter (API access: yes; webhooks: yes); Advanced (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Asana's documentation. Prices are monthly-billing list prices, re-checked on the vendor's pricing page on Nov 3, 2026; the annual-billing price is shown where the vendor publishes one. [Every Asana plan's API access, limits and webhooks →](https://stackcostmatrix.com/asana-api-access/)
+On the plans these integrations need: Starter (API access: yes; webhooks: yes); Advanced (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Asana's documentation. Prices are monthly-billing list prices, re-checked on the vendor's pricing page on Nov 28, 2026; the annual-billing price is shown where the vendor publishes one. [Every Asana plan's API access, limits and webhooks →](https://stackcostmatrix.com/asana-api-access/)
 
 Which Asana plans include API access and webhooks?
 

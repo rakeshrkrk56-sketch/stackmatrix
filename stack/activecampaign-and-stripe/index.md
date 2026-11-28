@@ -11,7 +11,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ActiveCampaign's own Stripe integration copies Stripe customers, orders and subscriptions into ActiveCampaign so they can trigger automations; ActiveCampaign's app directory lists it as included with Plus, Professional and Enterprise. Requires ActiveCampaign on the 'Plus' plan and Stripe on the 'Standard' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements re-checked against the vendors' pages · Nov 8, 2026 (prices: Nov 3, 2026) | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 8, 2026 · Prices checked · Nov 28, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the ActiveCampaign + Stripe integration works
 
@@ -69,7 +69,7 @@ Image: [ActiveCampaign + Stripe integration cost summary: $49 a month for 10 sea
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 8, 2026; prices: Nov 3, 2026 · Sources linked below.
+Requirements checked: Nov 8, 2026; prices: Nov 28, 2026 · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -141,7 +141,7 @@ More integrations for the same two tools, each with its connection type and what
 
 ActiveCampaign + Stripe is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Last checked: Nov 3, 2026
+Requirements checked: Nov 8, 2026; prices: Nov 28, 2026
 
 ## Verified sources
 

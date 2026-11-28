@@ -42,6 +42,7 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
 | Markdown copies, llms.txt | `agent17.py` |
 | Share images, icons | `og17.py`, `icons.py` |
 | One-time text edits | `polish18.py` to `polish22.py` (all idempotent; keep them in the build) |
+| Price-check dates: pair bylines, open data, About and homepage summaries | `prices27.py` from `pairdata27.py` (runs right after `pairfix.py apply`) |
 | Security policy (always last) | `security.py` |
 
 ## Things that went wrong before (don't repeat)
@@ -70,10 +71,12 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
 ## Reading vendor pages
 - `node scripts/docread.js <outdir> name=https://...` saves a page's text (Playwright).
 - Can't be read from here, so leave those facts and dates alone: help.clickup.com, support.monday.com,
-  help.activecampaign.com (bot check: don't try to get round it), help.salesforce.com, make.com/pricing,
-  quickbooks.intuit.com/pricing, pipedrive.com/pricing.
+  help.activecampaign.com (bot check: don't try to get round it), help.salesforce.com, salesforce.com/sales/pricing (403),
+  make.com/pricing, quickbooks.intuit.com/pricing (502 on Nov 28), pipedrive.com/pricing.
 - Readable: apps.make.com/<app> and help.make.com (Make), help.zapier.com and zapier.com/apps/... (Zapier),
-  knowledge.hubspot.com, calendly.com/help, docs.stripe.com, support.zendesk.com, intercom.com/help, mailchimp.com/help.
+  knowledge.hubspot.com, calendly.com/help, docs.stripe.com, support.zendesk.com, intercom.com/help, mailchimp.com/help,
+  the other tools' pricing pages (click the monthly/annual toggle; HubSpot's and Intercom's need a custom click) and
+  legal.hubspot.com/hubspot-product-and-services-catalog (seat prices). Zendesk's pricing page shows annual prices only (Nov 28).
 
 ## Audits (claude-seo plugin)
 - Sub-agent audits are expensive. Run only the categories a change could move, and resume an earlier auditor
@@ -184,6 +187,9 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
   Console export in about a month ("Last 3 months"). The Google key only if the owner wants live access later.
 - IndexNow (`python3 scripts/indexnow.py --since <date>`, then `--send`): the owner said yes for the Nov 15 changes. It contacts an outside
   service, so ask again before sending for a later change.
+- Zendesk (Nov 28): its pricing page shows annual-billing prices only (Suite Team $55, Suite Professional $115) and no longer lists
+  Suite Growth. The 11 Zendesk pairs still total Suite Team at the monthly $69 read on Nov 3. Ask the owner whether to switch Zendesk to
+  annual rates, as ActiveCampaign and Pipedrive already are (10-seat totals $140 a month lower on all 11), and whether to drop Suite Growth.
 - Optional, only if the owner asks: a short captioned video for the Integration Tax report.
 - A monthly price-check task is scheduled for Dec 1.
 
@@ -255,3 +261,10 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
   the Xero hub: advised to accept their link but decline the return link (draft reply given). PeerPush (a launch directory):
   a free listing is optional, paid launches and its "100 directories" service are not worth it. Then, at the owner's request,
   the four footer badges (SaaSHub, Twelve Tools, Startup Fame, Fazier) got rel="nofollow"; a directory may drop its own link.
+- Nov 28, 2026: the owner asked for today's date where prices are shown as checked. Every pricing page the calculators use was read
+  again (billing toggles clicked): no price had changed, so only dates moved (`pairdata27.py` has the findings, `prices27.py` writes them).
+  87 pair pages say "Prices checked · Nov 28, 2026" and name the prices that keep an older date: Salesforce (Oct 17), Pipedrive (indexed
+  copy), QuickBooks (Nov 4), Make (third-party reviews), Zendesk's monthly prices (Nov 3). The three pages that use only Salesforce,
+  Pipedrive or QuickBooks keep their dates; requirement and setup dates didn't move. Also re-dated: 14 hubs' price notes (not Pipedrive's
+  or QuickBooks'), the HubSpot Professional guide (its knowledge-base date stays Nov 5), the report, the homepage, About and the open data,
+  whose `verification` field now mirrors each page's byline. No price, total or yellow cell changed. PR open, waiting for the owner.

@@ -44,7 +44,7 @@ Image: [Intercom integration costs summary: 8 integrations priced, from $390 to 
 
 ## Which Intercom plans include API access and webhooks?
 
-On the plans these integrations need: Essential (API access: yes; webhooks: yes); Advanced (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Intercom's documentation. Prices are monthly-billing list prices, re-checked on the vendor's pricing page on Nov 3, 2026; the annual-billing price is shown where the vendor publishes one. [Every Intercom plan's API access, limits and webhooks →](https://stackcostmatrix.com/intercom-api-access/)
+On the plans these integrations need: Essential (API access: yes; webhooks: yes); Advanced (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Intercom's documentation. Prices are monthly-billing list prices, re-checked on the vendor's pricing page on Nov 28, 2026; the annual-billing price is shown where the vendor publishes one. [Every Intercom plan's API access, limits and webhooks →](https://stackcostmatrix.com/intercom-api-access/)
 
 Which Intercom plans include API access and webhooks?
 
