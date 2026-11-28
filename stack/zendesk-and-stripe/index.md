@@ -1,6 +1,6 @@
 # Zendesk + Stripe Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Zendesk + Stripe runs via middleware (+$10.59/mo) on Zendesk Suite Team and Stripe Standard: $700.59/mo for 10 seats.
+> Zendesk + Stripe runs via middleware (+$10.59/mo) on Zendesk Suite Team and Stripe Standard: $560.59/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/zendesk-and-stripe/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -11,13 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Zendesk webhooks are available on every Suite plan from Team up, so Make Core can bridge Stripe payment events without Suite Professional. Requires Zendesk on the 'Suite Team' plan and Stripe on the 'Standard' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Nov 28, 2026 (Zendesk monthly prices: Nov 3, 2026, as its pricing page now shows annual billing only; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Nov 28, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the Zendesk + Stripe integration works
 
 There's no native link, so a Make scenario receives Stripe events, such as a failed payment or a dispute, and creates or updates a Zendesk ticket for the customer, so support sees billing problems as they happen.
 
-Diagram of how Zendesk and Stripe connect. Stripe: Standard plan · $0/mo for 10 seats. Zendesk: Suite Team plan · $690/mo for 10 seats. Stripe sends a trigger (failed payment or dispute) to Make Core ($10.59/mo), which performs an action in Zendesk (create or update a ticket). Each automation runs one way.
+Diagram of how Zendesk and Stripe connect. Stripe: Standard plan · $0/mo for 10 seats. Zendesk: Suite Team plan · $550/mo for 10 seats. Stripe sends a trigger (failed payment or dispute) to Make Core ($10.59/mo), which performs an action in Zendesk (create or update a ticket). Each automation runs one way.
 
 Diagram: how Zendesk and Stripe connect, through Make Core, shown with the example automation described above. Drawn from the facts on this page.
 
@@ -43,8 +43,8 @@ Sources (checked Nov 8, 2026; Make's guides for the steps read on Nov 11, 2026):
 
 ## Default 10-seat TCO summary
 
-**Middleware integration costs $700.59/mo ($8,407.08/yr)** for a 10-seat team —
-Zendesk 'Suite Team' ($690.00/mo) + Stripe 'Standard' ($0.00/mo)
+**Middleware integration costs $560.59/mo ($6,727.08/yr)** for a 10-seat team —
+Zendesk 'Suite Team' ($550.00/mo) + Stripe 'Standard' ($0.00/mo)
 + $10.59/mo middleware. No native connector exists for this pair.
 
  
@@ -53,7 +53,7 @@ Zendesk 'Suite Team' ($690.00/mo) + Stripe 'Standard' ($0.00/mo)
 
 There's no native Zendesk + Stripe connector, so a connector such as Make or Zapier is the integration rather than an alternative. Each automation runs one way (a trigger in one tool, an action in the other), and the connector's bill grows with the number of tasks or operations you run.
 
-Chart: Zendesk + Stripe: monthly cost for 10 seats by route: Make Core (modeled here) $700.59; Zapier Professional instead $719.99
+Chart: Zendesk + Stripe: monthly cost for 10 seats by route: Make Core (modeled here) $560.59; Zapier Professional instead $579.99
 
 Monthly cost for 10 seats by route, Zendesk + Stripe.
 
@@ -63,12 +63,12 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Make Core (modeled here) | Zendesk 'Suite Team' + Stripe 'Standard' | $700.59 | 1-way per automation |
-| Zapier Professional instead | Zendesk 'Suite Team' + Stripe 'Standard' | $719.99 | 1-way per automation |
+| Make Core (modeled here) | Zendesk 'Suite Team' + Stripe 'Standard' | $560.59 | 1-way per automation |
+| Zapier Professional instead | Zendesk 'Suite Team' + Stripe 'Standard' | $579.99 | 1-way per automation |
 
 Connector prices are monthly-billing list prices: Zapier Professional $29.99 (zapier.com/pricing) and Make Core $10.59 (from third-party pricing reviews, because make.com blocks automated checks). Both bill by usage, so high volumes cost more.
 
-Image: [Zendesk + Stripe integration cost summary: $700.59 a month for 10 seats, $10.59 of it is the hidden cost to connect; plans needed: Zendesk Suite Team and Stripe Standard](https://stackcostmatrix.com/og/zendesk-and-stripe.jpg)
+Image: [Zendesk + Stripe integration cost summary: $560.59 a month for 10 seats, $10.59 of it is the hidden cost to connect; plans needed: Zendesk Suite Team and Stripe Standard](https://stackcostmatrix.com/og/zendesk-and-stripe.jpg)
 
 ## ✓ Verified Vendor Facts
 
@@ -122,11 +122,11 @@ Some outbound links may earn us a referral commission at no extra cost to you. [
 
 ### What are the minimum plan tiers required for the Zendesk + Stripe integration?
 
-To unlock the integration, Zendesk must be on the 'Suite Team' plan or higher and Stripe must be on the 'Standard' plan or higher. Those are each tool's cheapest plan with API access (Zendesk 'Suite Team' at $690/mo and Stripe 'Standard' at $0/mo for 10 seats), so the integration doesn't force an upgrade.
+To unlock the integration, Zendesk must be on the 'Suite Team' plan or higher and Stripe must be on the 'Standard' plan or higher. Those are each tool's cheapest plan with API access (Zendesk 'Suite Team' at $550/mo and Stripe 'Standard' at $0/mo for 10 seats), so the integration doesn't force an upgrade.
 
 ### How much does the Zendesk + Stripe stack cost per month for a 10-person team?
 
-At 10 seats with the required tiers (Zendesk 'Suite Team' + Stripe 'Standard' + $10.59/month middleware), the stack costs $700.59 per month.
+At 10 seats with the required tiers (Zendesk 'Suite Team' + Stripe 'Standard' + $10.59/month middleware), the stack costs $560.59 per month.
 
 ### Why does Zendesk + Stripe need middleware, and what does it cost?
 
@@ -140,9 +140,9 @@ It's one-way (Stripe → Zendesk). Zendesk's webhooks and triggers are on every 
 
 More integrations for the same two tools, each with its connection type and what it costs a 10-person team. The full lists: [all 11 Zendesk integrations](https://stackcostmatrix.com/zendesk-integrations-cost/) and [all 13 Stripe integrations](https://stackcostmatrix.com/stripe-integrations-cost/).
 
-- [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/): Native, $690.00 a month for 10 seats
-- [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/): Middleware, $727.59 a month for 10 seats
-- [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/): Native, $830.00 a month for 10 seats
+- [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/): Native, $550.00 a month for 10 seats
+- [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/): Middleware, $587.59 a month for 10 seats
+- [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/): Native, $690.00 a month for 10 seats
 - [Intercom + Stripe](https://stackcostmatrix.com/stack/intercom-and-stripe/): Native, $390.00 a month for 10 seats
 - [Stripe + Slack](https://stackcostmatrix.com/stack/stripe-and-slack/): Native, $0.00 a month for 10 seats
 - [Stripe + Calendly](https://stackcostmatrix.com/stack/stripe-and-calendly/): Native, $120.00 a month for 10 seats

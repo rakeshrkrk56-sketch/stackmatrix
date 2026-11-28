@@ -8,7 +8,7 @@ from model import compute, tiers, cost, cheapest_api, money, svg_bars
 
 TODAY = "2026-11-03"
 MODIFIED = "2026-11-28"   # Nov 28: price notes re-dated after the price re-check (pairdata27.py). Nov 15: link lists and the pair table changed on every generated hub (Nov 10 charts, Nov 11 question headings before that)
-MODIFIED_KEEP = {"pipedrive": "2026-11-15", "quickbooks": "2026-11-15"}   # their pricing pages couldn't be read on Nov 28: nothing changed
+MODIFIED_KEEP = {"quickbooks": "2026-11-15"}   # its pricing page couldn't be read on Nov 28 and no QuickBooks pair has Zendesk: nothing changed
 ED = ' · Edited by <a href="/about/#editor" class="font-medium text-indigo-600 hover:underline">Rakesh Kumar</a>'
 SITE = "https://stackcostmatrix.com"
 EXISTING = {"hubspot": "/hubspot-integrations-cost/", "salesforce": "/salesforce-integrations-cost/"}
@@ -20,7 +20,7 @@ PRICE_NOTE = {
     "mailchimp": "Mailchimp prices are starting prices for up to 500 contacts; the price rises with your contact count, not seats. Re-checked Nov 28, 2026.",
     "stripe": "Stripe has no monthly plan fee; it charges per transaction, so the calculators count it as $0/month. Re-checked Nov 28, 2026.",
     "xero": "Xero prices are flat monthly prices per organisation, re-checked Nov 28, 2026.",
-    "zendesk": "Zendesk's pricing page now shows annual-billing prices only; those were re-checked on Nov 28, 2026 and match. The monthly-billing prices in the totals were last read there on Nov 3, 2026.",
+    "zendesk": "Zendesk's pricing page shows annual-billing prices only, so these are per-month prices billed yearly. Prices re-checked Nov 28, 2026; Suite Growth, which that page doesn't list, as read on Nov 3, 2026.",
 }
 DEFAULT_NOTE = "Prices are monthly-billing list prices, re-checked on the vendor's pricing page on Nov 28, 2026; the annual-billing price is shown where the vendor publishes one."
 

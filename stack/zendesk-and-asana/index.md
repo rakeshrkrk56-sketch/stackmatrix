@@ -1,6 +1,6 @@
 # Zendesk + Asana Integration (2026): How It Works, Setup & True Cost
 
-> How the Zendesk + Asana integration works, how to set it up, and the plans it needs: Zendesk Suite Team + Asana Starter, $824.90/mo for 10 seats.
+> How the Zendesk + Asana integration works, how to set it up, and the plans it needs: Zendesk Suite Team + Asana Starter, $684.90/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/zendesk-and-asana/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -11,7 +11,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Asana's own Zendesk integration lets agents create or link Asana tasks from a ticket and see the task's status and owner in Zendesk, while Asana shows the ticket's details; Asana says it's available to customers of both tools. Requires Zendesk on the 'Suite Team' plan and Asana on the 'Starter' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Nov 28, 2026 (Zendesk monthly prices: Nov 3, 2026, as its pricing page now shows annual billing only) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Nov 28, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the Zendesk + Asana integration works
 
@@ -21,7 +21,7 @@ From a ticket, an agent creates a task or links an existing one. In Asana, a wid
 
 [Setup guide: Asana: Zendesk + Asana ↗](https://asana.com/apps/zendesk)
 
-Diagram of how Zendesk and Asana connect. Zendesk: Suite Team plan · $690/mo for 10 seats. Asana: Starter plan · $134.90/mo for 10 seats. Zendesk to Asana: tickets create or link tasks. Asana to Zendesk: task status, assignee and due date. Native app, 2-way, no connector fee.
+Diagram of how Zendesk and Asana connect. Zendesk: Suite Team plan · $550/mo for 10 seats. Asana: Starter plan · $134.90/mo for 10 seats. Zendesk to Asana: tickets create or link tasks. Asana to Zendesk: task status, assignee and due date. Native app, 2-way, no connector fee.
 
 Diagram: how Zendesk and Asana connect, a native app. Drawn from the facts on this page.
 
@@ -44,10 +44,10 @@ Sources (checked Nov 12, 2026): [Asana: Zendesk + Asana ↗](https://asana.com/a
 
 ## Default 10-seat TCO summary
 
-**Native integration costs $824.90/mo ($9,898.80/yr)** for a 10-seat team —
-Zendesk 'Suite Team' ($690.00/mo) + Asana 'Starter' ($134.90/mo),
+**Native integration costs $684.90/mo ($8,218.80/yr)** for a 10-seat team —
+Zendesk 'Suite Team' ($550.00/mo) + Asana 'Starter' ($134.90/mo),
 no middleware required.
-Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capable tiers ($835.49/mo all-in) — the native path is cheaper.
+Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capable tiers ($695.49/mo all-in) — the native path is cheaper.
 
  
 
@@ -55,7 +55,7 @@ Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capab
 
 The native connector is the cheapest route here and the only one with 2-way sync. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
 
-Chart: Zendesk + Asana: monthly cost for 10 seats by route: Native connector $824.90; Make Core route $835.49; Zapier Professional route $854.89
+Chart: Zendesk + Asana: monthly cost for 10 seats by route: Native connector $684.90; Make Core route $695.49; Zapier Professional route $714.89
 
 Monthly cost for 10 seats by route, Zendesk + Asana.
 
@@ -65,13 +65,13 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native Zendesk + Asana connector | Zendesk 'Suite Team' + Asana 'Starter' | $824.90 | 2-way |
-| Make Core on the cheapest API plans | Zendesk 'Suite Team' + Asana 'Starter' + Make | $835.49 | 1-way per scenario |
-| Zapier Professional on the cheapest API plans | Zendesk 'Suite Team' + Asana 'Starter' + Zapier | $854.89 | 1-way per Zap |
+| Native Zendesk + Asana connector | Zendesk 'Suite Team' + Asana 'Starter' | $684.90 | 2-way |
+| Make Core on the cheapest API plans | Zendesk 'Suite Team' + Asana 'Starter' + Make | $695.49 | 1-way per scenario |
+| Zapier Professional on the cheapest API plans | Zendesk 'Suite Team' + Asana 'Starter' + Zapier | $714.89 | 1-way per Zap |
 
 Connector prices are monthly-billing list prices: Zapier Professional $29.99 (zapier.com/pricing) and Make Core $10.59 (from third-party pricing reviews, because make.com blocks automated checks). Both bill by usage, so high volumes cost more.
 
-Image: [Zendesk + Asana integration cost summary: $824.90 a month for 10 seats, nothing extra to connect; plans needed: Zendesk Suite Team and Asana Starter](https://stackcostmatrix.com/og/zendesk-and-asana.jpg)
+Image: [Zendesk + Asana integration cost summary: $684.90 a month for 10 seats, nothing extra to connect; plans needed: Zendesk Suite Team and Asana Starter](https://stackcostmatrix.com/og/zendesk-and-asana.jpg)
 
 ## ✓ Verified Vendor Facts
 
@@ -121,15 +121,15 @@ Some outbound links may earn us a referral commission at no extra cost to you. [
 
 ### What are the minimum plan tiers required for the Zendesk + Asana integration?
 
-To unlock the native integration, Zendesk must be on the 'Suite Team' plan or higher and Asana must be on the 'Starter' plan or higher. Those are each tool's cheapest plan with API access (Zendesk 'Suite Team' at $690/mo and Asana 'Starter' at $134.90/mo for 10 seats), so the integration doesn't force an upgrade.
+To unlock the native integration, Zendesk must be on the 'Suite Team' plan or higher and Asana must be on the 'Starter' plan or higher. Those are each tool's cheapest plan with API access (Zendesk 'Suite Team' at $550/mo and Asana 'Starter' at $134.90/mo for 10 seats), so the integration doesn't force an upgrade.
 
 ### How much does the Zendesk + Asana stack cost per month for a 10-person team?
 
-At 10 seats with the required tiers (Zendesk 'Suite Team' + Asana 'Starter'), the stack costs $824.90 per month.
+At 10 seats with the required tiers (Zendesk 'Suite Team' + Asana 'Starter'), the stack costs $684.90 per month.
 
 ### Is the Zendesk + Asana integration native, and would Make or Zapier be cheaper?
 
-The Zendesk + Asana connection is native — no third-party middleware subscription is required. Make would cost about $835.49/month on the cheapest API plans, more than the native route, so it only makes sense if you already use it.
+The Zendesk + Asana connection is native — no third-party middleware subscription is required. Make would cost about $695.49/month on the cheapest API plans, more than the native route, so it only makes sense if you already use it.
 
 ### What are the limitations of the Zendesk + Asana integration?
 
@@ -139,9 +139,9 @@ Only the fields Asana lists sync: the task's assignee, due date and completion s
 
 More integrations for the same two tools, each with its connection type and what it costs a 10-person team. The full lists: [all 11 Zendesk integrations](https://stackcostmatrix.com/zendesk-integrations-cost/) and [all 10 Asana integrations](https://stackcostmatrix.com/asana-integrations-cost/).
 
-- [ClickUp + Zendesk](https://stackcostmatrix.com/stack/clickup-and-zendesk/): Native, $690.00 a month for 10 seats
-- [Monday.com + Zendesk](https://stackcostmatrix.com/stack/monday-and-zendesk/): Native, $830.00 a month for 10 seats
-- [Slack + Zendesk](https://stackcostmatrix.com/stack/slack-and-zendesk/): Native, $690.00 a month for 10 seats
+- [ClickUp + Zendesk](https://stackcostmatrix.com/stack/clickup-and-zendesk/): Native, $550.00 a month for 10 seats
+- [Monday.com + Zendesk](https://stackcostmatrix.com/stack/monday-and-zendesk/): Native, $690.00 a month for 10 seats
+- [Slack + Zendesk](https://stackcostmatrix.com/stack/slack-and-zendesk/): Native, $550.00 a month for 10 seats
 - [Asana + Slack](https://stackcostmatrix.com/stack/asana-and-slack/): Native, $134.90 a month for 10 seats
 - [Asana + Mailchimp](https://stackcostmatrix.com/stack/asana-and-mailchimp/): Middleware, $177.89 a month for 10 seats
 - [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/): Native, $254.90 a month for 10 seats

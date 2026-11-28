@@ -187,9 +187,9 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
   Console export in about a month ("Last 3 months"). The Google key only if the owner wants live access later.
 - IndexNow (`python3 scripts/indexnow.py --since <date>`, then `--send`): the owner said yes for the Nov 15 changes. It contacts an outside
   service, so ask again before sending for a later change.
-- Zendesk (Nov 28): its pricing page shows annual-billing prices only (Suite Team $55, Suite Professional $115) and no longer lists
-  Suite Growth. The 11 Zendesk pairs still total Suite Team at the monthly $69 read on Nov 3. Ask the owner whether to switch Zendesk to
-  annual rates, as ActiveCampaign and Pipedrive already are (10-seat totals $140 a month lower on all 11), and whether to drop Suite Growth.
+- Zendesk is priced at its annual-billing rates since Nov 28 (the owner's decision; its pricing page shows no monthly prices). Suite Growth
+  ($89) stays in the calculators with its Nov 3 date: the pricing page doesn't show it (it didn't on Nov 3 either; that price came from a
+  Zendesk pricing article). No pair needs it. Ask the owner whether to drop it.
 - Optional, only if the owner asks: a short captioned video for the Integration Tax report.
 - A monthly price-check task is scheduled for Dec 1.
 
@@ -267,4 +267,9 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
   copy), QuickBooks (Nov 4), Make (third-party reviews), Zendesk's monthly prices (Nov 3). The three pages that use only Salesforce,
   Pipedrive or QuickBooks keep their dates; requirement and setup dates didn't move. Also re-dated: 14 hubs' price notes (not Pipedrive's
   or QuickBooks'), the HubSpot Professional guide (its knowledge-base date stays Nov 5), the report, the homepage, About and the open data,
-  whose `verification` field now mirrors each page's byline. No price, total or yellow cell changed. PR open, waiting for the owner.
+  whose `verification` field now mirrors each page's byline. No price, total or yellow cell changed. Merged as PR #40 and live (15 of 15
+  files match); with the owner's yes, the 105 URLs it changed went to IndexNow (HTTP 200).
+- Nov 28, 2026, later: the owner chose annual rates for Zendesk. `pairdata27.TIERS27` sets Suite Team $55, Suite Growth $89 and Suite
+  Professional $115, with no separate annual price, as for ActiveCampaign and Pipedrive; `prices27.py` writes them and every pair's 10-seat
+  total into the open data. The 11 Zendesk pairs are $140 a month lower at 10 seats; hidden costs are unchanged (53 of 90). Pages that
+  show those totals (related cards, hubs, the three hand-written guides, the Zendesk API page) are dated Nov 28. PR open, waiting for the owner.

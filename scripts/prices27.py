@@ -5,13 +5,15 @@ are swapped or inserted once.
 
 A pair page says when it was checked in two places: the byline under the heading and the line before its sources
 ("Requirements checked: ...; prices: ..."). Both get the new price date, followed by the prices that keep an older one.
-data/integration-pairs.json gets each page's byline as its 'verification' field, so the two can't drift apart.
+data/integration-pairs.json gets each page's byline as its 'verification' field and the 10-seat total its calculator shows,
+so they can't drift apart, and the plan prices in pairdata27.TIERS27 (Zendesk at its annual-billing rates).
 Runs right after pairfix.py apply, so hubs.py, research.py and agent17.py read the new lines on the first pass, and
 before site16.py, which reads the newest changelog date:   python3 scripts/prices27.py
 """
 import glob, html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from pairdata27 import DATE27, TXT27, PAIRS27, OLDER27, PARTLY27, MAKE27, exceptions27, reread27
+from pairdata27 import DATE27, TXT27, PAIRS27, OLDER27, PARTLY27, MAKE27, TIERS27, exceptions27, reread27
+from model import compute
 
 D_RE = r"(?:Oct|Nov|Dec) \d{1,2}, 2026"
 BY_RE = re.compile(r"<span>((?:Integration requirements|Prices checked)[^<]*)</span>")
@@ -24,9 +26,10 @@ def save(f, s, s0):
     if s == s0: return 0
     open(f, "w", encoding="utf-8").write(s); return 1
 
-def swap(s, old, new, where):
-    """Replace a sentence once; on later runs the new one must already be there."""
-    if old in s: s = s.replace(old, new, 1)
+def swap(s, olds, new, where):
+    """Replace an earlier version of a sentence (oldest first); on later runs the new one must already be there."""
+    for old in olds:
+        if old in s: s = s.replace(old, new, 1)
     assert s.count(new) == 1, f"{where}: expected text not found"
     return s
 
@@ -41,10 +44,11 @@ def lines(old, tools, mw):
     return by, f"Requirements checked: {req}; prices: {TXT27}" + (" (exceptions listed at the top)" if ex else "")
 
 def pair_pages():
-    ver, changed, n = {}, set(), 0
+    ver, changed, n, tot = {}, set(), 0, {}
     for f in sorted(glob.glob("stack/*/index.html")):
         pair = f.split("/")[1]; s0 = s = read(f)
         d = json.loads(re.search(r'id="calc-data">(.*?)</script>', s, re.S).group(1)); tools = [t["slug"] for t in d["tools"]]
+        tot[pair] = compute(d)["N"]
         m = BY_RE.search(s); assert m and len(BY_RE.findall(s)) == 1, f"{pair}: byline not found once"
         if reread27(pair, tools, d["middleware"]):
             by, line = lines(m.group(1), tools, d["middleware"])
@@ -54,23 +58,32 @@ def pair_pages():
         ver[pair] = html.unescape(BY_RE.search(s).group(1))
         n += save(f, s, s0)
     assert set(PAIRS27) <= set(ver), "a page listed in PAIRS27 is missing"
-    return ver, changed, n
+    return ver, changed, n, tot
 
 NOTE_START = "Modeled assumptions:"
 NOTE = ("Modeled assumptions: HubSpot Professional and Enterprise are Smart CRM Professional and Enterprise, the cheapest subscriptions "
         "at each level (any Professional Hub unlocks the integrations that need Professional, per HubSpot's knowledge base on 2026-11-05; "
-        "prices checked 2026-11-28); ActiveCampaign and Pipedrive list annual-billing rates only. Prices were re-checked on the vendors' "
-        "pricing pages on 2026-11-28 and none had changed, except these, which keep their earlier dates: Salesforce (last verified "
-        "2026-10-17), QuickBooks Online (2026-11-04), Zendesk's monthly prices (2026-11-03; its pricing page now shows annual-billing "
-        "prices only), Pipedrive (from an indexed copy of its pricing page) and Make Core's monthly price (from third-party reviews).")
+        "prices checked 2026-11-28); ActiveCampaign, Pipedrive and Zendesk list annual-billing rates only (Zendesk since 2026-11-28, when "
+        "its pricing page showed no monthly prices). Prices were re-checked on the vendors' pricing pages on 2026-11-28 and none had "
+        "changed, except these, which keep their earlier dates: Salesforce (last verified 2026-10-17), QuickBooks Online (2026-11-04), "
+        "Zendesk Suite Growth (2026-11-03; not on Zendesk's pricing page), Pipedrive (from an indexed copy of its pricing page) and Make "
+        "Core's monthly price (from third-party reviews).")
 
-def dataset(ver, changed):
+def dataset(ver, changed, tot):
     f = "data/integration-pairs.json"; s0 = read(f); D = json.loads(s0)
     i = [k for k, x in enumerate(D["notes"]) if x.startswith(NOTE_START)]; assert len(i) == 1, "modelled-assumptions note not found once"
     D["notes"][i[0]] = NOTE
+    for slug, rows in TIERS27.items():   # the plan prices the calculators now use
+        plans = D["tools"][slug]["plans"]
+        for name, base, seat, ann in rows:
+            pl = plans[name]; pl["monthly_base_usd"], pl["monthly_per_seat_usd"] = base, seat
+            if ann is None: pl.pop("annual_billing_per_seat_usd_per_month", None)
+            else: pl["annual_billing_per_seat_usd_per_month"] = ann
     for p in D["pairs"]:
         p["verification"] = ver[p["pair"]]
         if p["pair"] in changed: p["last_reviewed"] = p["date_modified"] = DATE27
+        n = tot[p["pair"]]   # the 10-seat total the page's calculator shows
+        if abs(p["ten_seat_monthly_cost_usd"] - n) > 0.005: p["ten_seat_monthly_cost_usd"] = int(n) if float(n).is_integer() else round(n, 2)
     return save(f, json.dumps(D, indent=1, ensure_ascii=False), s0)
 
 # ---------- About page and homepage ----------
@@ -79,23 +92,32 @@ UL_H = '<ul class="mt-5 space-y-3 text-sm leading-relaxed text-slate-600"> '
 LI = '<li><strong class="text-slate-800">'
 ABOUT_OLD = ("Pricing pages for 17 of the 20 tools below were re-checked between <strong>Nov 3 and Nov 5, 2026</strong>; API documentation "
              "and the remaining pricing pages were last audited in <strong>October 2026</strong>.")
-ABOUT_NEW = ("Pricing pages for 15 of the 20 tools below were re-checked on <strong>Nov 28, 2026</strong>, and no price had changed. "
-             "Zendesk&#39;s page now shows annual-billing prices only: those were re-checked too, and its monthly prices are as read on Nov 3. "
+ABOUT_V1 = ("Pricing pages for 15 of the 20 tools below were re-checked on <strong>Nov 28, 2026</strong>, and no price had changed. "
+            "Zendesk&#39;s page now shows annual-billing prices only: those were re-checked too, and its monthly prices are as read on Nov 3. "
+            "The pricing pages of Salesforce, Pipedrive, QuickBooks Online and Make couldn&#39;t be read on Nov 28, so their prices keep "
+            "the dates in the table below. API documentation was last audited in <strong>October 2026</strong>.")
+ABOUT_NEW = ("Pricing pages for 16 of the 20 tools below were re-checked on <strong>Nov 28, 2026</strong>, and no price had changed. "
+             "Zendesk&#39;s page now shows annual-billing prices only, so the site now uses those, as it does for ActiveCampaign and Pipedrive. "
              "The pricing pages of Salesforce, Pipedrive, QuickBooks Online and Make couldn&#39;t be read on Nov 28, so their prices keep "
              "the dates in the table below. API documentation was last audited in <strong>October 2026</strong>.")
 INTRO_OLD = "Last audited: <strong>pricing Nov 2026 for 17 tools; API docs and other pricing Oct 2026</strong>"
-INTRO_NEW = "Last audited: <strong>pricing Nov 28, 2026 for 15 tools; other prices and API docs Oct to Nov 2026</strong>"
+INTRO_V1 = "Last audited: <strong>pricing Nov 28, 2026 for 15 tools; other prices and API docs Oct to Nov 2026</strong>"
+INTRO_NEW = "Last audited: <strong>pricing Nov 28, 2026 for 16 tools; other prices and API docs Oct to Nov 2026</strong>"
 CELL = {"HubSpot": "Pricing Nov 28, 2026 (all plans) · API docs Oct 2026",
-        "Zendesk": "Pricing Nov 28, 2026 (annual prices; monthly prices Nov 3, 2026) · API docs Oct 2026"}
+        "Zendesk": "Pricing Nov 28, 2026 (annual-billing rates) · API docs Oct 2026"}
 CELL.update({t: "Pricing Nov 28, 2026 · API docs Oct 2026" for t in ("Monday.com", "ClickUp", "Asana", "Slack", "Stripe", "ActiveCampaign",
              "Mailchimp", "Freshdesk", "Intercom", "Notion", "Airtable", "Zapier", "Xero", "Calendly")})
 ROW_RE = re.compile(r'(<td class="px-4 py-3 font-medium">)([^<]+)(</td>(?:(?!</tr>).)*?<td class="px-4 py-3 text-slate-500">)([^<]*)(</td> </tr>)', re.S)
 HOME_OLD = ("Pricing pages for 17 of 20 tools were re-checked on <strong>Nov 3–5, 2026</strong>; Salesforce was last checked in October 2026, "
             "and Pipedrive and Make prices come from an indexed copy and third-party reviews because their pricing pages block automated checks.")
-HOME_NEW = ("Pricing pages for 15 of 20 tools were re-checked on <strong>Nov 28, 2026</strong>, with no price changes. Salesforce prices were "
-            "last checked in October 2026, QuickBooks Online prices on Nov 4 and Zendesk&#39;s monthly prices on Nov 3 (its page now shows "
-            "annual prices only); Pipedrive and Make prices come from an indexed copy and third-party reviews because their pricing pages "
-            "block automated checks.")
+HOME_V1 = ("Pricing pages for 15 of 20 tools were re-checked on <strong>Nov 28, 2026</strong>, with no price changes. Salesforce prices were "
+           "last checked in October 2026, QuickBooks Online prices on Nov 4 and Zendesk&#39;s monthly prices on Nov 3 (its page now shows "
+           "annual prices only); Pipedrive and Make prices come from an indexed copy and third-party reviews because their pricing pages "
+           "block automated checks.")
+HOME_NEW = ("Pricing pages for 16 of 20 tools were re-checked on <strong>Nov 28, 2026</strong>, with no price changes; Zendesk is now priced at "
+            "its annual-billing rates, the only ones its page shows. Salesforce prices were last checked in October 2026 and QuickBooks Online "
+            "prices on Nov 4; Pipedrive and Make prices come from an indexed copy and third-party reviews because their pricing pages block "
+            "automated checks.")
 
 def entries(n_pages):
     about = (LI + 'Nov 28, 2026 — Prices re-checked, no changes.</strong> The pricing pages of 15 of the 20 tools were read again: HubSpot '
@@ -110,6 +132,14 @@ def entries(n_pages):
             'checked dates moved. Salesforce, Pipedrive, QuickBooks Online, Make and Zendesk&#39;s monthly prices keep their earlier dates.</li> ')
     return about, home
 
+# the same day, the owner's decision: Zendesk at its annual-billing rates (pairdata27.TIERS27); written out as a dated record
+ZEN_A = (LI + 'Nov 28, 2026 — Zendesk priced at its annual-billing rates.</strong> Zendesk&#39;s pricing page shows only annual-billing '
+         'prices, so the 11 Zendesk integrations now use them, as the ActiveCampaign and Pipedrive integrations do: Suite Team is $55 per '
+         'agent a month, billed yearly, instead of the $69 monthly price read on Nov 3. Each of those integrations now costs $140 a month '
+         'less for 10 people. Hidden costs don&#39;t change, because Suite Team is still Zendesk&#39;s cheapest plan with API access.</li> ')
+ZEN_H = (LI + 'Nov 28, 2026</strong> — The 11 Zendesk integrations now use Zendesk&#39;s annual-billing rates, the only prices its pricing '
+         'page shows: each costs $140 a month less for 10 people. Hidden costs are unchanged.</li> ')
+
 def changelog(s, ul, entry, mark, before, where):
     """Insert the entry before the newest older one, or refresh it if it's already there (so its text can be corrected)."""
     i = s.find(mark)
@@ -122,23 +152,25 @@ def changelog(s, ul, entry, mark, before, where):
 def summaries(n_pages):
     about, home = entries(n_pages); n = 0
     f = "about/index.html"; s0 = s = read(f)
-    s = swap(s, ABOUT_OLD, ABOUT_NEW, "about"); s = swap(s, INTRO_OLD, INTRO_NEW, "about intro")
+    s = swap(s, (ABOUT_OLD, ABOUT_V1), ABOUT_NEW, "about"); s = swap(s, (INTRO_OLD, INTRO_V1), INTRO_NEW, "about intro")
     seen = []
     def cell(m):
         if m.group(2) not in CELL: return m.group(0)
         seen.append(m.group(2)); return m.group(1) + m.group(2) + m.group(3) + CELL[m.group(2)] + m.group(5)
     s = ROW_RE.sub(cell, s); assert sorted(seen) == sorted(CELL), f"about table rows: {sorted(set(CELL) - set(seen))} not found"
     s = changelog(s, UL_A, about, "Nov 28, 2026 — Prices re-checked, no changes.", "Nov 17, 2026", "about")
+    s = changelog(s, UL_A, ZEN_A, "Nov 28, 2026 — Zendesk priced at its annual-billing rates.", "Nov 28, 2026 — Prices re-checked, no changes.", "about")
     n += save(f, s, s0)
     f = "index.html"; s0 = s = read(f)
-    s = swap(s, HOME_OLD, HOME_NEW, "homepage")
+    s = swap(s, (HOME_OLD, HOME_V1), HOME_NEW, "homepage")
     s = changelog(s, UL_H, home, "Nov 28, 2026</strong> — Prices re-checked", "Nov 17, 2026</strong>", "homepage")
+    s = changelog(s, UL_H, ZEN_H, "Nov 28, 2026</strong> — The 11 Zendesk integrations now use", "Nov 28, 2026</strong> — Prices re-checked", "homepage")
     return n + save(f, s, s0)
 
 def main():
-    ver, changed, n = pair_pages()
+    ver, changed, n, tot = pair_pages()
     assert len(changed) == 87, f"{len(changed)} pair pages with prices read again; the changelog text says 87"
-    n_data = dataset(ver, changed)
+    n_data = dataset(ver, changed, tot)
     n_sum = summaries(len(changed))
     print(f"prices27: {len(changed)} pair pages carry prices checked {TXT27}; files changed: {n} pair pages, {n_data} dataset, {n_sum} summary pages")
 

@@ -140,7 +140,10 @@ for _p, _c in NEW23.items():
 MODIFIED.update({_p: DATE23 for _p in PAIRS23})
 from pairdata26 import FREE26, MW26, DATE26, FREE_TIER
 MODIFIED.update({_p: DATE26 for _p in FREE26 + MW26})
-from pairdata27 import DATE27, reread27   # 2026-11-28: prices re-checked; prices27.py writes the new date on the page
+from pairdata27 import DATE27, reread27, TIERS27   # 2026-11-28: prices re-checked; prices27.py writes the new date on the page
+for _slug, _rows in TIERS27.items():   # Zendesk at its annual-billing rates, the only prices its pricing page shows
+    TOOL_TIERS[_slug] = [dict({"tier_name": _n, "base": _b, "perSeat": _s, "minSeats": _MIN.get(_slug, 1), "api": None},
+                              **({"annualPerSeat": _a} if _a is not None else {})) for _n, _b, _s, _a in _rows]
 # tools whose free plan has API access in the open data: their calculators must list it (see pairdata26.py)
 FREE_API = {_s for _s, _t in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "integration-pairs.json"), encoding="utf-8"))["tools"].items()
             if _t["plans"].get("Free", {}).get("api_access")}

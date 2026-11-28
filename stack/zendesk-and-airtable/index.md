@@ -1,6 +1,6 @@
 # Zendesk + Airtable Integration (2026): How It Works, Setup & True Cost
 
-> How the Zendesk + Airtable integration works, how to set it up, and the plans it needs: Zendesk Suite Team + Airtable Business, $1,230/mo for 10 seats.
+> How the Zendesk + Airtable integration works, how to set it up, and the plans it needs: Zendesk Suite Team + Airtable Business, $1,090/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/zendesk-and-airtable/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -11,7 +11,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Airtable's own Zendesk sync copies the tickets in a Zendesk view into an Airtable table, one way, manually or about every hour; Airtable lists it as a premium sync for its Business and Enterprise Scale plans only. Requires Zendesk on the 'Suite Team' plan and Airtable on the 'Business' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Nov 28, 2026 (Zendesk monthly prices: Nov 3, 2026, as its pricing page now shows annual billing only) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Nov 28, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the Zendesk + Airtable integration works
 
@@ -21,7 +21,7 @@ You connect your Zendesk account, pick a Zendesk view, and Airtable creates a sy
 
 [Setup guide: Airtable: Sync integration: Zendesk ↗](https://support.airtable.com/docs/airtable-sync-integration-zendesk)
 
-Diagram of how Zendesk and Airtable connect. Zendesk: Suite Team plan · $690/mo for 10 seats. Airtable: Business plan · $540/mo for 10 seats. Zendesk to Airtable: tickets from a Zendesk view. Native app, 1-way, no connector fee.
+Diagram of how Zendesk and Airtable connect. Zendesk: Suite Team plan · $550/mo for 10 seats. Airtable: Business plan · $540/mo for 10 seats. Zendesk to Airtable: tickets from a Zendesk view. Native app, 1-way, no connector fee.
 
 Diagram: how Zendesk and Airtable connect, a native app. Drawn from the facts on this page.
 
@@ -44,10 +44,10 @@ Sources (checked Nov 12, 2026): [Airtable: Sync integration: Zendesk ↗](https:
 
 ## Default 10-seat TCO summary
 
-**Native integration costs $1,230.00/mo ($14,760.00/yr)** for a 10-seat team —
-Zendesk 'Suite Team' ($690.00/mo) + Airtable 'Business' ($540.00/mo),
+**Native integration costs $1,090.00/mo ($13,080.00/yr)** for a 10-seat team —
+Zendesk 'Suite Team' ($550.00/mo) + Airtable 'Business' ($540.00/mo),
 no middleware required.
-Alternative: skip the native tier upgrade and run via Make/Zapier middleware for ~$700.59/mo all-in (adds a third-party dependency).
+Alternative: skip the native tier upgrade and run via Make/Zapier middleware for ~$560.59/mo all-in (adds a third-party dependency).
 
  
 
@@ -55,7 +55,7 @@ Alternative: skip the native tier upgrade and run via Make/Zapier middleware for
 
 The connector routes are cheaper on paper because they skip the forced plan upgrade. The trade-off: you swap the native connector for a third-party automation you build and maintain, sync stays 1-way per automation, and the connector bills by usage.
 
-Chart: Zendesk + Airtable: monthly cost for 10 seats by route: Native connector $1,230.00; Make Core route $700.59; Zapier Professional route $719.99
+Chart: Zendesk + Airtable: monthly cost for 10 seats by route: Native connector $1,090.00; Make Core route $560.59; Zapier Professional route $579.99
 
 Monthly cost for 10 seats by route, Zendesk + Airtable.
 
@@ -65,13 +65,13 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native Zendesk + Airtable connector | Zendesk 'Suite Team' + Airtable 'Business' | $1,230.00 | 1-way (Zendesk → Airtable) |
-| Make Core on the cheapest API plans | Zendesk 'Suite Team' + Airtable 'Free' + Make | $700.59 | 1-way per scenario |
-| Zapier Professional on the cheapest API plans | Zendesk 'Suite Team' + Airtable 'Free' + Zapier | $719.99 | 1-way per Zap |
+| Native Zendesk + Airtable connector | Zendesk 'Suite Team' + Airtable 'Business' | $1,090.00 | 1-way (Zendesk → Airtable) |
+| Make Core on the cheapest API plans | Zendesk 'Suite Team' + Airtable 'Free' + Make | $560.59 | 1-way per scenario |
+| Zapier Professional on the cheapest API plans | Zendesk 'Suite Team' + Airtable 'Free' + Zapier | $579.99 | 1-way per Zap |
 
 Connector prices are monthly-billing list prices: Zapier Professional $29.99 (zapier.com/pricing) and Make Core $10.59 (from third-party pricing reviews, because make.com blocks automated checks). Both bill by usage, so high volumes cost more.
 
-Image: [Zendesk + Airtable integration cost summary: $1,230 a month for 10 seats, $540 of it is the hidden cost to connect; plans needed: Zendesk Suite Team and Airtable Business](https://stackcostmatrix.com/og/zendesk-and-airtable.jpg)
+Image: [Zendesk + Airtable integration cost summary: $1,090 a month for 10 seats, $540 of it is the hidden cost to connect; plans needed: Zendesk Suite Team and Airtable Business](https://stackcostmatrix.com/og/zendesk-and-airtable.jpg)
 
 ## ✓ Verified Vendor Facts
 
@@ -95,7 +95,7 @@ Airtable minimum tier
 Middleware fee
 :   None
 
-The hidden cost is a forced plan upgrade: Airtable needs 'Business', $540/mo more than 'Free', its cheapest plan with API access. That adds $540/mo for 10 seats just to connect the two tools. Running the same connection through Make on the cheapest API plans would cost about $700.59/mo in total instead of $1,230/mo, but you'd give up the native connector.
+The hidden cost is a forced plan upgrade: Airtable needs 'Business', $540/mo more than 'Free', its cheapest plan with API access. That adds $540/mo for 10 seats just to connect the two tools. Running the same connection through Make on the cheapest API plans would cost about $560.59/mo in total instead of $1,090/mo, but you'd give up the native connector.
 
  [Skip the native tier upgrade: connect Zendesk + Airtable via Make.com middleware instead](https://stackcostmatrix.com/go/make) 
 
@@ -129,11 +129,11 @@ To unlock the native integration, Zendesk must be on the 'Suite Team' plan or hi
 
 ### How much does the Zendesk + Airtable stack cost per month for a 10-person team?
 
-At 10 seats with the required tiers (Zendesk 'Suite Team' + Airtable 'Business'), the stack costs $1,230.00 per month.
+At 10 seats with the required tiers (Zendesk 'Suite Team' + Airtable 'Business'), the stack costs $1,090.00 per month.
 
 ### Is the Zendesk + Airtable integration native, and would Make or Zapier be cheaper?
 
-The Zendesk + Airtable connection is native — no third-party middleware subscription is required. Connecting through Make on the cheapest API plans would cost about $700.59/month in total instead of $1,230.00, but you'd replace the native connector with a third-party automation.
+The Zendesk + Airtable connection is native — no third-party middleware subscription is required. Connecting through Make on the cheapest API plans would cost about $560.59/month in total instead of $1,090.00, but you'd replace the native connector with a third-party automation.
 
 ### What are the limitations of the Zendesk + Airtable integration?
 
@@ -143,9 +143,9 @@ It needs Airtable Business or Enterprise Scale, so it forces Business. It's one-
 
 More integrations for the same two tools, each with its connection type and what it costs a 10-person team. The full lists: [all 11 Zendesk integrations](https://stackcostmatrix.com/zendesk-integrations-cost/) and [all 8 Airtable integrations](https://stackcostmatrix.com/airtable-integrations-cost/).
 
-- [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/): Middleware, $839.99 a month for 10 seats
-- [Monday.com + Zendesk](https://stackcostmatrix.com/stack/monday-and-zendesk/): Native, $830.00 a month for 10 seats
-- [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/): Middleware, $727.59 a month for 10 seats
+- [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/): Middleware, $699.99 a month for 10 seats
+- [Monday.com + Zendesk](https://stackcostmatrix.com/stack/monday-and-zendesk/): Native, $690.00 a month for 10 seats
+- [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/): Middleware, $587.59 a month for 10 seats
 - [Slack + Airtable](https://stackcostmatrix.com/stack/slack-and-airtable/): Native, $0.00 a month for 10 seats
 - [Mailchimp + Airtable](https://stackcostmatrix.com/stack/mailchimp-and-airtable/): Middleware, $263.59 a month for 10 seats
 - [Airtable + QuickBooks Online](https://stackcostmatrix.com/stack/airtable-and-quickbooks/): Middleware, $288.59 a month for 10 seats

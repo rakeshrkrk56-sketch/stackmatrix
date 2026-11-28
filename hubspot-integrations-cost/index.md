@@ -20,7 +20,7 @@ Complete 2026 HubSpot Integration Cost & API Tier Matrix
 | [HubSpot + Slack](https://stackcostmatrix.com/stack/hubspot-and-slack/) | Native | Free | $0.00 | Nov 3, 2026 |
 | [HubSpot + Stripe](https://stackcostmatrix.com/stack/hubspot-and-stripe/) | Native | Free | $0.00 | Nov 3, 2026 |
 | [HubSpot + Mailchimp](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/) | Native | Free | $20.00 | Nov 3, 2026 |
-| [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/) | Native | Free | $690.00 | Nov 3, 2026 |
+| [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/) | Native | Free | $550.00 | Nov 3, 2026 |
 | [HubSpot + Calendly](https://stackcostmatrix.com/stack/hubspot-and-calendly/) | Native | Free | $120.00 | Nov 3, 2026 |
 | [HubSpot + Freshdesk](https://stackcostmatrix.com/stack/freshdesk-and-hubspot/) | Native | Free | $230.00 | Nov 3, 2026 |
 | [HubSpot + Intercom](https://stackcostmatrix.com/stack/intercom-and-hubspot/) | Native | Free | $390.00 | Nov 3, 2026 |
@@ -34,7 +34,7 @@ Complete 2026 HubSpot Integration Cost & API Tier Matrix
 | [HubSpot + Airtable](https://stackcostmatrix.com/stack/hubspot-and-airtable/) | Native | Starter | $200.00 | Nov 12, 2026 |
 | [HubSpot + Notion](https://stackcostmatrix.com/stack/hubspot-and-notion/) | Native | Starter | $320.00 | Nov 12, 2026 |
 
-Chart: HubSpot integration costs: the 14 most expensive of 16 integrations, monthly cost for 10 seats on the plans each integration needs: HubSpot + Salesforce Sales Cloud $1,750.00; HubSpot + Zendesk $690.00; HubSpot + Asana $634.90; Intercom + HubSpot $390.00; HubSpot + Notion $320.00; Freshdesk + HubSpot $230.00; HubSpot + Airtable $200.00; HubSpot + Pipedrive $150.59; HubSpot + Monday.com $140.00; HubSpot + Calendly $120.00; HubSpot + ClickUp $120.00; HubSpot + QuickBooks Online $38.00; HubSpot + Xero $27.00; HubSpot + Mailchimp $20.00
+Chart: HubSpot integration costs: the 14 most expensive of 16 integrations, monthly cost for 10 seats on the plans each integration needs: HubSpot + Salesforce Sales Cloud $1,750.00; HubSpot + Asana $634.90; HubSpot + Zendesk $550.00; Intercom + HubSpot $390.00; HubSpot + Notion $320.00; Freshdesk + HubSpot $230.00; HubSpot + Airtable $200.00; HubSpot + Pipedrive $150.59; HubSpot + Monday.com $140.00; HubSpot + Calendly $120.00; HubSpot + ClickUp $120.00; HubSpot + QuickBooks Online $38.00; HubSpot + Xero $27.00; HubSpot + Mailchimp $20.00
 
 The 14 most expensive of 16 integrations. Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 

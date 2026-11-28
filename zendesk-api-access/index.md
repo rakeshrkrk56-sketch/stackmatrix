@@ -17,15 +17,15 @@ Which Zendesk plans include API access and webhooks?
 
 | Plan | Price | API access | API limit | Webhooks | Webhook automation action |
 | --- | --- | --- | --- | --- | --- |
-| Suite Team | $69/seat/mo ($55 billed annually) | Yes | 200 requests/min | Yes | Via triggers |
-| Suite Growth | $115/seat/mo ($89 billed annually) | Yes | 400 requests/min | Yes | Via triggers |
-| Suite Professional | $149/seat/mo ($115 billed annually) | Yes | 400 requests/min | Yes | Via triggers |
+| Suite Team | $55/seat/mo | Yes | 200 requests/min | Yes | Via triggers |
+| Suite Growth | $89/seat/mo | Yes | 400 requests/min | Yes | Via triggers |
+| Suite Professional | $115/seat/mo | Yes | 400 requests/min | Yes | Via triggers |
 
-Prices are monthly-billing list prices from this site's calculators.
+Zendesk publishes annual-billing rates only, so prices are per month, billed annually.
 
 Enterprise gets 700 requests a minute and Enterprise Plus 2,500; a High Volume API add-on (Growth and up, 10+ seats) raises the limit to 2,500.
 
-Chart: Zendesk plans: monthly price for 10 seats and whether the API is included: Suite Team (API included) $690.00; Suite Growth (API included) $1,150.00; Suite Professional (API included) $1,490.00
+Chart: Zendesk plans: monthly price for 10 seats and whether the API is included: Suite Team (API included) $550.00; Suite Growth (API included) $890.00; Suite Professional (API included) $1,150.00
 
 Zendesk monthly price for 10 seats by plan. Green: API included; amber: paid add-on (included in the bar); grey: no API.
 

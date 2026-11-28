@@ -36,7 +36,7 @@ All CRM integration cost guides
 | [HubSpot + Slack](https://stackcostmatrix.com/stack/hubspot-and-slack/) | Native | $0.00 | Nov 3, 2026 |
 | [HubSpot + Stripe](https://stackcostmatrix.com/stack/hubspot-and-stripe/) | Native | $0.00 | Nov 3, 2026 |
 | [HubSpot + Mailchimp](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/) | Native | $20.00 | Nov 3, 2026 |
-| [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/) | Native | $690.00 | Nov 3, 2026 |
+| [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/) | Native | $550.00 | Nov 3, 2026 |
 | [HubSpot + Calendly](https://stackcostmatrix.com/stack/hubspot-and-calendly/) | Native | $120.00 | Nov 3, 2026 |
 | [Pipedrive + Slack](https://stackcostmatrix.com/stack/pipedrive-and-slack/) | Native | $390.00 | Nov 3, 2026 |
 | [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/) | Native | $140.00 | Nov 3, 2026 |
@@ -45,7 +45,7 @@ All CRM integration cost guides
 | [Salesforce Sales Cloud + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | $1,737.50 | Nov 3, 2026 |
 | [Salesforce Sales Cloud + Stripe](https://stackcostmatrix.com/stack/salesforce-and-stripe/) | Native | $1,250.00 | Nov 3, 2026 |
 | [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/) | Native | $1,270.00 | Nov 3, 2026 |
-| [Salesforce Sales Cloud + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/) | Native | $1,940.00 | Nov 3, 2026 |
+| [Salesforce Sales Cloud + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/) | Native | $1,800.00 | Nov 3, 2026 |
 | [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/) | Native | $405.00 | Nov 3, 2026 |
 | [Freshdesk + HubSpot](https://stackcostmatrix.com/stack/freshdesk-and-hubspot/) | Native | $230.00 | Nov 3, 2026 |
 | [Intercom + HubSpot](https://stackcostmatrix.com/stack/intercom-and-hubspot/) | Native | $390.00 | Nov 3, 2026 |
@@ -66,12 +66,12 @@ All CRM integration cost guides
 | [Asana + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/asana-and-salesforce/) | Native | $1,554.90 | Nov 12, 2026 |
 | [Salesforce Sales Cloud + Airtable](https://stackcostmatrix.com/stack/salesforce-and-airtable/) | Native | $1,790.00 | Nov 12, 2026 |
 | [Pipedrive + Intercom](https://stackcostmatrix.com/stack/pipedrive-and-intercom/) | Native | $530.00 | Nov 12, 2026 |
-| [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/) | Native | $830.00 | Nov 12, 2026 |
+| [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/) | Native | $690.00 | Nov 12, 2026 |
 | [Pipedrive + Asana](https://stackcostmatrix.com/stack/pipedrive-and-asana/) | Native | $274.90 | Nov 12, 2026 |
 | [Salesforce Sales Cloud + Xero](https://stackcostmatrix.com/stack/salesforce-and-xero/) | Middleware | $1,287.59 | Nov 12, 2026 |
 | [ClickUp + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/clickup-and-salesforce/) | Middleware | $1,260.59 | Nov 12, 2026 |
 
-Chart: CRM integration costs for HubSpot, Salesforce and Pipedrive: the 14 most expensive of 37 integrations, monthly cost for 10 seats on the plans each integration needs: Intercom + Salesforce Sales Cloud $2,240.00; Salesforce Sales Cloud + Zendesk $1,940.00; Salesforce Sales Cloud + Calendly $1,850.00; Salesforce Sales Cloud + Airtable $1,790.00; HubSpot + Salesforce Sales Cloud $1,750.00; Salesforce Sales Cloud + Slack $1,737.50; Asana + Salesforce Sales Cloud $1,554.90; Pipedrive + Salesforce Sales Cloud $1,400.59; Salesforce Sales Cloud + QuickBooks Online $1,298.59; Salesforce Sales Cloud + Xero $1,287.59; Salesforce Sales Cloud + Mailchimp $1,270.00; ClickUp + Salesforce Sales Cloud $1,260.59; Salesforce Sales Cloud + Stripe $1,250.00; Pipedrive + Zendesk $830.00
+Chart: CRM integration costs for HubSpot, Salesforce and Pipedrive: the 14 most expensive of 37 integrations, monthly cost for 10 seats on the plans each integration needs: Intercom + Salesforce Sales Cloud $2,240.00; Salesforce Sales Cloud + Calendly $1,850.00; Salesforce Sales Cloud + Zendesk $1,800.00; Salesforce Sales Cloud + Airtable $1,790.00; HubSpot + Salesforce Sales Cloud $1,750.00; Salesforce Sales Cloud + Slack $1,737.50; Asana + Salesforce Sales Cloud $1,554.90; Pipedrive + Salesforce Sales Cloud $1,400.59; Salesforce Sales Cloud + QuickBooks Online $1,298.59; Salesforce Sales Cloud + Xero $1,287.59; Salesforce Sales Cloud + Mailchimp $1,270.00; ClickUp + Salesforce Sales Cloud $1,260.59; Salesforce Sales Cloud + Stripe $1,250.00; Pipedrive + Zendesk $690.00
 
 The 14 most expensive of 37 integrations. Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 

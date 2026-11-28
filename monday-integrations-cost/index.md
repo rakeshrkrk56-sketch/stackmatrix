@@ -1,6 +1,6 @@
 # Monday.com Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
-> Monday.com integration costs in 2026: the minimum Monday.com plan, native vs middleware and 10-seat totals for 6 connections, from $140 to $830/mo.
+> Monday.com integration costs in 2026: the minimum Monday.com plan, native vs middleware and 10-seat totals for 6 connections, from $140 to $690/mo.
 
 Source page: https://stackcostmatrix.com/monday-integrations-cost/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,7 +9,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Built from the 6 pair calculators below · integration requirements checked Nov 3, 2026 to Nov 12, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
-This page collects the 6 Monday.com integrations in the StackCostMatrix index: which Monday.com plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 4 of the 6 connect natively and 2 need a connector such as Make or Zapier. By minimum Monday.com plan, the count is Standard (6). Ten-seat totals run from $140.00/mo (HubSpot + Monday.com) to $830.00/mo (Monday.com + Zendesk).
+This page collects the 6 Monday.com integrations in the StackCostMatrix index: which Monday.com plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 4 of the 6 connect natively and 2 need a connector such as Make or Zapier. By minimum Monday.com plan, the count is Standard (6). Ten-seat totals run from $140.00/mo (HubSpot + Monday.com) to $690.00/mo (Monday.com + Zendesk).
 
 Monday.com Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
@@ -20,17 +20,17 @@ Monday.com Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Monday.com + Slack](https://stackcostmatrix.com/stack/monday-and-slack/) | Native | Standard | Free | $140.00 | Nov 3, 2026 |
 | [Monday.com + ActiveCampaign](https://stackcostmatrix.com/stack/monday-and-activecampaign/) | Middleware Make Core $10.59/mo | Standard | Starter | $165.59 | Nov 12, 2026 |
 | [Monday.com + QuickBooks](https://stackcostmatrix.com/stack/monday-and-quickbooks/) | Middleware Make Core $10.59/mo | Standard | Simple Start | $188.59 | Nov 3, 2026 |
-| [Monday.com + Zendesk](https://stackcostmatrix.com/stack/monday-and-zendesk/) | Native | Standard | Suite Team | $830.00 | Nov 3, 2026 |
+| [Monday.com + Zendesk](https://stackcostmatrix.com/stack/monday-and-zendesk/) | Native | Standard | Suite Team | $690.00 | Nov 3, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: Monday.com integrations: monthly cost for 10 seats on the plans each needs: Monday.com + Zendesk $830.00; Monday.com + QuickBooks $188.59; Monday.com + ActiveCampaign $165.59; HubSpot + Monday.com $140.00; Monday.com + Mailchimp $140.00; Monday.com + Slack $140.00
+Chart: Monday.com integrations: monthly cost for 10 seats on the plans each needs: Monday.com + Zendesk $690.00; Monday.com + QuickBooks $188.59; Monday.com + ActiveCampaign $165.59; HubSpot + Monday.com $140.00; Monday.com + Mailchimp $140.00; Monday.com + Slack $140.00
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 
  
 
-Image: [Monday.com integration costs summary: 6 integrations priced, from $140 to $830 a month for 10 seats](https://stackcostmatrix.com/og/monday-integrations-cost.jpg)
+Image: [Monday.com integration costs summary: 6 integrations priced, from $140 to $690 a month for 10 seats](https://stackcostmatrix.com/og/monday-integrations-cost.jpg)
 
 ## Does Monday.com force an upgrade?
 
@@ -92,4 +92,4 @@ Of the 6 Monday.com integrations in this index, 6 work on Monday.com's Standard 
 
 ### How much does a Monday.com integration cost for a 10-person team?
 
-Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $140.00 (HubSpot + Monday.com) to $830.00 (Monday.com + Zendesk), at monthly-billing prices.
+Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $140.00 (HubSpot + Monday.com) to $690.00 (Monday.com + Zendesk), at monthly-billing prices.

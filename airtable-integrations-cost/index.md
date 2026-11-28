@@ -21,12 +21,12 @@ Airtable Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Airtable + Stripe](https://stackcostmatrix.com/stack/airtable-and-stripe/) | Middleware Make Core $10.59/mo | Team | Standard | $250.59 | Nov 3, 2026 |
 | [Mailchimp + Airtable](https://stackcostmatrix.com/stack/mailchimp-and-airtable/) | Middleware Make Core $10.59/mo | Team | Essentials | $263.59 | Nov 3, 2026 (Mailchimp plan unconfirmed) |
 | [Airtable + QuickBooks](https://stackcostmatrix.com/stack/airtable-and-quickbooks/) | Middleware Make Core $10.59/mo | Team | Simple Start | $288.59 | Nov 3, 2026 |
-| [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/) | Native | Business | Suite Team | $1,230.00 | Nov 12, 2026 |
+| [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/) | Native | Business | Suite Team | $1,090.00 | Nov 12, 2026 |
 | [Salesforce + Airtable](https://stackcostmatrix.com/stack/salesforce-and-airtable/) | Native | Business | Professional | $1,790.00 | Nov 12, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: Airtable integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Airtable $1,790.00; Zendesk + Airtable $1,230.00; Airtable + QuickBooks $288.59; Mailchimp + Airtable $263.59; Airtable + Stripe $250.59; HubSpot + Airtable $200.00; Xero + Airtable $37.59; Slack + Airtable $0.00
+Chart: Airtable integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Airtable $1,790.00; Zendesk + Airtable $1,090.00; Airtable + QuickBooks $288.59; Mailchimp + Airtable $263.59; Airtable + Stripe $250.59; HubSpot + Airtable $200.00; Xero + Airtable $37.59; Slack + Airtable $0.00
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 

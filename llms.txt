@@ -73,7 +73,7 @@ Costs are for a 10-person team at monthly-billing list prices unless a page says
 - [ClickUp + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/clickup-and-salesforce/): middleware, needs ClickUp Free + Salesforce Sales Cloud Professional, $1,260.59/mo for 10 seats
 - [ClickUp + Slack](https://stackcostmatrix.com/stack/clickup-and-slack/): native, needs ClickUp Free + Slack Free, $0/mo for 10 seats
 - [ClickUp + Stripe](https://stackcostmatrix.com/stack/clickup-and-stripe/): middleware, needs ClickUp Free + Stripe Standard, $10.59/mo for 10 seats
-- [ClickUp + Zendesk](https://stackcostmatrix.com/stack/clickup-and-zendesk/): native, needs ClickUp Free + Zendesk Suite Team, $690/mo for 10 seats
+- [ClickUp + Zendesk](https://stackcostmatrix.com/stack/clickup-and-zendesk/): native, needs ClickUp Free + Zendesk Suite Team, $550/mo for 10 seats
 - [Freshdesk + ActiveCampaign](https://stackcostmatrix.com/stack/freshdesk-and-activecampaign/): middleware, needs Freshdesk Growth + ActiveCampaign Starter, $255.59/mo for 10 seats
 - [Freshdesk + HubSpot](https://stackcostmatrix.com/stack/freshdesk-and-hubspot/): native, needs Freshdesk Growth + HubSpot Free, $230/mo for 10 seats
 - [Freshdesk + Slack](https://stackcostmatrix.com/stack/freshdesk-and-slack/): native, needs Freshdesk Growth + Slack Free, $230/mo for 10 seats
@@ -90,7 +90,7 @@ Costs are for a 10-person team at monthly-billing list prices unless a page says
 - [HubSpot + Slack](https://stackcostmatrix.com/stack/hubspot-and-slack/): native, needs HubSpot Free + Slack Free, $0/mo for 10 seats
 - [HubSpot + Stripe](https://stackcostmatrix.com/stack/hubspot-and-stripe/): native, needs HubSpot Free + Stripe Standard, $0/mo for 10 seats
 - [HubSpot + Xero](https://stackcostmatrix.com/stack/hubspot-and-xero/): native, needs HubSpot Free + Xero Early, $27/mo for 10 seats
-- [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/): native, needs HubSpot Free + Zendesk Suite Team, $690/mo for 10 seats
+- [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/): native, needs HubSpot Free + Zendesk Suite Team, $550/mo for 10 seats
 - [Intercom + ActiveCampaign](https://stackcostmatrix.com/stack/intercom-and-activecampaign/): middleware, needs Intercom Essential + ActiveCampaign Starter, $415.59/mo for 10 seats
 - [Intercom + Calendly](https://stackcostmatrix.com/stack/intercom-and-calendly/): native, needs Intercom Essential + Calendly Free, $390/mo for 10 seats
 - [Intercom + HubSpot](https://stackcostmatrix.com/stack/intercom-and-hubspot/): native, needs Intercom Essential + HubSpot Free, $390/mo for 10 seats
@@ -104,7 +104,7 @@ Costs are for a 10-person team at monthly-billing list prices unless a page says
 - [Monday.com + Mailchimp](https://stackcostmatrix.com/stack/monday-and-mailchimp/): native, needs Monday.com Standard + Mailchimp Free, $140/mo for 10 seats
 - [Monday.com + QuickBooks Online](https://stackcostmatrix.com/stack/monday-and-quickbooks/): middleware, needs Monday.com Standard + QuickBooks Online Simple Start, $188.59/mo for 10 seats
 - [Monday.com + Slack](https://stackcostmatrix.com/stack/monday-and-slack/): native, needs Monday.com Standard + Slack Free, $140/mo for 10 seats
-- [Monday.com + Zendesk](https://stackcostmatrix.com/stack/monday-and-zendesk/): native, needs Monday.com Standard + Zendesk Suite Team, $830/mo for 10 seats
+- [Monday.com + Zendesk](https://stackcostmatrix.com/stack/monday-and-zendesk/): native, needs Monday.com Standard + Zendesk Suite Team, $690/mo for 10 seats
 - [Notion + Calendly](https://stackcostmatrix.com/stack/notion-and-calendly/): middleware, needs Notion Plus + Calendly Standard, $250.59/mo for 10 seats
 - [Notion + Stripe](https://stackcostmatrix.com/stack/notion-and-stripe/): middleware, needs Notion Plus + Stripe Standard, $130.59/mo for 10 seats
 - [Pipedrive + Asana](https://stackcostmatrix.com/stack/pipedrive-and-asana/): native, needs Pipedrive Lite + Asana Starter, $274.9/mo for 10 seats
@@ -115,7 +115,7 @@ Costs are for a 10-person team at monthly-billing list prices unless a page says
 - [Pipedrive + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/pipedrive-and-salesforce/): middleware, needs Pipedrive Lite + Salesforce Sales Cloud Professional, $1,400.59/mo for 10 seats
 - [Pipedrive + Slack](https://stackcostmatrix.com/stack/pipedrive-and-slack/): native, needs Pipedrive Growth + Slack Free, $390/mo for 10 seats
 - [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/): middleware, needs Pipedrive Lite + Xero Early, $177.59/mo for 10 seats
-- [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/): native, needs Pipedrive Lite + Zendesk Suite Team, $830/mo for 10 seats
+- [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/): native, needs Pipedrive Lite + Zendesk Suite Team, $690/mo for 10 seats
 - [QuickBooks Online + Mailchimp](https://stackcostmatrix.com/stack/quickbooks-and-mailchimp/): native, needs QuickBooks Online Simple Start + Mailchimp Free, $38/mo for 10 seats
 - [QuickBooks Online + Slack](https://stackcostmatrix.com/stack/quickbooks-and-slack/): middleware, needs QuickBooks Online Simple Start + Slack Free, $67.99/mo for 10 seats
 - [Salesforce Sales Cloud + Airtable](https://stackcostmatrix.com/stack/salesforce-and-airtable/): native, needs Salesforce Sales Cloud Professional + Airtable Business, $1,790/mo for 10 seats
@@ -125,12 +125,12 @@ Costs are for a 10-person team at monthly-billing list prices unless a page says
 - [Salesforce Sales Cloud + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/): native, needs Salesforce Sales Cloud Enterprise + Slack Pro, $1,737.5/mo for 10 seats
 - [Salesforce Sales Cloud + Stripe](https://stackcostmatrix.com/stack/salesforce-and-stripe/): native, needs Salesforce Sales Cloud Professional + Stripe Standard, $1,250/mo for 10 seats
 - [Salesforce Sales Cloud + Xero](https://stackcostmatrix.com/stack/salesforce-and-xero/): middleware, needs Salesforce Sales Cloud Professional + Xero Early, $1,287.59/mo for 10 seats
-- [Salesforce Sales Cloud + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/): native, needs Salesforce Sales Cloud Professional + Zendesk Suite Team, $1,940/mo for 10 seats
+- [Salesforce Sales Cloud + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/): native, needs Salesforce Sales Cloud Professional + Zendesk Suite Team, $1,800/mo for 10 seats
 - [Slack + Airtable](https://stackcostmatrix.com/stack/slack-and-airtable/): native, needs Slack Free + Airtable Free, $0/mo for 10 seats
 - [Slack + Calendly](https://stackcostmatrix.com/stack/slack-and-calendly/): native, needs Slack Free + Calendly Free, $0/mo for 10 seats
 - [Slack + Intercom](https://stackcostmatrix.com/stack/slack-and-intercom/): native, needs Slack Free + Intercom Essential, $390/mo for 10 seats
 - [Slack + Notion](https://stackcostmatrix.com/stack/slack-and-notion/): native, needs Slack Free + Notion Plus, $120/mo for 10 seats
-- [Slack + Zendesk](https://stackcostmatrix.com/stack/slack-and-zendesk/): native, needs Slack Free + Zendesk Suite Team, $690/mo for 10 seats
+- [Slack + Zendesk](https://stackcostmatrix.com/stack/slack-and-zendesk/): native, needs Slack Free + Zendesk Suite Team, $550/mo for 10 seats
 - [Stripe + Calendly](https://stackcostmatrix.com/stack/stripe-and-calendly/): native, needs Stripe Standard + Calendly Standard, $120/mo for 10 seats
 - [Stripe + Mailchimp](https://stackcostmatrix.com/stack/stripe-and-mailchimp/): middleware, needs Stripe Standard + Mailchimp Free, $15/mo for 10 seats
 - [Stripe + QuickBooks Online](https://stackcostmatrix.com/stack/stripe-and-quickbooks/): middleware, needs Stripe Standard + QuickBooks Online Simple Start, $48.59/mo for 10 seats
@@ -141,11 +141,11 @@ Costs are for a 10-person team at monthly-billing list prices unless a page says
 - [Xero + Asana](https://stackcostmatrix.com/stack/xero-and-asana/): middleware, needs Xero Early + Asana Starter, $172.49/mo for 10 seats
 - [Xero + Calendly](https://stackcostmatrix.com/stack/xero-and-calendly/): middleware, needs Xero Early + Calendly Standard, $176.99/mo for 10 seats
 - [Xero + Slack](https://stackcostmatrix.com/stack/xero-and-slack/): middleware, needs Xero Early + Slack Free, $37.59/mo for 10 seats
-- [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/): middleware, needs Xero Early + Zendesk Suite Team, $727.59/mo for 10 seats
-- [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/): native, needs Zendesk Suite Team + Airtable Business, $1,230/mo for 10 seats
-- [Zendesk + Asana](https://stackcostmatrix.com/stack/zendesk-and-asana/): native, needs Zendesk Suite Team + Asana Starter, $824.9/mo for 10 seats
-- [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/): middleware, needs Zendesk Suite Team + Notion Plus, $839.99/mo for 10 seats
-- [Zendesk + Stripe](https://stackcostmatrix.com/stack/zendesk-and-stripe/): middleware, needs Zendesk Suite Team + Stripe Standard, $700.59/mo for 10 seats
+- [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/): middleware, needs Xero Early + Zendesk Suite Team, $587.59/mo for 10 seats
+- [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/): native, needs Zendesk Suite Team + Airtable Business, $1,090/mo for 10 seats
+- [Zendesk + Asana](https://stackcostmatrix.com/stack/zendesk-and-asana/): native, needs Zendesk Suite Team + Asana Starter, $684.9/mo for 10 seats
+- [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/): middleware, needs Zendesk Suite Team + Notion Plus, $699.99/mo for 10 seats
+- [Zendesk + Stripe](https://stackcostmatrix.com/stack/zendesk-and-stripe/): middleware, needs Zendesk Suite Team + Stripe Standard, $560.59/mo for 10 seats
 
 ## About
 

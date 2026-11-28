@@ -24,12 +24,12 @@ Pipedrive Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Pipedrive + Slack](https://stackcostmatrix.com/stack/pipedrive-and-slack/) | Native | Growth | Free | $390.00 | Nov 3, 2026 |
 | [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/) | Native | Growth | Starter | $405.00 | Nov 3, 2026 (Pipedrive plan unconfirmed) |
 | [Pipedrive + Intercom](https://stackcostmatrix.com/stack/pipedrive-and-intercom/) | Native | Lite | Essential | $530.00 | Nov 12, 2026 |
-| [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/) | Native | Lite | Suite Team | $830.00 | Nov 12, 2026 |
+| [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/) | Native | Lite | Suite Team | $690.00 | Nov 12, 2026 |
 | [Pipedrive + Salesforce](https://stackcostmatrix.com/stack/pipedrive-and-salesforce/) | Middleware Make Core $10.59/mo | Lite | Professional | $1,400.59 | Nov 4, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: Pipedrive integrations: monthly cost for 10 seats on the plans each needs: Pipedrive + Salesforce $1,400.59; Pipedrive + Zendesk $830.00; Pipedrive + Intercom $530.00; ActiveCampaign + Pipedrive $405.00; Pipedrive + Slack $390.00; Pipedrive + Asana $274.90; Pipedrive + Calendly $270.59; Pipedrive + QuickBooks $178.00; Pipedrive + Xero $177.59; HubSpot + Pipedrive $150.59; Pipedrive + Mailchimp $140.00
+Chart: Pipedrive integrations: monthly cost for 10 seats on the plans each needs: Pipedrive + Salesforce $1,400.59; Pipedrive + Zendesk $690.00; Pipedrive + Intercom $530.00; ActiveCampaign + Pipedrive $405.00; Pipedrive + Slack $390.00; Pipedrive + Asana $274.90; Pipedrive + Calendly $270.59; Pipedrive + QuickBooks $178.00; Pipedrive + Xero $177.59; HubSpot + Pipedrive $150.59; Pipedrive + Mailchimp $140.00
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 

@@ -12,7 +12,7 @@ def val_html(v, note):
     n = f' <span class="block text-xs text-slate-500">{esc(note)}</span>' if note else ""
     return f"{esc(v) if v else '—'}{n}"
 
-ANNUAL_ONLY = {"activecampaign", "pipedrive", "salesforce"}   # vendors that publish annual-billing rates only (see /about/)
+ANNUAL_ONLY = {"activecampaign", "pipedrive", "salesforce", "zendesk"}   # vendors that publish annual-billing rates only (see /about/)
 API_COL = {"Yes": "#047857", "Add-on": "#b45309", "No": "#64748b", "Not stated": "#64748b"}
 
 def api_links(api_urls, skip=None):
@@ -107,7 +107,7 @@ def build(slug, tool, pairs, hubs, api_urls):
     ld = [
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
         {"@context": "https://schema.org", "@type": "TechArticle", "headline": h1, "description": desc,
-         "author": {"@type": "Organization", "name": "StackCostMatrix", "url": f"{SITE}/", "email": "admin@stackcostmatrix.com"}, "datePublished": "2026-11-03", "dateModified": max(T.get("modified", "2026-11-03"), "2026-11-15"),   # Nov 15: the list of other API pages changed on every page (Nov 11: plan chart, question headings)
+         "author": {"@type": "Organization", "name": "StackCostMatrix", "url": f"{SITE}/", "email": "admin@stackcostmatrix.com"}, "datePublished": "2026-11-03", "dateModified": max(T.get("modified", "2026-11-03"), "2026-11-15", "2026-11-28" if slug == "zendesk" else ""),   # Nov 28: Zendesk at annual rates   # Nov 15: the list of other API pages changed on every page (Nov 11: plan chart, question headings)
          "citation": [u for _, u, _ in T["sources"]], "mainEntityOfPage": url,
          "publisher": {"@type": "Organization", "name": "StackCostMatrix", "url": f"{SITE}/", "logo": f"{SITE}/icon-512.png"}, "image": f"{SITE}/icon-512.png", "inLanguage": "en"},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
