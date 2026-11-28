@@ -140,6 +140,7 @@ for _p, _c in NEW23.items():
 MODIFIED.update({_p: DATE23 for _p in PAIRS23})
 from pairdata26 import FREE26, MW26, DATE26, FREE_TIER
 MODIFIED.update({_p: DATE26 for _p in FREE26 + MW26})
+from pairdata27 import DATE27, reread27   # 2026-11-28: prices re-checked; prices27.py writes the new date on the page
 # tools whose free plan has API access in the open data: their calculators must list it (see pairdata26.py)
 FREE_API = {_s for _s, _t in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "integration-pairs.json"), encoding="utf-8"))["tools"].items()
             if _t["plans"].get("Free", {}).get("api_access")}
@@ -607,7 +608,7 @@ def main(mode):
             if t["slug"] in FREE_API and not any(x["tier_name"] == "Free" for x in t["tiers"]):
                 assert p in FREE26, f"{p}: {t['slug']} calculator lacks its free plan; add the page to FREE26 with today's date"
                 t["tiers"].insert(0, _copy.deepcopy(FREE_TIER))
-        s2, v = render_page(s, p, d, summ, sync, facts, date_modified=max(MODIFIED.get(p, ROUND_DATE), ROUND_DATE), copy=cp, cta=(fix or {}).get('cta', True))
+        s2, v = render_page(s, p, d, summ, sync, facts, date_modified=max(MODIFIED.get(p, ROUND_DATE), ROUND_DATE, DATE27 if reread27(p, [t["slug"] for t in d["tools"]], d["middleware"]) else ""), copy=cp, cta=(fix or {}).get('cta', True))
         out[f] = s2
         if fix:
             home2 = render_home_card(home2, p, v, summ, limit)

@@ -11,7 +11,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Calendly bookings sync contacts and event details into ActiveCampaign one way, and past bookings don't sync; Calendly needs its Standard plan. Requires ActiveCampaign on the 'Starter' plan and Calendly on the 'Standard' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements and prices checked against official vendor docs · Nov 3, 2026 · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Nov 28, 2026 · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the ActiveCampaign + Calendly integration works
 
@@ -80,7 +80,7 @@ Image: [ActiveCampaign + Calendly integration cost summary: $135 a month for 10 
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Last checked: Nov 3, 2026 · Sources linked below.
+Requirements checked: Nov 3, 2026; prices: Nov 28, 2026 · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -148,7 +148,7 @@ More integrations for the same two tools, each with its connection type and what
 
 ActiveCampaign + Calendly is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Last checked: Nov 3, 2026
+Requirements checked: Nov 3, 2026; prices: Nov 28, 2026
 
 ## Verified sources
 

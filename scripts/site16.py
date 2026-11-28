@@ -29,7 +29,7 @@ PERSON = {"@type": "Person", "@id": EDITOR_URL, "name": EDITOR_NAME, "url": EDIT
           "description": f"Founder and editor of StackCostMatrix, with five years of experience across {EDITOR_AREAS}.",
           "knowsAbout": ["SaaS tools", "Sales and marketing operations", "Digital marketing and SEO", "Web development"],
           "worksFor": {"@id": ORG_ID}, "sameAs": [EDITOR_LINKEDIN, EDITOR_PROFILE]}
-DATA_MODIFIED = "2026-11-12"   # last change to data/integration-pairs.json (batch 2 of new pairs); update it with the data
+DATA_MODIFIED = "2026-11-28"   # last change to data/integration-pairs.json (Nov 28: price re-check dates, prices27.py); update it with the data
 def graph(f, title, modified=None):
     """Organization + WebSite + Person, plus the page's own node (homepage WebPage / AboutPage)."""
     url = f"{SITE}/" + ("" if f == "index.html" else f[:-len("index.html")])

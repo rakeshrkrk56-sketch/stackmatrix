@@ -11,7 +11,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Intercom's own Salesforce app creates Salesforce leads from Intercom, syncs data and conversations and shows Salesforce details in the inbox, but it's only on Intercom's Advanced and Expert plans, and Salesforce needs API access. Requires Intercom on the 'Advanced' plan and Salesforce Sales Cloud on the 'Professional' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Nov 3, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Nov 28, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the Intercom + Salesforce Sales Cloud integration works
 
@@ -81,7 +81,7 @@ Image: [Intercom + Salesforce Sales Cloud integration cost summary: $2,240 a mon
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Nov 3, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Nov 12, 2026; prices: Nov 28, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -153,7 +153,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Intercom + Salesforce Sales Cloud is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Nov 3, 2026 (exceptions listed at the top)
+Requirements checked: Nov 12, 2026; prices: Nov 28, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

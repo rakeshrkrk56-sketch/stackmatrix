@@ -1,6 +1,6 @@
 """Build /hubspot-professional-integrations/: which integrations need HubSpot Professional, and the cheapest way to get it.
 Run from the repo root: python3 scripts/hspro.py   (then python3 scripts/security.py)
-Prices come from HubSpot's pricing pages and product catalog, read on CHECKED with the billing toggles clicked.
+Prices come from HubSpot's pricing pages and product catalog, read on CHECKED and again on Nov 28, 2026 (pairdata27.py), with the billing toggles clicked.
 Integration requirements come from the pair pages' calculator data, so they stay in step with the rest of the site."""
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
@@ -8,8 +8,10 @@ from site16 import fix_ld
 from hubs import load_pairs, render, read, esc, attr, m0, SITE, P, H2, TH, TD, LINK, SHORT
 from pairdata15 import HS_CHECKED
 
-CHECKED, CHECKED_TXT = HS_CHECKED, "Nov 5, 2026"
-UPDATED = "2026-11-10"   # Salesforce-side requirements section added (prices are still as checked on CHECKED)
+from pairdata27 import DATE27, TXT27 as PRICES_TXT
+
+CHECKED, CHECKED_TXT = HS_CHECKED, "Nov 5, 2026"   # first read; the knowledge-base quotes are as of this date
+UPDATED = DATE27   # Nov 28: prices read again, none changed (Nov 10: Salesforce-side requirements section added)
 SLUG = "hubspot-professional-integrations"
 URL = f"{SITE}/{SLUG}/"
 TITLE = "Which Integrations Need HubSpot Professional? (2026)"
@@ -102,7 +104,7 @@ def build():
                   f'{TD}{m0(p["onboarding"]) + " one-time" if p["onboarding"] else "None shown"}</td> {TD}{yes if p["sf"] else no}</td> {TD}{yes if p["asana"] else no}</td> </tr>')
     t2 = (f'<div class="mt-6 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm"> <table class="spec-matrix w-full min-w-[640px] text-sm"> <thead class="bg-slate-50"> <tr class="text-left"> '
           f'{TH}Professional subscription</th> {TH}Pay monthly</th> {TH}Annual commitment</th> {TH}Seats</th> {TH}10 people, monthly</th> {TH}Onboarding fee</th> {TH}Salesforce connector</th> {TH}Asana action</th> </tr> </thead> <tbody> {"".join(r2)} </tbody> </table> </div>'
-          f'<p class="mt-3 text-xs text-slate-500">Prices from HubSpot&#39;s pricing pages, checked {CHECKED_TXT}. Annual-commitment prices are per month. Extra Core Seats are listed as &ldquo;start at&rdquo; prices, so these are minimums. '
+          f'<p class="mt-3 text-xs text-slate-500">Prices from HubSpot&#39;s pricing pages, re-checked {PRICES_TXT}. Annual-commitment prices are per month. Extra Core Seats are listed as &ldquo;start at&rdquo; prices, so these are minimums. '
           f'&ldquo;Not listed&rdquo; means that Hub isn&#39;t in HubSpot&#39;s help article for the integration. Revenue Hub Professional also unlocks the Asana action.</p>')
 
     sf = next(p for p in pro if p["slug"] == "hubspot-and-salesforce")
@@ -132,7 +134,7 @@ def build():
                  f'Developer webhooks, which apps and tools like Make use, are a separate feature. See <a href="/hubspot-api-access/" {LINK}>HubSpot API &amp; webhook access by plan</a>.</p>')
 
     src = " ".join(f'<li><a href="{attr(u)}" rel="noopener" {LINK}>{esc(l)} ↗</a> <span class="block text-xs text-slate-500">&ldquo;{esc(q)}&rdquo;</span></li>' for l, u, q in SOURCES)
-    sources = f'{H2}Sources</h2> <p class="mt-3 text-sm text-slate-500">Checked {CHECKED_TXT}. Help-article quotes are copied from each article, with the plan lists condensed; pricing lines show the figures each page displays.</p> <ul class="mt-3 space-y-3 text-sm"> {src} </ul>'
+    sources = f'{H2}Sources</h2> <p class="mt-3 text-sm text-slate-500">Pricing pages and the product catalog re-checked {PRICES_TXT}; the other sources checked {CHECKED_TXT}, with the Salesforce requirements added Nov 10, 2026. Help-article quotes are copied from each article, with the plan lists condensed; pricing lines show the figures each page displays.</p> <ul class="mt-3 space-y-3 text-sm"> {src} </ul>'
     more = (f'{H2}More on HubSpot</h2> <p class="mt-3 leading-relaxed text-slate-600"><a href="/hubspot-integrations-cost/" {LINK}>All HubSpot integration costs</a> · '
             f'<a href="/hubspot-api-access/" {LINK}>HubSpot API access by plan</a> · <a href="/integration-tax-2026/" {LINK}>The Integration Tax 2026 report</a></p>')
 
@@ -159,7 +161,7 @@ def build():
               f"{st_txt.strip()} The other {nfree} work on HubSpot's free CRM.".strip())
     body = (f'<section class="mx-auto max-w-4xl"> '
             f'<h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">\n{esc(TITLE)}\n</h1> '
-            f'<p class="mt-3 text-sm text-slate-500">Checked against HubSpot&#39;s pricing pages and knowledge base · {CHECKED_TXT} · Salesforce requirements added Nov 10, 2026 · Edited by <a href="/about/#editor" class="font-medium text-indigo-600 hover:underline">Rakesh Kumar</a></p> '
+            f'<p class="mt-3 text-sm text-slate-500">Prices re-checked on HubSpot&#39;s pricing pages · {PRICES_TXT} · Plan requirements from HubSpot&#39;s knowledge base · {CHECKED_TXT} · Salesforce requirements added Nov 10, 2026 · Edited by <a href="/about/#editor" class="font-medium text-indigo-600 hover:underline">Rakesh Kumar</a></p> '
             f'{P}<strong>Short answer:</strong> {esc(answer)}</p> '
             f'{H2}Which HubSpot plan each integration needs</h2> {t1} {fig} {sec_cheap} {sec_sf} {sec_alt} {sec_other} {sources} {more}{faq_html} </section> ')
     ld = [

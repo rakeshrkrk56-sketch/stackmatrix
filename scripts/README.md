@@ -36,6 +36,7 @@ Run everything **from the repo root**. Needs `python3`, plus `node` with Playwri
 | Share images | `og/<pair>.jpg`, `og-image.png` | `og17.py` renders a 1200x630 card per pair (cost, extra cost, plans); `site16.py` points each page at it. |
 | Security tags | every page | `security.py` writes a Content-Security-Policy `<meta>` (with hashes of the page's inline scripts) and a referrer policy. **Run it last, after any script that changes a page's scripts** (`check_all.sh` fails until you do). If you add an image or script from a new outside site, add its host in `security.py`. |
 | Open data | `data/integration-pairs.json` | Keep it in sync with the pages; see `wire13.py` for the field format. |
+| Price-check dates | pair-page bylines and "Requirements checked" lines, open data, About and homepage summaries | `prices27.py` writes them from `pairdata27.py` on every build (right after `pairfix.py apply`): the date prices were last read, the prices that keep an older date (pages that can't be read), and `PAIRS27`, the pages that existed that day. Requirement and setup-step dates are read back from each byline and kept. Hubs (`hubs.py` `PRICE_NOTE`), `hspro.py`, `research.py` and `ui13.py` `PRICE_NOTE` state the same date in their own words. |
 
 ## Theme (how the site looks)
 The look lives in one place: the `CSS` string in `ui13.py`, written into every page as `<style id="scm-ui">`.
@@ -85,5 +86,5 @@ Then update `data/integration-pairs.json` (that tool's plan prices and each affe
 ## Monthly price re-check (what the scheduled task does)
 1. For each tool, open its official pricing page (URLs in the "Official vendor documentation index" table on `about/index.html`) and compare the monthly and annual prices with the site's data.
 2. Re-read the connector prices: Zapier (zapier.com/pricing, monthly and yearly toggles) and Data Mapper. make.com blocks automated reads, so leave Make alone unless it can be read.
-3. **If nothing changed:** open no PR. Report "no price changes found" with the list of pages checked and which couldn't be read.
+3. **If nothing changed:** report "no price changes found" with the list of pages checked and which couldn't be read. Moving the "Prices checked" dates is the owner's call (on Nov 28, 2026 they asked for it): then copy `pairdata27.py` to a new dated file with the day's findings, point `prices27.py` and `pairfix.py` at it, and update the sentences that name the date: `hubs.py` `PRICE_NOTE`, `hspro.py`, `research.py`, `ui13.py` `PRICE_NOTE`, `site16.py` `DATA_MODIFIED`, and the About and homepage summaries and changelog entries in `prices27.py`. Only tools whose pricing page was read that day get the new date.
 4. **If something changed:** make the change as above, update only the dates of facts you re-read, run `check_all.sh`, and open a PR. The description should give a before/after table per affected page (10-seat monthly cost) and quote the vendor page for each change.

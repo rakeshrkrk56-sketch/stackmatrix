@@ -43,7 +43,7 @@ Not for any of the 7 integrations here: each one works on Notion's cheapest plan
 
 ## Which Notion plans include API access and webhooks?
 
-On the plans these integrations need: Plus (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Notion's documentation. Prices are monthly-billing list prices, re-checked on the vendor's pricing page on Nov 3, 2026; the annual-billing price is shown where the vendor publishes one. [Every Notion plan's API access, limits and webhooks →](https://stackcostmatrix.com/notion-api-access/)
+On the plans these integrations need: Plus (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Notion's documentation. Prices are monthly-billing list prices, re-checked on the vendor's pricing page on Nov 28, 2026; the annual-billing price is shown where the vendor publishes one. [Every Notion plan's API access, limits and webhooks →](https://stackcostmatrix.com/notion-api-access/)
 
 Which Notion plans include API access and webhooks?
 

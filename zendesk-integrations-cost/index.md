@@ -47,7 +47,7 @@ Not for any of the 11 integrations here: each one works on Zendesk's cheapest pl
 
 ## Which Zendesk plans include API access and webhooks?
 
-On the plans these integrations need: Suite Team (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Zendesk's documentation. Prices are monthly-billing list prices, re-checked on the vendor's pricing page on Nov 3, 2026; the annual-billing price is shown where the vendor publishes one. [Every Zendesk plan's API access, limits and webhooks →](https://stackcostmatrix.com/zendesk-api-access/)
+On the plans these integrations need: Suite Team (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Zendesk's documentation. Zendesk's pricing page now shows annual-billing prices only; those were re-checked on Nov 28, 2026 and match. The monthly-billing prices in the totals were last read there on Nov 3, 2026. [Every Zendesk plan's API access, limits and webhooks →](https://stackcostmatrix.com/zendesk-api-access/)
 
 Which Zendesk plans include API access and webhooks?
 

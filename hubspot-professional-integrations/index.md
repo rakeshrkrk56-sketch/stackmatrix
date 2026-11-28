@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Checked against HubSpot's pricing pages and knowledge base · Nov 5, 2026 · Salesforce requirements added Nov 10, 2026 · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Prices re-checked on HubSpot's pricing pages · Nov 28, 2026 · Plan requirements from HubSpot's knowledge base · Nov 5, 2026 · Salesforce requirements added Nov 10, 2026 · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 **Short answer:** Only 2 of the 16 HubSpot integrations we track need Professional: HubSpot + Salesforce and HubSpot + Asana. Any Professional subscription HubSpot lists for them works, and the cheapest is Smart CRM Professional at $50 per seat a month ($45 on an annual commitment), about $500 a month for 10 people. 2 need Data Hub Starter: HubSpot + Airtable and HubSpot + Notion. The other 12 work on HubSpot's free CRM.
 
@@ -53,7 +53,7 @@ The cheapest way to get HubSpot Professional
 | [Marketing Hub Professional ↗](https://www.hubspot.com/pricing/marketing/enterprise) | $890/mo | $800/mo | 3 included, then from $50/seat | **$1,240/mo** | $3,000 one-time | Yes | Yes |
 | [Data Hub Professional ↗](https://www.hubspot.com/pricing/operations/enterprise) | $800/mo | $720/mo | 1 included, then from $50/seat | **$1,250/mo** | None shown | Yes | Yes |
 
-Prices from HubSpot's pricing pages, checked Nov 5, 2026. Annual-commitment prices are per month. Extra Core Seats are listed as “start at” prices, so these are minimums. “Not listed” means that Hub isn't in HubSpot's help article for the integration. Revenue Hub Professional also unlocks the Asana action.
+Prices from HubSpot's pricing pages, re-checked Nov 28, 2026. Annual-commitment prices are per month. Extra Core Seats are listed as “start at” prices, so these are minimums. “Not listed” means that Hub isn't in HubSpot's help article for the integration. Revenue Hub Professional also unlocks the Asana action.
 
 **You may not need 10 paid seats.** HubSpot charges per Core Seat, and its product catalog says View-Only Seats are “available at no additional cost”. People who only look at records don't need a paid seat, so a team where a few people do the editing pays less than the 10-seat figure.
 
@@ -75,7 +75,7 @@ Sometimes. HubSpot's API works on every plan, including the free CRM, so a conne
 
 ## Sources
 
-Checked Nov 5, 2026. Help-article quotes are copied from each article, with the plan lists condensed; pricing lines show the figures each page displays.
+Pricing pages and the product catalog re-checked Nov 28, 2026; the other sources checked Nov 5, 2026, with the Salesforce requirements added Nov 10, 2026. Help-article quotes are copied from each article, with the plan lists condensed; pricing lines show the figures each page displays.
 
 - [HubSpot KB: Connect HubSpot and Salesforce ↗](https://knowledge.hubspot.com/salesforce/install-the-hubspot-salesforce-integration) “Available with any of the following subscriptions, except where noted: Marketing Hub, Sales Hub, Service Hub, Data Hub, Content Hub, Smart CRM: Professional, Enterprise”
 - [HubSpot KB: Create Asana tasks with workflows ↗](https://knowledge.hubspot.com/workflows/create-asana-tasks-with-workflows) “Available with any of the following subscriptions, except where noted: Marketing Hub, Sales Hub, Service Hub, Data Hub, Smart CRM, Revenue Hub: Professional, Enterprise”

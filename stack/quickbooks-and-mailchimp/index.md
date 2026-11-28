@@ -11,7 +11,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Mailchimp's own QuickBooks Online integration syncs QuickBooks customers into a Mailchimp audience, one way and with no middleware; it needs only a QuickBooks Online account and works on Mailchimp's free plan. Requires QuickBooks Online on the 'Simple Start' plan and Mailchimp on the 'Free' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements and prices checked against official vendor docs · Nov 3, 2026 (QuickBooks prices: Nov 4, 2026) · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Nov 28, 2026 (QuickBooks prices: Nov 4, 2026) · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the QuickBooks Online + Mailchimp integration works
 
@@ -79,7 +79,7 @@ Image: [QuickBooks Online + Mailchimp integration cost summary: $38 a month for 
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Last checked: Nov 3, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Nov 3, 2026; prices: Nov 28, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Plan requirements
 
@@ -147,7 +147,7 @@ More integrations for the same two tools, each with its connection type and what
 
 QuickBooks Online + Mailchimp is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Last checked: Nov 3, 2026 (exceptions listed at the top)
+Requirements checked: Nov 3, 2026; prices: Nov 28, 2026 (exceptions listed at the top)
 
 ## Verified sources
 
