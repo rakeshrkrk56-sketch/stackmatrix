@@ -1,6 +1,6 @@
 # Zendesk + Notion Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Zendesk + Notion runs via middleware (+$29.99/mo) on Zendesk Suite Team and Notion Plus: $839.99/mo for 10 seats.
+> Zendesk + Notion runs via middleware (+$29.99/mo) on Zendesk Suite Team and Notion Plus: $699.99/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/zendesk-and-notion/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -11,13 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 No native docs link - Zapier Professional pushes resolved tickets to a Notion knowledge base; Zendesk's triggers and webhooks are on every Suite plan from Team up. Requires Zendesk on the 'Suite Team' plan and Notion on the 'Plus' plan. Route it through Zapier Professional ($29.99/mo, or $19.99/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked · Nov 3, 2026 (Notion plan unconfirmed) · Prices checked · Nov 28, 2026 (Zendesk monthly prices: Nov 3, 2026, as its pricing page now shows annual billing only) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked · Nov 3, 2026 (Notion plan unconfirmed) · Prices checked · Nov 28, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the Zendesk + Notion integration works
 
 There's no native link, so a Zapier Zap connects them. Common Zaps create a Notion database item or page for each new Zendesk ticket (or each ticket in a view), or add a Zendesk ticket comment when a Notion database item is added.
 
-Diagram of how Zendesk and Notion connect. Zendesk: Suite Team plan · $690/mo for 10 seats. Notion: Plus plan · $120/mo for 10 seats. Zendesk sends a trigger (new ticket) to Zapier Professional ($29.99/mo), which performs an action in Notion (create a database item or page). Each automation runs one way.
+Diagram of how Zendesk and Notion connect. Zendesk: Suite Team plan · $550/mo for 10 seats. Notion: Plus plan · $120/mo for 10 seats. Zendesk sends a trigger (new ticket) to Zapier Professional ($29.99/mo), which performs an action in Notion (create a database item or page). Each automation runs one way.
 
 Diagram: how Zendesk and Notion connect, through Zapier Professional, shown with the example automation described above. Drawn from the facts on this page.
 
@@ -43,8 +43,8 @@ Sources (checked Nov 8, 2026; Zapier's guides for the steps read on Nov 11, 2026
 
 ## Default 10-seat TCO summary
 
-**Middleware integration costs $839.99/mo ($10,079.88/yr)** for a 10-seat team —
-Zendesk 'Suite Team' ($690.00/mo) + Notion 'Plus' ($120.00/mo)
+**Middleware integration costs $699.99/mo ($8,399.88/yr)** for a 10-seat team —
+Zendesk 'Suite Team' ($550.00/mo) + Notion 'Plus' ($120.00/mo)
 + $29.99/mo middleware. No native connector exists for this pair.
 
  
@@ -53,7 +53,7 @@ Zendesk 'Suite Team' ($690.00/mo) + Notion 'Plus' ($120.00/mo)
 
 There's no native Zendesk + Notion connector, so a connector such as Make or Zapier is the integration rather than an alternative. Each automation runs one way (a trigger in one tool, an action in the other), and the connector's bill grows with the number of tasks or operations you run.
 
-Chart: Zendesk + Notion: monthly cost for 10 seats by route: Zapier Professional (modeled here) $839.99; Make Core instead $820.59
+Chart: Zendesk + Notion: monthly cost for 10 seats by route: Zapier Professional (modeled here) $699.99; Make Core instead $680.59
 
 Monthly cost for 10 seats by route, Zendesk + Notion.
 
@@ -63,12 +63,12 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Zapier Professional (modeled here) | Zendesk 'Suite Team' + Notion 'Plus' | $839.99 | 1-way per automation |
-| Make Core instead | Zendesk 'Suite Team' + Notion 'Plus' | $820.59 | 1-way per automation |
+| Zapier Professional (modeled here) | Zendesk 'Suite Team' + Notion 'Plus' | $699.99 | 1-way per automation |
+| Make Core instead | Zendesk 'Suite Team' + Notion 'Plus' | $680.59 | 1-way per automation |
 
 Connector prices are monthly-billing list prices: Zapier Professional $29.99 (zapier.com/pricing) and Make Core $10.59 (from third-party pricing reviews, because make.com blocks automated checks). Both bill by usage, so high volumes cost more.
 
-Image: [Zendesk + Notion integration cost summary: $839.99 a month for 10 seats, $29.99 of it is the hidden cost to connect; plans needed: Zendesk Suite Team and Notion Plus](https://stackcostmatrix.com/og/zendesk-and-notion.jpg)
+Image: [Zendesk + Notion integration cost summary: $699.99 a month for 10 seats, $29.99 of it is the hidden cost to connect; plans needed: Zendesk Suite Team and Notion Plus](https://stackcostmatrix.com/og/zendesk-and-notion.jpg)
 
 ## ✓ Verified Vendor Facts
 
@@ -122,11 +122,11 @@ Some outbound links may earn us a referral commission at no extra cost to you. [
 
 ### What are the minimum plan tiers required for the Zendesk + Notion integration?
 
-To unlock the integration, Zendesk must be on the 'Suite Team' plan or higher and Notion must be on the 'Plus' plan or higher. Those are each tool's cheapest plan with API access (Zendesk 'Suite Team' at $690/mo and Notion 'Plus' at $120/mo for 10 seats), so the integration doesn't force an upgrade.
+To unlock the integration, Zendesk must be on the 'Suite Team' plan or higher and Notion must be on the 'Plus' plan or higher. Those are each tool's cheapest plan with API access (Zendesk 'Suite Team' at $550/mo and Notion 'Plus' at $120/mo for 10 seats), so the integration doesn't force an upgrade.
 
 ### How much does the Zendesk + Notion stack cost per month for a 10-person team?
 
-At 10 seats with the required tiers (Zendesk 'Suite Team' + Notion 'Plus' + $29.99/month middleware), the stack costs $839.99 per month.
+At 10 seats with the required tiers (Zendesk 'Suite Team' + Notion 'Plus' + $29.99/month middleware), the stack costs $699.99 per month.
 
 ### Why does Zendesk + Notion need middleware, and what does it cost?
 
@@ -140,9 +140,9 @@ Each Zap is one-way, and every run counts toward your Zapier task allowance. The
 
 More integrations for the same two tools, each with its connection type and what it costs a 10-person team. The full lists: [all 11 Zendesk integrations](https://stackcostmatrix.com/zendesk-integrations-cost/) and [all 7 Notion integrations](https://stackcostmatrix.com/notion-integrations-cost/).
 
-- [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/): Native, $1,230.00 a month for 10 seats
-- [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/): Middleware, $727.59 a month for 10 seats
-- [Zendesk + Stripe](https://stackcostmatrix.com/stack/zendesk-and-stripe/): Middleware, $700.59 a month for 10 seats
+- [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/): Native, $1,090.00 a month for 10 seats
+- [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/): Middleware, $587.59 a month for 10 seats
+- [Zendesk + Stripe](https://stackcostmatrix.com/stack/zendesk-and-stripe/): Middleware, $560.59 a month for 10 seats
 - [Slack + Notion](https://stackcostmatrix.com/stack/slack-and-notion/): Native, $120.00 a month for 10 seats
 - [HubSpot + Notion](https://stackcostmatrix.com/stack/hubspot-and-notion/): Native, $320.00 a month for 10 seats
 - [Notion + Calendly](https://stackcostmatrix.com/stack/notion-and-calendly/): Middleware, $250.59 a month for 10 seats

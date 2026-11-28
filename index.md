@@ -23,11 +23,11 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 - [HubSpot + Pipedrive: $151 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/hubspot-and-pipedrive/)
 - [Pipedrive + Salesforce Sales Cloud: $1,401 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/pipedrive-and-salesforce/)
 - [Pipedrive + Mailchimp: $140 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/)
-- [Slack + Zendesk: $690 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/slack-and-zendesk/)
-- [HubSpot + Zendesk: $690 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/hubspot-and-zendesk/)
-- [Salesforce Sales Cloud + Zendesk: $1,940 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/salesforce-and-zendesk/)
-- [Zendesk + Stripe: $701 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/zendesk-and-stripe/)
-- [Pipedrive + Zendesk: $830 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/)
+- [Slack + Zendesk: $550 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/slack-and-zendesk/)
+- [HubSpot + Zendesk: $550 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/hubspot-and-zendesk/)
+- [Salesforce Sales Cloud + Zendesk: $1,800 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/salesforce-and-zendesk/)
+- [Zendesk + Stripe: $561 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/zendesk-and-stripe/)
+- [Pipedrive + Zendesk: $690 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/)
 - [ActiveCampaign + Slack: $49 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/activecampaign-and-slack/)
 - [ActiveCampaign + Stripe: $49 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/activecampaign-and-stripe/)
 - [ActiveCampaign + Pipedrive: $405 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/)
@@ -36,7 +36,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 - [Asana + Salesforce Sales Cloud: $1,555 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/asana-and-salesforce/)
 - [Asana + Mailchimp: $178 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/asana-and-mailchimp/)
 - [Pipedrive + Asana: $275 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/pipedrive-and-asana/)
-- [Zendesk + Asana: $825 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/zendesk-and-asana/)
+- [Zendesk + Asana: $685 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/zendesk-and-asana/)
 - [Asana + ActiveCampaign: $160 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/asana-and-activecampaign/)
 - [Slack + Calendly: $0 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/slack-and-calendly/)
 - [HubSpot + Calendly: $120 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/hubspot-and-calendly/)
@@ -50,7 +50,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 - [Salesforce Sales Cloud + Xero: $1,288 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/salesforce-and-xero/)
 - [Stripe + Xero: $27 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/stripe-and-xero/)
 - [Pipedrive + Xero: $178 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/pipedrive-and-xero/)
-- [Xero + Zendesk: $728 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/xero-and-zendesk/)
+- [Xero + Zendesk: $588 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/xero-and-zendesk/)
 - [Xero + ActiveCampaign: $53 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/xero-and-activecampaign/)
 - [Xero + Asana: $172 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/xero-and-asana/)
 - [Xero + Calendly: $177 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/xero-and-calendly/)
@@ -66,7 +66,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 - [Salesforce Sales Cloud + Airtable: $1,790 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/salesforce-and-airtable/)
 - [Airtable + Stripe: $251 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/airtable-and-stripe/)
 - [Mailchimp + Airtable: $264 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/mailchimp-and-airtable/)
-- [Zendesk + Airtable: $1,230 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/zendesk-and-airtable/)
+- [Zendesk + Airtable: $1,090 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/zendesk-and-airtable/)
 - [Xero + Airtable: $38 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/xero-and-airtable/)
 - [Airtable + QuickBooks Online: $289 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/airtable-and-quickbooks/)
 - [Slack + Intercom: $390 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/slack-and-intercom/)
@@ -81,19 +81,19 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 - [HubSpot + ClickUp: $120 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/hubspot-and-clickup/)
 - [ClickUp + Salesforce Sales Cloud: $1,261 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/clickup-and-salesforce/)
 - [ClickUp + Stripe: $11 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/clickup-and-stripe/)
-- [ClickUp + Zendesk: $690 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/clickup-and-zendesk/)
+- [ClickUp + Zendesk: $550 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/clickup-and-zendesk/)
 - [ClickUp + ActiveCampaign: $26 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/clickup-and-activecampaign/)
 - [Slack + Notion: $120 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/slack-and-notion/)
 - [HubSpot + Notion: $320 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/hubspot-and-notion/)
 - [Notion + Stripe: $131 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/notion-and-stripe/)
-- [Zendesk + Notion: $840 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/zendesk-and-notion/)
+- [Zendesk + Notion: $700 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/zendesk-and-notion/)
 - [Asana + Notion: $255 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/asana-and-notion/)
 - [Notion + Calendly: $251 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/notion-and-calendly/)
 - [ClickUp + Notion: $120 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/clickup-and-notion/)
 - [Monday.com + Slack: $140 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/monday-and-slack/)
 - [HubSpot + Monday.com: $140 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/hubspot-and-monday/)
 - [Monday.com + Mailchimp: $140 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/monday-and-mailchimp/)
-- [Monday.com + Zendesk: $830 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/monday-and-zendesk/)
+- [Monday.com + Zendesk: $690 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/monday-and-zendesk/)
 - [Monday.com + ActiveCampaign: $166 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/monday-and-activecampaign/)
 - [Monday.com + QuickBooks Online: $189 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/monday-and-quickbooks/)
 - [Freshdesk + Slack: $230 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/freshdesk-and-slack/)
@@ -102,7 +102,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Includes a forced upgrade or a connector feeNo extra cost to connectNot priced in this index
 
-Find one tool on the diagonal and the other below it; their cell is the monthly total in US dollars for 10 seats, on the plans the integration needs. Prices were re-checked on Nov 28, 2026 for 15 of 20 tools; exceptions are flagged on each page.
+Find one tool on the diagonal and the other below it; their cell is the monthly total in US dollars for 10 seats, on the plans the integration needs. Prices were re-checked on Nov 28, 2026 for 16 of 20 tools; exceptions are flagged on each page.
 
 ## Featured cost guides
 
@@ -748,7 +748,7 @@ connected workflow.
 
 ## Verified pricing & API documentation sources
 
-Every cost figure on this index links to its source. Pricing pages for 15 of 20 tools were re-checked on **Nov 28, 2026**, with no price changes. Salesforce prices were last checked in October 2026, QuickBooks Online prices on Nov 4 and Zendesk's monthly prices on Nov 3 (its page now shows annual prices only); Pipedrive and Make prices come from an indexed copy and third-party reviews because their pricing pages block automated checks. Spot-check any number against
+Every cost figure on this index links to its source. Pricing pages for 16 of 20 tools were re-checked on **Nov 28, 2026**, with no price changes; Zendesk is now priced at its annual-billing rates, the only ones its page shows. Salesforce prices were last checked in October 2026 and QuickBooks Online prices on Nov 4; Pipedrive and Make prices come from an indexed copy and third-party reviews because their pricing pages block automated checks. Spot-check any number against
 the source — that's the point.
 
 [HubSpot — official pricing ↗](https://www.hubspot.com/pricing) [HubSpot — API docs ↗](https://developers.hubspot.com/docs/api/overview) [Salesforce — official pricing ↗](https://www.salesforce.com/sales/pricing/) [Salesforce — developer docs ↗](https://developer.salesforce.com/) [Slack — official pricing ↗](https://slack.com/pricing) [Slack — API docs ↗](https://api.slack.com/) [Stripe — official pricing ↗](https://stripe.com/pricing) [Stripe — API docs ↗](https://docs.stripe.com/api) [Pipedrive — official pricing ↗](https://www.pipedrive.com/pricing) [Pipedrive — API docs ↗](https://developers.pipedrive.com/docs/api/v1) [Zapier — official pricing ↗](https://zapier.com/pricing) [Make — official pricing ↗](https://www.make.com/en/pricing)
@@ -759,6 +759,7 @@ Full 20-tool source index with audit timestamps: [About StackCostMatrix →](htt
 
 Recent verification activity:
 
+- **Nov 28, 2026** — The 11 Zendesk integrations now use Zendesk's annual-billing rates, the only prices its pricing page shows: each costs $140 a month less for 10 people. Hidden costs are unchanged.
 - **Nov 28, 2026** — Prices re-checked on the vendors' own pages for 15 of 20 tools: none had changed, so only the checked dates moved. Salesforce, Pipedrive, QuickBooks Online, Make and Zendesk's monthly prices keep their earlier dates.
 - **Nov 17, 2026** — 14 integration pages now count the free plan of Calendly, Mailchimp, ClickUp or Slack as the starting point, as the report does, so 53 of 90 show a hidden cost. No prices changed.
 - **Nov 15, 2026** — Links between pages rebuilt: every integration page now links to related integrations for both of its tools, with each one's cost for 10 seats. No prices changed.

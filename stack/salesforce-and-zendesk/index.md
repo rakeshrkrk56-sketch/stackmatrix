@@ -1,6 +1,6 @@
 # Salesforce Sales Cloud + Zendesk Integration (2026): How It Works, Setup & True Cost
 
-> How the Salesforce Sales Cloud + Zendesk integration works and how to set it up, plus the plans it needs and the 10-seat cost ($1,940/mo).
+> How the Salesforce Sales Cloud + Zendesk integration works and how to set it up, plus the plans it needs and the 10-seat cost ($1,800/mo).
 
 Source page: https://stackcostmatrix.com/stack/salesforce-and-zendesk/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -11,7 +11,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Zendesk's Salesforce integration works on every Zendesk Suite plan from Team up, but Salesforce Professional still needs the $25/user API add-on. Requires Salesforce Sales Cloud on the 'Professional' plan and Zendesk on the 'Suite Team' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Nov 28, 2026 (Salesforce prices: Oct 17, 2026; Zendesk monthly prices: Nov 3, 2026, as its pricing page now shows annual billing only) · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Nov 28, 2026 (Salesforce prices: Oct 17, 2026; Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the Salesforce Sales Cloud + Zendesk integration works
 
@@ -19,7 +19,7 @@ Zendesk's Salesforce integration creates and updates Zendesk organizations from 
 
 [Setup guide: Zendesk: Connecting Salesforce to Zendesk ↗](https://support.zendesk.com/hc/en-us/articles/4408821555482-Connecting-your-Salesforce-organization-to-Zendesk)
 
-Diagram of how Salesforce Sales Cloud and Zendesk connect. Salesforce Sales Cloud: Professional + API add-on · $1,250/mo for 10 seats. Zendesk: Suite Team plan · $690/mo for 10 seats. Salesforce Sales Cloud to Zendesk: accounts become organizations. Zendesk to Salesforce Sales Cloud: tickets sync to Cases. Native app, 1-way per object, no connector fee.
+Diagram of how Salesforce Sales Cloud and Zendesk connect. Salesforce Sales Cloud: Professional + API add-on · $1,250/mo for 10 seats. Zendesk: Suite Team plan · $550/mo for 10 seats. Salesforce Sales Cloud to Zendesk: accounts become organizations. Zendesk to Salesforce Sales Cloud: tickets sync to Cases. Native app, 1-way per object, no connector fee.
 
 Diagram: how Salesforce Sales Cloud and Zendesk connect, a native app. Drawn from the facts on this page.
 
@@ -44,10 +44,10 @@ Sources (checked Nov 3, 2026; setup guide read again for the steps on Nov 10, 20
 
 ## Default 10-seat TCO summary
 
-**Native integration costs $1,940.00/mo ($23,280.00/yr)** for a 10-seat team —
-Salesforce Sales Cloud 'Professional' ($1,250.00/mo) + Zendesk 'Suite Team' ($690.00/mo),
+**Native integration costs $1,800.00/mo ($21,600.00/yr)** for a 10-seat team —
+Salesforce Sales Cloud 'Professional' ($1,250.00/mo) + Zendesk 'Suite Team' ($550.00/mo),
 no middleware required.
-Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capable tiers ($1,950.59/mo all-in) — the native path is cheaper. Salesforce's $1,250.00 is the Professional plan ($100/user) plus the API add-on, which Salesforce sells through an account executive; this page models it at $25/user ($250 at 10 seats).
+Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capable tiers ($1,810.59/mo all-in) — the native path is cheaper. Salesforce's $1,250.00 is the Professional plan ($100/user) plus the API add-on, which Salesforce sells through an account executive; this page models it at $25/user ($250 at 10 seats).
 
  
 
@@ -55,7 +55,7 @@ Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capab
 
 The native connector is the cheapest route here. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
 
-Chart: Salesforce Sales Cloud + Zendesk: monthly cost for 10 seats by route: Native connector $1,940.00; Make Core route $1,950.59; Zapier Professional route $1,969.99
+Chart: Salesforce Sales Cloud + Zendesk: monthly cost for 10 seats by route: Native connector $1,800.00; Make Core route $1,810.59; Zapier Professional route $1,829.99
 
 Monthly cost for 10 seats by route, Salesforce Sales Cloud + Zendesk.
 
@@ -65,13 +65,13 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native Salesforce Sales Cloud + Zendesk connector | Salesforce Sales Cloud 'Professional' + Zendesk 'Suite Team' | $1,940.00 | 1-way per object (accounts → Zendesk, tickets → Salesforce) |
-| Make Core on the cheapest API plans | Salesforce Sales Cloud 'Professional' + Zendesk 'Suite Team' + Make | $1,950.59 | 1-way per scenario |
-| Zapier Professional on the cheapest API plans | Salesforce Sales Cloud 'Professional' + Zendesk 'Suite Team' + Zapier | $1,969.99 | 1-way per Zap |
+| Native Salesforce Sales Cloud + Zendesk connector | Salesforce Sales Cloud 'Professional' + Zendesk 'Suite Team' | $1,800.00 | 1-way per object (accounts → Zendesk, tickets → Salesforce) |
+| Make Core on the cheapest API plans | Salesforce Sales Cloud 'Professional' + Zendesk 'Suite Team' + Make | $1,810.59 | 1-way per scenario |
+| Zapier Professional on the cheapest API plans | Salesforce Sales Cloud 'Professional' + Zendesk 'Suite Team' + Zapier | $1,829.99 | 1-way per Zap |
 
 Connector prices are monthly-billing list prices: Zapier Professional $29.99 (zapier.com/pricing) and Make Core $10.59 (from third-party pricing reviews, because make.com blocks automated checks). Both bill by usage, so high volumes cost more.
 
-Image: [Salesforce Sales Cloud + Zendesk integration cost summary: $1,940 a month for 10 seats, nothing extra to connect; plans needed: Salesforce Sales Cloud Professional and Zendesk Suite Team](https://stackcostmatrix.com/og/salesforce-and-zendesk.jpg)
+Image: [Salesforce Sales Cloud + Zendesk integration cost summary: $1,800 a month for 10 seats, nothing extra to connect; plans needed: Salesforce Sales Cloud Professional and Zendesk Suite Team](https://stackcostmatrix.com/og/salesforce-and-zendesk.jpg)
 
 ## ✓ Verified Vendor Facts
 
@@ -121,15 +121,15 @@ Some outbound links may earn us a referral commission at no extra cost to you. [
 
 ### What are the minimum plan tiers required for the Salesforce Sales Cloud + Zendesk integration?
 
-To unlock the native integration, Salesforce Sales Cloud must be on the 'Professional' plan or higher and Zendesk must be on the 'Suite Team' plan or higher. Those are each tool's cheapest plan with API access (Salesforce Sales Cloud 'Professional' at $1,250/mo and Zendesk 'Suite Team' at $690/mo for 10 seats), so the integration doesn't force an upgrade.
+To unlock the native integration, Salesforce Sales Cloud must be on the 'Professional' plan or higher and Zendesk must be on the 'Suite Team' plan or higher. Those are each tool's cheapest plan with API access (Salesforce Sales Cloud 'Professional' at $1,250/mo and Zendesk 'Suite Team' at $550/mo for 10 seats), so the integration doesn't force an upgrade.
 
 ### How much does the Salesforce Sales Cloud + Zendesk stack cost per month for a 10-person team?
 
-At 10 seats with the required tiers (Salesforce Sales Cloud 'Professional' + Zendesk 'Suite Team'), the stack costs $1,940.00 per month.
+At 10 seats with the required tiers (Salesforce Sales Cloud 'Professional' + Zendesk 'Suite Team'), the stack costs $1,800.00 per month.
 
 ### Is the Salesforce Sales Cloud + Zendesk integration native, and would Make or Zapier be cheaper?
 
-The Salesforce Sales Cloud + Zendesk connection is native — no third-party middleware subscription is required. Make would cost about $1,950.59/month on the cheapest API plans, more than the native route, so it only makes sense if you already use it.
+The Salesforce Sales Cloud + Zendesk connection is native — no third-party middleware subscription is required. Make would cost about $1,810.59/month on the cheapest API plans, more than the native route, so it only makes sense if you already use it.
 
 ### What are the limitations of the Salesforce Sales Cloud + Zendesk integration?
 
@@ -142,9 +142,9 @@ More integrations for the same two tools, each with its connection type and what
 - [Intercom + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/intercom-and-salesforce/): Native, $2,240.00 a month for 10 seats
 - [Salesforce Sales Cloud + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/): Native, $1,737.50 a month for 10 seats
 - [Salesforce Sales Cloud + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/): Native, $1,850.00 a month for 10 seats
-- [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/): Native, $830.00 a month for 10 seats
-- [Slack + Zendesk](https://stackcostmatrix.com/stack/slack-and-zendesk/): Native, $690.00 a month for 10 seats
-- [Zendesk + Asana](https://stackcostmatrix.com/stack/zendesk-and-asana/): Native, $824.90 a month for 10 seats
+- [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/): Native, $690.00 a month for 10 seats
+- [Slack + Zendesk](https://stackcostmatrix.com/stack/slack-and-zendesk/): Native, $550.00 a month for 10 seats
+- [Zendesk + Asana](https://stackcostmatrix.com/stack/zendesk-and-asana/): Native, $684.90 a month for 10 seats
 
 Salesforce Sales Cloud + Zendesk is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 

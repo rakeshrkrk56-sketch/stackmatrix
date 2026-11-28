@@ -23,12 +23,12 @@ Xero Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Xero + Asana](https://stackcostmatrix.com/stack/xero-and-asana/) | Middleware Make Core $10.59/mo | Early | Starter | $172.49 | Nov 12, 2026 |
 | [Xero + Calendly](https://stackcostmatrix.com/stack/xero-and-calendly/) | Middleware Zapier Professional $29.99/mo | Early | Standard | $176.99 | Nov 3, 2026 |
 | [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/) | Middleware Make Core $10.59/mo | Early | Lite | $177.59 | Nov 8, 2026 |
-| [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/) | Middleware Make Core $10.59/mo | Early | Suite Team | $727.59 | Nov 12, 2026 |
+| [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/) | Middleware Make Core $10.59/mo | Early | Suite Team | $587.59 | Nov 12, 2026 |
 | [Salesforce + Xero](https://stackcostmatrix.com/stack/salesforce-and-xero/) | Middleware Make Core $10.59/mo | Early | Professional | $1,287.59 | Nov 12, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: Xero integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Xero $1,287.59; Xero + Zendesk $727.59; Pipedrive + Xero $177.59; Xero + Calendly $176.99; Xero + Asana $172.49; Xero + ActiveCampaign $52.59; Xero + Airtable $37.59; Xero + Slack $37.59; HubSpot + Xero $27.00; Stripe + Xero $27.00
+Chart: Xero integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Xero $1,287.59; Xero + Zendesk $587.59; Pipedrive + Xero $177.59; Xero + Calendly $176.99; Xero + Asana $172.49; Xero + ActiveCampaign $52.59; Xero + Airtable $37.59; Xero + Slack $37.59; HubSpot + Xero $27.00; Stripe + Xero $27.00
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 

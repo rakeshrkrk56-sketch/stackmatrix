@@ -1,6 +1,6 @@
 # Zendesk Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
-> Zendesk integration costs in 2026: the minimum Zendesk plan, native vs middleware and 10-seat totals for 11 connections, from $690 to $1,940/mo.
+> Zendesk integration costs in 2026: the minimum Zendesk plan, native vs middleware and 10-seat totals for 11 connections, from $550 to $1,800/mo.
 
 Source page: https://stackcostmatrix.com/zendesk-integrations-cost/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,33 +9,33 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Built from the 11 pair calculators below · integration requirements checked Nov 3, 2026 to Nov 12, 2026; 1 with a plan still unconfirmed (Notion). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
-This page collects the 11 Zendesk integrations in the StackCostMatrix index: which Zendesk plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 8 of the 11 connect natively and 3 need a connector such as Make or Zapier. By minimum Zendesk plan, the count is Suite Team (11). Ten-seat totals run from $690.00/mo (ClickUp + Zendesk) to $1,940.00/mo (Salesforce + Zendesk).
+This page collects the 11 Zendesk integrations in the StackCostMatrix index: which Zendesk plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 8 of the 11 connect natively and 3 need a connector such as Make or Zapier. By minimum Zendesk plan, the count is Suite Team (11). Ten-seat totals run from $550.00/mo (ClickUp + Zendesk) to $1,800.00/mo (Salesforce + Zendesk).
 
 Zendesk Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
 | Integration | Type | Min. Zendesk plan | Other tool's plan | 10-seat total | Checked |
 | --- | --- | --- | --- | --- | --- |
-| [ClickUp + Zendesk](https://stackcostmatrix.com/stack/clickup-and-zendesk/) | Native | Suite Team | Free | $690.00 | Nov 3, 2026 |
-| [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/) | Native | Suite Team | Free | $690.00 | Nov 3, 2026 |
-| [Slack + Zendesk](https://stackcostmatrix.com/stack/slack-and-zendesk/) | Native | Suite Team | Free | $690.00 | Nov 3, 2026 |
-| [Zendesk + Stripe](https://stackcostmatrix.com/stack/zendesk-and-stripe/) | Middleware Make Core $10.59/mo | Suite Team | Standard | $700.59 | Nov 3, 2026 |
-| [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/) | Middleware Make Core $10.59/mo | Suite Team | Early | $727.59 | Nov 12, 2026 |
-| [Zendesk + Asana](https://stackcostmatrix.com/stack/zendesk-and-asana/) | Native | Suite Team | Starter | $824.90 | Nov 12, 2026 |
-| [Monday.com + Zendesk](https://stackcostmatrix.com/stack/monday-and-zendesk/) | Native | Suite Team | Standard | $830.00 | Nov 3, 2026 |
-| [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/) | Native | Suite Team | Lite | $830.00 | Nov 12, 2026 |
-| [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/) | Middleware Zapier Professional $29.99/mo | Suite Team | Plus | $839.99 | Nov 3, 2026 (Notion plan unconfirmed) |
-| [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/) | Native | Suite Team | Business | $1,230.00 | Nov 12, 2026 |
-| [Salesforce + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/) | Native | Suite Team | Professional | $1,940.00 | Nov 3, 2026 |
+| [ClickUp + Zendesk](https://stackcostmatrix.com/stack/clickup-and-zendesk/) | Native | Suite Team | Free | $550.00 | Nov 3, 2026 |
+| [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/) | Native | Suite Team | Free | $550.00 | Nov 3, 2026 |
+| [Slack + Zendesk](https://stackcostmatrix.com/stack/slack-and-zendesk/) | Native | Suite Team | Free | $550.00 | Nov 3, 2026 |
+| [Zendesk + Stripe](https://stackcostmatrix.com/stack/zendesk-and-stripe/) | Middleware Make Core $10.59/mo | Suite Team | Standard | $560.59 | Nov 3, 2026 |
+| [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/) | Middleware Make Core $10.59/mo | Suite Team | Early | $587.59 | Nov 12, 2026 |
+| [Zendesk + Asana](https://stackcostmatrix.com/stack/zendesk-and-asana/) | Native | Suite Team | Starter | $684.90 | Nov 12, 2026 |
+| [Monday.com + Zendesk](https://stackcostmatrix.com/stack/monday-and-zendesk/) | Native | Suite Team | Standard | $690.00 | Nov 3, 2026 |
+| [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/) | Native | Suite Team | Lite | $690.00 | Nov 12, 2026 |
+| [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/) | Middleware Zapier Professional $29.99/mo | Suite Team | Plus | $699.99 | Nov 3, 2026 (Notion plan unconfirmed) |
+| [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/) | Native | Suite Team | Business | $1,090.00 | Nov 12, 2026 |
+| [Salesforce + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/) | Native | Suite Team | Professional | $1,800.00 | Nov 3, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: Zendesk integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Zendesk $1,940.00; Zendesk + Airtable $1,230.00; Zendesk + Notion $839.99; Monday.com + Zendesk $830.00; Pipedrive + Zendesk $830.00; Zendesk + Asana $824.90; Xero + Zendesk $727.59; Zendesk + Stripe $700.59; ClickUp + Zendesk $690.00; HubSpot + Zendesk $690.00; Slack + Zendesk $690.00
+Chart: Zendesk integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Zendesk $1,800.00; Zendesk + Airtable $1,090.00; Zendesk + Notion $699.99; Monday.com + Zendesk $690.00; Pipedrive + Zendesk $690.00; Zendesk + Asana $684.90; Xero + Zendesk $587.59; Zendesk + Stripe $560.59; ClickUp + Zendesk $550.00; HubSpot + Zendesk $550.00; Slack + Zendesk $550.00
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 
  
 
-Image: [Zendesk integration costs summary: 11 integrations priced, from $690 to $1,940 a month for 10 seats](https://stackcostmatrix.com/og/zendesk-integrations-cost.jpg)
+Image: [Zendesk integration costs summary: 11 integrations priced, from $550 to $1,800 a month for 10 seats](https://stackcostmatrix.com/og/zendesk-integrations-cost.jpg)
 
 ## Does Zendesk force an upgrade?
 
@@ -47,15 +47,15 @@ Not for any of the 11 integrations here: each one works on Zendesk's cheapest pl
 
 ## Which Zendesk plans include API access and webhooks?
 
-On the plans these integrations need: Suite Team (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Zendesk's documentation. Zendesk's pricing page now shows annual-billing prices only; those were re-checked on Nov 28, 2026 and match. The monthly-billing prices in the totals were last read there on Nov 3, 2026. [Every Zendesk plan's API access, limits and webhooks →](https://stackcostmatrix.com/zendesk-api-access/)
+On the plans these integrations need: Suite Team (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Zendesk's documentation. Zendesk's pricing page shows annual-billing prices only, so these are per-month prices billed yearly. Prices re-checked Nov 28, 2026; Suite Growth, which that page doesn't list, as read on Nov 3, 2026. [Every Zendesk plan's API access, limits and webhooks →](https://stackcostmatrix.com/zendesk-api-access/)
 
 Which Zendesk plans include API access and webhooks?
 
 | Plan | Price | API access | Webhooks | Integrations that need it |
 | --- | --- | --- | --- | --- |
-| Suite Team | $69/seat/mo ($55 billed annually) | Yes Verified Nov 3, 2026 | Yes Verified Nov 3, 2026 | 11 |
-| Suite Growth | $115/seat/mo ($89 billed annually) | Not checked here (no pair needs this plan) | Not checked here (no pair needs this plan) | 0 |
-| Suite Professional | $149/seat/mo ($115 billed annually) | Not checked here (no pair needs this plan) | Not checked here (no pair needs this plan) | 0 |
+| Suite Team | $55/seat/mo | Yes Verified Nov 3, 2026 | Yes Verified Nov 3, 2026 | 11 |
+| Suite Growth | $89/seat/mo | Not checked here (no pair needs this plan) | Not checked here (no pair needs this plan) | 0 |
+| Suite Professional | $115/seat/mo | Not checked here (no pair needs this plan) | Not checked here (no pair needs this plan) | 0 |
 
 ## Vendor sources
 
@@ -97,4 +97,4 @@ Of the 11 Zendesk integrations in this index, 11 work on Zendesk's Suite Team pl
 
 ### How much does a Zendesk integration cost for a 10-person team?
 
-Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $690.00 (ClickUp + Zendesk) to $1,940.00 (Salesforce + Zendesk), at monthly-billing prices.
+Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $550.00 (ClickUp + Zendesk) to $1,800.00 (Salesforce + Zendesk), at monthly-billing prices.

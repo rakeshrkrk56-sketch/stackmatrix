@@ -35,7 +35,7 @@ from apipages import api_links
 from model import money
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-MODIFIED = "2026-11-15"          # the day the hand-written pages' links last changed (their JSON-LD dateModified)
+MODIFIED = "2026-11-28"          # the day the hand-written pages last changed (Nov 28: Zendesk totals in their tables; Nov 15: links)
 CRM_GUIDE, HSPRO = "/crm-integration-pricing-guide/", "/hubspot-professional-integrations/"
 CAT_ORDER = ["CRM", "Email Marketing", "Helpdesk", "Communication", "Scheduling", "Project Management", "Productivity", "Accounting", "Payments"]
 PER_SIDE, TOTAL = 3, 6           # cards per tool, cards per page

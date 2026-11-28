@@ -1,6 +1,6 @@
 # Notion Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
-> Notion integration costs in 2026: the minimum Notion plan, native vs middleware and 10-seat totals for 7 connections, from $120 to $839.99/mo.
+> Notion integration costs in 2026: the minimum Notion plan, native vs middleware and 10-seat totals for 7 connections, from $120 to $699.99/mo.
 
 Source page: https://stackcostmatrix.com/notion-integrations-cost/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,7 +9,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Built from the 7 pair calculators below · integration requirements checked Nov 3, 2026 to Nov 12, 2026; 2 with a plan still unconfirmed (Stripe and Zendesk). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
-This page collects the 7 Notion integrations in the StackCostMatrix index: which Notion plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 4 of the 7 connect natively and 3 need a connector such as Make or Zapier. By minimum Notion plan, the count is Plus (7). Ten-seat totals run from $120.00/mo (ClickUp + Notion) to $839.99/mo (Zendesk + Notion).
+This page collects the 7 Notion integrations in the StackCostMatrix index: which Notion plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 4 of the 7 connect natively and 3 need a connector such as Make or Zapier. By minimum Notion plan, the count is Plus (7). Ten-seat totals run from $120.00/mo (ClickUp + Notion) to $699.99/mo (Zendesk + Notion).
 
 Notion Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
@@ -21,17 +21,17 @@ Notion Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Notion + Calendly](https://stackcostmatrix.com/stack/notion-and-calendly/) | Middleware Make Core $10.59/mo | Plus | Standard | $250.59 | Nov 3, 2026 |
 | [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/) | Native | Plus | Starter | $254.90 | Nov 12, 2026 |
 | [HubSpot + Notion](https://stackcostmatrix.com/stack/hubspot-and-notion/) | Native | Plus | Starter | $320.00 | Nov 12, 2026 |
-| [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/) | Middleware Zapier Professional $29.99/mo | Plus | Suite Team | $839.99 | Nov 3, 2026 (Notion plan unconfirmed) |
+| [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/) | Middleware Zapier Professional $29.99/mo | Plus | Suite Team | $699.99 | Nov 3, 2026 (Notion plan unconfirmed) |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: Notion integrations: monthly cost for 10 seats on the plans each needs: Zendesk + Notion $839.99; HubSpot + Notion $320.00; Asana + Notion $254.90; Notion + Calendly $250.59; Notion + Stripe $130.59; ClickUp + Notion $120.00; Slack + Notion $120.00
+Chart: Notion integrations: monthly cost for 10 seats on the plans each needs: Zendesk + Notion $699.99; HubSpot + Notion $320.00; Asana + Notion $254.90; Notion + Calendly $250.59; Notion + Stripe $130.59; ClickUp + Notion $120.00; Slack + Notion $120.00
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 
  
 
-Image: [Notion integration costs summary: 7 integrations priced, from $120 to $839.99 a month for 10 seats](https://stackcostmatrix.com/og/notion-integrations-cost.jpg)
+Image: [Notion integration costs summary: 7 integrations priced, from $120 to $699.99 a month for 10 seats](https://stackcostmatrix.com/og/notion-integrations-cost.jpg)
 
 ## Does Notion force an upgrade?
 
@@ -92,4 +92,4 @@ Of the 7 Notion integrations in this index, 7 work on Notion's Plus plan. None n
 
 ### How much does a Notion integration cost for a 10-person team?
 
-Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $120.00 (ClickUp + Notion) to $839.99 (Zendesk + Notion), at monthly-billing prices.
+Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $120.00 (ClickUp + Notion) to $699.99 (Zendesk + Notion), at monthly-billing prices.

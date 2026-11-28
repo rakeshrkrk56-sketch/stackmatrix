@@ -56,14 +56,14 @@ jump), we price the connection through published Zapier and Make plan
 pricing, so the "via middleware" total reflects reality — and the
 calculator lets you compare both totals at your team size.
 
-Pricing pages for 15 of the 20 tools below were re-checked on **Nov 28, 2026**, and no price had changed. Zendesk's page now shows annual-billing prices only: those were re-checked too, and its monthly prices are as read on Nov 3. The pricing pages of Salesforce, Pipedrive, QuickBooks Online and Make couldn't be read on Nov 28, so their prices keep the dates in the table below. API documentation was last audited in **October 2026**.
+Pricing pages for 16 of the 20 tools below were re-checked on **Nov 28, 2026**, and no price had changed. Zendesk's page now shows annual-billing prices only, so the site now uses those, as it does for ActiveCampaign and Pipedrive. The pricing pages of Salesforce, Pipedrive, QuickBooks Online and Make couldn't be read on Nov 28, so their prices keep the dates in the table below. API documentation was last audited in **October 2026**.
 When a vendor changes a price or tier gate, the mismatch is flagged for
 re-verification — never silently rewritten.
 
 ## Official vendor documentation index
 
 Every cost figure on StackCostMatrix links to one of these sources. The “Last audited” column says where a price doesn't come straight from the vendor's own page.
-Last audited: **pricing Nov 28, 2026 for 15 tools; other prices and API docs Oct to Nov 2026**.
+Last audited: **pricing Nov 28, 2026 for 16 tools; other prices and API docs Oct to Nov 2026**.
 
 Official vendor documentation index
 
@@ -79,7 +79,7 @@ Official vendor documentation index
 | Stripe | [Pricing ↗](https://stripe.com/pricing) | [API docs ↗](https://docs.stripe.com/api) | Pricing Nov 28, 2026 · API docs Oct 2026 |
 | ActiveCampaign | [Pricing ↗](https://www.activecampaign.com/pricing) | [API docs ↗](https://developers.activecampaign.com/) | Pricing Nov 28, 2026 · API docs Oct 2026 |
 | Mailchimp | [Pricing ↗](https://mailchimp.com/pricing/) | [API docs ↗](https://mailchimp.com/developer/) | Pricing Nov 28, 2026 · API docs Oct 2026 |
-| Zendesk | [Pricing ↗](https://www.zendesk.com/pricing/) | [API docs ↗](https://developer.zendesk.com/) | Pricing Nov 28, 2026 (annual prices; monthly prices Nov 3, 2026) · API docs Oct 2026 |
+| Zendesk | [Pricing ↗](https://www.zendesk.com/pricing/) | [API docs ↗](https://developer.zendesk.com/) | Pricing Nov 28, 2026 (annual-billing rates) · API docs Oct 2026 |
 | Freshdesk | [Pricing ↗](https://www.freshworks.com/freshdesk/pricing/) | [API docs ↗](https://developers.freshdesk.com/) | Pricing Nov 28, 2026 · API docs Oct 2026 |
 | Intercom | [Pricing ↗](https://www.intercom.com/pricing) | [API docs ↗](https://developers.intercom.com/) | Pricing Nov 28, 2026 · API docs Oct 2026 |
 | Notion | [Pricing ↗](https://www.notion.so/pricing) | [API docs ↗](https://developers.notion.com/) | Pricing Nov 28, 2026 · API docs Oct 2026 |
@@ -95,6 +95,7 @@ Official vendor documentation index
 Every change to our pricing data and cost models is logged here with a
 date.
 
+- **Nov 28, 2026 — Zendesk priced at its annual-billing rates.** Zendesk's pricing page shows only annual-billing prices, so the 11 Zendesk integrations now use them, as the ActiveCampaign and Pipedrive integrations do: Suite Team is $55 per agent a month, billed yearly, instead of the $69 monthly price read on Nov 3. Each of those integrations now costs $140 a month less for 10 people. Hidden costs don't change, because Suite Team is still Zendesk's cheapest plan with API access.
 - **Nov 28, 2026 — Prices re-checked, no changes.** The pricing pages of 15 of the 20 tools were read again: HubSpot (Smart CRM, all six Professional Hubs and the seat prices in its product catalog), Calendly, Notion, Airtable, Zapier, Intercom, Freshdesk, monday.com, ClickUp, Asana, Slack, Stripe, ActiveCampaign, Mailchimp and Xero, and the Data Mapper connector for Mailchimp. No price had changed, so only the dates moved: 87 integration pages, the cost pages of 14 tools, the HubSpot Professional guide and the Integration Tax report now say prices were checked on Nov 28, 2026. Zendesk's pricing page now shows annual-billing prices only; those match, and its monthly prices keep their Nov 3 date. The pricing pages of Salesforce, Pipedrive, QuickBooks Online and Make couldn't be read, so their prices keep their earlier dates, and so do the three integration pages that use only those tools. Plan requirements weren't re-checked, so their dates stay as they were.
 - **Nov 17, 2026 — 14 calculators now start from the free plan.** The calculators on 14 integration pages started from the cheapest paid plan of Calendly, Mailchimp, ClickUp or Slack, although each of those tools' free plan includes API access. They now start from the free plan, as the Integration Tax report always has, so each page's hidden cost matches the report: HubSpot + Calendly, for example, now shows a $120 a month upgrade (Calendly Standard for 10 seats) instead of none. 53 of the 90 integrations now show a hidden cost on their pages and on the homepage chart, as in the report (48 did before). The comparison with Make and Zapier now uses Calendly Standard, because Make's Calendly trigger needs a paid Calendly plan. No prices or plan requirements changed.
 - **Nov 15, 2026 — Links between pages rebuilt.** Every integration page now links to six related integrations that share one of its two tools, each shown with its connection type and its cost for 10 seats, and to both tools' API pages from its spec table. The integrations added since Nov 12 are now linked from older pages too. Lists of tools name the page each link leads to, and the Freshdesk page is listed with the others. No prices or plan requirements changed.

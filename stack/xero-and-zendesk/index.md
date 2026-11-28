@@ -1,6 +1,6 @@
 # Xero + Zendesk Integration (2026): How It Works, Setup & True Cost
 
-> How the Xero + Zendesk integration works, how to set it up, and the plans it needs: Xero Early + Zendesk Suite Team, $727.59/mo for 10 seats.
+> How the Xero + Zendesk integration works, how to set it up, and the plans it needs: Xero Early + Zendesk Suite Team, $587.59/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/xero-and-zendesk/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -11,7 +11,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 There's no native Xero–Zendesk link: a search of Xero's App Store for Zendesk finds no app at all, and Make Core can open or update a Zendesk ticket when, for example, a Xero invoice changes. Requires Xero on the 'Early' plan and Zendesk on the 'Suite Team' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Nov 28, 2026 (Zendesk monthly prices: Nov 3, 2026, as its pricing page now shows annual billing only; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Nov 28, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the Xero + Zendesk integration works
 
@@ -21,7 +21,7 @@ A Make scenario watches Xero invoices and, for the ones you filter for, such as 
 
 [Setup guide: Make: Xero app ↗](https://apps.make.com/xero)
 
-Diagram of how Xero and Zendesk connect. Xero: Early plan · $27/mo for 10 seats. Zendesk: Suite Team plan · $690/mo for 10 seats. Xero sends a trigger (invoice overdue or paid) to Make Core ($10.59/mo), which performs an action in Zendesk (create or update a ticket). Each automation runs one way.
+Diagram of how Xero and Zendesk connect. Xero: Early plan · $27/mo for 10 seats. Zendesk: Suite Team plan · $550/mo for 10 seats. Xero sends a trigger (invoice overdue or paid) to Make Core ($10.59/mo), which performs an action in Zendesk (create or update a ticket). Each automation runs one way.
 
 Diagram: how Xero and Zendesk connect, through Make Core, shown with the example automation described above. Drawn from the facts on this page.
 
@@ -45,8 +45,8 @@ Sources (checked Nov 12, 2026): [Xero App Store: search for Zendesk ↗](https:/
 
 ## Default 10-seat TCO summary
 
-**Middleware integration costs $727.59/mo ($8,731.08/yr)** for a 10-seat team —
-Xero 'Early' ($27.00/mo) + Zendesk 'Suite Team' ($690.00/mo)
+**Middleware integration costs $587.59/mo ($7,051.08/yr)** for a 10-seat team —
+Xero 'Early' ($27.00/mo) + Zendesk 'Suite Team' ($550.00/mo)
 + $10.59/mo middleware. No native connector exists for this pair.
 
  
@@ -55,7 +55,7 @@ Xero 'Early' ($27.00/mo) + Zendesk 'Suite Team' ($690.00/mo)
 
 There's no native Xero + Zendesk connector, so a connector such as Make or Zapier is the integration rather than an alternative. Each automation runs one way (a trigger in one tool, an action in the other), and the connector's bill grows with the number of tasks or operations you run.
 
-Chart: Xero + Zendesk: monthly cost for 10 seats by route: Make Core (modeled here) $727.59; Zapier Professional instead $746.99
+Chart: Xero + Zendesk: monthly cost for 10 seats by route: Make Core (modeled here) $587.59; Zapier Professional instead $606.99
 
 Monthly cost for 10 seats by route, Xero + Zendesk.
 
@@ -65,12 +65,12 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Make Core (modeled here) | Xero 'Early' + Zendesk 'Suite Team' | $727.59 | 1-way per automation |
-| Zapier Professional instead | Xero 'Early' + Zendesk 'Suite Team' | $746.99 | 1-way per automation |
+| Make Core (modeled here) | Xero 'Early' + Zendesk 'Suite Team' | $587.59 | 1-way per automation |
+| Zapier Professional instead | Xero 'Early' + Zendesk 'Suite Team' | $606.99 | 1-way per automation |
 
 Connector prices are monthly-billing list prices: Zapier Professional $29.99 (zapier.com/pricing) and Make Core $10.59 (from third-party pricing reviews, because make.com blocks automated checks). Both bill by usage, so high volumes cost more.
 
-Image: [Xero + Zendesk integration cost summary: $727.59 a month for 10 seats, $10.59 of it is the hidden cost to connect; plans needed: Xero Early and Zendesk Suite Team](https://stackcostmatrix.com/og/xero-and-zendesk.jpg)
+Image: [Xero + Zendesk integration cost summary: $587.59 a month for 10 seats, $10.59 of it is the hidden cost to connect; plans needed: Xero Early and Zendesk Suite Team](https://stackcostmatrix.com/og/xero-and-zendesk.jpg)
 
 ## ✓ Verified Vendor Facts
 
@@ -124,11 +124,11 @@ Some outbound links may earn us a referral commission at no extra cost to you. [
 
 ### What are the minimum plan tiers required for the Xero + Zendesk integration?
 
-To unlock the integration, Xero must be on the 'Early' plan or higher and Zendesk must be on the 'Suite Team' plan or higher. Those are each tool's cheapest plan with API access (Xero 'Early' at $27/mo and Zendesk 'Suite Team' at $690/mo for 10 seats), so the integration doesn't force an upgrade.
+To unlock the integration, Xero must be on the 'Early' plan or higher and Zendesk must be on the 'Suite Team' plan or higher. Those are each tool's cheapest plan with API access (Xero 'Early' at $27/mo and Zendesk 'Suite Team' at $550/mo for 10 seats), so the integration doesn't force an upgrade.
 
 ### How much does the Xero + Zendesk stack cost per month for a 10-person team?
 
-At 10 seats with the required tiers (Xero 'Early' + Zendesk 'Suite Team' + $10.59/month middleware), the stack costs $727.59 per month.
+At 10 seats with the required tiers (Xero 'Early' + Zendesk 'Suite Team' + $10.59/month middleware), the stack costs $587.59 per month.
 
 ### Why does Xero + Zendesk need middleware, and what does it cost?
 
@@ -145,9 +145,9 @@ More integrations for the same two tools, each with its connection type and what
 - [Xero + Slack](https://stackcostmatrix.com/stack/xero-and-slack/): Middleware, $37.59 a month for 10 seats
 - [Xero + ActiveCampaign](https://stackcostmatrix.com/stack/xero-and-activecampaign/): Middleware, $52.59 a month for 10 seats
 - [Xero + Calendly](https://stackcostmatrix.com/stack/xero-and-calendly/): Middleware, $176.99 a month for 10 seats
-- [Zendesk + Stripe](https://stackcostmatrix.com/stack/zendesk-and-stripe/): Middleware, $700.59 a month for 10 seats
-- [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/): Middleware, $839.99 a month for 10 seats
-- [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/): Native, $690.00 a month for 10 seats
+- [Zendesk + Stripe](https://stackcostmatrix.com/stack/zendesk-and-stripe/): Middleware, $560.59 a month for 10 seats
+- [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/): Middleware, $699.99 a month for 10 seats
+- [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/): Native, $550.00 a month for 10 seats
 
 Xero + Zendesk is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 

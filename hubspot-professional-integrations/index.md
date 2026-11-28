@@ -31,7 +31,7 @@ Which HubSpot plan each integration needs
 | [HubSpot + Slack](https://stackcostmatrix.com/stack/hubspot-and-slack/) | Free CRM | Slack Free | Native | $0/mo |
 | [HubSpot + Stripe](https://stackcostmatrix.com/stack/hubspot-and-stripe/) | Free CRM | Stripe Standard | Native | $0/mo |
 | [HubSpot + Xero](https://stackcostmatrix.com/stack/hubspot-and-xero/) | Free CRM | Xero Early | Native | $27/mo |
-| [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/) | Free CRM | Zendesk Suite Team | Native | $690/mo |
+| [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/) | Free CRM | Zendesk Suite Team | Native | $550/mo |
 | [Intercom + HubSpot](https://stackcostmatrix.com/stack/intercom-and-hubspot/) | Free CRM | Intercom Essential | Native | $390/mo |
 
 Totals are both tools' required plans plus any connector fee, for 10 seats at monthly billing, from each integration's calculator. HubSpot Professional is priced as Smart CRM Professional, the cheapest Professional subscription.

@@ -20,12 +20,12 @@ ClickUp Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [ClickUp + ActiveCampaign](https://stackcostmatrix.com/stack/clickup-and-activecampaign/) | Middleware Make Core $10.59/mo | Free | Starter | $25.59 | Nov 12, 2026 |
 | [HubSpot + ClickUp](https://stackcostmatrix.com/stack/hubspot-and-clickup/) | Native | Core | Free | $120.00 | Nov 3, 2026 (ClickUp plan unconfirmed) |
 | [ClickUp + Notion](https://stackcostmatrix.com/stack/clickup-and-notion/) | Native | Free | Plus | $120.00 | Nov 12, 2026 |
-| [ClickUp + Zendesk](https://stackcostmatrix.com/stack/clickup-and-zendesk/) | Native | Free | Suite Team | $690.00 | Nov 3, 2026 |
+| [ClickUp + Zendesk](https://stackcostmatrix.com/stack/clickup-and-zendesk/) | Native | Free | Suite Team | $550.00 | Nov 3, 2026 |
 | [ClickUp + Salesforce](https://stackcostmatrix.com/stack/clickup-and-salesforce/) | Middleware Make Core $10.59/mo | Free | Professional | $1,260.59 | Nov 12, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: ClickUp integrations: monthly cost for 10 seats on the plans each needs: ClickUp + Salesforce $1,260.59; ClickUp + Zendesk $690.00; HubSpot + ClickUp $120.00; ClickUp + Notion $120.00; ClickUp + ActiveCampaign $25.59; ClickUp + Stripe $10.59; ClickUp + Slack $0.00
+Chart: ClickUp integrations: monthly cost for 10 seats on the plans each needs: ClickUp + Salesforce $1,260.59; ClickUp + Zendesk $550.00; HubSpot + ClickUp $120.00; ClickUp + Notion $120.00; ClickUp + ActiveCampaign $25.59; ClickUp + Stripe $10.59; ClickUp + Slack $0.00
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 

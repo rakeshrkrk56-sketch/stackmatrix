@@ -12,9 +12,11 @@ These prices couldn't be read again, so they keep the date they already had, nam
   Pipedrive    pipedrive.com/pricing answered 403: prices from an indexed copy of the page, as before
   QuickBooks   quickbooks.intuit.com/pricing answered 502: prices as read on Nov 4, 2026
   Make         make.com/en/pricing answered 403: $9 annual price Oct 17, $10.59 monthly price from third-party reviews Nov 3
-  Zendesk      the page now shows annual-billing prices only, and those match (Suite Team $55, Suite Professional $115);
-               the monthly prices in the totals were last read on Nov 3, 2026. Suite Growth isn't on the page any more
-               (no pair needs it; ask the owner before removing it or moving Zendesk to annual rates).
+  Zendesk      the page now shows annual-billing prices only, and those match (Suite Team $55, Suite Professional $115).
+               The owner then chose (same day) to price Zendesk at those rates, as ActiveCampaign and Pipedrive already
+               are: TIERS27 below, so the totals no longer use the monthly prices read on Nov 3. Suite Growth isn't on the
+               page's default view (it wasn't on Nov 3 either: its $89 came from Zendesk's pricing-update article), so its
+               price keeps the Nov 3 date. No pair needs Suite Growth.
 A page whose prices all come from that list keeps its dates (three pages). Integration requirements and setup steps
 weren't re-read, so their dates stay as they are.
 
@@ -46,7 +48,9 @@ assert len(PAIRS27) == len(set(PAIRS27)) == 90
 OLDER27 = {"salesforce": "Salesforce prices: Oct 17, 2026",
            "pipedrive": "Pipedrive prices: from an indexed copy of its pricing page",
            "quickbooks": "QuickBooks prices: Nov 4, 2026"}
-PARTLY27 = {"zendesk": "Zendesk monthly prices: Nov 3, 2026, as its pricing page now shows annual billing only"}
+PARTLY27 = {"zendesk": "Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan"}
+# Zendesk at its annual-billing rates, per month (no separate annual price: the calculator's annual option uses the same rate)
+TIERS27 = {"zendesk": [("Suite Team", 0, 55, None), ("Suite Growth", 0, 89, None), ("Suite Professional", 0, 115, None)]}
 MAKE_FEE = 10.59   # Make Core; Zapier Professional (29.99) and Data Mapper (15) were read again
 MAKE27 = ("Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, "
           "as make.com blocks automated checks")

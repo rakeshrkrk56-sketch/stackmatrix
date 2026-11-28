@@ -162,7 +162,7 @@ def finder_html(D, light=False):
             'var r=document.createElement("a");r.href="mailto:admin@stackcostmatrix.com?subject="+encodeURIComponent("Please add "+d.t[x]+" + "+d.t[y]);'
             'r.textContent="Ask us to add it";m.appendChild(r)});fillB()})();</script>')
 
-PRICE_NOTE = "Prices were re-checked on Nov 28, 2026 for 15 of 20 tools; exceptions are flagged on each page."   # keep in step with /about/
+PRICE_NOTE = "Prices were re-checked on Nov 28, 2026 for 16 of 20 tools; exceptions are flagged on each page."   # keep in step with /about/
 HERO_RE = re.compile(r'<section class="(?:rounded-2xl bg-indigo-600 px-6 py-12 text-white sm:px-12 sm:py-16|scm-hero)"[^>]*>.*?</section>', re.S)
 
 def fare_chart():
