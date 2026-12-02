@@ -11,7 +11,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Mailchimp's Stripe connection runs through Data Mapper for Mailchimp, a third-party app whose Starter plan costs $15/mo billed monthly and works with any Mailchimp plan, including Free. Starter syncs customers only; purchase-data sync needs Data Mapper Pro ($30/mo). Requires Stripe on the 'Standard' plan and Mailchimp on the 'Free' plan. Route it through Data Mapper for Mailchimp ($15/mo).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Nov 28, 2026 · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the Stripe + Mailchimp integration works
 
@@ -78,7 +78,7 @@ Image: [Stripe + Mailchimp integration cost summary: $15 a month for 10 seats, $
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 3, 2026; prices: Nov 28, 2026 · Sources linked below.
+Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -146,7 +146,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Stripe + Mailchimp is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Nov 28, 2026
+Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

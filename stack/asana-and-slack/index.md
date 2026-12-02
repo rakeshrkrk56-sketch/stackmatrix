@@ -11,7 +11,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Asana's Slack app works for any Slack user, including Slack's free plan (up to 10 app installs). Requires Asana on the 'Starter' plan and Slack on the 'Free' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked · Nov 3, 2026 (Asana plan unconfirmed) · Prices checked · Nov 28, 2026 · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked · Nov 3, 2026 (Asana plan unconfirmed) · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the Asana + Slack integration works
 
@@ -78,7 +78,7 @@ Image: [Asana + Slack integration cost summary: $134.90 a month for 10 seats, no
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Nov 28, 2026 · Sources linked below.
+Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -146,7 +146,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Asana + Slack is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Nov 28, 2026
+Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

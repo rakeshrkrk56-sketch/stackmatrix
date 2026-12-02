@@ -44,7 +44,7 @@ Image: [Airtable integration costs summary: 8 integrations priced, from $0 to $1
 
 ## Which Airtable plans include API access and webhooks?
 
-On the plans these integrations need: Free (API access: yes; webhooks: yes); Team (API access: yes; webhooks: yes); Business (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Airtable's documentation. Prices are monthly-billing list prices, re-checked on the vendor's pricing page on Nov 28, 2026; the annual-billing price is shown where the vendor publishes one. [Every Airtable plan's API access, limits and webhooks →](https://stackcostmatrix.com/airtable-api-access/)
+On the plans these integrations need: Free (API access: yes; webhooks: yes); Team (API access: yes; webhooks: yes); Business (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Airtable's documentation. Prices are monthly-billing list prices, re-checked on the vendor's pricing page on Dec 2, 2026; the annual-billing price is shown where the vendor publishes one. [Every Airtable plan's API access, limits and webhooks →](https://stackcostmatrix.com/airtable-api-access/)
 
 Which Airtable plans include API access and webhooks?
 

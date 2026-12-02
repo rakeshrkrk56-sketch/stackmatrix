@@ -1,6 +1,6 @@
 """Build /hubspot-professional-integrations/: which integrations need HubSpot Professional, and the cheapest way to get it.
 Run from the repo root: python3 scripts/hspro.py   (then python3 scripts/security.py)
-Prices come from HubSpot's pricing pages and product catalog, read on CHECKED and again on Nov 28, 2026 (pairdata27.py), with the billing toggles clicked.
+Prices come from HubSpot's pricing pages and product catalog, read on CHECKED and again at each price check (pricecheck.py), with the billing toggles clicked.
 Integration requirements come from the pair pages' calculator data, so they stay in step with the rest of the site."""
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
@@ -8,10 +8,10 @@ from site16 import fix_ld
 from hubs import load_pairs, render, read, esc, attr, m0, SITE, P, H2, TH, TD, LINK, SHORT
 from pairdata15 import HS_CHECKED
 
-from pairdata27 import DATE27, TXT27 as PRICES_TXT
+from pricecheck import DATE as PRICES_DATE, TXT as PRICES_TXT   # the latest price check
 
 CHECKED, CHECKED_TXT = HS_CHECKED, "Nov 5, 2026"   # first read; the knowledge-base quotes are as of this date
-UPDATED = DATE27   # Nov 28: prices read again, none changed (Nov 10: Salesforce-side requirements section added)
+UPDATED = PRICES_DATE   # each price check re-dates the prices (Nov 10: Salesforce-side requirements section added)
 SLUG = "hubspot-professional-integrations"
 URL = f"{SITE}/{SLUG}/"
 TITLE = "Which Integrations Need HubSpot Professional? (2026)"

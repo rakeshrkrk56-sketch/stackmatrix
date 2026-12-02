@@ -4,6 +4,7 @@ from collections import Counter
 sys.path.insert(0, os.path.dirname(__file__))
 from model import compute, cost, money, svg_bars
 from hubs import render, read, esc, attr, SHORT, SITE, P, H2, TH, TD, LINK, load_pairs
+from pricecheck import DATE as PRICES_DATE, TXT as PRICES_TXT   # the latest price check
 
 # requirements flagged for a connector-by-connector re-check (see API-WEBHOOK-VERIFICATION.md)
 RECHECK = set()  # Pipedrive Growth confirmed: "The Automations feature is only available on Advanced and higher plans"
@@ -182,7 +183,7 @@ def build():
     unc = S["unconf_rows"]
     meth = (f'{H2}Methodology</h2> '
             f'{P}<strong>Integration tax</strong> = (each tool&#39;s minimum plan for the integration − that tool&#39;s cheapest plan with API access) + the connector fee, for a 10-seat team at monthly-billing list prices (ActiveCampaign, Pipedrive, Salesforce and Zendesk publish annual-billing rates only, so those rates are used). '
-            f'The report covers all {S["n"]} integrations in the index on Nov 14, 2026: the 55 it was published with on Nov 3 and the {n_new} added between Nov 4 and Nov 12. Minimum plans, connector fees and prices come from the pair calculators; every figure there links to the vendor&#39;s pricing page, help center or developer docs, with the date it was checked (prices re-checked Nov 28, 2026, except those a page names with an older date; plan requirements Nov 3 to Nov 12, 2026).</p>'
+            f'The report covers all {S["n"]} integrations in the index on Nov 14, 2026: the 55 it was published with on Nov 3 and the {n_new} added between Nov 4 and Nov 12. Minimum plans, connector fees and prices come from the pair calculators; every figure there links to the vendor&#39;s pricing page, help center or developer docs, with the date it was checked (prices re-checked {PRICES_TXT}, except those a page names with an older date; plan requirements Nov 3 to Nov 12, 2026).</p>'
             f'{P}<strong>Baseline plans</strong> (cheapest plan with API access, 10 seats): {esc(floors)}.</p>'
             f'{P}<strong>Limitations.</strong> HubSpot Professional is modeled as Smart CRM Professional ($50 per seat a month, $45 on annual billing), the cheapest subscription that unlocks the Salesforce connector and the Asana workflow action; other Professional Hubs cost more. Make Core&#39;s $10.59 monthly price comes from third-party pricing reviews, because make.com blocks automated checks. '
             f'Salesforce&#39;s baseline includes the $25/user API add-on that Professional needs. Stripe has no plan fee, so its baseline is $0. '
@@ -209,15 +210,15 @@ def build():
              'el.addEventListener("mouseleave",hide);el.addEventListener("focus",function(){show(null,el)});el.addEventListener("blur",hide);});})();</script>')
     body = (f'<section class="mx-auto max-w-4xl"> '
             f'<h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">\nThe Integration Tax 2026: What Connecting SaaS Tools Really Costs\n</h1> '
-            f'<p class="mt-3 text-sm text-slate-500">StackCostMatrix · Published Nov 3, 2026 · Updated Nov 14, 2026: now covers all {S["n"]} integrations in the index ({n_new} added since publication), so every figure changed; the earlier figures are in the About page changelog · Prices re-checked Nov 28, 2026, with no changes, and Zendesk now priced at its annual-billing rates, the only ones its page shows (each pair page names any older date); plan requirements checked Nov 3 to Nov 12, 2026 · Edited by <a href="/about/#editor" class="font-medium text-indigo-600 hover:underline">Rakesh Kumar</a></p> '
+            f'<p class="mt-3 text-sm text-slate-500">StackCostMatrix · Published Nov 3, 2026 · Updated Nov 14, 2026: now covers all {S["n"]} integrations in the index ({n_new} added since publication), so every figure changed; the earlier figures are in the About page changelog · Prices re-checked {PRICES_TXT}, with no changes; Zendesk is priced at its annual-billing rates, the only ones its page shows (each pair page names any older date); plan requirements checked Nov 3 to Nov 12, 2026 · Edited by <a href="/about/#editor" class="font-medium text-indigo-600 hover:underline">Rakesh Kumar</a></p> '
             f'{P}{lead}</p> {tiles} {figure} {findings} {share_chart} {kinds} {chart1} {chart2} {table} {meth} {cite}{faq_html} </section> {tipjs} ')
     ld = [
         {"@context": "https://schema.org", "@type": "Article", "headline": "The Integration Tax 2026: What Connecting SaaS Tools Really Costs", "description": desc,
          "author": {"@type": "Organization", "name": "StackCostMatrix", "url": f"{SITE}/"}, "publisher": {"@type": "Organization", "name": "StackCostMatrix", "url": f"{SITE}/", "logo": f"{SITE}/icon-512.png"},
-         "datePublished": "2026-11-03", "dateModified": "2026-11-28", "mainEntityOfPage": URL, "image": f"{SITE}/og/integration-tax-2026.jpg", "inLanguage": "en", "isBasedOn": {"@id": f"{SITE}/#dataset"}},
+         "datePublished": "2026-11-03", "dateModified": max("2026-11-28", PRICES_DATE), "mainEntityOfPage": URL, "image": f"{SITE}/og/integration-tax-2026.jpg", "inLanguage": "en", "isBasedOn": {"@id": f"{SITE}/#dataset"}},
         {"@context": "https://schema.org", "@type": "Dataset", "@id": f"{URL}#dataset", "isBasedOn": {"@id": f"{SITE}/#dataset"}, "isAccessibleForFree": True, "name": "StackCostMatrix Integration Tax 2026", "description": f"Monthly integration tax (forced plan upgrades plus connector fees) for {S['n']} B2B SaaS integrations at 10 seats, derived from vendor-verified plan requirements and prices checked 2026-11-03.",
-         "url": URL, "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@id": f"{SITE}/#organization"}, "publisher": {"@id": f"{SITE}/#organization"}, "temporalCoverage": "2026-11-03/2026-11-28",
-         "dateModified": "2026-11-28", "keywords": ["SaaS pricing", "integration cost", "API access", "webhooks", "Zapier", "Make"],
+         "url": URL, "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@id": f"{SITE}/#organization"}, "publisher": {"@id": f"{SITE}/#organization"}, "temporalCoverage": "2026-11-03/" + max("2026-11-28", PRICES_DATE),
+         "dateModified": max("2026-11-28", PRICES_DATE), "keywords": ["SaaS pricing", "integration cost", "API access", "webhooks", "Zapier", "Make"],
          "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{SITE}/data/integration-pairs.json"}]},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},

@@ -42,7 +42,7 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
 | Markdown copies, llms.txt | `agent17.py` |
 | Share images, icons | `og17.py`, `icons.py` |
 | One-time text edits | `polish18.py` to `polish22.py` (all idempotent; keep them in the build) |
-| Price-check dates: pair bylines, open data, About and homepage summaries | `prices27.py` from `pairdata27.py` (runs right after `pairfix.py apply`) |
+| Price-check dates: pair bylines, open data, About and homepage summaries | `prices27.py` (runs right after `pairfix.py apply`); the date of the latest check comes from `pricecheck.py` (now `pairdata28.py`), the exceptions from `pairdata27.py` |
 | Security policy (always last) | `security.py` |
 
 ## Things that went wrong before (don't repeat)
@@ -190,7 +190,8 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
 - IndexNow (`python3 scripts/indexnow.py --since <date>`, then `--send`): the owner said yes for the Nov 15 changes. It contacts an outside
   service, so ask again before sending for a later change.
 - Optional, only if the owner asks: a short captioned video for the Integration Tax report.
-- A monthly price-check task is scheduled for Dec 1.
+- A scheduled task re-checks prices on the 1st of each month (10:47 IST; it ran on Dec 1, next on Jan 1). It only reports. Moving the
+  checked dates is a separate PR when the owner asks for it (they did on Nov 28 and Dec 2): see "Monthly price re-check" in `scripts/README.md`.
 
 ## State (update this)
 - Nov 11, 2026: PRs #24 to #29 are merged and live. #24 to #28: setup steps on 52 of 59 pairs, diagrams, editor
@@ -273,3 +274,8 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
   total into the open data. The 11 Zendesk pairs are $140 a month lower at 10 seats; hidden costs are unchanged (53 of 90). Pages that
   show those totals (related cards, hubs, the three hand-written guides, the Zendesk API page) are dated Nov 28. Merged as PR #41 and live
   (15 of 15 files match); with the owner's yes, the 62 URLs it changed went to IndexNow (HTTP 200).
+- Dec 2, 2026: the owner asked for a price check with that day's date. Every pricing page was read again with the Nov 28 readers; no price
+  had changed (Intercom read after flipping its billing switch; Salesforce, Pipedrive, QuickBooks and Make still unreadable). The date
+  now comes from one place, `pricecheck.py` (round file `pairdata28.py`), which prices27, pairfix, hubs, hspro, research, ui13 and site16
+  read, and the About and homepage sentences are matched by pattern, so the next check changes one import plus its changelog entries.
+  87 pair pages, 14 hubs, the HubSpot Professional guide, the report, homepage, About and the open data now say Dec 2. PR open.
