@@ -43,6 +43,7 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
 | Share images, icons | `og17.py`, `icons.py` |
 | One-time text edits | `polish18.py` to `polish22.py` (all idempotent; keep them in the build) |
 | Price-check dates: pair bylines, open data, About and homepage summaries | `prices27.py` (runs right after `pairfix.py apply`); the date of the latest check comes from `pricecheck.py` (now `pairdata28.py`), the exceptions from `pairdata27.py` |
+| Ahrefs Web Analytics tag and the privacy text about it | `analytics29.py` (`text` and `tag` steps); its host is allowed in `security.py` |
 | Security policy (always last) | `security.py` |
 
 ## Things that went wrong before (don't repeat)
@@ -169,6 +170,8 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
 - Design choices are left to Claude's judgment.
 - Zendesk is priced at its annual-billing rates (Nov 28, 2026), because its pricing page shows no monthly prices. Suite Growth ($89, Nov 3)
   stays in the Zendesk calculators although that page doesn't list it and no pair needs it: the owner chose to keep it.
+- Ahrefs Web Analytics runs on every page (Dec 2, 2026, the owner's request). The privacy page says what it sends; there's no cookie
+  banner because it sets no cookies and stores nothing in the browser. Whether some visitors' laws still want consent is the owner's call.
 
 ## Still open
 - Batch 3 candidates: the 63 empty cells. Readable directories that settle a pair: activecampaign.com/apps/<app> (who built it,
@@ -278,4 +281,10 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
   had changed (Intercom read after flipping its billing switch; Salesforce, Pipedrive, QuickBooks and Make still unreadable). The date
   now comes from one place, `pricecheck.py` (round file `pairdata28.py`), which prices27, pairfix, hubs, hspro, research, ui13 and site16
   read, and the About and homepage sentences are matched by pattern, so the next check changes one import plus its changelog entries.
-  87 pair pages, 14 hubs, the HubSpot Professional guide, the report, homepage, About and the open data now say Dec 2. PR open.
+  87 pair pages, 14 hubs, the HubSpot Professional guide, the report, homepage, About and the open data now say Dec 2. Merged as PR #43
+  and live (14 of 14 files match); with the owner's go-ahead, the 105 URLs it changed went to IndexNow (HTTP 200).
+- Dec 2, 2026, later: the owner asked for Ahrefs Web Analytics (data-key from their Ahrefs project). `analytics29.py` adds the script
+  to all 134 pages and rewrites privacy sections 1 and 2 (the page promised to change before any analytics was added), from
+  ahrefs.com/web-analytics and the script itself: no cookies or browser storage; it sends page address and title, referrer, language and
+  screen size. A browser test (event intercepted, not sent) showed no security-policy errors. Lesson: a step that edits pages after
+  `sitemap16.py` broke repeatability (pages without dateModified take lastmod from git status), so the tag step runs before it. PR open.

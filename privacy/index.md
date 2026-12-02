@@ -7,15 +7,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Last updated: November 8, 2026
+Last updated: December 2, 2026
 
 ## 1. What we collect
 
-Nothing. StackCostMatrix is a static informational website. There are no accounts, forms or sign-ups, and we don't collect names, email addresses or payment details. The cost calculator and the integration finder run entirely in your browser, so the numbers you enter never leave your device.
+Very little. StackCostMatrix is a static informational website. There are no accounts, forms or sign-ups, and we don't collect names, email addresses or payment details. The cost calculator and the integration finder run entirely in your browser, so the numbers you enter never leave your device. The only thing recorded is a count of page visits, described in section 2.
 
 ## 2. Cookies & analytics
 
-We don't use cookies, analytics, advertising or tracking of any kind, and we don't store anything in your browser. That's why there's no cookie banner: there's nothing to consent to. If we ever add analytics or ads, we'll update this page first and ask for consent where the law requires it.
+We count page visits with Ahrefs Web Analytics, to see which pages people read and which sites send them here. Ahrefs describes it as cookie-free, with “No IP addresses stored with analytics data” (see [Ahrefs Web Analytics](https://ahrefs.com/web-analytics)). Its script sets no cookies and stores nothing in your browser. When a page loads, it sends Ahrefs the page's address and title, the address of the page that linked to it, your browser's language settings and your screen size; like any request your browser makes, that request also carries your IP address and browser details. We don't use advertising or any other tracking. Because nothing is stored on your device, there's no cookie banner. A content blocker that blocks analytics.ahrefs.com stops the count for your visits.
 
 ## 3. Hosting
 
