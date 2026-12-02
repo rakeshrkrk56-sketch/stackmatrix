@@ -4,6 +4,8 @@ security.py:   python3 scripts/site16.py
 Generators (apipages, hubs, hspro, research) already emit EDITOR/PUBLISHER from here, so this mainly covers
 hand-written pages and the pair pages' static JSON-LD."""
 import glob, html, json, re, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pricecheck import DATE as PRICES_DATE
 
 SITE = "https://stackcostmatrix.com"
 N_PAIRS = len(glob.glob("stack/*/index.html"))   # integration pairs on the site (was a fixed 59)
@@ -29,7 +31,7 @@ PERSON = {"@type": "Person", "@id": EDITOR_URL, "name": EDITOR_NAME, "url": EDIT
           "description": f"Founder and editor of StackCostMatrix, with five years of experience across {EDITOR_AREAS}.",
           "knowsAbout": ["SaaS tools", "Sales and marketing operations", "Digital marketing and SEO", "Web development"],
           "worksFor": {"@id": ORG_ID}, "sameAs": [EDITOR_LINKEDIN, EDITOR_PROFILE]}
-DATA_MODIFIED = "2026-11-28"   # last change to data/integration-pairs.json (Nov 28: price re-check dates, prices27.py); update it with the data
+DATA_MODIFIED = max("2026-11-28", PRICES_DATE)   # last change to data/integration-pairs.json: each price check rewrites its verification fields (prices27.py); raise the first date for other data changes
 def graph(f, title, modified=None):
     """Organization + WebSite + Person, plus the page's own node (homepage WebPage / AboutPage)."""
     url = f"{SITE}/" + ("" if f == "index.html" else f[:-len("index.html")])

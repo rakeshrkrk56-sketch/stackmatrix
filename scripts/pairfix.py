@@ -140,7 +140,8 @@ for _p, _c in NEW23.items():
 MODIFIED.update({_p: DATE23 for _p in PAIRS23})
 from pairdata26 import FREE26, MW26, DATE26, FREE_TIER
 MODIFIED.update({_p: DATE26 for _p in FREE26 + MW26})
-from pairdata27 import DATE27, reread27, TIERS27   # 2026-11-28: prices re-checked; prices27.py writes the new date on the page
+from pairdata27 import TIERS27   # 2026-11-28: Zendesk at its annual-billing rates
+from pricecheck import DATE as PRICES_DATE, reread as prices_reread   # the latest price check; prices27.py writes its date on the page
 for _slug, _rows in TIERS27.items():   # Zendesk at its annual-billing rates, the only prices its pricing page shows
     TOOL_TIERS[_slug] = [dict({"tier_name": _n, "base": _b, "perSeat": _s, "minSeats": _MIN.get(_slug, 1), "api": None},
                               **({"annualPerSeat": _a} if _a is not None else {})) for _n, _b, _s, _a in _rows]
@@ -611,7 +612,7 @@ def main(mode):
             if t["slug"] in FREE_API and not any(x["tier_name"] == "Free" for x in t["tiers"]):
                 assert p in FREE26, f"{p}: {t['slug']} calculator lacks its free plan; add the page to FREE26 with today's date"
                 t["tiers"].insert(0, _copy.deepcopy(FREE_TIER))
-        s2, v = render_page(s, p, d, summ, sync, facts, date_modified=max(MODIFIED.get(p, ROUND_DATE), ROUND_DATE, DATE27 if reread27(p, [t["slug"] for t in d["tools"]], d["middleware"]) else ""), copy=cp, cta=(fix or {}).get('cta', True))
+        s2, v = render_page(s, p, d, summ, sync, facts, date_modified=max(MODIFIED.get(p, ROUND_DATE), ROUND_DATE, PRICES_DATE if prices_reread(p, [t["slug"] for t in d["tools"]], d["middleware"]) else ""), copy=cp, cta=(fix or {}).get('cta', True))
         out[f] = s2
         if fix:
             home2 = render_home_card(home2, p, v, summ, limit)
