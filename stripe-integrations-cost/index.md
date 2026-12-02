@@ -49,7 +49,7 @@ Not for any of the 13 integrations here: each one works on Stripe's cheapest pla
 
 ## Which Stripe plans include API access and webhooks?
 
-On the plans these integrations need: Standard (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Stripe's documentation. Stripe has no monthly plan fee; it charges per transaction, so the calculators count it as $0/month. Re-checked Nov 28, 2026. [Every Stripe plan's API access, limits and webhooks →](https://stackcostmatrix.com/stripe-api-access/)
+On the plans these integrations need: Standard (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Stripe's documentation. Stripe has no monthly plan fee; it charges per transaction, so the calculators count it as $0/month. Re-checked Dec 2, 2026. [Every Stripe plan's API access, limits and webhooks →](https://stackcostmatrix.com/stripe-api-access/)
 
 Which Stripe plans include API access and webhooks?
 

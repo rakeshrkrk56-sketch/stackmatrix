@@ -11,7 +11,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 HubSpot's own Xero app syncs contacts, products, invoices and payments one way or both ways on every HubSpot plan, including the free CRM; custom field mappings need Data Hub Starter. Requires HubSpot on the 'Free' plan and Xero on the 'Early' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Nov 28, 2026 · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the HubSpot + Xero integration works
 
@@ -81,7 +81,7 @@ Image: [HubSpot + Xero integration cost summary: $27 a month for 10 seats, nothi
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Nov 28, 2026 · Sources linked below.
+Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -149,7 +149,7 @@ More integrations for the same two tools, each with its connection type and what
 
 HubSpot + Xero is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Nov 28, 2026
+Requirements checked: Nov 12, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

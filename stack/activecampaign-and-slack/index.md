@@ -11,7 +11,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ActiveCampaign's own Slack integration posts real-time alerts from its automations to Slack, for example when a customer asks for a demo or needs support; its app directory lists it with the Plus, Professional and Enterprise plans, not Starter. Requires ActiveCampaign on the 'Plus' plan and Slack on the 'Free' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Nov 28, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the ActiveCampaign + Slack integration works
 
@@ -71,7 +71,7 @@ Image: [ActiveCampaign + Slack integration cost summary: $49 a month for 10 seat
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Nov 28, 2026 · Sources linked below.
+Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -143,7 +143,7 @@ More integrations for the same two tools, each with its connection type and what
 
 ActiveCampaign + Slack is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Nov 28, 2026
+Requirements checked: Nov 12, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

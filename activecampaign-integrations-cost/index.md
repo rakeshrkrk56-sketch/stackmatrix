@@ -46,7 +46,7 @@ Image: [ActiveCampaign integration costs summary: 10 integrations priced, from $
 
 ## Which ActiveCampaign plans include API access and webhooks?
 
-On the plans these integrations need: Starter (API access: yes; webhooks: yes); Plus (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against ActiveCampaign's documentation. ActiveCampaign publishes annual-billing rates only, so these are per-month prices billed yearly. Prices re-checked Nov 28, 2026. [Every ActiveCampaign plan's API access, limits and webhooks →](https://stackcostmatrix.com/activecampaign-api-access/)
+On the plans these integrations need: Starter (API access: yes; webhooks: yes); Plus (API access: yes; webhooks: yes). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against ActiveCampaign's documentation. ActiveCampaign publishes annual-billing rates only, so these are per-month prices billed yearly. Prices re-checked Dec 2, 2026. [Every ActiveCampaign plan's API access, limits and webhooks →](https://stackcostmatrix.com/activecampaign-api-access/)
 
 Which ActiveCampaign plans include API access and webhooks?
 

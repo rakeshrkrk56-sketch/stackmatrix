@@ -132,6 +132,15 @@ ZEN_A = (LI + 'Nov 28, 2026 — Zendesk priced at its annual-billing rates.</str
 ZEN_H = (LI + 'Nov 28, 2026</strong> — The 11 Zendesk integrations now use Zendesk&#39;s annual-billing rates, the only prices its pricing '
          'page shows: each costs $140 a month less for 10 people. Hidden costs are unchanged.</li> ')
 
+# Dec 2, 2026: the second price check (pairdata28.py); written out as a dated record
+DEC2_A = (LI + 'Dec 2, 2026 — Prices re-checked again, no changes.</strong> The pricing pages of 16 of the 20 tools were read again: '
+          'HubSpot (Smart CRM, all six Professional Hubs and the seat prices in its product catalog), Calendly, Notion, Airtable, Zapier, '
+          'Intercom, Freshdesk, monday.com, ClickUp, Asana, Slack, Stripe, ActiveCampaign, Mailchimp, Xero and Zendesk, and the Data Mapper '
+          'connector for Mailchimp. No price had changed, so only the dates moved, on the same pages as on Nov 28. The pricing pages of '
+          'Salesforce, Pipedrive, QuickBooks Online and Make still couldn&#39;t be read, so their prices keep their earlier dates.</li> ')
+DEC2_H = (LI + 'Dec 2, 2026</strong> — Prices re-checked on the vendors&#39; own pages for 16 of 20 tools: none had changed, so only the '
+          'checked dates moved.</li> ')
+
 def changelog(s, ul, entry, mark, before, where):
     """Insert the entry before the newest older one, or refresh it if it's already there (so its text can be corrected)."""
     i = s.find(mark)
@@ -152,11 +161,13 @@ def summaries():
     s = ROW_RE.sub(cell, s); assert sorted(seen) == sorted(CELL), f"about table rows: {sorted(set(CELL) - set(seen))} not found"
     s = changelog(s, UL_A, about, "Nov 28, 2026 — Prices re-checked, no changes.", "Nov 17, 2026", "about")
     s = changelog(s, UL_A, ZEN_A, "Nov 28, 2026 — Zendesk priced at its annual-billing rates.", "Nov 28, 2026 — Prices re-checked, no changes.", "about")
+    s = changelog(s, UL_A, DEC2_A, "Dec 2, 2026 — Prices re-checked again, no changes.", "Nov 28, 2026 — Zendesk priced at its annual-billing rates.", "about")
     n += save(f, s, s0)
     f = "index.html"; s0 = s = read(f)
     s = resub(s, HOME_RE, HOME_NEW, "homepage")
     s = changelog(s, UL_H, home, "Nov 28, 2026</strong> — Prices re-checked", "Nov 17, 2026</strong>", "homepage")
     s = changelog(s, UL_H, ZEN_H, "Nov 28, 2026</strong> — The 11 Zendesk integrations now use", "Nov 28, 2026</strong> — Prices re-checked", "homepage")
+    s = changelog(s, UL_H, DEC2_H, "Dec 2, 2026</strong> — Prices re-checked", "Nov 28, 2026</strong> — The 11 Zendesk integrations now use", "homepage")
     return n + save(f, s, s0)
 
 def main():

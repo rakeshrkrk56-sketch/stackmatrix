@@ -11,7 +11,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 monday.com's own Mailchimp integration adds Mailchimp subscribers to boards, turns board contacts into subscribers and posts campaign stats; Mailchimp lists it as free, and monday.com's integrations start on its Standard plan. Requires Monday.com on the 'Standard' plan and Mailchimp on the 'Free' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Nov 28, 2026 · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the Monday.com + Mailchimp integration works
 
@@ -79,7 +79,7 @@ Image: [Monday.com + Mailchimp integration cost summary: $140 a month for 10 sea
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Nov 28, 2026 · Sources linked below.
+Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -147,7 +147,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Monday.com + Mailchimp is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Nov 28, 2026
+Requirements checked: Nov 12, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

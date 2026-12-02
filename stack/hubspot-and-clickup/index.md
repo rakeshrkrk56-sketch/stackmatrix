@@ -11,7 +11,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ClickUp's native HubSpot integration runs on automations, such as creating a ClickUp task when a HubSpot deal closes. Requires HubSpot on the 'Free' plan and ClickUp on the 'Core' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked · Nov 3, 2026 (ClickUp plan unconfirmed) · Prices checked · Nov 28, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked · Nov 3, 2026 (ClickUp plan unconfirmed) · Prices checked · Dec 2, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How the HubSpot + ClickUp integration works
 
@@ -69,7 +69,7 @@ Image: [HubSpot + ClickUp integration cost summary: $120 a month for 10 seats, $
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Nov 28, 2026 · Sources linked below.
+Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -141,7 +141,7 @@ More integrations for the same two tools, each with its connection type and what
 
 HubSpot + ClickUp is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Nov 28, 2026
+Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

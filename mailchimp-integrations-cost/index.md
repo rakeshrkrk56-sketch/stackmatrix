@@ -47,7 +47,7 @@ Image: [Mailchimp integration costs summary: 11 integrations priced, from $0 to 
 
 ## Which Mailchimp plans include API access and webhooks?
 
-On the plans these integrations need: Essentials (API access: yes; webhooks: no); Standard (API access: yes; webhooks: yes); Free (API access: yes; webhooks: no). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Mailchimp's documentation. Mailchimp prices are starting prices for up to 500 contacts; the price rises with your contact count, not seats. Re-checked Nov 28, 2026. [Every Mailchimp plan's API access, limits and webhooks →](https://stackcostmatrix.com/mailchimp-api-access/)
+On the plans these integrations need: Essentials (API access: yes; webhooks: no); Standard (API access: yes; webhooks: yes); Free (API access: yes; webhooks: no). API and webhook facts are listed for the plans that at least one integration below requires, with the date each was checked against Mailchimp's documentation. Mailchimp prices are starting prices for up to 500 contacts; the price rises with your contact count, not seats. Re-checked Dec 2, 2026. [Every Mailchimp plan's API access, limits and webhooks →](https://stackcostmatrix.com/mailchimp-api-access/)
 
 Which Mailchimp plans include API access and webhooks?
 

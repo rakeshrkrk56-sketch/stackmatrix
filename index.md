@@ -102,7 +102,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Includes a forced upgrade or a connector feeNo extra cost to connectNot priced in this index
 
-Find one tool on the diagonal and the other below it; their cell is the monthly total in US dollars for 10 seats, on the plans the integration needs. Prices were re-checked on Nov 28, 2026 for 16 of 20 tools; exceptions are flagged on each page.
+Find one tool on the diagonal and the other below it; their cell is the monthly total in US dollars for 10 seats, on the plans the integration needs. Prices were re-checked on Dec 2, 2026 for 16 of 20 tools; exceptions are flagged on each page.
 
 ## Featured cost guides
 
@@ -748,7 +748,7 @@ connected workflow.
 
 ## Verified pricing & API documentation sources
 
-Every cost figure on this index links to its source. Pricing pages for 16 of 20 tools were re-checked on **Nov 28, 2026**, with no price changes; Zendesk is now priced at its annual-billing rates, the only ones its page shows. Salesforce prices were last checked in October 2026 and QuickBooks Online prices on Nov 4; Pipedrive and Make prices come from an indexed copy and third-party reviews because their pricing pages block automated checks. Spot-check any number against
+Every cost figure on this index links to its source. Pricing pages for 16 of 20 tools were re-checked on **Dec 2, 2026**, with no price changes; Zendesk is priced at its annual-billing rates, the only ones its page shows. Salesforce prices were last checked in October 2026 and QuickBooks Online prices on Nov 4; Pipedrive and Make prices come from an indexed copy and third-party reviews because their pricing pages block automated checks. Spot-check any number against
 the source — that's the point.
 
 [HubSpot — official pricing ↗](https://www.hubspot.com/pricing) [HubSpot — API docs ↗](https://developers.hubspot.com/docs/api/overview) [Salesforce — official pricing ↗](https://www.salesforce.com/sales/pricing/) [Salesforce — developer docs ↗](https://developer.salesforce.com/) [Slack — official pricing ↗](https://slack.com/pricing) [Slack — API docs ↗](https://api.slack.com/) [Stripe — official pricing ↗](https://stripe.com/pricing) [Stripe — API docs ↗](https://docs.stripe.com/api) [Pipedrive — official pricing ↗](https://www.pipedrive.com/pricing) [Pipedrive — API docs ↗](https://developers.pipedrive.com/docs/api/v1) [Zapier — official pricing ↗](https://zapier.com/pricing) [Make — official pricing ↗](https://www.make.com/en/pricing)
@@ -759,6 +759,7 @@ Full 20-tool source index with audit timestamps: [About StackCostMatrix →](htt
 
 Recent verification activity:
 
+- **Dec 2, 2026** — Prices re-checked on the vendors' own pages for 16 of 20 tools: none had changed, so only the checked dates moved.
 - **Nov 28, 2026** — The 11 Zendesk integrations now use Zendesk's annual-billing rates, the only prices its pricing page shows: each costs $140 a month less for 10 people. Hidden costs are unchanged.
 - **Nov 28, 2026** — Prices re-checked on the vendors' own pages for 15 of 20 tools: none had changed, so only the checked dates moved. Salesforce, Pipedrive, QuickBooks Online, Make and Zendesk's monthly prices keep their earlier dates.
 - **Nov 17, 2026** — 14 integration pages now count the free plan of Calendly, Mailchimp, ClickUp or Slack as the starting point, as the report does, so 53 of 90 show a hidden cost. No prices changed.
