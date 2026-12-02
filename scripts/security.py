@@ -3,7 +3,8 @@
 What it adds to each page, right after <meta charset>:
   - a Content-Security-Policy that only lets the page run its own scripts: the files in /_astro/ and the
     exact inline scripts on that page (by SHA-256 hash). Anything injected later, or loaded from another
-    site, is blocked by the browser. Images may come only from this site and the three badge sites.
+    site, is blocked by the browser, except Ahrefs Web Analytics (analytics29.py), which may load its script from
+    analytics.ahrefs.com and send page-view events there. Images may come only from this site and the three badge sites.
   - a Referrer-Policy, so other sites see only "stackcostmatrix.com", never the full page URL.
 It also adds rel="noopener noreferrer" to links that open in a new tab.
 
@@ -15,6 +16,7 @@ check_all.sh runs the check.
 import base64, glob, hashlib, re, sys
 
 IMG_HOSTS = ["https://startupfa.me", "https://fazier.com", "https://cdn-b.saashub.com"]  # footer badges
+ANALYTICS = "https://analytics.ahrefs.com"   # Ahrefs Web Analytics: its script and the events it posts (analytics29.py)
 SKIP = {"googlefec91e27bb84e108.html"}  # Search Console verification file: leave byte-for-byte
 
 def pages():
@@ -32,12 +34,12 @@ def inline_hashes(s):
     return out
 
 def policy(s):
-    script = " ".join(["'self'"] + inline_hashes(s))
+    script = " ".join(["'self'", ANALYTICS] + inline_hashes(s))
     return ("default-src 'self'; "
             f"script-src {script}; "
             "style-src 'self' 'unsafe-inline'; "
             f"img-src 'self' data: {' '.join(IMG_HOSTS)}; "
-            "font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; "
+            f"font-src 'self'; connect-src 'self' {ANALYTICS}; object-src 'none'; base-uri 'self'; "
             "form-action 'self'; upgrade-insecure-requests")
 
 CSP_RE = re.compile(r'<meta http-equiv="Content-Security-Policy" content="[^"]*">\n?')
