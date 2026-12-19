@@ -57,7 +57,7 @@ Costs are for a 10-person team at monthly-billing list prices unless a page says
 
 ## Integration pairs
 
-- [ActiveCampaign + Calendly](https://stackcostmatrix.com/stack/activecampaign-and-calendly/): native, needs ActiveCampaign Starter + Calendly Standard, $135/mo for 10 seats
+- [ActiveCampaign + Calendly](https://stackcostmatrix.com/stack/activecampaign-and-calendly/): native, needs ActiveCampaign Plus + Calendly Standard, $169/mo for 10 seats
 - [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/): native, needs ActiveCampaign Starter + Pipedrive Growth, $405/mo for 10 seats
 - [ActiveCampaign + Slack](https://stackcostmatrix.com/stack/activecampaign-and-slack/): native, needs ActiveCampaign Plus + Slack Free, $49/mo for 10 seats
 - [ActiveCampaign + Stripe](https://stackcostmatrix.com/stack/activecampaign-and-stripe/): native, needs ActiveCampaign Plus + Stripe Standard, $49/mo for 10 seats
@@ -65,7 +65,7 @@ Costs are for a 10-person team at monthly-billing list prices unless a page says
 - [Airtable + Stripe](https://stackcostmatrix.com/stack/airtable-and-stripe/): middleware, needs Airtable Team + Stripe Standard, $250.59/mo for 10 seats
 - [Asana + ActiveCampaign](https://stackcostmatrix.com/stack/asana-and-activecampaign/): middleware, needs Asana Starter + ActiveCampaign Starter, $160.49/mo for 10 seats
 - [Asana + Mailchimp](https://stackcostmatrix.com/stack/asana-and-mailchimp/): middleware, needs Asana Starter + Mailchimp Essentials, $177.89/mo for 10 seats
-- [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/): native, needs Asana Starter + Notion Plus, $254.9/mo for 10 seats
+- [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/): native, needs Asana Starter + Notion Business, $374.9/mo for 10 seats
 - [Asana + QuickBooks Online](https://stackcostmatrix.com/stack/asana-and-quickbooks/): middleware, needs Asana Starter + QuickBooks Online Simple Start, $183.49/mo for 10 seats
 - [Asana + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/asana-and-salesforce/): native, needs Asana Advanced + Salesforce Sales Cloud Professional, $1,554.9/mo for 10 seats
 - [Asana + Slack](https://stackcostmatrix.com/stack/asana-and-slack/): native, needs Asana Starter + Slack Free, $134.9/mo for 10 seats
@@ -82,7 +82,7 @@ Costs are for a 10-person team at monthly-billing list prices unless a page says
 - [HubSpot + Asana](https://stackcostmatrix.com/stack/hubspot-and-asana/): native, needs HubSpot Professional + Asana Starter, $634.9/mo for 10 seats
 - [HubSpot + Calendly](https://stackcostmatrix.com/stack/hubspot-and-calendly/): native, needs HubSpot Free + Calendly Standard, $120/mo for 10 seats
 - [HubSpot + ClickUp](https://stackcostmatrix.com/stack/hubspot-and-clickup/): native, needs HubSpot Free + ClickUp Core, $120/mo for 10 seats
-- [HubSpot + Mailchimp](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/): native, needs HubSpot Free + Mailchimp Standard, $20/mo for 10 seats
+- [HubSpot + Mailchimp](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/): native, needs HubSpot Free + Mailchimp Free, $0/mo for 10 seats
 - [HubSpot + Monday.com](https://stackcostmatrix.com/stack/hubspot-and-monday/): native, needs HubSpot Free + Monday.com Standard, $140/mo for 10 seats
 - [HubSpot + Notion](https://stackcostmatrix.com/stack/hubspot-and-notion/): native, needs HubSpot Starter + Notion Plus, $320/mo for 10 seats
 - [HubSpot + Pipedrive](https://stackcostmatrix.com/stack/hubspot-and-pipedrive/): middleware, needs HubSpot Free + Pipedrive Lite, $150.59/mo for 10 seats
@@ -111,7 +111,7 @@ Costs are for a 10-person team at monthly-billing list prices unless a page says
 - [Pipedrive + Asana](https://stackcostmatrix.com/stack/pipedrive-and-asana/): native, needs Pipedrive Lite + Asana Starter, $274.9/mo for 10 seats
 - [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/): middleware, needs Pipedrive Lite + Calendly Standard, $270.59/mo for 10 seats
 - [Pipedrive + Intercom](https://stackcostmatrix.com/stack/pipedrive-and-intercom/): native, needs Pipedrive Lite + Intercom Essential, $530/mo for 10 seats
-- [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/): native, needs Pipedrive Lite + Mailchimp Free, $140/mo for 10 seats
+- [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/): native, needs Pipedrive Growth + Mailchimp Free, $390/mo for 10 seats
 - [Pipedrive + QuickBooks Online](https://stackcostmatrix.com/stack/pipedrive-and-quickbooks/): native, needs Pipedrive Lite + QuickBooks Online Simple Start, $178/mo for 10 seats
 - [Pipedrive + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/pipedrive-and-salesforce/): middleware, needs Pipedrive Lite + Salesforce Sales Cloud Professional, $1,400.59/mo for 10 seats
 - [Pipedrive + Slack](https://stackcostmatrix.com/stack/pipedrive-and-slack/): native, needs Pipedrive Growth + Slack Free, $390/mo for 10 seats

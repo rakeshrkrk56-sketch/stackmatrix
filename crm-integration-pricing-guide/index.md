@@ -23,7 +23,7 @@ is cheaper. Integration requirements re-checked 2026-11-03; prices re-checked 20
 
 ### Go middleware when…
 
-- Native forces a big plan upgrade (typically $120–$320/mo at 10 seats in our research)
+- Native forces a big plan upgrade (typically $120–$264/mo at 10 seats in our research)
 - You connect 3+ tools in one workflow
 - Your team is small and per-seat jumps hurt most
 
@@ -33,19 +33,19 @@ All CRM integration cost guides
 
 | Integration | Type | 10-seat total | Checked |
 | --- | --- | --- | --- |
-| [HubSpot + Slack](https://stackcostmatrix.com/stack/hubspot-and-slack/) | Native | $0.00 | Nov 3, 2026 |
+| [HubSpot + Slack](https://stackcostmatrix.com/stack/hubspot-and-slack/) | Native | $0.00 | Dec 19, 2026 |
 | [HubSpot + Stripe](https://stackcostmatrix.com/stack/hubspot-and-stripe/) | Native | $0.00 | Nov 3, 2026 |
-| [HubSpot + Mailchimp](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/) | Native | $20.00 | Nov 3, 2026 |
-| [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/) | Native | $550.00 | Nov 3, 2026 |
+| [HubSpot + Mailchimp](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/) | Native | $0.00 | Dec 19, 2026 |
+| [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/) | Native | $550.00 | Dec 19, 2026 |
 | [HubSpot + Calendly](https://stackcostmatrix.com/stack/hubspot-and-calendly/) | Native | $120.00 | Nov 3, 2026 |
-| [Pipedrive + Slack](https://stackcostmatrix.com/stack/pipedrive-and-slack/) | Native | $390.00 | Nov 3, 2026 |
-| [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/) | Native | $140.00 | Nov 3, 2026 |
+| [Pipedrive + Slack](https://stackcostmatrix.com/stack/pipedrive-and-slack/) | Native | $390.00 | Dec 19, 2026 |
+| [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/) | Native | $390.00 | Dec 19, 2026 |
 | [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/) | Middleware | $177.59 | Nov 8, 2026 |
 | [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/) | Middleware | $270.59 | Nov 3, 2026 |
 | [Salesforce Sales Cloud + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | $1,737.50 | Nov 3, 2026 |
 | [Salesforce Sales Cloud + Stripe](https://stackcostmatrix.com/stack/salesforce-and-stripe/) | Native | $1,250.00 | Nov 3, 2026 |
 | [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/) | Native | $1,270.00 | Nov 3, 2026 |
-| [Salesforce Sales Cloud + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/) | Native | $1,800.00 | Nov 3, 2026 |
+| [Salesforce Sales Cloud + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/) | Native | $1,800.00 | Dec 19, 2026 |
 | [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/) | Native | $405.00 | Nov 3, 2026 |
 | [Freshdesk + HubSpot](https://stackcostmatrix.com/stack/freshdesk-and-hubspot/) | Native | $230.00 | Nov 3, 2026 |
 | [Intercom + HubSpot](https://stackcostmatrix.com/stack/intercom-and-hubspot/) | Native | $390.00 | Nov 3, 2026 |
@@ -54,21 +54,21 @@ All CRM integration cost guides
 | [HubSpot + Monday.com](https://stackcostmatrix.com/stack/hubspot-and-monday/) | Native | $140.00 | Nov 3, 2026 |
 | [HubSpot + ClickUp](https://stackcostmatrix.com/stack/hubspot-and-clickup/) | Native | $120.00 | Nov 3, 2026 |
 | [HubSpot + Asana](https://stackcostmatrix.com/stack/hubspot-and-asana/) | Native | $634.90 | Nov 3, 2026 |
-| [HubSpot + QuickBooks Online](https://stackcostmatrix.com/stack/hubspot-and-quickbooks/) | Native | $38.00 | Nov 4, 2026 |
+| [HubSpot + QuickBooks Online](https://stackcostmatrix.com/stack/hubspot-and-quickbooks/) | Native | $38.00 | Dec 19, 2026 |
 | [Pipedrive + QuickBooks Online](https://stackcostmatrix.com/stack/pipedrive-and-quickbooks/) | Native | $178.00 | Nov 4, 2026 |
-| [Salesforce Sales Cloud + QuickBooks Online](https://stackcostmatrix.com/stack/salesforce-and-quickbooks/) | Middleware | $1,298.59 | Nov 4, 2026 |
+| [Salesforce Sales Cloud + QuickBooks Online](https://stackcostmatrix.com/stack/salesforce-and-quickbooks/) | Middleware | $1,298.59 | Dec 19, 2026 |
 | [Pipedrive + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/pipedrive-and-salesforce/) | Middleware | $1,400.59 | Nov 4, 2026 |
 | [Salesforce Sales Cloud + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/) | Native | $1,850.00 | Nov 12, 2026 |
-| [HubSpot + Xero](https://stackcostmatrix.com/stack/hubspot-and-xero/) | Native | $27.00 | Nov 12, 2026 |
+| [HubSpot + Xero](https://stackcostmatrix.com/stack/hubspot-and-xero/) | Native | $27.00 | Dec 19, 2026 |
 | [HubSpot + Airtable](https://stackcostmatrix.com/stack/hubspot-and-airtable/) | Native | $200.00 | Nov 12, 2026 |
 | [HubSpot + Notion](https://stackcostmatrix.com/stack/hubspot-and-notion/) | Native | $320.00 | Nov 12, 2026 |
 | [Intercom + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/intercom-and-salesforce/) | Native | $2,240.00 | Nov 12, 2026 |
 | [Asana + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/asana-and-salesforce/) | Native | $1,554.90 | Nov 12, 2026 |
 | [Salesforce Sales Cloud + Airtable](https://stackcostmatrix.com/stack/salesforce-and-airtable/) | Native | $1,790.00 | Nov 12, 2026 |
 | [Pipedrive + Intercom](https://stackcostmatrix.com/stack/pipedrive-and-intercom/) | Native | $530.00 | Nov 12, 2026 |
-| [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/) | Native | $690.00 | Nov 12, 2026 |
+| [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/) | Native | $690.00 | Dec 19, 2026 |
 | [Pipedrive + Asana](https://stackcostmatrix.com/stack/pipedrive-and-asana/) | Native | $274.90 | Nov 12, 2026 |
-| [Salesforce Sales Cloud + Xero](https://stackcostmatrix.com/stack/salesforce-and-xero/) | Middleware | $1,287.59 | Nov 12, 2026 |
+| [Salesforce Sales Cloud + Xero](https://stackcostmatrix.com/stack/salesforce-and-xero/) | Middleware | $1,287.59 | Dec 19, 2026 |
 | [ClickUp + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/clickup-and-salesforce/) | Middleware | $1,260.59 | Nov 12, 2026 |
 
 Chart: CRM integration costs for HubSpot, Salesforce and Pipedrive: the 14 most expensive of 37 integrations, monthly cost for 10 seats on the plans each integration needs: Intercom + Salesforce Sales Cloud $2,240.00; Salesforce Sales Cloud + Calendly $1,850.00; Salesforce Sales Cloud + Zendesk $1,800.00; Salesforce Sales Cloud + Airtable $1,790.00; HubSpot + Salesforce Sales Cloud $1,750.00; Salesforce Sales Cloud + Slack $1,737.50; Asana + Salesforce Sales Cloud $1,554.90; Pipedrive + Salesforce Sales Cloud $1,400.59; Salesforce Sales Cloud + QuickBooks Online $1,298.59; Salesforce Sales Cloud + Xero $1,287.59; Salesforce Sales Cloud + Mailchimp $1,270.00; ClickUp + Salesforce Sales Cloud $1,260.59; Salesforce Sales Cloud + Stripe $1,250.00; Pipedrive + Zendesk $690.00

@@ -1,13 +1,13 @@
 # The Integration Tax 2026: What Connecting SaaS Tools Really Costs
 
-> Original research: 53 of 90 SaaS integrations add a hidden monthly cost, usually $120–$320/mo when a plan upgrade is forced.
+> Original research: 54 of 90 SaaS integrations add a hidden monthly cost, usually $120–$264/mo when a plan upgrade is forced.
 
 Source page: https://stackcostmatrix.com/integration-tax-2026/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
 
 ---
 
-StackCostMatrix · Published Nov 3, 2026 · Updated Dec 19, 2026: added the integration cost calculator and the middleware comparison; Nov 14, 2026: covers all 90 integrations in the index (35 added since publication), so every figure changed; the earlier figures are in the About page changelog · Prices re-checked Dec 2, 2026, with no changes; Zendesk is priced at its annual-billing rates, the only ones its page shows (each pair page names any older date); plan requirements checked Nov 3 to Nov 12, 2026 · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+StackCostMatrix · Published Nov 3, 2026 · Updated Dec 19, 2026: added the integration cost calculator and the middleware comparison, and corrected five plan requirements after re-reading the vendor docs for the how-to-connect guides (Asana + Notion, Pipedrive + Mailchimp, ActiveCampaign + Calendly, HubSpot + Mailchimp, Slack + Notion), which moved the headline from 53 to 54 of 90 integrations hiding a cost; Nov 14, 2026: covers all 90 integrations in the index (35 added since publication), so every figure changed; the earlier figures are in the About page changelog · Prices re-checked Dec 2, 2026, with no changes; Zendesk is priced at its annual-billing rates, the only ones its page shows (each pair page names any older date); plan requirements checked Nov 3 to Dec 19, 2026 · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 We priced 90 of the most common B2B software integrations at the plans each one actually requires, then compared that with the cheapest plans that still include API access. The difference, plus any connector fee for Make or Zapier, is the **integration tax**: what you pay every month only because two tools need to talk to each other.
 
@@ -17,15 +17,15 @@ The [True Cost of Integration Calculator](https://stackcostmatrix.com/integratio
 
 Integrations with a hidden cost
 
-53 of 90
+54 of 90
 
-28 force a plan upgrade (25 on confirmed requirements); 25 only need a connector
+29 force a plan upgrade (27 on confirmed requirements); 25 only need a connector
 
 When a plan upgrade is forced
 
-$120–$320/mo
+$120–$264/mo
 
-middle half of 28 integrations · median $185.00 · 10 seats
+middle half of 29 integrations · median $200.00 · 10 seats
 
 When only a connector is needed
 
@@ -43,17 +43,17 @@ Image: [Bar chart: the 8 most expensive SaaS integrations by monthly integration
 
 ## Key findings
 
-**Plan upgrades, not connectors, are the real cost.** Forced upgrades make up 94% of the total integration tax, and across all 90 stacks the integration tax is 18% of what they cost in total. Connector fees are small by comparison: $10.59, $15, $29.99 a month at monthly billing.
+**Plan upgrades, not connectors, are the real cost.** Forced upgrades make up 94% of the total integration tax, and across all 90 stacks the integration tax is 19% of what they cost in total. Connector fees are small by comparison: $10.59, $15, $29.99 a month at monthly billing.
 
-**The tax is concentrated.** The three most expensive integrations account for 25% of all the integration tax in the index. Intercom + Salesforce and Salesforce + Calendly each cost $600 a month extra: Intercom + Salesforce needs Intercom Advanced; Salesforce + Calendly needs Salesforce Enterprise and Calendly Teams. The integrations that need a HubSpot Professional subscription add $500: Smart CRM Professional, the cheapest one, is $50 per seat a month ([compare the Professional plans](https://stackcostmatrix.com/hubspot-professional-integrations/)).
+**The tax is concentrated.** The three most expensive integrations account for 23% of all the integration tax in the index. Intercom + Salesforce and Salesforce + Calendly each cost $600 a month extra: Intercom + Salesforce needs Intercom Advanced; Salesforce + Calendly needs Salesforce Enterprise and Calendly Teams. The integrations that need a HubSpot Professional subscription add $500: Smart CRM Professional, the cheapest one, is $50 per seat a month ([compare the Professional plans](https://stackcostmatrix.com/hubspot-professional-integrations/)).
 
 **Calendly's paid plans are the most common trigger.** 8 integrations need a paid Calendly plan (Standard or Teams), because Calendly's webhooks, which connectors rely on, and several of its own integrations aren't on the free plan; that's at least $120 a month for 10 seats.
 
-**37 of 90 integrations cost nothing extra.** They work on each tool's cheapest plan with API access and need no connector, so connecting them is free on top of the plans you already pay for.
+**36 of 90 integrations cost nothing extra.** They work on each tool's cheapest plan with API access and need no connector, so connecting them is free on top of the plans you already pay for.
 
 Three examples at 10 seats: [Monday.com + Slack](https://stackcostmatrix.com/stack/monday-and-slack/) is native and needs Monday Standard with Slack Free, $140 a month in total and nothing extra to connect; [ClickUp + Slack](https://stackcostmatrix.com/stack/clickup-and-slack/) and [Slack + Calendly](https://stackcostmatrix.com/stack/slack-and-calendly/) run on both tools' free plans, so the whole stack is $0 a month.
 
-Chart: Where the integration tax comes from across 90 integrations, per month for 10 seats: Forced plan upgrades $6,651.50; Connector fees (Make, Zapier, Data Mapper) $420.89
+Chart: Where the integration tax comes from across 90 integrations, per month for 10 seats: Forced plan upgrades $7,035.50; Connector fees (Make, Zapier, Data Mapper) $420.89
 
 Total monthly integration tax across all 90 integrations, by source: forced upgrades are 94% of it.
 
@@ -63,7 +63,7 @@ Total monthly integration tax across all 90 integrations, by source: forced upgr
 
 “What does a SaaS integration cost?” can mean three different bills. This report measures the first two, because they're the ones a buyer of these tools actually meets.
 
-1. **Plan upgrades (measured here).** The integration only works on a higher plan of one of the tools. That's 94% of the integration tax in this index, typically $120 to $320 a month for 10 seats when an upgrade is forced. A clear case is [Salesforce Sales Cloud + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/): Salesforce's Slack apps need the Enterprise edition, so with Slack Pro the stack is about $1,738 a month for 10 seats.
+1. **Plan upgrades (measured here).** The integration only works on a higher plan of one of the tools. That's 94% of the integration tax in this index, typically $120 to $264 a month for 10 seats when an upgrade is forced. A clear case is [Salesforce Sales Cloud + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/): Salesforce's Slack apps need the Enterprise edition, so with Slack Pro the stack is about $1,738 a month for 10 seats.
 2. **Connector fees (measured here).** There's no native app, so you pay for Make, Zapier or a similar service: $10.59 to $29.99 a month at list price, more at high volumes. For example, [Stripe + Mailchimp](https://stackcostmatrix.com/stack/stripe-and-mailchimp/) runs through Data Mapper for Mailchimp at $15 a month, and [Xero + ActiveCampaign](https://stackcostmatrix.com/stack/xero-and-activecampaign/) runs through Make, $52.59 a month in total for 10 seats.
 3. **Building it yourself (not measured here).** If no native app or connector fits, someone writes and maintains a custom integration against both APIs. We don't measure that. For scale, Albato, an integration-platform vendor and so not a neutral source, cites Chift's cost analysis for roughly $10,000 to $22,000 in the first year for one in-house API integration, development plus maintenance ([Albato ↗](https://albato.com/blog/publications/embedded-ipaas-roi), read Nov 10, 2026).
 
@@ -95,13 +95,13 @@ Forced plan upgradeConnector fee (Make, Zapier, Data Mapper)
 
 [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/)$250.00/mo
 
+[Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/)$250.00/mo
+
 [Pipedrive + Slack](https://stackcostmatrix.com/stack/pipedrive-and-slack/)$250.00/mo
 
 [HubSpot + Airtable](https://stackcostmatrix.com/stack/hubspot-and-airtable/)$200.00/mo
 
 [HubSpot + Notion](https://stackcostmatrix.com/stack/hubspot-and-notion/)$200.00/mo
-
-[Asana + Salesforce](https://stackcostmatrix.com/stack/asana-and-salesforce/)$170.00/mo
 
 ## Which tools force the upgrade
 
@@ -113,13 +113,13 @@ Number of integrations in which each tool requires a plan above its cheapest pla
 
 [HubSpot](https://stackcostmatrix.com/hubspot-integrations-cost/)4 · median +$350/mo
 
-[Mailchimp](https://stackcostmatrix.com/mailchimp-integrations-cost/)4 · median +$16.50/mo · 2 unconfirmed
+[Mailchimp](https://stackcostmatrix.com/mailchimp-integrations-cost/)3 · median +$13/mo · 1 unconfirmed
+
+[Pipedrive](https://stackcostmatrix.com/pipedrive-integrations-cost/)3 · median +$250/mo · 1 unconfirmed
+
+[ActiveCampaign](https://stackcostmatrix.com/activecampaign-integrations-cost/)3 · median +$34/mo
 
 [Salesforce](https://stackcostmatrix.com/salesforce-integrations-cost/)2 · median +$400/mo · 1 unconfirmed
-
-[Pipedrive](https://stackcostmatrix.com/pipedrive-integrations-cost/)2 · median +$250/mo · 1 unconfirmed
-
-[ActiveCampaign](https://stackcostmatrix.com/activecampaign-integrations-cost/)2 · median +$34/mo
 
 [Intercom](https://stackcostmatrix.com/intercom-integrations-cost/)1 · median +$600/mo
 
@@ -127,11 +127,13 @@ Number of integrations in which each tool requires a plan above its cheapest pla
 
 [Asana](https://stackcostmatrix.com/asana-integrations-cost/)1 · median +$170/mo
 
+[Notion](https://stackcostmatrix.com/notion-integrations-cost/)1 · median +$120/mo
+
 [ClickUp](https://stackcostmatrix.com/clickup-integrations-cost/)1 · median +$120/mo · 1 unconfirmed
 
 ## When middleware beats native
 
-Native is usually sold as the grown-up option, but 17 of the 58 native integrations in this index are cheaper on paper routed through Make: each tool stays on the cheapest plan a connector can use, plus Make Core at $10.59 a month, instead of upgrading for the native connector. The biggest saving is Intercom + Salesforce at $589.41 a month for 10 seats. The trade-offs are real: sync is usually one-way per automation, connector bills grow with task volume, and a third party sits between your tools. The [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) shows both routes for every pair at your team size.
+Native is usually sold as the grown-up option, but 19 of the 58 native integrations in this index are cheaper on paper routed through Make: each tool stays on the cheapest plan a connector can use, plus Make Core at $10.59 a month, instead of upgrading for the native connector. The biggest saving is Intercom + Salesforce at $589.41 a month for 10 seats. The trade-offs are real: sync is usually one-way per automation, connector bills grow with task volume, and a third party sits between your tools. The [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) shows both routes for every pair at your team size.
 
 When middleware beats native
 
@@ -146,7 +148,7 @@ When middleware beats native
 | [Salesforce + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/) | $1,850.00 | $1,380.59 | **$469.41** |
 | [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/) | $405.00 | $165.59 | **$239.41** |
 
-Top 8 of 17, 10 seats, monthly-billing list prices. Make Core task limits not modelled.
+Top 8 of 19, 10 seats, monthly-billing list prices. Make Core task limits not modelled.
 
 ## All 90 integrations
 
@@ -167,14 +169,16 @@ All 90 integrations
 | [Airtable + QuickBooks](https://stackcostmatrix.com/stack/airtable-and-quickbooks/) | Middleware | $240.00 | $10.59 | **$250.59** | $3,007.08 | Confirmed |
 | [Airtable + Stripe](https://stackcostmatrix.com/stack/airtable-and-stripe/) | Middleware | $240.00 | $10.59 | **$250.59** | $3,007.08 | Confirmed |
 | [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/) | Native | $250.00 | $0.00 | **$250.00** | $3,000.00 | Pipedrive plan unconfirmed |
+| [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/) | Native | $250.00 | $0.00 | **$250.00** | $3,000.00 | Confirmed |
 | [Pipedrive + Slack](https://stackcostmatrix.com/stack/pipedrive-and-slack/) | Native | $250.00 | $0.00 | **$250.00** | $3,000.00 | Confirmed |
 | [HubSpot + Airtable](https://stackcostmatrix.com/stack/hubspot-and-airtable/) | Native | $200.00 | $0.00 | **$200.00** | $2,400.00 | Confirmed |
 | [HubSpot + Notion](https://stackcostmatrix.com/stack/hubspot-and-notion/) | Native | $200.00 | $0.00 | **$200.00** | $2,400.00 | Confirmed |
 | [Asana + Salesforce](https://stackcostmatrix.com/stack/asana-and-salesforce/) | Native | $170.00 | $0.00 | **$170.00** | $2,040.00 | Confirmed |
+| [ActiveCampaign + Calendly](https://stackcostmatrix.com/stack/activecampaign-and-calendly/) | Native | $154.00 | $0.00 | **$154.00** | $1,848.00 | Confirmed |
 | [Xero + Calendly](https://stackcostmatrix.com/stack/xero-and-calendly/) | Middleware | $120.00 | $29.99 | **$149.99** | $1,799.88 | Confirmed |
 | [Notion + Calendly](https://stackcostmatrix.com/stack/notion-and-calendly/) | Middleware | $120.00 | $10.59 | **$130.59** | $1,567.08 | Confirmed |
 | [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/) | Middleware | $120.00 | $10.59 | **$130.59** | $1,567.08 | Pipedrive plan unconfirmed |
-| [ActiveCampaign + Calendly](https://stackcostmatrix.com/stack/activecampaign-and-calendly/) | Native | $120.00 | $0.00 | **$120.00** | $1,440.00 | Confirmed |
+| [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/) | Native | $120.00 | $0.00 | **$120.00** | $1,440.00 | Confirmed |
 | [HubSpot + Calendly](https://stackcostmatrix.com/stack/hubspot-and-calendly/) | Native | $120.00 | $0.00 | **$120.00** | $1,440.00 | Confirmed |
 | [HubSpot + ClickUp](https://stackcostmatrix.com/stack/hubspot-and-clickup/) | Native | $120.00 | $0.00 | **$120.00** | $1,440.00 | ClickUp plan unconfirmed |
 | [Mailchimp + Calendly](https://stackcostmatrix.com/stack/mailchimp-and-calendly/) | Native | $120.00 | $0.00 | **$120.00** | $1,440.00 | Confirmed |
@@ -184,7 +188,6 @@ All 90 integrations
 | [ActiveCampaign + Stripe](https://stackcostmatrix.com/stack/activecampaign-and-stripe/) | Native | $34.00 | $0.00 | **$34.00** | $408.00 | Confirmed |
 | [QuickBooks + Slack](https://stackcostmatrix.com/stack/quickbooks-and-slack/) | Middleware | $0.00 | $29.99 | **$29.99** | $359.88 | Confirmed |
 | [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/) | Middleware | $0.00 | $29.99 | **$29.99** | $359.88 | Notion plan unconfirmed |
-| [HubSpot + Mailchimp](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/) | Native | $20.00 | $0.00 | **$20.00** | $240.00 | Mailchimp plan unconfirmed |
 | [Salesforce + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/) | Native | $20.00 | $0.00 | **$20.00** | $240.00 | Confirmed |
 | [Stripe + Mailchimp](https://stackcostmatrix.com/stack/stripe-and-mailchimp/) | Middleware | $0.00 | $15.00 | **$15.00** | $180.00 | Confirmed |
 | [Asana + ActiveCampaign](https://stackcostmatrix.com/stack/asana-and-activecampaign/) | Middleware | $0.00 | $10.59 | **$10.59** | $127.08 | Confirmed |
@@ -209,13 +212,13 @@ All 90 integrations
 | [Xero + Slack](https://stackcostmatrix.com/stack/xero-and-slack/) | Middleware | $0.00 | $10.59 | **$10.59** | $127.08 | Confirmed |
 | [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/) | Middleware | $0.00 | $10.59 | **$10.59** | $127.08 | Confirmed |
 | [Zendesk + Stripe](https://stackcostmatrix.com/stack/zendesk-and-stripe/) | Middleware | $0.00 | $10.59 | **$10.59** | $127.08 | Confirmed |
-| [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
-| [Asana + Slack](https://stackcostmatrix.com/stack/asana-and-slack/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Asana plan unconfirmed |
+| [Asana + Slack](https://stackcostmatrix.com/stack/asana-and-slack/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [ClickUp + Notion](https://stackcostmatrix.com/stack/clickup-and-notion/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [ClickUp + Slack](https://stackcostmatrix.com/stack/clickup-and-slack/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [ClickUp + Zendesk](https://stackcostmatrix.com/stack/clickup-and-zendesk/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [Freshdesk + HubSpot](https://stackcostmatrix.com/stack/freshdesk-and-hubspot/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Freshdesk plan unconfirmed |
 | [Freshdesk + Slack](https://stackcostmatrix.com/stack/freshdesk-and-slack/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
+| [HubSpot + Mailchimp](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [HubSpot + Monday.com](https://stackcostmatrix.com/stack/hubspot-and-monday/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [HubSpot + QuickBooks](https://stackcostmatrix.com/stack/hubspot-and-quickbooks/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [HubSpot + Slack](https://stackcostmatrix.com/stack/hubspot-and-slack/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
@@ -232,7 +235,6 @@ All 90 integrations
 | [Monday.com + Zendesk](https://stackcostmatrix.com/stack/monday-and-zendesk/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [Pipedrive + Asana](https://stackcostmatrix.com/stack/pipedrive-and-asana/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [Pipedrive + Intercom](https://stackcostmatrix.com/stack/pipedrive-and-intercom/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
-| [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [Pipedrive + QuickBooks](https://stackcostmatrix.com/stack/pipedrive-and-quickbooks/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [QuickBooks + Mailchimp](https://stackcostmatrix.com/stack/quickbooks-and-mailchimp/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
@@ -253,7 +255,7 @@ All 90 integrations
 
 **Baseline plans** (cheapest plan with API access, 10 seats): ActiveCampaign Starter ($15/mo); Airtable Free ($0/mo); Asana Starter ($134.90/mo); Calendly Free ($0/mo); ClickUp Free ($0/mo); Freshdesk Growth ($230/mo); HubSpot Free ($0/mo); Intercom Essential ($390/mo); Mailchimp Free ($0/mo); Monday.com Standard ($140/mo); Notion Plus ($120/mo); Pipedrive Lite ($140/mo); QuickBooks Simple Start ($38/mo); Salesforce Professional ($1,250/mo); Slack Free ($0/mo); Stripe Standard ($0/mo); Xero Early ($27/mo); Zendesk Suite Team ($550/mo).
 
-**Limitations.** HubSpot Professional is modeled as Smart CRM Professional ($50 per seat a month, $45 on annual billing), the cheapest subscription that unlocks the Salesforce connector and the Asana workflow action; other Professional Hubs cost more. Make Core's $10.59 monthly price comes from third-party pricing reviews, because make.com blocks automated checks. Salesforce's baseline includes the $25/user API add-on that Professional needs. Stripe has no plan fee, so its baseline is $0. 5 integrations include an upgrade that rests on a plan requirement we haven't confirmed yet (Salesforce + Slack, Mailchimp + Airtable, ActiveCampaign + Pipedrive, HubSpot + ClickUp, HubSpot + Mailchimp), worth $803 a month in total; counting only confirmed requirements, 25 of 90 integrations force an upgrade instead of 28. Usage-based charges (Zapier tasks, Make credits, API overages) aren't included.
+**Limitations.** HubSpot Professional is modeled as Smart CRM Professional ($50 per seat a month, $45 on annual billing), the cheapest subscription that unlocks the Salesforce connector and the Asana workflow action; other Professional Hubs cost more. Make Core's $10.59 monthly price comes from third-party pricing reviews, because make.com blocks automated checks. Salesforce's baseline includes the $25/user API add-on that Professional needs. Stripe has no plan fee, so its baseline is $0. 4 integrations include an upgrade that rests on a plan requirement we haven't confirmed yet (Salesforce + Slack, Mailchimp + Airtable, ActiveCampaign + Pipedrive, HubSpot + ClickUp), worth $783 a month in total; counting only confirmed requirements, 27 of 90 integrations force an upgrade instead of 29. Usage-based charges (Zapier tasks, Make credits, API overages) aren't included.
 
 **Why the headline is split.** Integrations that force a plan upgrade and those that only need a connector differ by an order of magnitude, so a single median across both swings between the two groups whenever one row changes. The figures are therefore reported per group: the range covers the middle half of the integrations in each group.
 
@@ -269,11 +271,11 @@ Embed the [integration cost calculator](https://stackcostmatrix.com/integration-
 
 ### What is the integration tax?
 
-It's the extra monthly cost of connecting two SaaS tools: any plan upgrade an integration forces above each tool's cheapest plan with API access, plus any connector fee for a service such as Make or Zapier. Across 90 popular integrations, 53 have one.
+It's the extra monthly cost of connecting two SaaS tools: any plan upgrade an integration forces above each tool's cheapest plan with API access, plus any connector fee for a service such as Make or Zapier. Across 90 popular integrations, 54 have one.
 
 ### How much does a SaaS integration cost per month?
 
-It depends on whether the integration forces a plan upgrade. For a 10-person team, the 28 integrations here that force one usually add $120 to $320 a month (median $185.00), while the 25 that only need a connector add $10.59 to $29.99. 37 of 90 integrations cost nothing extra, and the most expensive, Intercom + Salesforce and Salesforce + Calendly, cost $600.00 a month.
+It depends on whether the integration forces a plan upgrade. For a 10-person team, the 29 integrations here that force one usually add $120 to $264 a month (median $200.00), while the 25 that only need a connector add $10.59 to $29.99. 36 of 90 integrations cost nothing extra, and the most expensive, Intercom + Salesforce and Salesforce + Calendly, cost $600.00 a month.
 
 ### Is it cheaper to use Zapier or Make than a native integration?
 

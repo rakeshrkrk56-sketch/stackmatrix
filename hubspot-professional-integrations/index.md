@@ -24,7 +24,7 @@ Which HubSpot plan each integration needs
 | [Freshdesk + HubSpot](https://stackcostmatrix.com/stack/freshdesk-and-hubspot/) | Free CRM | Freshdesk Growth | Native | $230/mo |
 | [HubSpot + Calendly](https://stackcostmatrix.com/stack/hubspot-and-calendly/) | Free CRM | Calendly Standard | Native | $120/mo |
 | [HubSpot + ClickUp](https://stackcostmatrix.com/stack/hubspot-and-clickup/) | Free CRM | ClickUp Core | Native | $120/mo |
-| [HubSpot + Mailchimp](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/) | Free CRM | Mailchimp Standard | Native | $20/mo |
+| [HubSpot + Mailchimp](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/) | Free CRM | Mailchimp Free | Native | $0/mo |
 | [HubSpot + Monday.com](https://stackcostmatrix.com/stack/hubspot-and-monday/) | Free CRM | Monday.com Standard | Native | $140/mo |
 | [HubSpot + Pipedrive](https://stackcostmatrix.com/stack/hubspot-and-pipedrive/) | Free CRM | Pipedrive Lite | Make Core | $150.59/mo |
 | [HubSpot + QuickBooks](https://stackcostmatrix.com/stack/hubspot-and-quickbooks/) | Free CRM | QuickBooks Simple Start | Native | $38/mo |

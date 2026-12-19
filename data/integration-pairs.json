@@ -905,15 +905,15 @@
    ],
    "connection_type": "native",
    "minimum_plans": {
-    "ActiveCampaign": "Starter",
+    "ActiveCampaign": "Plus",
     "Calendly": "Standard"
    },
    "middleware_monthly_usd": 0,
    "sync_direction": "1-way (Calendly → ActiveCampaign)",
-   "ten_seat_monthly_cost_usd": 135,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "ten_seat_monthly_cost_usd": 169,
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
      "title": "Calendly: ActiveCampaign integration",
@@ -922,6 +922,10 @@
     {
      "title": "ActiveCampaign: Integrate Calendly",
      "url": "https://help.activecampaign.com/hc/en-us/articles/360010946759"
+    },
+    {
+     "title": "ActiveCampaign: Calendly integration",
+     "url": "https://www.activecampaign.com/apps/calendly-integration"
     }
    ]
   },
@@ -1150,18 +1154,30 @@
    "connection_type": "native",
    "minimum_plans": {
     "Asana": "Starter",
-    "Notion": "Plus"
+    "Notion": "Business"
    },
    "middleware_monthly_usd": 0,
    "sync_direction": "1-way (Asana → Notion)",
-   "ten_seat_monthly_cost_usd": 254.9,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "ten_seat_monthly_cost_usd": 374.9,
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
-     "title": "Notion: Asana connection",
-     "url": "https://www.notion.com/integrations/asana"
+     "title": "Notion: Connect Asana to Notion",
+     "url": "https://www.notion.com/en-gb/help/connect-asana"
+    },
+    {
+     "title": "Notion: Synced databases (legacy)",
+     "url": "https://www.notion.com/help/synced-databases-legacy"
+    },
+    {
+     "title": "Notion: Link previews",
+     "url": "https://www.notion.com/en-gb/help/link-previews"
+    },
+    {
+     "title": "Notion: Pricing for Workers",
+     "url": "https://www.notion.com/en-gb/help/understand-pricing-for-workers"
     }
    ]
   },
@@ -1235,17 +1251,25 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "2-way",
    "ten_seat_monthly_cost_usd": 134.9,
-   "verification": "Integration requirements checked · Nov 3, 2026 (Asana plan unconfirmed) · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
-    {
-     "title": "Asana: Slack + Asana",
-     "url": "https://asana.com/apps/slack"
-    },
     {
      "title": "Asana help: Slack and Asana",
      "url": "https://help.asana.com/s/article/slack-and-asana"
+    },
+    {
+     "title": "Asana help: Personal plan details",
+     "url": "https://help.asana.com/s/article/asana-personal-plan-details"
+    },
+    {
+     "title": "Asana help: Rules, integrations and widgets",
+     "url": "https://help.asana.com/s/article/rules-integrations-and-widgets"
+    },
+    {
+     "title": "https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack",
+     "url": "https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack"
     }
    ]
   },
@@ -1668,18 +1692,22 @@
    "connection_type": "native",
    "minimum_plans": {
     "HubSpot": "Free",
-    "Mailchimp": "Standard"
+    "Mailchimp": "Free"
    },
    "middleware_monthly_usd": 0,
    "sync_direction": "1-way (HubSpot → Mailchimp)",
-   "ten_seat_monthly_cost_usd": 20,
-   "verification": "Integration requirements checked · Nov 3, 2026 (Mailchimp plan unconfirmed) · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "ten_seat_monthly_cost_usd": 0,
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
      "title": "HubSpot: Use HubSpot's integration with Mailchimp",
      "url": "https://knowledge.hubspot.com/forms/connect-non-hubspot-forms-to-mailchimp"
+    },
+    {
+     "title": "HubSpot Marketplace: Mailchimp Campaign Sync",
+     "url": "https://ecosystem.hubspot.com/marketplace/listing/mailchimp-campaign-sync"
     },
     {
      "title": "HubSpot Marketplace: Mailchimp Data Sync",
@@ -1786,9 +1814,9 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "2-way",
    "ten_seat_monthly_cost_usd": 38,
-   "verification": "Integration requirements checked against official vendor docs · Nov 4, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026) · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026) · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
      "title": "HubSpot: Connect HubSpot and QuickBooks Online",
@@ -1840,17 +1868,13 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "2-way",
    "ten_seat_monthly_cost_usd": 0,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
      "title": "HubSpot: Connect HubSpot and Slack",
      "url": "https://knowledge.hubspot.com/integrations/how-do-i-use-the-slack-integration"
-    },
-    {
-     "title": "HubSpot Marketplace: Slack",
-     "url": "https://ecosystem.hubspot.com/marketplace/listing/slack"
     },
     {
      "title": "Slack: Free plan limits",
@@ -1902,17 +1926,17 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "2-way",
    "ten_seat_monthly_cost_usd": 27,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
      "title": "HubSpot: Connect HubSpot and Xero (Data Sync)",
      "url": "https://knowledge.hubspot.com/integrations/connect-hubspot-and-xero-data-sync"
     },
     {
-     "title": "HubSpot Marketplace: Xero",
-     "url": "https://ecosystem.hubspot.com/marketplace/listing/xero-data-sync"
+     "title": "https://apps.xero.com/function/crm/app/data-sync-by-hubspot",
+     "url": "https://apps.xero.com/function/crm/app/data-sync-by-hubspot"
     }
    ]
   },
@@ -1931,9 +1955,9 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "1-way (Zendesk → HubSpot)",
    "ten_seat_monthly_cost_usd": 550,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
      "title": "Zendesk: Zendesk Support for HubSpot",
@@ -2281,21 +2305,21 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "2-way",
    "ten_seat_monthly_cost_usd": 140,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
-     "title": "monday.com: Mailchimp integration",
-     "url": "https://monday.com/integrations/mailchimp"
+     "title": "https://support.monday.com/hc/en-us/articles/360002427080-Mailchimp-Integration",
+     "url": "https://support.monday.com/hc/en-us/articles/360002427080-Mailchimp-Integration"
+    },
+    {
+     "title": "https://support.monday.com/hc/en-us/articles/360002826680-Automations-and-integrations-pricing",
+     "url": "https://support.monday.com/hc/en-us/articles/360002826680-Automations-and-integrations-pricing"
     },
     {
      "title": "Mailchimp: monday.com integration",
      "url": "https://mailchimp.com/integrations/monday/"
-    },
-    {
-     "title": "monday.com: Pricing",
-     "url": "https://monday.com/pricing"
     }
    ]
   },
@@ -2344,16 +2368,16 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "2-way",
    "ten_seat_monthly_cost_usd": 140,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
-     "title": "monday.com: Slack integration",
-     "url": "https://monday.com/integrations/slack"
+     "title": "Monday.com: Slack integration",
+     "url": "https://support.monday.com/hc/en-us/articles/360002363999-Slack-integration"
     },
     {
-     "title": "monday.com: Automations and integrations pricing",
+     "title": "Monday.com: Automations and integrations pricing",
      "url": "https://support.monday.com/hc/en-us/articles/360002826680"
     },
     {
@@ -2540,19 +2564,23 @@
    ],
    "connection_type": "native",
    "minimum_plans": {
-    "Pipedrive": "Lite",
+    "Pipedrive": "Growth",
     "Mailchimp": "Free"
    },
    "middleware_monthly_usd": 0,
    "sync_direction": "2-way",
-   "ten_seat_monthly_cost_usd": 140,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "ten_seat_monthly_cost_usd": 390,
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
-     "title": "Pipedrive: Mailchimp sync",
+     "title": "Pipedrive: Mailchimp sync (legacy flows)",
      "url": "https://support.pipedrive.com/en/article/pipedrive-integration-mailchimp-sync"
+    },
+    {
+     "title": "Pipedrive: Outfunnel sync for Mailchimp",
+     "url": "https://support.pipedrive.com/article/outfunnel-sync-pipedrive-mailchimp"
     }
    ]
   },
@@ -2634,17 +2662,17 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "1-way (Pipedrive → Slack)",
    "ten_seat_monthly_cost_usd": 390,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
      "title": "Pipedrive: Automations Slack notifications",
      "url": "https://support.pipedrive.com/en/article/workflow-automation-slack-notifications"
     },
     {
-     "title": "Slack: Free plan limits",
-     "url": "https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack"
+     "title": "Pipedrive: New Pipedrive plans",
+     "url": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
     }
    ]
   },
@@ -2693,9 +2721,9 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "2-way",
    "ten_seat_monthly_cost_usd": 690,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page; Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page; Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
      "title": "Pipedrive: Zendesk integration",
@@ -2857,25 +2885,17 @@
    "middleware_annual_billing_usd_per_month": 9,
    "sync_direction": "1-way (trigger → action)",
    "ten_seat_monthly_cost_usd": 1298.59,
-   "verification": "Integration requirements checked against official vendor docs · Nov 4, 2026 · Prices checked · Nov 3, 2026 (Salesforce prices: Oct 17, 2026; QuickBooks prices: Nov 4, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-11-04",
-   "date_modified": "2026-11-08",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Nov 3, 2026 (Salesforce prices: Oct 17, 2026; QuickBooks prices: Nov 4, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
-     "title": "Make: Salesforce app",
-     "url": "https://apps.make.com/salesforce"
+     "title": "Make: Salesforce + QuickBooks integrations",
+     "url": "https://www.make.com/integrations/salesforce/quickbooks"
     },
     {
      "title": "Salesforce developers: Supported editions",
      "url": "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-compatible-editions.html"
-    },
-    {
-     "title": "Breadwinner: Pricing",
-     "url": "https://breadwinner.com/pricing"
-    },
-    {
-     "title": "Make: QuickBooks app",
-     "url": "https://apps.make.com/quickbooks"
     }
    ]
   },
@@ -2953,29 +2973,21 @@
    "middleware_annual_billing_usd_per_month": 9,
    "sync_direction": "1-way (trigger → action)",
    "ten_seat_monthly_cost_usd": 1287.59,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
+    {
+     "title": "Make Help: Salesforce app",
+     "url": "https://www.make.com/en/help/apps/crm-and-sales-tools/salesforce.html"
+    },
     {
      "title": "Xero App Store: Integrate Xero with Salesforce",
      "url": "https://apps.xero.com/us/collection/integrate-xero-with-salesforce"
     },
     {
-     "title": "Make: Salesforce app",
-     "url": "https://apps.make.com/salesforce"
-    },
-    {
-     "title": "Make: Xero app",
-     "url": "https://apps.make.com/xero"
-    },
-    {
-     "title": "Make Help: Active and inactive scenarios",
-     "url": "https://help.make.com/active-and-inactive-scenarios"
-    },
-    {
-     "title": "Make Help: Schedule a scenario",
-     "url": "https://help.make.com/schedule-a-scenario"
+     "title": "Xero App Store: TwoCanConnect",
+     "url": "https://apps.xero.com/us/app/twocanconnect"
     }
    ]
   },
@@ -2994,20 +3006,20 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "1-way per object (accounts → Zendesk, tickets → Salesforce)",
    "ten_seat_monthly_cost_usd": 1800,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026; Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026; Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
-     "title": "Zendesk: Connecting Salesforce to Zendesk",
-     "url": "https://support.zendesk.com/hc/en-us/articles/4408821555482-Connecting-your-Salesforce-organization-to-Zendesk"
+     "title": "Zendesk: Setting up the Zendesk for Salesforce integration",
+     "url": "https://support.zendesk.com/hc/en-us/articles/4408821555482-Setting-up-the-Zendesk-for-Salesforce-integration?page=2"
     },
     {
-     "title": "Zendesk: Data sync from Salesforce",
+     "title": "Zendesk: Configuring data sync from Salesforce to Zendesk",
      "url": "https://support.zendesk.com/hc/en-us/articles/4408828539290-Configuring-data-sync-from-Salesforce-to-Zendesk"
     },
     {
-     "title": "Zendesk: Ticket sync to Salesforce",
+     "title": "Zendesk: Setting up ticket sync from Zendesk to Salesforce",
      "url": "https://support.zendesk.com/hc/en-us/articles/4408828449050-Setting-up-ticket-sync-from-Zendesk-to-Salesforce"
     }
    ]
@@ -3027,13 +3039,17 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "1-way (Airtable → Slack)",
    "ten_seat_monthly_cost_usd": 0,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
      "title": "Airtable support: Base activity notifications in Slack",
      "url": "https://support.airtable.com/docs/receiving-base-activity-notifications-in-slack"
+    },
+    {
+     "title": "https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack",
+     "url": "https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack"
     }
    ]
   },
@@ -3104,15 +3120,19 @@
     "Notion": "Plus"
    },
    "middleware_monthly_usd": 0,
-   "sync_direction": "1-way (Notion → Slack)",
+   "sync_direction": "2-way",
    "ten_seat_monthly_cost_usd": 120,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
      "title": "Notion: Connect Slack to Notion",
-     "url": "https://www.notion.com/help/slack"
+     "url": "https://www.notion.com/en-GB/help/slack"
+    },
+    {
+     "title": "Notion: Database automations",
+     "url": "https://www.notion.com/en-gb/help/database-automations"
     },
     {
      "title": "Slack: Free plan limits",
@@ -3135,13 +3155,13 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "2-way",
    "ten_seat_monthly_cost_usd": 550,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
      "title": "Zendesk: Slack for Zendesk Support",
-     "url": "https://support.zendesk.com/hc/en-us/articles/4408833756698-Understanding-and-installing-the-Slack-for-Zendesk-Support-integration"
+     "url": "https://support.zendesk.com/hc/en-us/articles/4408833756698-Understanding-installing-and-configuring-the-Slack-for-Zendesk-Support-integration?page=3"
     },
     {
      "title": "Slack: Free plan limits",
@@ -3298,17 +3318,21 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "2-way",
    "ten_seat_monthly_cost_usd": 27,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026",
+   "last_reviewed": "2026-12-19",
+   "date_modified": "2026-12-19",
    "sources": [
     {
      "title": "Xero: Connect Stripe to Xero",
      "url": "https://central.xero.com/0/article/Stripe-AU"
     },
     {
-     "title": "Xero: US pricing plans",
-     "url": "https://www.xero.com/us/pricing-plans/"
+     "title": "Xero: Reconcile Stripe payments",
+     "url": "https://central.xero.com/0/article/Reconcile-Stripe-payments"
+    },
+    {
+     "title": "Xero App Store: Stripe",
+     "url": "https://apps.xero.com/us/industry/professional-services/app/stripe"
     }
    ]
   },

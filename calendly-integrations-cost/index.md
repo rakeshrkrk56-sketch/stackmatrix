@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 10 pair calculators below · integration requirements checked Nov 3, 2026 to Nov 12, 2026; 1 with a plan still unconfirmed (Pipedrive). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 10 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 19, 2026; 1 with a plan still unconfirmed (Pipedrive). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 10 Calendly integrations in the StackCostMatrix index: which Calendly plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 7 of the 10 connect natively and 3 need a connector such as Make or Zapier. By minimum Calendly plan, the count is Standard (7), Free (2) and Teams (1). Ten-seat totals run from $0.00/mo (Slack + Calendly) to $1,850.00/mo (Salesforce + Calendly).
 
@@ -19,7 +19,7 @@ Calendly Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [HubSpot + Calendly](https://stackcostmatrix.com/stack/hubspot-and-calendly/) | Native | Standard | Free | $120.00 | Nov 3, 2026 |
 | [Mailchimp + Calendly](https://stackcostmatrix.com/stack/mailchimp-and-calendly/) | Native | Standard | Free | $120.00 | Nov 8, 2026 |
 | [Stripe + Calendly](https://stackcostmatrix.com/stack/stripe-and-calendly/) | Native | Standard | Standard | $120.00 | Nov 12, 2026 |
-| [ActiveCampaign + Calendly](https://stackcostmatrix.com/stack/activecampaign-and-calendly/) | Native | Standard | Starter | $135.00 | Nov 3, 2026 |
+| [ActiveCampaign + Calendly](https://stackcostmatrix.com/stack/activecampaign-and-calendly/) | Native | Standard | Plus | $169.00 | Dec 19, 2026 |
 | [Xero + Calendly](https://stackcostmatrix.com/stack/xero-and-calendly/) | Middleware Zapier Professional $29.99/mo | Standard | Early | $176.99 | Nov 3, 2026 |
 | [Notion + Calendly](https://stackcostmatrix.com/stack/notion-and-calendly/) | Middleware Make Core $10.59/mo | Standard | Plus | $250.59 | Nov 3, 2026 |
 | [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/) | Middleware Make Core $10.59/mo | Standard | Lite | $270.59 | Nov 3, 2026 (Pipedrive plan unconfirmed) |
@@ -28,7 +28,7 @@ Calendly Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: Calendly integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Calendly $1,850.00; Intercom + Calendly $390.00; Pipedrive + Calendly $270.59; Notion + Calendly $250.59; Xero + Calendly $176.99; ActiveCampaign + Calendly $135.00; HubSpot + Calendly $120.00; Mailchimp + Calendly $120.00; Stripe + Calendly $120.00; Slack + Calendly $0.00
+Chart: Calendly integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Calendly $1,850.00; Intercom + Calendly $390.00; Pipedrive + Calendly $270.59; Notion + Calendly $250.59; Xero + Calendly $176.99; ActiveCampaign + Calendly $169.00; HubSpot + Calendly $120.00; Mailchimp + Calendly $120.00; Stripe + Calendly $120.00; Slack + Calendly $0.00
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 
