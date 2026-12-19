@@ -9,17 +9,17 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Slack + Notion 
 
-Notion posts Slack notifications from buttons and database automations on paid Notion plans; Slack's free plan is enough. Requires Slack on the 'Free' plan and Notion on the 'Plus' plan.
+Notion posts Slack notifications from buttons and database automations on paid Notion plans, and Slack users can create Notion pages and tasks from Slack with /notion commands; Slack's free plan is enough. Requires Slack on the 'Free' plan and Notion on the 'Plus' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Slack + Notion integration works
+## How to connect Slack and Notion
 
-In Notion, a button, database button or database automation can send a Slack notification to a channel you choose, so updates to a Notion database can alert your team in Slack.
+**Does Slack integrate with Notion?** Yes, Notion integrates with Slack natively, with no connector fee. A Notion database automation, button or database button can send a Slack notification to a channel you choose, and from Slack you can send messages into Notion databases or create Notion tasks. Note that the full native integration works in both directions, even though the automation notifications on their own only flow from Notion to Slack.
 
-[Setup guide: Notion: Connect Slack to Notion ↗](https://www.notion.com/help/slack)
+[Setup guide: Notion: Connect Slack to Notion ↗](https://www.notion.com/en-GB/help/slack)
 
-Diagram of how Slack and Notion connect. Notion: Plus plan · $120/mo for 10 seats. Slack: Free plan · $0/mo for 10 seats. Notion to Slack: database automation notifications. Native app, 1-way, no connector fee.
+Diagram of how Slack and Notion connect. Slack: Free plan · $0/mo for 10 seats. Notion: Plus plan · $120/mo for 10 seats. Notion to Slack: database automation notifications. Slack to Notion: pages and tasks created with /notion commands. Native app, 2-way, no connector fee.
 
 Diagram: how Slack and Notion connect, a native app. Drawn from the facts on this page.
 
@@ -27,16 +27,26 @@ Diagram: how Slack and Notion connect, a native app. Drawn from the facts on thi
 
 ### How do you set up Slack + Notion?
 
-1. In Notion, select ••• at the top of the database you want alerts from.
-2. Select Automations, then Add trigger.
-3. Choose Page added or Property edited, then Send Slack notification to...
-4. Select a Slack channel. If you haven't connected Slack yet, Notion asks you to connect your account at this point.
+1. Open the Notion database you want alerts from. You need Full Access to the database to set up database notifications; guests cannot create database automations.
+2. Select ••• at the top of the database, then select Automations.
+3. Select New automation, name it, and select Add trigger.
+4. Choose a trigger such as Page added or Any property edited. Add more triggers with + if needed.
+5. Select Add action → Send Slack notification to... and choose the destination Slack channel. If you have not connected Slack yet, Notion asks you to connect your Slack account at this point. Private DMs cannot be selected as the destination.
+6. Customize the notification with rich text, hyperlinks, @-mentions, dynamic variables and Slack variables like @channel.
+7. For personal notifications instead, go to Settings → Notifications in Notion, find Slack notifications, click Add new account and complete the authentication flow, then choose mentions-only or full workspace activity.
+8. To send work the other way, type /notion create in Slack or click ⋮ next to a Slack message and choose Send to Notion, then pick the database and title the page. /notion task or Create task in Notion creates a task with assignee, status and due date.
 
-Steps follow [Notion's setup guide ↗](https://www.notion.com/help/slack), read Nov 10, 2026.
+Steps follow [Notion's setup guide ↗](https://www.notion.com/en-GB/help/slack), read Dec 19, 2026.
 
-**Limitations:** Notion says these Slack automation actions are only available on paid plans. Slack's free plan allows up to 10 app installations.
+### What syncs between Slack and Notion, and its limits
 
-Sources (checked Nov 3, 2026; setup guide read again for the steps on Nov 10, 2026): [Notion: Connect Slack to Notion ↗](https://www.notion.com/help/slack) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
+Database automations send one Slack notification action per automation when a page is added or a property is edited; automations cannot be triggered by other automations, and edits grouped within about three seconds are evaluated together. Slack messages sent to Notion become database pages or tasks, but the /notion create and /notion task commands only work at channel level, not inside Slack threads. Connecting is per user: one person connecting does not turn it on for everyone, and each user connects Slack individually to use the features. Only users with edit access to a page can set up Notion notifications to Slack, and editing a Slack notification action requires edit access to the connected Slack account. There is no central place to see all database notification workflows in a workspace. On Slack's Free plan, the app counts toward the 10 app installation limit.
+
+### What it costs to connect Slack and Notion
+
+Notion database automations, including Slack notification automations, are only available on paid plans; Free Plan users cannot create them and Slack notification actions will not run on the Free Plan. That means Notion Plus with Slack Free, a 10-seat total of $120/mo and no connector fee. Model your own team size in the [Slack + Notion integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=slack&b=notion&seats=10).
+
+Sources (checked Dec 19, 2026): [Notion: Connect Slack to Notion ↗](https://www.notion.com/en-GB/help/slack) · [Notion: Database automations ↗](https://www.notion.com/en-gb/help/database-automations) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -51,7 +61,7 @@ Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capab
 
 ## Native vs middleware for Slack + Notion
 
-The native connector is the cheapest route here. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
+The native connector is the cheapest route here and the only one with 2-way sync. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
 
 Chart: Slack + Notion: monthly cost for 10 seats by route: Native connector $120.00; Make Core route $130.59; Zapier Professional route $149.99
 
@@ -63,7 +73,7 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native Slack + Notion connector | Slack 'Free' + Notion 'Plus' | $120.00 | 1-way (Notion → Slack) |
+| Native Slack + Notion connector | Slack 'Free' + Notion 'Plus' | $120.00 | 2-way |
 | Make Core on the cheapest API plans | Slack 'Free' + Notion 'Plus' + Make | $130.59 | 1-way per scenario |
 | Zapier Professional on the cheapest API plans | Slack 'Free' + Notion 'Plus' + Zapier | $149.99 | 1-way per Zap |
 
@@ -78,7 +88,7 @@ Image: [Slack + Notion integration cost summary: $120 a month for 10 seats, noth
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -102,7 +112,7 @@ Side-by-side spec matrix
 | Spec | Slack | Notion |
 | --- | --- | --- |
 | Connection type | Native   Source: [Slack docs ↗](https://api.slack.com/) · [Notion docs ↗](https://developers.notion.com/) · Verified Nov 3, 2026 | |
-| Data sync direction | 1-way (Notion → Slack) | |
+| Data sync direction | 2-way | |
 | Setup time | Under 1 hour (difficulty 1/5) | |
 | Native integration supported | Yes — official native app/connector | |
 | API available (distinct from native app) | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Slack API docs ↗](https://api.slack.com/) · Verified Oct 17, 2026 | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Notion API docs ↗](https://developers.notion.com/) · Verified Oct 17, 2026 |
@@ -131,7 +141,7 @@ The Slack + Notion connection is native — no third-party middleware subscripti
 
 ### What are the limitations of the Slack + Notion integration?
 
-Notion says these Slack automation actions are only available on paid plans. Slack's free plan allows up to 10 app installations.
+Notion's Slack notification automations need a paid Notion plan; they will not run on the Free Plan. Slack's free plan allows up to 10 app installations.
 
 ## Integrations related to Slack + Notion
 
@@ -142,11 +152,11 @@ More integrations for the same two tools, each with its connection type and what
 - [Xero + Slack](https://stackcostmatrix.com/stack/xero-and-slack/): Middleware, $37.59 a month for 10 seats
 - [Notion + Calendly](https://stackcostmatrix.com/stack/notion-and-calendly/): Middleware, $250.59 a month for 10 seats
 - [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/): Middleware, $699.99 a month for 10 seats
-- [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/): Native, $254.90 a month for 10 seats
+- [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/): Native, $374.90 a month for 10 seats
 
 Slack + Notion is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

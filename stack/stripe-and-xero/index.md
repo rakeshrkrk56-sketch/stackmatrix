@@ -11,11 +11,11 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Xero accepts online invoice payments through Stripe on its cheapest Early plan; multi-currency needs Xero's top Established plan ($97/mo). Requires Stripe on the 'Standard' plan and Xero on the 'Early' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Stripe + Xero integration works
+## How to connect Stripe and Xero
 
-Stripe is a built-in payment service in Xero: you add Stripe to an invoice template so customers can pay invoices online by card, and Xero can also create payment links.
+**Does Stripe integrate with Xero?** Yes, Stripe is a built-in payment service in Xero: customers pay Xero invoices online by card, Apple Pay or Google Pay, and the payment, fee and payout come back into Xero for reconciliation. There is no setup or monthly connector fee, but every successful charge carries a per-transaction processing fee — 2.9% + $0.30 for US domestic cards on Xero's US App Store listing. This is an invoice-payments connection, not a general sync of Stripe customers, products or subscriptions into Xero.
 
 [Setup guide: Xero: Connect Stripe to Xero ↗](https://central.xero.com/0/article/Stripe-AU)
 
@@ -27,18 +27,23 @@ Diagram: how Stripe and Xero connect, a native app. Drawn from the facts on this
 
 ### How do you set up Stripe + Xero?
 
-1. In Xero, open the Sales menu and select Online payments. You need the administrator or standard user role.
-2. Click Add a Stripe account. If online payments are already set up, use the Add a new service tab instead.
-3. Under Cards and digital wallets, click Set up cards & digital wallets, then choose Sign up for Stripe or I have a Stripe account.
-4. Follow the steps on Stripe's website to log in or sign up.
-5. Back in Xero, select the bank account for Stripe payouts and click Continue.
-6. Create an expense account for Stripe fees or pick an existing one, click Complete set up, then Save. Stripe is added to your invoice templates automatically.
+1. In Xero, make sure you have the administrator or standard user role — Xero requires one of those to add a payment service.
+2. In the Sales menu, select Online payments. Click Add a Stripe account, or the Add a new service tab if online payments are already set up.
+3. Under Cards and digital wallets, click Set up cards & digital wallets, then Sign up for Stripe or I have a Stripe account, and follow Stripe's onboarding. Note that Xero connects one Stripe account per organisation, and that account is unique to Xero — an existing Stripe account's details are used to create the Xero-specific account.
+4. Back in Xero, select the bank account Stripe payouts will be deposited into, then click Continue. Choose a real bank account: if you pick a non-bank account, you must enter the fees manually for every Stripe payment.
+5. Create a new expense account for Stripe fees (and pick a tax rate) or select an existing one, then click Complete set up and Save. Until every step is finished the Stripe account stays pending and you cannot receive customer payments. Once connected, Stripe is added to your invoice templates automatically; on an individual invoice you apply or remove it with the Cards checkbox.
 
-Steps follow [Xero's setup guide ↗](https://central.xero.com/0/article/Stripe-AU), read Nov 10, 2026.
+Steps follow [Xero's setup guide ↗](https://central.xero.com/0/article/Stripe-AU), read Dec 19, 2026.
 
-**Limitations:** Xero's cheapest Early plan ($27/mo) accepts online invoice payments but limits you to 20 invoices, and using multiple currencies needs the top Established plan ($97/mo). Stripe's processing fees apply and aren't included above.
+### What syncs between Stripe and Xero, and its limits
 
-Sources (checked Nov 3, 2026; setup guide read again for the steps on Nov 10, 2026): [Xero: Connect Stripe to Xero ↗](https://central.xero.com/0/article/Stripe-AU) · [Xero: US pricing plans ↗](https://www.xero.com/us/pricing-plans/)
+The invoice goes out with a pay-online option; when the customer pays, the transaction data flows into Xero and Xero matches the single bank statement line for the Stripe payout against the individual Stripe payments and fees, so reconciliation is usually accepting the suggested match. Xero's listing puts standard payout times at 2–3 business days, with the first payout taking 7–10. Fees are only automated when payment is made through Stripe as a payment service on a Xero online invoice. A payout line that includes a refund, a chargeback or a payment completed outside Xero only partially matches: refunds and chargebacks must be entered manually as credit notes, outside payments entered by hand, and the fee entered manually. If the Stripe payment account and the Xero payment account are in different currencies, the fees may not match on the invoice.
+
+### What it costs to connect Stripe and Xero
+
+This page models Stripe Standard ($0/mo; you pay per transaction instead) and Xero Early, for a 10-seat total of $27/mo — but that total excludes the 2.9% + $0.30 per-charge processing fee, which is the real cost of this connection and scales with invoice volume, not seats. Model your own team size in the [Stripe + Xero integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=stripe&b=xero&seats=10).
+
+Sources (checked Dec 19, 2026): [Xero: Connect Stripe to Xero ↗](https://central.xero.com/0/article/Stripe-AU) · [Xero: Reconcile Stripe payments ↗](https://central.xero.com/0/article/Reconcile-Stripe-payments) · [Xero App Store: Stripe ↗](https://apps.xero.com/us/industry/professional-services/app/stripe)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -80,7 +85,7 @@ Image: [Stripe + Xero integration cost summary: $27 a month for 10 seats, nothin
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -133,7 +138,7 @@ The Stripe + Xero connection is native — no third-party middleware subscriptio
 
 ### What are the limitations of the Stripe + Xero integration?
 
-Xero's cheapest Early plan ($27/mo) accepts online invoice payments but limits you to 20 invoices, and using multiple currencies needs the top Established plan ($97/mo). Stripe's processing fees apply and aren't included above.
+Xero's cheapest Early plan ($27/mo) accepts online invoice payments but limits you to 20 invoices, and using multiple currencies needs the top Established plan ($97/mo). Stripe's processing fees (2.9% + $0.30 per successful U.S. domestic charge) apply on top and are not included in the $27/mo total.
 
 ## Integrations related to Stripe + Xero
 
@@ -148,7 +153,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Stripe + Xero is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

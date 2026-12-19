@@ -11,13 +11,11 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Pipedrive's own Zendesk integration shows Zendesk tickets on Pipedrive people, organizations and deals, shows Pipedrive deals beside each ticket, and lets each side create the other's records. Requires Pipedrive on the 'Lite' plan and Zendesk on the 'Suite Team' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page; Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page; Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Pipedrive + Zendesk integration works
+## How to connect Pipedrive and Zendesk
 
-**Does Pipedrive integrate with Zendesk?** Yes. Pipedrive builds a Zendesk Support integration: sales sees a person's Zendesk tickets in Pipedrive, and agents see that person's Pipedrive deals in Zendesk. Pipedrive says anyone with access to both a Pipedrive and a Zendesk account can use it.
-
-Records are matched by the person's email address. In Pipedrive, a Zendesk panel on deals, people and organizations lists up to 20 tickets with their status, and Create in Zendesk opens a new ticket. In Zendesk, a Pipedrive widget on each ticket shows the requester's deals with their title, status, value and creation date, and Add deal creates a deal, and a contact if there isn't one.
+**Does Pipedrive integrate with Zendesk?** Yes. Pipedrive builds a Zendesk Support integration that gives each team a window into the other tool: sales sees a person's Zendesk tickets inside Pipedrive, and support agents see that person's Pipedrive deals beside the ticket in Zendesk. Pipedrive calls the sync two-way and contextual — records are matched by email address and displayed, not copied or overwritten. You can also create a Zendesk ticket from Pipedrive and a Pipedrive deal from Zendesk.
 
 [Setup guide: Pipedrive: Zendesk integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-zendesk)
 
@@ -29,16 +27,23 @@ Diagram: how Pipedrive and Zendesk connect, a native app. Drawn from the facts o
 
 ### How do you set up Pipedrive + Zendesk?
 
-1. In the Pipedrive Marketplace, search for Zendesk and click Install now, choose your Pipedrive account and click Allow and install.
-2. Enter your Zendesk domain, click Authenticate with Zendesk and then Allow.
-3. To finish, open the Pipedrive app listing in the Zendesk Marketplace, click Install, select your Zendesk account and click Install again.
-4. Review the Pipedrive app details in Zendesk Support and click Install.
+1. In the Pipedrive Marketplace, search for Zendesk and click Install now (Pipedrive's guide also links directly to the listing).
+2. Choose which Pipedrive account to connect, then click Allow and install.
+3. Enter your Zendesk domain, click Authenticate with Zendesk, and click Allow to grant Pipedrive access to your Zendesk account. A successful install returns you to Pipedrive.
+4. Finish in Zendesk: open the Pipedrive app in the Zendesk Marketplace and click Install, select the Zendesk account, and click Install again. Sign in if prompted, review the app details on the Zendesk Support apps page, and click Install to connect and verify the account.
+5. Check the result both ways: open a Pipedrive contact, organization or deal that has tickets, and a Zendesk ticket whose requester exists in Pipedrive. Pipedrive says anyone with access to both a Pipedrive and a Zendesk account can use the integration; creating tickets from Pipedrive additionally needs the appropriate Zendesk user permissions.
 
-Steps follow [Pipedrive's setup guide ↗](https://support.pipedrive.com/en/article/pipedrive-integration-zendesk), read Nov 12, 2026.
+Steps follow [Pipedrive's setup guide ↗](https://support.pipedrive.com/en/article/pipedrive-integration-zendesk), read Dec 19, 2026.
 
-**Limitations:** Pipedrive calls the sync two-way but contextual: each tool shows the other's records, and nothing is overwritten. Tickets and deals only appear when the requester's email matches a Pipedrive contact, the panel lists up to 20 tickets, and creating tickets needs the right Zendesk permissions. Neither vendor's article names a plan, so this page models each tool's cheapest plan.
+### What syncs between Pipedrive and Zendesk, and its limits
 
-Sources (checked Nov 12, 2026): [Pipedrive: Zendesk integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-zendesk) · [Pipedrive: Zendesk FAQ ↗](https://support.pipedrive.com/en/article/zendesk-integration-faq)
+In Pipedrive, a Zendesk panel in the detail view of deals, people and organizations lists up to 20 tickets with subject, status, requester, priority and last update; clicking the subject opens the ticket in Zendesk, and Create in Zendesk opens a new ticket from the deal view (a comment is required, a subject optional). In Zendesk, the Pipedrive sidebar on each ticket shows the requester's deals — title, status, value and currency, creation date — and Add deal creates a deal, automatically creating the contact if none exists. Matching is by the person's email address: if the Zendesk requester's email does not match a Pipedrive contact, nothing shows, and adding the requester as a deal participant is Pipedrive's fix for a ticket missing from a deal. Editing still happens in the owning tool — open the ticket in Zendesk to update it, the deal in Pipedrive to change it. Only users who have the integration installed see the Zendesk panel in Pipedrive.
+
+### What it costs to connect Pipedrive and Zendesk
+
+This page models Pipedrive Lite and Zendesk Suite Team at $690/mo for 10 seats, with no connector fee. Neither vendor's article names a required plan, so those tiers are the cheapest this site prices for each tool rather than verified minimums — if you already pay for both tools, connecting them adds nothing. Model your own team size in the [Pipedrive + Zendesk integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=zendesk&seats=10).
+
+Sources (checked Dec 19, 2026): [Pipedrive: Zendesk integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-zendesk) · [Pipedrive: Zendesk FAQ ↗](https://support.pipedrive.com/en/article/zendesk-integration-faq)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -80,7 +85,7 @@ Image: [Pipedrive + Zendesk integration cost summary: $690 a month for 10 seats,
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Plan requirements
 
@@ -148,7 +153,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Pipedrive + Zendesk is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

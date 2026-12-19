@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 13 pair calculators below · integration requirements checked Nov 3, 2026 to Nov 12, 2026; 2 with a plan still unconfirmed (Notion and Salesforce Sales Cloud). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 13 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 19, 2026; 2 with a plan still unconfirmed (Notion and Salesforce Sales Cloud). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 13 Stripe integrations in the StackCostMatrix index: which Stripe plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 7 of the 13 connect natively and 6 need a connector such as Make or Zapier. By minimum Stripe plan, the count is Standard (13). Ten-seat totals run from $0.00/mo (HubSpot + Stripe) to $1,250.00/mo (Salesforce + Stripe).
 
@@ -21,7 +21,7 @@ Stripe Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Stripe + Slack](https://stackcostmatrix.com/stack/stripe-and-slack/) | Native | Standard | Free | $0.00 | Nov 3, 2026 |
 | [ClickUp + Stripe](https://stackcostmatrix.com/stack/clickup-and-stripe/) | Middleware Make Core $10.59/mo | Standard | Free | $10.59 | Nov 3, 2026 |
 | [Stripe + Mailchimp](https://stackcostmatrix.com/stack/stripe-and-mailchimp/) | Middleware Data Mapper for Mailchimp $15/mo | Standard | Free | $15.00 | Nov 3, 2026 |
-| [Stripe + Xero](https://stackcostmatrix.com/stack/stripe-and-xero/) | Native | Standard | Early | $27.00 | Nov 3, 2026 |
+| [Stripe + Xero](https://stackcostmatrix.com/stack/stripe-and-xero/) | Native | Standard | Early | $27.00 | Dec 19, 2026 |
 | [Stripe + QuickBooks](https://stackcostmatrix.com/stack/stripe-and-quickbooks/) | Middleware Make Core $10.59/mo | Standard | Simple Start | $48.59 | Nov 3, 2026 |
 | [ActiveCampaign + Stripe](https://stackcostmatrix.com/stack/activecampaign-and-stripe/) | Native | Standard | Plus | $49.00 | Nov 8, 2026 |
 | [Stripe + Calendly](https://stackcostmatrix.com/stack/stripe-and-calendly/) | Native | Standard | Standard | $120.00 | Nov 12, 2026 |

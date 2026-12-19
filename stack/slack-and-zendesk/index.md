@@ -11,15 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 The Slack for Zendesk Support integration works on every Zendesk Suite plan from Team up and with Slack's free plan. Requires Slack on the 'Free' plan and Zendesk on the 'Suite Team' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Slack + Zendesk integration works
+## How to connect Slack and Zendesk
 
-**Does Slack integrate with Zendesk?** Yes. Zendesk builds the Slack for Zendesk Support integration: it sends ticket notifications to Slack channels and lets your team create tickets, handle approval requests and use side conversations from Slack.
+**Does Slack integrate with Zendesk?** Yes, Slack integrates with Zendesk natively through Slack for Zendesk Support, an integration built by Zendesk, with no connector fee. Ticket events can notify Slack channels, and your team can create tickets, respond to approval requests and use side conversations from inside Slack. It connects one Zendesk account to one Slack workspace per installation.
 
-The Slack for Zendesk Support integration connects one Zendesk account to one Slack workspace, and Zendesk side conversations can use Slack once you turn them on for that workspace.
-
-[Setup guide: Zendesk: Slack for Zendesk Support ↗](https://support.zendesk.com/hc/en-us/articles/4408833756698-Understanding-and-installing-the-Slack-for-Zendesk-Support-integration)
+[Setup guide: Zendesk: Slack for Zendesk Support ↗](https://support.zendesk.com/hc/en-us/articles/4408833756698-Understanding-installing-and-configuring-the-Slack-for-Zendesk-Support-integration?page=3)
 
 Diagram of how Slack and Zendesk connect. Slack: Free plan · $0/mo for 10 seats. Zendesk: Suite Team plan · $550/mo for 10 seats. Slack to Zendesk: tickets created from Slack. Zendesk to Slack: ticket notifications. Native app, 2-way, no connector fee.
 
@@ -29,16 +27,27 @@ Diagram: how Slack and Zendesk connect, a native app. Drawn from the facts on th
 
 ### How do you set up Slack + Zendesk?
 
-1. Make sure you have admin rights in Zendesk and permission to install apps in the Slack workspace.
-2. In Zendesk Admin Center, click Apps and integrations, then Integrations > Integrations.
-3. Click the options menu next to Slack, click View, then Connect workspace.
-4. Pick the Slack workspace, click Allow, then click Set up in Zendesk Admin Center and use triggers to choose which ticket events notify which channels.
+1. Make sure you have administrative privileges in Zendesk Support and permission to install apps in the Slack workspace. The integration cannot be installed on a shared Slack workspace you were invited to as an external user.
+2. In Zendesk Admin Center, click Apps and integrations in the sidebar, then select Integrations → Integrations.
+3. Click the options menu next to Slack, then click View.
+4. Click Connect workspace.
+5. If your company uses multiple Slack workspaces, check the drop-down in the upper right shows the workspace you want to connect, then click Allow.
+6. Click Set up in Zendesk Admin Center to configure the connection.
+7. Add the Zendesk app to each Slack channel that needs ticket notifications or Answer Bot. Tickets can be created from any Slack channel once installed, but notifications only arrive in channels the app has been added to.
+8. Use Zendesk triggers to choose which ticket events send notifications, which Slack channels they go to, and what information the notification includes. Create new triggers when you add new connections.
+9. If you want side conversations in Slack, turn on side conversations for each Slack workspace separately.
 
-Steps follow [Zendesk's setup guide ↗](https://support.zendesk.com/hc/en-us/articles/4408833756698-Understanding-and-installing-the-Slack-for-Zendesk-Support-integration), read Nov 10, 2026.
+Steps follow [Zendesk's setup guide ↗](https://support.zendesk.com/hc/en-us/articles/4408833756698-Understanding-installing-and-configuring-the-Slack-for-Zendesk-Support-integration?page=3), read Dec 19, 2026.
 
-**Limitations:** It needs a Zendesk Suite plan from Team up. Organization-shared channels on Slack Enterprise Grid aren't supported, and each additional Slack workspace needs its own installation.
+### What syncs between Slack and Zendesk, and its limits
 
-Sources (checked Nov 3, 2026; setup guide read again for the steps on Nov 10, 2026): [Zendesk: Slack for Zendesk Support ↗](https://support.zendesk.com/hc/en-us/articles/4408833756698-Understanding-and-installing-the-Slack-for-Zendesk-Support-integration) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
+Ticket event notifications flow from Zendesk into the Slack channels your triggers specify. In the other direction, Slack users can create new Support tickets from Slack, agents can start and join Slack threads from a ticket through side conversations, and approvers can view and respond to approval requests in the connected workspace. Answer Bot for Slack is included and suggests help-center articles in selected channels. Each installation connects one Zendesk account to one Slack workspace; repeat the installation for every additional connection. The integration supports multi-workspace channels on Slack Enterprise Grid but not organization-shared channels, and approval requests work with only one Slack workspace. Zendesk recommends turning on Slack's Approve apps setting, because reinstalling the integration can otherwise break it. On Slack's Free plan, this app counts toward the 10 app installation limit.
+
+### What it costs to connect Slack and Zendesk
+
+This connection runs on Slack Free and Zendesk Suite Team, for a 10-seat total of $550/mo with no connector fee. Model your own team size in the [Slack + Zendesk integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=slack&b=zendesk&seats=10).
+
+Sources (checked Dec 19, 2026): [Zendesk: Slack for Zendesk Support ↗](https://support.zendesk.com/hc/en-us/articles/4408833756698-Understanding-installing-and-configuring-the-Slack-for-Zendesk-Support-integration?page=3) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -80,7 +89,7 @@ Image: [Slack + Zendesk integration cost summary: $550 a month for 10 seats, not
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Plan requirements
 
@@ -148,7 +157,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Slack + Zendesk is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 
