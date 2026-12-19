@@ -11,6 +11,8 @@ Built from the 17 pair calculators below · integration requirements checked Nov
 
 This page collects the 17 Slack integrations in the StackCostMatrix index: which Slack plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 15 of the 17 connect natively and 2 need a connector such as Make or Zapier. By minimum Slack plan, the count is Free (16) and Pro (1). Ten-seat totals run from $0.00/mo (Slack + Airtable) to $1,737.50/mo (Salesforce + Slack).
 
+Slack Free is enough for most of these. [Monday.com + Slack](https://stackcostmatrix.com/stack/monday-and-slack/) is native: it needs Monday Standard, Slack stays on Free, and the stack is $140 a month for 10 seats. [Slack + Zendesk](https://stackcostmatrix.com/stack/slack-and-zendesk/) is native too, on Slack Free with Zendesk Suite Team, $550 a month for 10 seats.
+
 Slack Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
 | Integration | Type | Min. Slack plan | Other tool's plan | 10-seat total | Checked |
