@@ -418,7 +418,7 @@ def render_page(s, pair, d, summary, sync, facts, date_modified=None, copy=None,
     s = sub1(r'(<p class="mt-4 max-w-3xl text-lg leading-relaxed text-slate-700">).*?(</p>)', lambda m: m.group(1) + " " + esc(summary) + " " + m.group(2), s, what="lede")
     # calculator pre-render
     cells = {"calc-line-a-tier": f"{ta} (required)", "calc-line-a-cost": money(v["ca"]), "calc-line-b-tier": f"{tb} (required)", "calc-line-b-cost": money(v["cb"]),
-             "calc-line-m-note": d["middlewareLabel"], "calc-line-m-cost": money(v["mw"]), "calc-total": money(v["N"]), "calc-incr": money(v["N"]),
+             "calc-line-m-note": d["middlewareLabel"], "calc-line-m-cost": money(v["mw"]), "calc-total": money(v["N"]), "calc-incr": money(v["UP"]),  # incremental defaults to the hidden cost (polish31.py)
              "calc-year1": money(v["N"] * 12), "calc-tco3": money(v["N"] * 36)}
     for k, val in cells.items():
         s = sub1(r'(id="' + k + r'"(?: for="[^"]*")?>)[^<]*(<)', lambda m, val=val: m.group(1) + val + m.group(2), s, what=k)

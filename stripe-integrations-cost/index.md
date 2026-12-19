@@ -11,6 +11,8 @@ Built from the 13 pair calculators below · integration requirements checked Nov
 
 This page collects the 13 Stripe integrations in the StackCostMatrix index: which Stripe plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 7 of the 13 connect natively and 6 need a connector such as Make or Zapier. By minimum Stripe plan, the count is Standard (13). Ten-seat totals run from $0.00/mo (HubSpot + Stripe) to $1,250.00/mo (Salesforce + Stripe).
 
+The native Stripe pairs need no connector fee: [Intercom + Stripe](https://stackcostmatrix.com/stack/intercom-and-stripe/) needs Intercom Essential with Stripe Standard, $390 a month for 10 seats, and [ActiveCampaign + Stripe](https://stackcostmatrix.com/stack/activecampaign-and-stripe/) needs ActiveCampaign Plus with Stripe Standard, $49 a month. Where there is no native app, a connector fills the gap: [Zendesk + Stripe](https://stackcostmatrix.com/stack/zendesk-and-stripe/) runs through Make, $560.59 a month in total for 10 seats.
+
 Stripe Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
 | Integration | Type | Min. Stripe plan | Other tool's plan | 10-seat total | Checked |

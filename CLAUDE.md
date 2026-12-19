@@ -41,7 +41,7 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
 | Editor, schema graph, share-image tags | `site16.py` |
 | Markdown copies, llms.txt | `agent17.py` |
 | Share images, icons | `og17.py`, `icons.py` |
-| One-time text edits | `polish18.py` to `polish22.py` (all idempotent; keep them in the build) |
+| One-time text edits | `polish18.py` to `polish22.py`, `polish26.py`, `polish30.py`, `polish31.py` (all idempotent; keep them in the build) |
 | Price-check dates: pair bylines, open data, About and homepage summaries | `prices27.py` (runs right after `pairfix.py apply`); the date of the latest check comes from `pricecheck.py` (now `pairdata28.py`), the exceptions from `pairdata27.py` |
 | Ahrefs Web Analytics tag and the privacy text about it | `analytics29.py` (`text` and `tag` steps); its host is allowed in `security.py` |
 | Security policy (always last) | `security.py` |
@@ -288,3 +288,13 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
   ahrefs.com/web-analytics and the script itself: no cookies or browser storage; it sends page address and title, referrer, language and
   screen size. A browser test (event intercepted, not sent) showed no security-policy errors. Lesson: a step that edits pages after
   `sitemap16.py` broke repeatability (pages without dateModified take lastmod from git status), so the tag step runs before it. PR open.
+- Dec 19, 2026: site work handed back to the agent (no Claude subscription for now), quality bar unchanged.
+  First change: `polish30.py` adds sentence links from the Integration Tax report and the Slack and Stripe
+  hubs to the ten priority pair pages (highest impressions, plus the low-competition pairs closest to page 1
+  in the November exports); the tables already linked them, the text did not. Pair pages already open with a
+  summary answer, so no short-answer line was added. No price, requirement or checked date changed; About
+  changelog entry added. Same PR, later that day: `polish31.py` + a `pairfix.py` pre-render change fix the
+  calculator Incremental card, which defaulted to the full stack total ($140 on Monday + Slack, whose verdict
+  is $0 extra) and, toggled on, measured over the cheapest plan of any kind instead of the cheapest API plan
+  (the report's hidden-cost definition, `model.compute` UP). It now opens on UP with the toggle on; the JS
+  bundle baseline matches. PR open, owner to merge.
