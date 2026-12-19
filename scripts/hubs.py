@@ -176,7 +176,8 @@ def build_tool(slug, name, plans, pairs, sources, hubs):
                 f'{TH}Plan</th> {TH}Price</th> {TH}API access</th> {TH}Webhooks</th> {TH}Integrations that need it</th> </tr> </thead> <tbody> {"".join(ptr)} </tbody> </table> </div>')
 
     # hidden cost section
-    report = f' The <a href="{REPORT}" {LINK}>Integration Tax 2026 report</a> adds these costs up across all {len(pairs)} pairs in the index.'
+    report = (f' The <a href="{REPORT}" {LINK}>Integration Tax 2026 report</a> adds these costs up across all {len(pairs)} pairs in the index, '
+              f'and the <a href="/integration-cost-calculator/" {LINK}>integration cost calculator</a> prices any pair at your team size.')
     if forced:
         items = "; ".join(f"{esc(r['label'])} needs {esc(r['me']['required'])} (+{money(r['forced'])}/mo)" for r in forced)
         trap = (f'{h2q('Forced upgrades')}Which {esc(short)} integrations force a plan upgrade?</h2> {P}{cnt(len(forced), n, 'integrations needs', 'integrations need')} a more expensive {esc(short)} plan than {esc(floor_plan['tier_name'])}, {esc(short)}&#39;s cheapest plan with API access. The extra {esc(short)} cost at 10 seats: {items}. '

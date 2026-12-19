@@ -34,7 +34,7 @@ Image: [Monday.com integration costs summary: 6 integrations priced, from $140 t
 
 ## Does Monday.com force an upgrade?
 
-Not for any of the 6 integrations here: each one works on Monday.com's cheapest plan with API access, so the integration itself adds no Monday.com upgrade cost. Any extra cost comes from the other tool's plan or from a connector fee, shown in the table above. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index.
+Not for any of the 6 integrations here: each one works on Monday.com's cheapest plan with API access, so the integration itself adds no Monday.com upgrade cost. Any extra cost comes from the other tool's plan or from a connector fee, shown in the table above. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index, and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) prices any pair at your team size.
 
 ## Which Monday.com integrations need Make or Zapier?
 

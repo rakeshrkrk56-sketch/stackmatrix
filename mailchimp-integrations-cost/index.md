@@ -39,7 +39,7 @@ Image: [Mailchimp integration costs summary: 11 integrations priced, from $0 to 
 
 ## Which Mailchimp integrations force a plan upgrade?
 
-4 of the 11 integrations need a more expensive Mailchimp plan than Free, Mailchimp's cheapest plan with API access. The extra Mailchimp cost at 10 seats: HubSpot + Mailchimp needs Standard (+$20.00/mo); Salesforce + Mailchimp needs Standard (+$20.00/mo); Asana + Mailchimp needs Essentials (+$13.00/mo); Mailchimp + Airtable needs Essentials (+$13.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index.
+4 of the 11 integrations need a more expensive Mailchimp plan than Free, Mailchimp's cheapest plan with API access. The extra Mailchimp cost at 10 seats: HubSpot + Mailchimp needs Standard (+$20.00/mo); Salesforce + Mailchimp needs Standard (+$20.00/mo); Asana + Mailchimp needs Essentials (+$13.00/mo); Mailchimp + Airtable needs Essentials (+$13.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index, and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) prices any pair at your team size.
 
 ## Which Mailchimp integrations need Make or Zapier?
 

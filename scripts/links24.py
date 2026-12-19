@@ -163,7 +163,8 @@ def hand_written(f, s, tool, hubs, api, n_pairs):
     report = "the " + link(REPORT, "Integration Tax 2026 report") + f", which adds up the hidden costs of all {n_pairs} pairs in the index"
     crm = "the " + link(CRM_GUIDE, "CRM integration hidden-costs guide") + ", which sets HubSpot, Salesforce and Pipedrive side by side"
     hspro = "the guide to " + link(HSPRO, "which HubSpot integrations need Professional")
-    more = {"hubspot": [crm, report], "salesforce": [crm, report], None: [hspro, report]}[tool]
+    calc = "the " + link("/integration-cost-calculator/", "integration cost calculator") + ", which prices any pair of tools at your team size"
+    more = {"hubspot": [crm, report, calc], "salesforce": [crm, report, calc], None: [hspro, report, calc]}[tool]
     i = s.index("<h2", s.index("</table>", s.index("<main")))
     s = s[:i].rstrip(" ") + f' <p class="mt-6 leading-relaxed text-slate-600" data-links="research">Related research: {join(more)}.</p> ' + s[i:]
     # the page changed, so its structured data says so (never moves a date back)
@@ -177,7 +178,8 @@ def site_nav(n_pairs):
     col = lambda title, items: (f'<div> <p class="font-semibold text-slate-900">{title}</p> <ul class="mt-2 flex flex-col gap-2"> ' + " ".join(li(u, t) for u, t in items) + " </ul> </div>")
     guides = [("/hubspot-integrations-cost/", "HubSpot integration costs"), ("/salesforce-integrations-cost/", "Salesforce integration costs"),
               (CRM_GUIDE, "CRM integration hidden costs"), (HSPRO, "Which integrations need HubSpot Professional"),
-              (REPORT, "The Integration Tax 2026 (research)"), ("/", f"All {n_pairs} integration pairs")]
+              (REPORT, "The Integration Tax 2026 (research)"), ("/integration-cost-calculator/", "Integration cost calculator"),
+              ("/", f"All {n_pairs} integration pairs")]
     company = [("/about/", "About &amp; methodology"), ("/privacy/", "Privacy Policy"), ("/terms/", "Terms of Service"), ("mailto:admin@stackcostmatrix.com", "Contact")]
     return f'<nav aria-label="Site" class="mt-6 grid gap-6 text-sm sm:grid-cols-2"> {col("Cost guides", guides)} {col("Company", company)} </nav>'
 

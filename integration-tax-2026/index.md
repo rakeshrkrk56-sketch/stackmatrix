@@ -7,9 +7,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-StackCostMatrix · Published Nov 3, 2026 · Updated Nov 14, 2026: now covers all 90 integrations in the index (35 added since publication), so every figure changed; the earlier figures are in the About page changelog · Prices re-checked Dec 2, 2026, with no changes; Zendesk is priced at its annual-billing rates, the only ones its page shows (each pair page names any older date); plan requirements checked Nov 3 to Nov 12, 2026 · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+StackCostMatrix · Published Nov 3, 2026 · Updated Dec 19, 2026: added the integration cost calculator and the middleware comparison; Nov 14, 2026: covers all 90 integrations in the index (35 added since publication), so every figure changed; the earlier figures are in the About page changelog · Prices re-checked Dec 2, 2026, with no changes; Zendesk is priced at its annual-billing rates, the only ones its page shows (each pair page names any older date); plan requirements checked Nov 3 to Nov 12, 2026 · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 We priced 90 of the most common B2B software integrations at the plans each one actually requires, then compared that with the cheapest plans that still include API access. The difference, plus any connector fee for Make or Zapier, is the **integration tax**: what you pay every month only because two tools need to talk to each other.
+
+## Check your pair
+
+The [True Cost of Integration Calculator](https://stackcostmatrix.com/integration-cost-calculator/) prices any two of the 18 tools at your team size: the plans the integration really needs, any connector fee, and the hidden cost. It is free to embed on your own site with attribution.
 
 Integrations with a hidden cost
 
@@ -125,6 +129,25 @@ Number of integrations in which each tool requires a plan above its cheapest pla
 
 [ClickUp](https://stackcostmatrix.com/clickup-integrations-cost/)1 · median +$120/mo · 1 unconfirmed
 
+## When middleware beats native
+
+Native is usually sold as the grown-up option, but 17 of the 58 native integrations in this index are cheaper on paper routed through Make: each tool stays on the cheapest plan a connector can use, plus Make Core at $10.59 a month, instead of upgrading for the native connector. The biggest saving is Intercom + Salesforce at $589.41 a month for 10 seats. The trade-offs are real: sync is usually one-way per automation, connector bills grow with task volume, and a third party sits between your tools. The [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) shows both routes for every pair at your team size.
+
+When middleware beats native
+
+| Integration | Native total / mo | Via Make / mo | Saving / mo |
+| --- | --- | --- | --- |
+| [Intercom + Salesforce](https://stackcostmatrix.com/stack/intercom-and-salesforce/) | $2,240.00 | $1,650.59 | **$589.41** |
+| [Salesforce + Airtable](https://stackcostmatrix.com/stack/salesforce-and-airtable/) | $1,790.00 | $1,260.59 | **$529.41** |
+| [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/) | $1,090.00 | $560.59 | **$529.41** |
+| [HubSpot + Salesforce](https://stackcostmatrix.com/stack/hubspot-and-salesforce/) | $1,750.00 | $1,260.59 | **$489.41** |
+| [HubSpot + Asana](https://stackcostmatrix.com/stack/hubspot-and-asana/) | $634.90 | $145.49 | **$489.41** |
+| [Salesforce + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | $1,737.50 | $1,260.59 | **$476.91** |
+| [Salesforce + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/) | $1,850.00 | $1,380.59 | **$469.41** |
+| [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/) | $405.00 | $165.59 | **$239.41** |
+
+Top 8 of 17, 10 seats, monthly-billing list prices. Make Core task limits not modelled.
+
 ## All 90 integrations
 
 Sorted by integration tax. Every row links to the calculator, where you can change team size and billing.
@@ -238,7 +261,9 @@ All 90 integrations
 
 The data is open under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse it, including commercially, with a credit and a link. Download the full dataset: [integration-pairs.json](https://stackcostmatrix.com/data/integration-pairs.json).
 
-**Suggested citation:** StackCostMatrix, “The Integration Tax 2026: Hidden Costs of SaaS Integrations,” November 3, 2026 (updated November 14, 2026), https://stackcostmatrix.com/integration-tax-2026/
+Embed the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) on your site: the snippet on that page loads it in an iframe with an attribution link back here.
+
+**Suggested citation:** StackCostMatrix, “The Integration Tax 2026: Hidden Costs of SaaS Integrations,” November 3, 2026 (updated December 19, 2026), https://stackcostmatrix.com/integration-tax-2026/
 
 ## Integration tax: frequently asked questions
 

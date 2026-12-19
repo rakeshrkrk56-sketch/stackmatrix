@@ -134,7 +134,7 @@ It depends which of three bills you mean. Connecting two tools you already pay f
 2. **A connector fee.** There's no native app, so you pay for a service such as Make or Zapier: $10.59–$29.99 a month at list price.
 3. **Building it yourself.** A custom integration written against both APIs. This index doesn't measure that; the report says why and quotes one outside estimate.
 
-[SaaS integration costs explained: The Integration Tax 2026 →](https://stackcostmatrix.com/integration-tax-2026/)
+[SaaS integration costs explained: The Integration Tax 2026 →](https://stackcostmatrix.com/integration-tax-2026/) [Price your pair with the integration cost calculator →](https://stackcostmatrix.com/integration-cost-calculator/)
 
 ## Integration costs by tool
 

@@ -36,7 +36,7 @@ Image: [Airtable integration costs summary: 8 integrations priced, from $0 to $1
 
 ## Which Airtable integrations force a plan upgrade?
 
-5 of the 8 integrations need a more expensive Airtable plan than Free, Airtable's cheapest plan with API access. The extra Airtable cost at 10 seats: Zendesk + Airtable needs Business (+$540.00/mo); Salesforce + Airtable needs Business (+$540.00/mo); Airtable + Stripe needs Team (+$240.00/mo); Mailchimp + Airtable needs Team (+$240.00/mo); Airtable + QuickBooks needs Team (+$240.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index.
+5 of the 8 integrations need a more expensive Airtable plan than Free, Airtable's cheapest plan with API access. The extra Airtable cost at 10 seats: Zendesk + Airtable needs Business (+$540.00/mo); Salesforce + Airtable needs Business (+$540.00/mo); Airtable + Stripe needs Team (+$240.00/mo); Mailchimp + Airtable needs Team (+$240.00/mo); Airtable + QuickBooks needs Team (+$240.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index, and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) prices any pair at your team size.
 
 ## Which Airtable integrations need Make or Zapier?
 

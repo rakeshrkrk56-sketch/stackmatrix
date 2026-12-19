@@ -36,7 +36,7 @@ Image: [Intercom integration costs summary: 8 integrations priced, from $390 to 
 
 ## Which Intercom integrations force a plan upgrade?
 
-1 of the 8 integrations needs a more expensive Intercom plan than Essential, Intercom's cheapest plan with API access. The extra Intercom cost at 10 seats: Intercom + Salesforce needs Advanced (+$600.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index.
+1 of the 8 integrations needs a more expensive Intercom plan than Essential, Intercom's cheapest plan with API access. The extra Intercom cost at 10 seats: Intercom + Salesforce needs Advanced (+$600.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index, and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) prices any pair at your team size.
 
 ## Which Intercom integrations need Make or Zapier?
 
