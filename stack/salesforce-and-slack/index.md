@@ -1,6 +1,6 @@
 # Salesforce Sales Cloud + Slack Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Salesforce Sales Cloud + Slack needs Salesforce Sales Cloud Enterprise and Slack Pro: $1,737.50/mo for 10 seats, including a +$487.50/mo forced upgrade.
+> Salesforce Sales Cloud + Slack needs Salesforce Sales Cloud Enterprise and Slack Pro: $2,037.50/mo for 10 seats, including a +$787.50/mo forced upgrade.
 
 Source page: https://stackcostmatrix.com/stack/salesforce-and-slack/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,7 +9,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Salesforce Sales Cloud + Slack 
 
-Big trap: Salesforce's current Slack apps need Enterprise edition or higher ($165/user/mo); the older Slack-built app that worked with lower editions no longer accepts new installs. Requires Salesforce Sales Cloud on the 'Enterprise' plan and Slack on the 'Pro' plan.
+Big trap: Salesforce's current Slack apps need Enterprise edition or higher ($195/user/mo; now sold as Core); the older Slack-built app that worked with lower editions no longer accepts new installs. Requires Salesforce Sales Cloud on the 'Enterprise' plan and Slack on the 'Pro' plan.
 
 Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked · Nov 3, 2026 (Salesforce edition unconfirmed) · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
@@ -17,7 +17,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 Salesforce builds its own suite of Slack integrations that bring Salesforce records and notifications into Slack. The original Slack-built Salesforce app is no longer supported.
 
-Diagram of how Salesforce Sales Cloud and Slack connect. Salesforce Sales Cloud: Enterprise plan · $1,650/mo for 10 seats. Slack: Pro plan · $87.50/mo for 10 seats. Salesforce Sales Cloud to Slack: records and alerts. Slack to Salesforce Sales Cloud: messages added to records. Native app, 2-way, no connector fee.
+Diagram of how Salesforce Sales Cloud and Slack connect. Salesforce Sales Cloud: Enterprise plan · $1,950/mo for 10 seats. Slack: Pro plan · $87.50/mo for 10 seats. Salesforce Sales Cloud to Slack: records and alerts. Slack to Salesforce Sales Cloud: messages added to records. Native app, 2-way, no connector fee.
 
 Diagram: how Salesforce Sales Cloud and Slack connect, a native app. Drawn from the facts on this page.
 
@@ -43,8 +43,8 @@ Sources (checked Nov 3, 2026; setup guide read again for the steps on Nov 10, 20
 
 ## Default 10-seat TCO summary
 
-**Native integration costs $1,737.50/mo ($20,850.00/yr)** for a 10-seat team —
-Salesforce Sales Cloud 'Enterprise' ($1,650.00/mo) + Slack 'Pro' ($87.50/mo),
+**Native integration costs $2,037.50/mo ($24,450.00/yr)** for a 10-seat team —
+Salesforce Sales Cloud 'Enterprise' ($1,950.00/mo) + Slack 'Pro' ($87.50/mo),
 no middleware required.
 Alternative: skip the native tier upgrade and run via Make/Zapier middleware for ~$1,260.59/mo all-in (adds a third-party dependency).
 
@@ -54,7 +54,7 @@ Alternative: skip the native tier upgrade and run via Make/Zapier middleware for
 
 The connector routes are cheaper on paper because they skip the forced plan upgrade. The trade-off: you swap the native connector for a third-party automation you build and maintain, sync drops from 2-way to 1-way per automation, and the connector bills by usage.
 
-Chart: Salesforce Sales Cloud + Slack: monthly cost for 10 seats by route: Native connector $1,737.50; Make Core route $1,260.59; Zapier Professional route $1,279.99
+Chart: Salesforce Sales Cloud + Slack: monthly cost for 10 seats by route: Native connector $2,037.50; Make Core route $1,260.59; Zapier Professional route $1,279.99
 
 Monthly cost for 10 seats by route, Salesforce Sales Cloud + Slack.
 
@@ -64,13 +64,13 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native Salesforce Sales Cloud + Slack connector | Salesforce Sales Cloud 'Enterprise' + Slack 'Pro' | $1,737.50 | 2-way |
+| Native Salesforce Sales Cloud + Slack connector | Salesforce Sales Cloud 'Enterprise' + Slack 'Pro' | $2,037.50 | 2-way |
 | Make Core on the cheapest API plans | Salesforce Sales Cloud 'Professional' + Slack 'Free' + Make | $1,260.59 | 1-way per scenario |
 | Zapier Professional on the cheapest API plans | Salesforce Sales Cloud 'Professional' + Slack 'Free' + Zapier | $1,279.99 | 1-way per Zap |
 
 Connector prices are monthly-billing list prices: Zapier Professional $29.99 (zapier.com/pricing) and Make Core $10.59 (from third-party pricing reviews, because make.com blocks automated checks). Both bill by usage, so high volumes cost more.
 
-Image: [Salesforce Sales Cloud + Slack integration cost summary: $1,737.50 a month for 10 seats, $487.50 of it is the hidden cost to connect; plans needed: Salesforce Sales Cloud Enterprise and Slack Pro](https://stackcostmatrix.com/og/salesforce-and-slack.jpg)
+Image: [Salesforce Sales Cloud + Slack integration cost summary: $2,037.50 a month for 10 seats, $787.50 of it is the hidden cost to connect; plans needed: Salesforce Sales Cloud Enterprise and Slack Pro](https://stackcostmatrix.com/og/salesforce-and-slack.jpg)
 
 ## ✓ Verified Vendor Facts
 
@@ -94,7 +94,7 @@ Slack minimum tier
 Middleware fee
 :   None
 
-The hidden cost is a forced plan upgrade: Salesforce Sales Cloud needs 'Enterprise', $400/mo more than 'Professional', its cheapest plan with API access; Slack needs 'Pro', $87.50/mo more than 'Free', its cheapest plan with API access. That adds $487.50/mo for 10 seats just to connect the two tools. Running the same connection through Make on the cheapest API plans would cost about $1,260.59/mo in total instead of $1,737.50/mo, but you'd give up the native connector.
+The hidden cost is a forced plan upgrade: Salesforce Sales Cloud needs 'Enterprise', $700/mo more than 'Professional', its cheapest plan with API access; Slack needs 'Pro', $87.50/mo more than 'Free', its cheapest plan with API access. That adds $787.50/mo for 10 seats just to connect the two tools. Running the same connection through Make on the cheapest API plans would cost about $1,260.59/mo in total instead of $2,037.50/mo, but you'd give up the native connector.
 
  [Skip the native tier upgrade: connect Salesforce Sales Cloud + Slack via Make.com middleware instead](https://stackcostmatrix.com/go/make) 
 
@@ -124,15 +124,15 @@ Some outbound links may earn us a referral commission at no extra cost to you. [
 
 ### What are the minimum plan tiers required for the Salesforce Sales Cloud + Slack integration?
 
-To unlock the native integration, Salesforce Sales Cloud must be on the 'Enterprise' plan or higher and Slack must be on the 'Pro' plan or higher. Salesforce Sales Cloud's cheapest plan with API access is 'Professional', so 'Enterprise' is a $400/mo upgrade at 10 seats. Slack's cheapest plan with API access is 'Free', so 'Pro' is a $87.50/mo upgrade at 10 seats.
+To unlock the native integration, Salesforce Sales Cloud must be on the 'Enterprise' plan or higher and Slack must be on the 'Pro' plan or higher. Salesforce Sales Cloud's cheapest plan with API access is 'Professional', so 'Enterprise' is a $700/mo upgrade at 10 seats. Slack's cheapest plan with API access is 'Free', so 'Pro' is a $87.50/mo upgrade at 10 seats.
 
 ### How much does the Salesforce Sales Cloud + Slack stack cost per month for a 10-person team?
 
-At 10 seats with the required tiers (Salesforce Sales Cloud 'Enterprise' + Slack 'Pro'), the stack costs $1,737.50 per month.
+At 10 seats with the required tiers (Salesforce Sales Cloud 'Enterprise' + Slack 'Pro'), the stack costs $2,037.50 per month.
 
 ### Is the Salesforce Sales Cloud + Slack integration native, and would Make or Zapier be cheaper?
 
-The Salesforce Sales Cloud + Slack connection is native — no third-party middleware subscription is required. Connecting through Make on the cheapest API plans would cost about $1,260.59/month in total instead of $1,737.50, but you'd replace the native connector with a third-party automation.
+The Salesforce Sales Cloud + Slack connection is native — no third-party middleware subscription is required. Connecting through Make on the cheapest API plans would cost about $1,260.59/month in total instead of $2,037.50, but you'd replace the native connector with a third-party automation.
 
 ### What are the limitations of the Salesforce Sales Cloud + Slack integration?
 
@@ -142,7 +142,7 @@ Salesforce lists Enterprise, Performance, Unlimited and Developer editions for i
 
 More integrations for the same two tools, each with its connection type and what it costs a 10-person team. The full lists: [all 13 Salesforce integrations](https://stackcostmatrix.com/salesforce-integrations-cost/) and [all 17 Slack integrations](https://stackcostmatrix.com/slack-integrations-cost/).
 
-- [Salesforce Sales Cloud + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/): Native, $1,850.00 a month for 10 seats
+- [Salesforce Sales Cloud + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/): Native, $2,150.00 a month for 10 seats
 - [Salesforce Sales Cloud + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/): Native, $1,800.00 a month for 10 seats
 - [Asana + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/asana-and-salesforce/): Native, $1,554.90 a month for 10 seats
 - [Pipedrive + Slack](https://stackcostmatrix.com/stack/pipedrive-and-slack/): Native, $390.00 a month for 10 seats

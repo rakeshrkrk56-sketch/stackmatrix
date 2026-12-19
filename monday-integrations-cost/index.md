@@ -93,3 +93,7 @@ Of the 6 Monday.com integrations in this index, 6 work on Monday.com's Standard 
 ### How much does a Monday.com integration cost for a 10-person team?
 
 Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $140.00 (HubSpot + Monday.com) to $690.00 (Monday.com + Zendesk), at monthly-billing prices.
+
+## Compare costs
+
+Choosing between tools instead of connecting them? See [Asana vs Monday.com cost](https://stackcostmatrix.com/asana-vs-monday-cost/) and [ClickUp vs Monday.com cost](https://stackcostmatrix.com/clickup-vs-monday-cost/) for the true price at 5, 10 and 25 seats.

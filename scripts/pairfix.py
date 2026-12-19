@@ -143,6 +143,11 @@ MODIFIED.update({_p: DATE26 for _p in FREE26 + MW26})
 from pairdata32 import COPY32, PAIRS32, DATE32   # 2026-12-19: how-to-connect articles (pilot 20) + requirement corrections
 PAIRS.update(PAIRS32); COPY.update(COPY32)
 MODIFIED.update({_p: DATE32 for _p in COPY32})
+from pairdata33 import TOOL_TIERS33, SUMMARY33   # 2026-12-19: Salesforce Enterprise/Unlimited repriced (versus pilot)
+TOOL_TIERS.update(TOOL_TIERS33)
+for _p, (_a, _b) in SUMMARY33.items():
+    assert _a in PAIRS[_p]["summary"] or _b in PAIRS[_p]["summary"], _p
+    PAIRS[_p] = dict(PAIRS[_p], summary=PAIRS[_p]["summary"].replace(_a, _b))
 from pairdata27 import TIERS27   # 2026-11-28: Zendesk at its annual-billing rates
 from pricecheck import DATE as PRICES_DATE, reread as prices_reread   # the latest price check; prices27.py writes its date on the page
 for _slug, _rows in TIERS27.items():   # Zendesk at its annual-billing rates, the only prices its pricing page shows

@@ -10,7 +10,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 90 integrations between 18 business tools, priced for a 10-person team from each vendor's own pages, with the plan each one needs. Yellow marks the 54 that include a cost the pricing page doesn't show up front: a forced plan upgrade or a connector fee.
 
 - [HubSpot + Slack: $0 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/hubspot-and-slack/)
-- [Salesforce Sales Cloud + Slack: $1,738 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/salesforce-and-slack/)
+- [Salesforce Sales Cloud + Slack: $2,038 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/salesforce-and-slack/)
 - [HubSpot + Salesforce Sales Cloud: $1,750 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/hubspot-and-salesforce/)
 - [Stripe + Slack: $0 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/stripe-and-slack/)
 - [HubSpot + Stripe: $0 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/hubspot-and-stripe/)
@@ -40,7 +40,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 - [Asana + ActiveCampaign: $160 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/asana-and-activecampaign/)
 - [Slack + Calendly: $0 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/slack-and-calendly/)
 - [HubSpot + Calendly: $120 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/hubspot-and-calendly/)
-- [Salesforce Sales Cloud + Calendly: $1,850 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/salesforce-and-calendly/)
+- [Salesforce Sales Cloud + Calendly: $2,150 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/salesforce-and-calendly/)
 - [Stripe + Calendly: $120 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/stripe-and-calendly/)
 - [Mailchimp + Calendly: $120 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/mailchimp-and-calendly/)
 - [Pipedrive + Calendly: $271 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/pipedrive-and-calendly/)
@@ -130,7 +130,7 @@ Read the guide →](https://stackcostmatrix.com/crm-integration-pricing-guide/)
 
 It depends which of three bills you mean. Connecting two tools you already pay for is often free: 36 of the 90 integrations in our 2026 report add no cost at all. When there is a cost, it's one of these.
 
-1. **A plan upgrade.** The integration only works on a higher plan of one of the tools. That's 94% of the extra cost in this index, typically $120–$264 a month for 10 seats when an upgrade is forced.
+1. **A plan upgrade.** The integration only works on a higher plan of one of the tools. That's 95% of the extra cost in this index, typically $120–$264 a month for 10 seats when an upgrade is forced.
 2. **A connector fee.** There's no native app, so you pay for a service such as Make or Zapier: $10.59–$29.99 a month at list price.
 3. **Building it yourself.** A custom integration written against both APIs. This index doesn't measure that; the report says why and quotes one outside estimate.
 
@@ -723,7 +723,7 @@ plans. Below are the hidden-cost patterns we see most often.
 
 What are hidden API tier costs?
 
-Hidden API tier costs are the extra subscription fees you pay because an integration only works on a higher plan of one of the tools. In our 2026 research, 54 of 90 popular integrations add a hidden monthly cost, and forced plan upgrades make up 94% of it: typically $120–$264 a month for a 10-person team when an upgrade is forced, against $10.59–$29.99 for a connector such as Make or Zapier. The full figures are in The Integration Tax 2026 report on this site.
+Hidden API tier costs are the extra subscription fees you pay because an integration only works on a higher plan of one of the tools. In our 2026 research, 54 of 90 popular integrations add a hidden monthly cost, and forced plan upgrades make up 95% of it: typically $120–$264 a month for a 10-person team when an upgrade is forced, against $10.59–$29.99 for a connector such as Make or Zapier. The full figures are in The Integration Tax 2026 report on this site.
 
   What is a webhook paywall?
 

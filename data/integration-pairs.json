@@ -626,7 +626,7 @@
      "api_facts_checked": "2026-11-03"
     },
     "Essentials": {
-     "monthly_base_usd": 75,
+     "monthly_base_usd": 85,
      "monthly_per_seat_usd": 0,
      "min_seats": 1,
      "api_access": true,
@@ -637,7 +637,18 @@
      "api_facts_checked": "2026-11-03"
     },
     "Plus": {
-     "monthly_base_usd": 115,
+     "monthly_base_usd": 140,
+     "monthly_per_seat_usd": 0,
+     "min_seats": 1,
+     "api_access": true,
+     "api_access_by_vendor_docs": "Yes",
+     "api_access_note": "Any paid plan (Zapier, Make and Mailchimp name no tier)",
+     "developer_webhooks": "Yes",
+     "developer_webhooks_note": "App-level webhooks",
+     "api_facts_checked": "2026-11-03"
+    },
+    "Advanced": {
+     "monthly_base_usd": 340,
      "monthly_per_seat_usd": 0,
      "min_seats": 1,
      "api_access": true,
@@ -691,7 +702,7 @@
     },
     "Enterprise": {
      "monthly_base_usd": 0,
-     "monthly_per_seat_usd": 165,
+     "monthly_per_seat_usd": 195,
      "min_seats": 1,
      "api_access": true,
      "api_access_by_vendor_docs": "Yes",
@@ -700,7 +711,7 @@
     },
     "Unlimited": {
      "monthly_base_usd": 0,
-     "monthly_per_seat_usd": 330,
+     "monthly_per_seat_usd": 395,
      "min_seats": 1,
      "api_access": true,
      "api_access_by_vendor_docs": "Yes",
@@ -2825,7 +2836,7 @@
    },
    "middleware_monthly_usd": 0,
    "sync_direction": "1-way (Calendly → Salesforce)",
-   "ten_seat_monthly_cost_usd": 1850,
+   "ten_seat_monthly_cost_usd": 2150,
    "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Nov 12, 2026",
    "last_reviewed": "2026-12-02",
    "date_modified": "2026-12-02",
@@ -2913,7 +2924,7 @@
    },
    "middleware_monthly_usd": 0,
    "sync_direction": "2-way",
-   "ten_seat_monthly_cost_usd": 1737.5,
+   "ten_seat_monthly_cost_usd": 2037.5,
    "verification": "Integration requirements checked · Nov 3, 2026 (Salesforce edition unconfirmed) · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Nov 10, 2026",
    "last_reviewed": "2026-12-02",
    "date_modified": "2026-12-02",

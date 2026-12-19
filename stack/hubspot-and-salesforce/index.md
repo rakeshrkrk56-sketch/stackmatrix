@@ -164,3 +164,7 @@ Every figure on this page links to its source below; prices that don't come stra
 - [HubSpot API / developer docs ↗](https://developers.hubspot.com/docs/api/overview)
 - [Salesforce Sales Cloud official pricing ↗](https://www.salesforce.com/sales/pricing/)
 - [Salesforce Sales Cloud API / developer docs ↗](https://developer.salesforce.com/)
+
+## Compare costs
+
+Choosing between them instead of connecting both? See [HubSpot vs Salesforce cost](https://stackcostmatrix.com/hubspot-vs-salesforce-cost/) for the true price at 5, 10 and 25 seats.

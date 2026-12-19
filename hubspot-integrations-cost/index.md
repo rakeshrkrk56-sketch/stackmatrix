@@ -110,3 +110,7 @@ HubSpot's API is available on every plan, including the free CRM, and most integ
 ### Is it cheaper to connect HubSpot natively or via Zapier/Make?
 
 For most pairs here, native: the integration works on HubSpot's free plan with no middleware fee. Middleware such as Make or Zapier is modeled at $10.59 (Make Core) to $29.99 (Zapier Professional) a month and is the only option for HubSpot + Pipedrive. Each calculator compares both totals at your team size.
+
+## Compare costs
+
+Choosing between tools instead of connecting them? See [HubSpot vs Salesforce cost](https://stackcostmatrix.com/hubspot-vs-salesforce-cost/) for the true price at 5, 10 and 25 seats.

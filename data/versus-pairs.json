@@ -1,0 +1,10 @@
+{
+ "checked": "2026-12-19",
+ "note": "Versus-cost pilot: choosing one tool, not connecting both. Prices read on vendor pricing pages; see each page for sources and labels.",
+ "pages": {
+  "hubspot-vs-salesforce-cost": "https://stackcostmatrix.com/hubspot-vs-salesforce-cost/",
+  "asana-vs-monday-cost": "https://stackcostmatrix.com/asana-vs-monday-cost/",
+  "quickbooks-vs-xero-cost": "https://stackcostmatrix.com/quickbooks-vs-xero-cost/",
+  "clickup-vs-monday-cost": "https://stackcostmatrix.com/clickup-vs-monday-cost/"
+ }
+}

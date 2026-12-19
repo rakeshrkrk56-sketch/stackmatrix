@@ -42,7 +42,7 @@ All CRM integration cost guides
 | [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/) | Native | $390.00 | Dec 19, 2026 |
 | [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/) | Middleware | $177.59 | Nov 8, 2026 |
 | [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/) | Middleware | $270.59 | Nov 3, 2026 |
-| [Salesforce Sales Cloud + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | $1,737.50 | Nov 3, 2026 |
+| [Salesforce Sales Cloud + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | $2,037.50 | Nov 3, 2026 |
 | [Salesforce Sales Cloud + Stripe](https://stackcostmatrix.com/stack/salesforce-and-stripe/) | Native | $1,250.00 | Nov 3, 2026 |
 | [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/) | Native | $1,270.00 | Nov 3, 2026 |
 | [Salesforce Sales Cloud + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/) | Native | $1,800.00 | Dec 19, 2026 |
@@ -58,7 +58,7 @@ All CRM integration cost guides
 | [Pipedrive + QuickBooks Online](https://stackcostmatrix.com/stack/pipedrive-and-quickbooks/) | Native | $178.00 | Nov 4, 2026 |
 | [Salesforce Sales Cloud + QuickBooks Online](https://stackcostmatrix.com/stack/salesforce-and-quickbooks/) | Middleware | $1,298.59 | Dec 19, 2026 |
 | [Pipedrive + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/pipedrive-and-salesforce/) | Middleware | $1,400.59 | Nov 4, 2026 |
-| [Salesforce Sales Cloud + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/) | Native | $1,850.00 | Nov 12, 2026 |
+| [Salesforce Sales Cloud + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/) | Native | $2,150.00 | Nov 12, 2026 |
 | [HubSpot + Xero](https://stackcostmatrix.com/stack/hubspot-and-xero/) | Native | $27.00 | Dec 19, 2026 |
 | [HubSpot + Airtable](https://stackcostmatrix.com/stack/hubspot-and-airtable/) | Native | $200.00 | Nov 12, 2026 |
 | [HubSpot + Notion](https://stackcostmatrix.com/stack/hubspot-and-notion/) | Native | $320.00 | Nov 12, 2026 |
@@ -71,7 +71,7 @@ All CRM integration cost guides
 | [Salesforce Sales Cloud + Xero](https://stackcostmatrix.com/stack/salesforce-and-xero/) | Middleware | $1,287.59 | Dec 19, 2026 |
 | [ClickUp + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/clickup-and-salesforce/) | Middleware | $1,260.59 | Nov 12, 2026 |
 
-Chart: CRM integration costs for HubSpot, Salesforce and Pipedrive: the 14 most expensive of 37 integrations, monthly cost for 10 seats on the plans each integration needs: Intercom + Salesforce Sales Cloud $2,240.00; Salesforce Sales Cloud + Calendly $1,850.00; Salesforce Sales Cloud + Zendesk $1,800.00; Salesforce Sales Cloud + Airtable $1,790.00; HubSpot + Salesforce Sales Cloud $1,750.00; Salesforce Sales Cloud + Slack $1,737.50; Asana + Salesforce Sales Cloud $1,554.90; Pipedrive + Salesforce Sales Cloud $1,400.59; Salesforce Sales Cloud + QuickBooks Online $1,298.59; Salesforce Sales Cloud + Xero $1,287.59; Salesforce Sales Cloud + Mailchimp $1,270.00; ClickUp + Salesforce Sales Cloud $1,260.59; Salesforce Sales Cloud + Stripe $1,250.00; Pipedrive + Zendesk $690.00
+Chart: CRM integration costs for HubSpot, Salesforce and Pipedrive: the 14 most expensive of 37 integrations, monthly cost for 10 seats on the plans each integration needs: Intercom + Salesforce Sales Cloud $2,240.00; Salesforce Sales Cloud + Calendly $2,150.00; Salesforce Sales Cloud + Slack $2,037.50; Salesforce Sales Cloud + Zendesk $1,800.00; Salesforce Sales Cloud + Airtable $1,790.00; HubSpot + Salesforce Sales Cloud $1,750.00; Asana + Salesforce Sales Cloud $1,554.90; Pipedrive + Salesforce Sales Cloud $1,400.59; Salesforce Sales Cloud + QuickBooks Online $1,298.59; Salesforce Sales Cloud + Xero $1,287.59; Salesforce Sales Cloud + Mailchimp $1,270.00; ClickUp + Salesforce Sales Cloud $1,260.59; Salesforce Sales Cloud + Stripe $1,250.00; Pipedrive + Zendesk $690.00
 
 The 14 most expensive of 37 integrations. Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 
@@ -140,3 +140,7 @@ In this index, HubSpot has the lowest floor: most of its integrations here work 
 ### When does Zapier or Make beat a native CRM integration on cost?
 
 When the native path forces a plan upgrade that costs more than the middleware fee. This index models Make Core at $10.59/month ($9 billed annually) and Zapier Professional at $29.99/month ($19.99 billed annually), so even a small per-seat upgrade across a team usually costs more. The calculators below show both totals for each pair.
+
+## Compare costs
+
+Choosing one CRM instead of connecting them? See [HubSpot vs Salesforce cost](https://stackcostmatrix.com/hubspot-vs-salesforce-cost/) for the true price at 5, 10 and 25 seats.

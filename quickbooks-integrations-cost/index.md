@@ -52,8 +52,9 @@ Which QuickBooks plans include API access and webhooks?
 | Plan | Price | API access | Webhooks | Integrations that need it |
 | --- | --- | --- | --- | --- |
 | Simple Start | $38/mo | Yes Verified Nov 3, 2026 | Yes Verified Nov 3, 2026 | 9 |
-| Essentials | $75/mo | Not checked here (no pair needs this plan) | Not checked here (no pair needs this plan) | 0 |
-| Plus | $115/mo | Not checked here (no pair needs this plan) | Not checked here (no pair needs this plan) | 0 |
+| Essentials | $85/mo | Not checked here (no pair needs this plan) | Not checked here (no pair needs this plan) | 0 |
+| Plus | $140/mo | Not checked here (no pair needs this plan) | Not checked here (no pair needs this plan) | 0 |
+| Advanced | $340/mo | Not checked here (no pair needs this plan) | Not checked here (no pair needs this plan) | 0 |
 
 ## Vendor sources
 
@@ -96,3 +97,7 @@ Of the 9 QuickBooks integrations in this index, 9 work on QuickBooks's Simple St
 ### How much does a QuickBooks integration cost for a 10-person team?
 
 Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $38.00 (HubSpot + QuickBooks) to $1,298.59 (Salesforce + QuickBooks), at monthly-billing prices.
+
+## Compare costs
+
+Choosing between tools instead of connecting them? See [QuickBooks vs Xero cost](https://stackcostmatrix.com/quickbooks-vs-xero-cost/) for the true price at 5, 10 and 25 seats.

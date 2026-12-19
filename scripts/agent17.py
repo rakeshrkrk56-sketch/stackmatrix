@@ -115,7 +115,11 @@ def main():
          f"- [Full text for LLMs]({SITE}/llms-full.txt): every pair in one table plus the key pages",
          "", "## Integration costs by tool", ""]
     L += [f"- [{title(h + '/index.html')}]({SITE}/{h}/)" for h in hubs]
-    L += [f"- [CRM integration pricing guide]({SITE}/crm-integration-pricing-guide/)", "", "## API and webhook access by plan", ""]
+    L += [f"- [CRM integration pricing guide]({SITE}/crm-integration-pricing-guide/)", "", "## Versus cost (choosing one tool)", ""]
+    for v in ("hubspot-vs-salesforce-cost", "asana-vs-monday-cost", "quickbooks-vs-xero-cost", "clickup-vs-monday-cost"):
+        if glob.glob(v + "/index.html"):
+            L.append(f"- [{title(v + '/index.html')}]({SITE}/{v}/)")
+    L += ["", "## API and webhook access by plan", ""]
     L += [f"- [{title(a + '/index.html')}]({SITE}/{a}/)" for a in apis]
     L += ["", "## Integration pairs", ""]
     for p in pairs:

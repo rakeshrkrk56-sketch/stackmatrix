@@ -47,7 +47,7 @@ edit(REPORT,
      "typically $120 to $264 a month for 10 seats when an upgrade is forced. "
      f'A clear case is <a href="/stack/salesforce-and-slack/" {LINK}>Salesforce Sales Cloud + Slack</a>: '
      "Salesforce&#39;s Slack apps need the Enterprise edition, so with Slack Pro the stack is about "
-     "$1,738 a month for 10 seats.</li>")
+     "$2,038 a month for 10 seats.</li>")
 
 edit(REPORT,
      "runs through Data Mapper for Mailchimp at $15 a month",
@@ -61,8 +61,8 @@ edit(REPORT,
 # --- Slack hub: the two highest-impression Slack pairs, after the intro ---
 edit("slack-integrations-cost/index.html",
      "Slack Free is enough for most of these",
-     "to $1,737.50/mo (Salesforce + Slack).\n</p>",
-     "to $1,737.50/mo (Salesforce + Slack).\n</p>"
+     "to $2,037.50/mo (Salesforce + Slack).\n</p>",
+     "to $2,037.50/mo (Salesforce + Slack).\n</p>"
      + P + "Slack Free is enough for most of these. "
      f'<a href="/stack/monday-and-slack/" {LINK}>Monday.com + Slack</a> is native: it needs Monday '
      "Standard, Slack stays on Free, and the stack is $140 a month for 10 seats. "
