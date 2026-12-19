@@ -11,13 +11,11 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 HubSpot's own Xero app syncs contacts, products, invoices and payments one way or both ways on every HubSpot plan, including the free CRM; custom field mappings need Data Hub Starter. Requires HubSpot on the 'Free' plan and Xero on the 'Early' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the HubSpot + Xero integration works
+## How to connect HubSpot and Xero
 
-**Does HubSpot integrate with Xero?** Yes. HubSpot builds a Xero integration, Xero by HubSpot (Data Sync), which its knowledge base lists for all HubSpot products and plans. It syncs contacts, Xero items and HubSpot products, invoices and payments, each one way or both ways.
-
-Contacts, products and invoices can sync in either direction, and payments applied to invoices sync from Xero to HubSpot or both ways. HubSpot recommends setting up contacts first, then products, then invoices, because Xero needs an invoice's contact and products to exist before the invoice syncs. When you set up invoice sync to Xero or both ways, the tax rates in your Xero account are imported into HubSpot's tax rate library.
+**Does HubSpot integrate with Xero?** Yes. HubSpot builds a native Xero integration, Xero by HubSpot (Data Sync), that syncs contacts, products, invoices and payments between the two platforms. Depending on the object you can configure a one-way or two-way sync, so customer and financial data stay consistent across your CRM and accounting software. You must be a HubSpot Super Admin or have App Marketplace permissions to connect it.
 
 [Setup guide: HubSpot: Connect HubSpot and Xero (Data Sync) ↗](https://knowledge.hubspot.com/integrations/connect-hubspot-and-xero-data-sync)
 
@@ -29,17 +27,25 @@ Diagram: how HubSpot and Xero connect, a native app. Drawn from the facts on thi
 
 ### How do you set up HubSpot + Xero?
 
-1. Make sure you're a Super Admin or have App Marketplace permissions in HubSpot.
-2. In HubSpot, click the Marketplace icon in the top navigation bar, select HubSpot Marketplace, search for Xero by HubSpot (Data Sync) and click Install.
-3. Enter your Xero credentials, review the required permissions and click Accept.
-4. Go to Settings > Integrations > Connected Apps, click Xero, open the CRM syncs tab, click Contact sync and choose the sync direction.
-5. Then set up the product sync and the invoice sync, in that order.
+1. In HubSpot, click the Marketplace icon in the top navigation bar, then select HubSpot Marketplace.
+2. Search for and select Xero by HubSpot (Data Sync), then click Install.
+3. In the dialog box, enter your Xero credentials, review the required permissions, and click Accept.
+4. Set syncs up in HubSpot's recommended order — contacts, then products, then invoices — because Xero requires an invoice's contact and products to exist in Xero first. Go to Settings > Integrations > Connected Apps, click Xero, open the CRM syncs tab.
+5. Click Contact sync, choose the direction (between apps, only to HubSpot, or only to Xero), pick which app wins conflicts, review field mappings, set filters, then click Save and sync.
+6. Repeat for Product Sync, then Invoice sync. Outbound or two-way invoice sync imports your Xero tax rates into HubSpot; payment sync turns on automatically with invoice sync.
+7. Check the CRM syncs tab for failing or excluded records; use Sync now for an on-demand update.
 
-Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/integrations/connect-hubspot-and-xero-data-sync), read Nov 12, 2026.
+Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/integrations/connect-hubspot-and-xero-data-sync), read Dec 19, 2026.
 
-**Limitations:** Invoices created in HubSpot have to be edited in HubSpot, or they fail to sync. Only six currencies are supported (USD, CAD, EUR, GBP, AUD and NZD), invoices that use HubSpot's automated sales tax don't sync to Xero, and only payments created after you connect the app sync. Custom field mappings need Data Hub Starter or higher.
+### What syncs between HubSpot and Xero, and its limits
 
-Sources (checked Nov 12, 2026): [HubSpot: Connect HubSpot and Xero (Data Sync) ↗](https://knowledge.hubspot.com/integrations/connect-hubspot-and-xero-data-sync) · [HubSpot Marketplace: Xero ↗](https://ecosystem.hubspot.com/marketplace/listing/xero-data-sync)
+Contacts, Xero items/HubSpot products, invoices and payments applied to invoices can each sync one-way or both ways; tax rates flow from Xero into HubSpot only, and later Xero tax-rate changes do not sync automatically. HubSpot-to-Xero changes are detected within a few minutes, Xero-to-HubSpot every 30 minutes. Invoices created in HubSpot must be edited in HubSpot or they fail to sync; draft invoices do not sync to Xero (they must be Open), only HubSpot-source invoices sync outbound, and only invoices created or modified after the sync started sync to Xero. Invoices using HubSpot's automated sales tax, or with tracked inventory items that have insufficient stock in Xero, do not sync; changing a product's SKU after it is on a synced invoice breaks that invoice's sync until the line item is removed and re-added. Six currencies are supported: USD, CAD, EUR, GBP, AUD and NZD, and sync can fail if your HubSpot company currency does not match your Xero base currency. Only payments created after connecting sync, payment sync settings cannot be edited, and custom field mappings require Data Hub Starter or above.
+
+### What it costs to connect HubSpot and Xero
+
+This connection runs on HubSpot Free plus Xero Early, $27/mo for 10 seats, with no connector fee; the cost is the Xero subscription, since Xero has no free tier. The one upgrade trigger to watch is custom field mappings, which need Data Hub Starter or above. Model your own team size in the [HubSpot + Xero integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=xero&seats=10).
+
+Sources (checked Dec 19, 2026): [HubSpot: Connect HubSpot and Xero (Data Sync) ↗](https://knowledge.hubspot.com/integrations/connect-hubspot-and-xero-data-sync) · [https://apps.xero.com/function/crm/app/data-sync-by-hubspot ↗](https://apps.xero.com/function/crm/app/data-sync-by-hubspot)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -81,7 +87,7 @@ Image: [HubSpot + Xero integration cost summary: $27 a month for 10 seats, nothi
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -149,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 HubSpot + Xero is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

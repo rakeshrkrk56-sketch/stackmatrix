@@ -11,13 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Asana's Slack app works for any Slack user, including Slack's free plan (up to 10 app installs). Requires Asana on the 'Starter' plan and Slack on the 'Free' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked · Nov 3, 2026 (Asana plan unconfirmed) · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Asana + Slack integration works
+## How to connect Asana and Slack
 
-Install the Asana app for Slack, then type /asana in Slack to list, create, complete or comment on tasks. You can turn any Slack message into an Asana task with a few clicks, link a Slack channel to an Asana project to get updates when tasks are created or completed, and use Asana rules to post a message to a Slack channel when something happens in Asana.
+**Does Asana integrate with Slack?** Yes, Asana integrates with Slack natively through the Asana for Slack app, with no connector fee. From Slack you can turn messages into Asana tasks, create tasks with /asana commands, and act on tasks from notifications; from Asana, linked projects and rules post updates back into Slack channels. It is 2-way, but it is not a full sync: Slack conversations are not mirrored into Asana, only the messages you turn into tasks or comments.
 
-[Setup guide: Asana: Slack + Asana ↗](https://asana.com/apps/slack)
+[Setup guide: Asana help: Slack and Asana ↗](https://help.asana.com/s/article/slack-and-asana)
 
 Diagram of how Asana and Slack connect. Asana: Starter plan · $134.90/mo for 10 seats. Slack: Free plan · $0/mo for 10 seats. Slack to Asana: messages become tasks, /asana commands. Asana to Slack: project updates, rule messages. Native app, 2-way, no connector fee.
 
@@ -27,16 +27,24 @@ Diagram: how Asana and Slack connect, a native app. Drawn from the facts on this
 
 ### How do you set up Asana + Slack?
 
-1. Sign up for a Slack account and an Asana account if you don't have both.
-2. Install the Asana app for Slack from Asana's Slack page and follow Slack's instructions to authenticate your Asana account.
-3. Type /asana in Slack to list, create, complete or comment on tasks.
-4. Link a Slack channel to an Asana project to get an update in the channel when a task is created or completed.
+1. Download the Asana for Slack app and log into Slack.
+2. Follow the prompts from the Asana bot for Slack to authenticate your Asana account, allowing Asana to send information to Slack. If you see a message that you are not authorized to install Asana, ask your Slack admin to approve the app for the workspace.
+3. When the app first messages you, choose whether to turn on personal Asana notifications in Slack. Manage them later with /asana settings.
+4. To capture work from Slack, click the three-dot menu next to a message and choose Create a task or Add as task comment, react to a message with the 📝 emoji to create a task from it, or type /asana create and fill in the title, assignee, due date, project and description.
+5. To send project updates to a channel, open the Asana project, click Edit project Settings, go to the Notifications tab and select Add channel under Slack, then choose which notification types to send. Only project admins and editors can set this up, and for a private Slack channel you must add the Asana Slackbot to the channel first.
+6. For rule-based messages, first add the Asana app to the Slack channel (channel name → Integrations → Add an app → search Asana → Add), then create the rule in Asana, for example sending a channel message when a task is completed.
 
-Steps follow [Asana's setup guide ↗](https://asana.com/apps/slack), read Nov 10, 2026.
+Steps follow [Asana help's setup guide ↗](https://help.asana.com/s/article/slack-and-asana), read Dec 19, 2026.
 
-**Limitations:** Updates flow both ways but it isn't a full sync: Slack conversations aren't mirrored into Asana, only the message you turn into a task. Slack's free plan allows up to 10 app installations.
+### What syncs between Asana and Slack, and its limits
 
-Sources (checked Nov 8, 2026; setup guide read again for the steps on Nov 10, 2026): [Asana: Slack + Asana ↗](https://asana.com/apps/slack) · [Asana help: Slack and Asana ↗](https://help.asana.com/s/article/slack-and-asana)
+Tasks created from Slack link back to the original conversation. Pasting an Asana task or project link into Slack unfurls into an actionable card, but non-members of a private project cannot edit through it, and channel members may see link previews of shared tasks. Personal notifications cover assignment, completion, due-date changes and comments, and are not sent while you are active in Asana. Rules can read Slack messages and thread replies to create or update tasks — that is how two-way comment sync is set up. Smart chat in Slack needs both a paid Asana plan and a paid Slack plan, so it is not part of a Slack Free setup. On Slack's Free plan, the app counts toward the 10 app installation limit.
+
+### What it costs to connect Asana and Slack
+
+Asana's Personal plan includes integrations including Slack, but it is limited to 2 seats per project and team, and Asana rules — including Slack rule actions — start on the Starter plan. For a 10-seat team the minimum is therefore Asana Starter with Slack Free, a total of $134.90/mo with no connector fee. Model your own team size in the [Asana + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=slack&seats=10).
+
+Sources (checked Dec 19, 2026): [Asana help: Slack and Asana ↗](https://help.asana.com/s/article/slack-and-asana) · [Asana help: Personal plan details ↗](https://help.asana.com/s/article/asana-personal-plan-details) · [Asana help: Rules, integrations and widgets ↗](https://help.asana.com/s/article/rules-integrations-and-widgets) · [https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -78,7 +86,7 @@ Image: [Asana + Slack integration cost summary: $134.90 a month for 10 seats, no
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -131,13 +139,13 @@ The Asana + Slack connection is native — no third-party middleware subscriptio
 
 ### What are the limitations of the Asana + Slack integration?
 
-Updates flow both ways but it isn't a full sync: Slack conversations aren't mirrored into Asana, only the message you turn into a task. Slack's free plan allows up to 10 app installations.
+Updates flow both ways but it is not a full sync: Slack conversations are not mirrored into Asana, only the message you turn into a task. Asana's Personal plan includes the Slack app but is limited to 2 seats, and rules with Slack actions start on Starter, so a 10-seat team needs Starter. Slack's free plan allows up to 10 app installations.
 
 ## Integrations related to Asana + Slack
 
 More integrations for the same two tools, each with its connection type and what it costs a 10-person team. The full lists: [all 10 Asana integrations](https://stackcostmatrix.com/asana-integrations-cost/) and [all 17 Slack integrations](https://stackcostmatrix.com/slack-integrations-cost/).
 
-- [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/): Native, $254.90 a month for 10 seats
+- [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/): Native, $374.90 a month for 10 seats
 - [Zendesk + Asana](https://stackcostmatrix.com/stack/zendesk-and-asana/): Native, $684.90 a month for 10 seats
 - [Asana + QuickBooks Online](https://stackcostmatrix.com/stack/asana-and-quickbooks/): Middleware, $183.49 a month for 10 seats
 - [ClickUp + Slack](https://stackcostmatrix.com/stack/clickup-and-slack/): Native, $0.00 a month for 10 seats
@@ -146,7 +154,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Asana + Slack is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

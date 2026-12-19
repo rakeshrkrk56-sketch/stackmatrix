@@ -43,8 +43,8 @@ edit(REPORT,
 
 edit(REPORT,
      "A clear case is Salesforce",
-     "typically $120 to $320 a month for 10 seats when an upgrade is forced.</li>",
-     "typically $120 to $320 a month for 10 seats when an upgrade is forced. "
+     "typically $120 to $264 a month for 10 seats when an upgrade is forced.</li>",
+     "typically $120 to $264 a month for 10 seats when an upgrade is forced. "
      f'A clear case is <a href="/stack/salesforce-and-slack/" {LINK}>Salesforce Sales Cloud + Slack</a>: '
      "Salesforce&#39;s Slack apps need the Enterprise edition, so with Slack Pro the stack is about "
      "$1,738 a month for 10 seats.</li>")

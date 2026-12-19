@@ -140,6 +140,9 @@ for _p, _c in NEW23.items():
 MODIFIED.update({_p: DATE23 for _p in PAIRS23})
 from pairdata26 import FREE26, MW26, DATE26, FREE_TIER
 MODIFIED.update({_p: DATE26 for _p in FREE26 + MW26})
+from pairdata32 import COPY32, PAIRS32, DATE32   # 2026-12-19: how-to-connect articles (pilot 20) + requirement corrections
+PAIRS.update(PAIRS32); COPY.update(COPY32)
+MODIFIED.update({_p: DATE32 for _p in COPY32})
 from pairdata27 import TIERS27   # 2026-11-28: Zendesk at its annual-billing rates
 from pricecheck import DATE as PRICES_DATE, reread as prices_reread   # the latest price check; prices27.py writes its date on the page
 for _slug, _rows in TIERS27.items():   # Zendesk at its annual-billing rates, the only prices its pricing page shows
@@ -150,7 +153,8 @@ FREE_API = {_s for _s, _t in json.load(open(os.path.join(os.path.dirname(os.path
             if _t["plans"].get("Free", {}).get("api_access")}
 FACTS16 = {("activecampaign", "Plus"): ("Yes", "Yes")}   # apidata: API and webhooks on every ActiveCampaign plan
 
-FACTS_EXTRA = {("salesforce", "Enterprise"): ("Yes", "Yes"), ("slack", "Free"): ("Yes", "Yes"),
+FACTS_EXTRA = {("notion", "Business"): ("Yes", "Yes"),   # open data: API and webhooks on Notion Business (pairdata32)
+               ("salesforce", "Enterprise"): ("Yes", "Yes"), ("slack", "Free"): ("Yes", "Yes"),
                ("clickup", "Free"): ("Yes", "No"),    # API on all plans (ClickUp); webhook value copied from Unlimited
                ("airtable", "Free"): ("Yes", "Yes"), ("airtable", "Team"): ("Yes", "Yes"), ("quickbooks", "Simple Start"): ("Yes", "Yes"),  # Airtable webhooks: "Billing plans: All plans"
                ("calendly", "Free"): ("Yes", "No"),   # API on any plan; webhooks need paid Standard+
@@ -321,6 +325,8 @@ from pairdata22 import FLOW22, VIA22
 FLOW20.update(FLOW22); VIA20.update(VIA22)
 from pairdata23 import FLOW23, VIA23
 FLOW20.update(FLOW23); VIA20.update(VIA23)
+from pairdata32 import FLOW32
+FLOW20.update(FLOW32)
 def flow_figure(v, d, pair, sync):
     """The connection diagram under "How it works": which tool sends what to which, through what, on which plans."""
     A, B = d["tools"]; names = {A["slug"]: v["na"], B["slug"]: v["nb"]}; sync = html.unescape(sync)
@@ -487,9 +493,13 @@ def render_page(s, pair, d, summary, sync, facts, date_modified=None, copy=None,
     if copy:
         P_ = '<p class="mt-3 leading-relaxed text-slate-700">'
         src = " · ".join(f'<a href="{html.escape(u, quote=True)}" rel="noopener" class="underline hover:text-indigo-600">{html.escape(l)} ↗</a>' for l, u in copy["sources"])
-        parts = [f'<h2 class="text-xl font-bold">How the {html.escape(A)} + {html.escape(B)} integration works</h2> ']
+        article = bool(copy.get("article_checked"))
+        if article:
+            parts = [f'<h2 class="text-xl font-bold">How to connect {html.escape(A)} and {html.escape(B)}</h2> ']
+        else:
+            parts = [f'<h2 class="text-xl font-bold">How the {html.escape(A)} + {html.escape(B)} integration works</h2> ']
         if copy.get("answer"): parts.append(f'{P_}<strong>Does {html.escape(A)} integrate with {html.escape(B)}?</strong> {esc(copy["answer"])}</p> ')
-        parts.append(f'{P_}{esc(copy["how"])}</p> ')
+        if not article: parts.append(f'{P_}{esc(copy["how"])}</p> ')
         cta_html = ""
         if copy["sources"]:
             cl, cu = copy.get("cta") or ("Setup guide: " + copy["sources"][0][0], copy["sources"][0][1])
@@ -504,8 +514,18 @@ def render_page(s, pair, d, summary, sync, facts, date_modified=None, copy=None,
                 sl, su = copy["setup_src"]
                 parts.append(f'<p class="mt-2 text-xs text-slate-500">Steps follow <a href="{html.escape(su, quote=True)}" rel="noopener" class="underline hover:text-indigo-600">'
                              f'{html.escape(sl)}&#39;s setup guide ↗</a>, read {copy["setup_checked"]}.</p> ')
-        parts.append(f'{P_}<strong>Limitations:</strong> {esc(copy["limits"])}</p> ')
-        if copy.get("note"): parts.append(f'{P_}<strong>Before you budget:</strong> {esc(copy["note"])}</p> ')
+        if article:
+            parts.append(f'<h3 class="mt-6 font-semibold text-slate-900">What syncs between {html.escape(A)} and {html.escape(B)}, and its limits</h3> ')
+            parts.append(f'{P_}{esc(copy["how"])}</p> ')
+            if copy.get("note"):
+                a_slug, b_slug = d["tools"][0]["slug"], d["tools"][1]["slug"]
+                parts.append(f'<h3 class="mt-6 font-semibold text-slate-900">What it costs to connect {html.escape(A)} and {html.escape(B)}</h3> ')
+                parts.append(f'{P_}{esc(copy["note"])} Model your own team size in the '
+                             f'<a href="/integration-cost-calculator/?a={a_slug}&amp;b={b_slug}&amp;seats=10" class="font-medium text-indigo-600 hover:underline">'
+                             f'{html.escape(A)} + {html.escape(B)} integration cost calculator</a>.</p> ')
+        else:
+            parts.append(f'{P_}<strong>Limitations:</strong> {esc(copy["limits"])}</p> ')
+            if copy.get("note"): parts.append(f'{P_}<strong>Before you budget:</strong> {esc(copy["note"])}</p> ')
         if not early: parts.append(cta_html)
         chk = copy.get("checked", "Nov 3, 2026")
         if copy.get("setup_checked") and copy["setup_checked"] != chk:   # two dates on one line: say which is which

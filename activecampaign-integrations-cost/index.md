@@ -7,9 +7,9 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 10 pair calculators below · integration requirements checked Nov 3, 2026 to Nov 12, 2026; 1 with a plan still unconfirmed (Pipedrive). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 10 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 19, 2026; 1 with a plan still unconfirmed (Pipedrive). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
-This page collects the 10 ActiveCampaign integrations in the StackCostMatrix index: which ActiveCampaign plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 4 of the 10 connect natively and 6 need a connector such as Make or Zapier. By minimum ActiveCampaign plan, the count is Starter (8) and Plus (2). Ten-seat totals run from $25.59/mo (ClickUp + ActiveCampaign) to $415.59/mo (Intercom + ActiveCampaign).
+This page collects the 10 ActiveCampaign integrations in the StackCostMatrix index: which ActiveCampaign plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 4 of the 10 connect natively and 6 need a connector such as Make or Zapier. By minimum ActiveCampaign plan, the count is Starter (7) and Plus (3). Ten-seat totals run from $25.59/mo (ClickUp + ActiveCampaign) to $415.59/mo (Intercom + ActiveCampaign).
 
 ActiveCampaign Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
@@ -19,16 +19,16 @@ ActiveCampaign Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [ActiveCampaign + Slack](https://stackcostmatrix.com/stack/activecampaign-and-slack/) | Native | Plus | Free | $49.00 | Nov 12, 2026 |
 | [ActiveCampaign + Stripe](https://stackcostmatrix.com/stack/activecampaign-and-stripe/) | Native | Plus | Standard | $49.00 | Nov 8, 2026 |
 | [Xero + ActiveCampaign](https://stackcostmatrix.com/stack/xero-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Early | $52.59 | Nov 3, 2026 |
-| [ActiveCampaign + Calendly](https://stackcostmatrix.com/stack/activecampaign-and-calendly/) | Native | Starter | Standard | $135.00 | Nov 3, 2026 |
 | [Asana + ActiveCampaign](https://stackcostmatrix.com/stack/asana-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Starter | $160.49 | Nov 12, 2026 |
 | [Monday.com + ActiveCampaign](https://stackcostmatrix.com/stack/monday-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Standard | $165.59 | Nov 12, 2026 |
+| [ActiveCampaign + Calendly](https://stackcostmatrix.com/stack/activecampaign-and-calendly/) | Native | Plus | Standard | $169.00 | Dec 19, 2026 |
 | [Freshdesk + ActiveCampaign](https://stackcostmatrix.com/stack/freshdesk-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Growth | $255.59 | Nov 12, 2026 |
 | [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/) | Native | Starter | Growth | $405.00 | Nov 3, 2026 (Pipedrive plan unconfirmed) |
 | [Intercom + ActiveCampaign](https://stackcostmatrix.com/stack/intercom-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Essential | $415.59 | Nov 12, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: ActiveCampaign integrations: monthly cost for 10 seats on the plans each needs: Intercom + ActiveCampaign $415.59; ActiveCampaign + Pipedrive $405.00; Freshdesk + ActiveCampaign $255.59; Monday.com + ActiveCampaign $165.59; Asana + ActiveCampaign $160.49; ActiveCampaign + Calendly $135.00; Xero + ActiveCampaign $52.59; ActiveCampaign + Slack $49.00; ActiveCampaign + Stripe $49.00; ClickUp + ActiveCampaign $25.59
+Chart: ActiveCampaign integrations: monthly cost for 10 seats on the plans each needs: Intercom + ActiveCampaign $415.59; ActiveCampaign + Pipedrive $405.00; Freshdesk + ActiveCampaign $255.59; ActiveCampaign + Calendly $169.00; Monday.com + ActiveCampaign $165.59; Asana + ActiveCampaign $160.49; Xero + ActiveCampaign $52.59; ActiveCampaign + Slack $49.00; ActiveCampaign + Stripe $49.00; ClickUp + ActiveCampaign $25.59
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 
@@ -38,7 +38,7 @@ Image: [ActiveCampaign integration costs summary: 10 integrations priced, from $
 
 ## Which ActiveCampaign integrations force a plan upgrade?
 
-2 of the 10 integrations need a more expensive ActiveCampaign plan than Starter, ActiveCampaign's cheapest plan with API access. The extra ActiveCampaign cost at 10 seats: ActiveCampaign + Slack needs Plus (+$34.00/mo); ActiveCampaign + Stripe needs Plus (+$34.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index, and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) prices any pair at your team size.
+3 of the 10 integrations need a more expensive ActiveCampaign plan than Starter, ActiveCampaign's cheapest plan with API access. The extra ActiveCampaign cost at 10 seats: ActiveCampaign + Slack needs Plus (+$34.00/mo); ActiveCampaign + Stripe needs Plus (+$34.00/mo); ActiveCampaign + Calendly needs Plus (+$34.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index, and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) prices any pair at your team size.
 
 ## Which ActiveCampaign integrations need Make or Zapier?
 
@@ -52,8 +52,8 @@ Which ActiveCampaign plans include API access and webhooks?
 
 | Plan | Price | API access | Webhooks | Integrations that need it |
 | --- | --- | --- | --- | --- |
-| Starter | $15/mo | Yes Verified Nov 3, 2026 | Yes Verified Nov 3, 2026 | 8 |
-| Plus | $49/mo | Yes Verified Nov 3, 2026 | Yes Verified Nov 3, 2026 | 2 |
+| Starter | $15/mo | Yes Verified Nov 3, 2026 | Yes Verified Nov 3, 2026 | 7 |
+| Plus | $49/mo | Yes Verified Nov 3, 2026 | Yes Verified Nov 3, 2026 | 3 |
 | Pro | $79/mo | Not checked here (no pair needs this plan) | Not checked here (no pair needs this plan) | 0 |
 
 ## Vendor sources
@@ -88,7 +88,7 @@ Full 20-tool source index: [About StackCostMatrix →](https://stackcostmatrix.c
 
 ### Which ActiveCampaign plan do I need for integrations?
 
-Of the 10 ActiveCampaign integrations in this index, 8 work on ActiveCampaign's Starter plan. The rest need a higher plan: Slack needs ActiveCampaign Plus; Stripe needs ActiveCampaign Plus. Each pair's calculator shows the exact minimum plan on both sides.
+Of the 10 ActiveCampaign integrations in this index, 7 work on ActiveCampaign's Starter plan. The rest need a higher plan: Slack needs ActiveCampaign Plus; Stripe needs ActiveCampaign Plus; Calendly needs ActiveCampaign Plus. Each pair's calculator shows the exact minimum plan on both sides.
 
 ### Which ActiveCampaign integrations need Zapier or Make?
 

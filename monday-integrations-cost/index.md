@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 6 pair calculators below · integration requirements checked Nov 3, 2026 to Nov 12, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 6 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 19, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 6 Monday.com integrations in the StackCostMatrix index: which Monday.com plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 4 of the 6 connect natively and 2 need a connector such as Make or Zapier. By minimum Monday.com plan, the count is Standard (6). Ten-seat totals run from $140.00/mo (HubSpot + Monday.com) to $690.00/mo (Monday.com + Zendesk).
 
@@ -16,8 +16,8 @@ Monday.com Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | Integration | Type | Min. Monday.com plan | Other tool's plan | 10-seat total | Checked |
 | --- | --- | --- | --- | --- | --- |
 | [HubSpot + Monday.com](https://stackcostmatrix.com/stack/hubspot-and-monday/) | Native | Standard | Free | $140.00 | Nov 3, 2026 |
-| [Monday.com + Mailchimp](https://stackcostmatrix.com/stack/monday-and-mailchimp/) | Native | Standard | Free | $140.00 | Nov 12, 2026 |
-| [Monday.com + Slack](https://stackcostmatrix.com/stack/monday-and-slack/) | Native | Standard | Free | $140.00 | Nov 3, 2026 |
+| [Monday.com + Mailchimp](https://stackcostmatrix.com/stack/monday-and-mailchimp/) | Native | Standard | Free | $140.00 | Dec 19, 2026 |
+| [Monday.com + Slack](https://stackcostmatrix.com/stack/monday-and-slack/) | Native | Standard | Free | $140.00 | Dec 19, 2026 |
 | [Monday.com + ActiveCampaign](https://stackcostmatrix.com/stack/monday-and-activecampaign/) | Middleware Make Core $10.59/mo | Standard | Starter | $165.59 | Nov 12, 2026 |
 | [Monday.com + QuickBooks](https://stackcostmatrix.com/stack/monday-and-quickbooks/) | Middleware Make Core $10.59/mo | Standard | Simple Start | $188.59 | Nov 3, 2026 |
 | [Monday.com + Zendesk](https://stackcostmatrix.com/stack/monday-and-zendesk/) | Native | Standard | Suite Team | $690.00 | Nov 3, 2026 |

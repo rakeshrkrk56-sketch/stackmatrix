@@ -11,15 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 monday.com's own Slack integration posts board updates such as new tasks, status changes and due dates to Slack channels; monday.com integrations start on its Standard plan, and Slack's free plan is enough. Requires Monday.com on the 'Standard' plan and Slack on the 'Free' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Monday.com + Slack integration works
+## How to connect Monday.com and Slack
 
-**Does Monday.com integrate with Slack?** Yes. monday.com has its own Slack integration: it notifies Slack channels about board activity, such as new tasks, status changes, finished projects and due-date changes, and lets your team mention @monday in Slack to check status or create tasks.
+**Does Monday.com integrate with Slack?** Yes, Monday.com integrates with Slack natively, with no connector fee. Board activity can post to Slack channels or specific people, and from Slack your team can create Monday.com items and add updates to existing items. It is a 2-way connection, but it is template- and shortcut-based, not a full mirror of your boards inside Slack.
 
-Board events go out to the Slack channels you choose as they happen, and from Slack you can ask @monday about project status or create a task, so updates move both ways without anyone switching apps.
-
-[Setup guide: monday.com: Slack integration ↗](https://monday.com/integrations/slack)
+[Setup guide: Monday.com: Slack integration ↗](https://support.monday.com/hc/en-us/articles/360002363999-Slack-integration)
 
 Diagram of how Monday.com and Slack connect. Monday.com: Standard plan · $140/mo for 10 seats. Slack: Free plan · $0/mo for 10 seats. Monday.com to Slack: board events. Slack to Monday.com: @monday questions, new tasks. Native app, 2-way, no connector fee.
 
@@ -29,13 +27,25 @@ Diagram: how Monday.com and Slack connect, a native app. Drawn from the facts on
 
 ### How do you set up Monday.com + Slack?
 
-1. Open monday.com's Slack integration page and click Add to Slack.
-2. Authorize monday.com in your Slack workspace.
-3. Choose which monday.com board updates should notify which Slack channels.
+1. Open the Monday.com board you want to connect and click Integrate to open the board's Automations page.
+2. Click the Create tab, then choose the Slack integration banner.
+3. Pick the integration template you want to use, for example a notification when an item's status changes.
+4. Connect your Monday.com account to your Slack account and follow the on-screen steps to authorize the connection. If your Slack workspace admin has app approval turned on, the Monday.com app may need admin approval first.
+5. In the integration window, configure the template: customize the message and choose who receives it — specific people, everyone, or a Slack channel. You can create multiple templates on one board, each posting to a different channel.
+6. For a private Slack channel, first open that channel in Slack, open the channel menu, go to Integrations → Add an App, search for "monday" and click Add. You must be a member of the private channel, and you repeat this for each private channel you want to use.
+7. To work in the other direction, use the Monday.com shortcut in Slack: click the shortcut icon and select Create a new item to create a task or project from a conversation, or Create an item update to post an update to an existing item. You need login credentials on the Monday.com account to do this.
 
-**Limitations:** monday.com includes integrations from its Standard plan, with 250 integration actions a month (Pro raises this to 25,000), so the Basic plan doesn't include it. Slack's free plan allows up to 10 app installations.
+Steps follow [Monday.com's setup guide ↗](https://support.monday.com/hc/en-us/articles/360002363999-Slack-integration), read Dec 19, 2026.
 
-Sources (checked Nov 3, 2026): [monday.com: Slack integration ↗](https://monday.com/integrations/slack) · [monday.com: Automations and integrations pricing ↗](https://support.monday.com/hc/en-us/articles/360002826680) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
+### What syncs between Monday.com and Slack, and its limits
+
+Notifications flow from Monday.com to Slack based on the templates you set up, such as a status changing to Done. Items and item updates flow back from Slack into Monday.com through the shortcuts. Only channels you have joined appear as notification options. With Slack shortcuts, one Slack workspace can connect to only one Monday.com account, although one Monday.com account can integrate with multiple Slack workspaces from the Monday.com side. Accounts whose data is stored in the EU have limited availability: Slack notifications in a user's profile and Monday.com shortcuts in Slack are not available to them. Mentioning the @monday.com agent in Slack is a separate feature and consumes Monday AI credits. On the Slack side, the Free plan allows up to 10 app installations, so this app uses one of those slots.
+
+### What it costs to connect Monday.com and Slack
+
+Monday.com automations and integrations start on the Standard plan, which includes 250 integration actions a month; Pro raises that to 25,000. Slack can stay on its Free plan. For a 10-seat team that is $140/mo in total, with no connector fee. Monday.com's Slack help page says the integration is available on all plans, but its automations pricing article says Standard and up; this page prices Standard until Monday.com resolves the contradiction. Model your own team size in the [Monday.com + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=monday&b=slack&seats=10).
+
+Sources (checked Dec 19, 2026): [Monday.com: Slack integration ↗](https://support.monday.com/hc/en-us/articles/360002363999-Slack-integration) · [Monday.com: Automations and integrations pricing ↗](https://support.monday.com/hc/en-us/articles/360002826680) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -77,7 +87,7 @@ Image: [Monday.com + Slack integration cost summary: $140 a month for 10 seats, 
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -145,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Monday.com + Slack is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

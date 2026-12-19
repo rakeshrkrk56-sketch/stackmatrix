@@ -11,15 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Salesforce doesn't build a QuickBooks connector; AppExchange apps such as Breadwinner (from $310/mo) or Make Core link them through Salesforce's API, which Professional Edition gets only as a paid add-on. Requires Salesforce Sales Cloud on the 'Professional' plan and QuickBooks Online on the 'Simple Start' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 4, 2026 · Prices checked · Nov 3, 2026 (Salesforce prices: Oct 17, 2026; QuickBooks prices: Nov 4, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Nov 3, 2026 (Salesforce prices: Oct 17, 2026; QuickBooks prices: Nov 4, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Salesforce Sales Cloud + QuickBooks Online integration works
+## How to connect Salesforce Sales Cloud and QuickBooks Online
 
-**Does Salesforce Sales Cloud integrate with QuickBooks Online?** Not with a Salesforce-built connector. Salesforce points to AppExchange apps such as Breadwinner, which starts at $310 a month, and Make or Zapier can connect the two through Salesforce's API, which Professional Edition only gets as a paid add-on.
+**Does Salesforce Sales Cloud integrate with QuickBooks Online?** There is no native Salesforce-built or Intuit-built connector that syncs these two in the route this page models. The connection runs through middleware — here, Make. A Make scenario watches Salesforce for an event you choose and then creates or updates a record in QuickBooks Online, for example a new Salesforce account becoming a QuickBooks customer.
 
-With Make, a scenario watches Salesforce, for example for a won opportunity, and creates the customer or invoice in QuickBooks Online, or the other way round. Breadwinner is a native Salesforce app with real-time QuickBooks sync, priced separately.
-
-[Setup guide: Make: Salesforce app ↗](https://apps.make.com/salesforce)
+[Setup guide: Make: Salesforce + QuickBooks integrations ↗](https://www.make.com/integrations/salesforce/quickbooks)
 
 Diagram of how Salesforce Sales Cloud and QuickBooks Online connect. Salesforce Sales Cloud: Professional + API add-on · $1,250/mo for 10 seats. QuickBooks Online: Simple Start plan · $38/mo for 10 seats. Salesforce Sales Cloud sends a trigger (opportunity won) to Make Core ($10.59/mo), which performs an action in QuickBooks Online (create the customer or invoice). Each automation runs one way.
 
@@ -29,15 +27,23 @@ Diagram: how Salesforce Sales Cloud and QuickBooks Online connect, through Make 
 
 ### How do you set up Salesforce Sales Cloud + QuickBooks Online?
 
-1. Make sure your Salesforce org has API access: Enterprise or Unlimited include it, Professional needs the API add-on.
-2. In Make, create a scenario, add a Salesforce module and click Create a connection. Choose the connection type, say whether it's a Salesforce sandbox and click Save. Connect your QuickBooks account the same way.
-3. Pick a trigger, such as a won opportunity, and a QuickBooks action, such as creating an invoice, then map the fields and turn the scenario on.
+1. First check API access: Salesforce's developer docs say API access is enabled by default in Enterprise, Performance, Unlimited, and Developer Edition orgs, while Professional Edition orgs can add API access as an add-on. Without API access, API requests return an API\_DISABLED\_FOR\_ORG error, so a Professional org needs that add-on before Make can connect.
+2. Log into your Make account and create a scenario.
+3. Add a Salesforce module as the trigger and connect your Salesforce account; Make asks whether you are working in a Salesforce Sandbox — set that and save.
+4. Add a QuickBooks module as the action (for example Create a Customer) and sign into QuickBooks to authorize the connection.
+5. Choose the trigger event and the QuickBooks action, map the Salesforce fields into the QuickBooks fields, then save and turn the scenario on. Make also offers templates, such as adding new Salesforce accounts to QuickBooks as customers.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/salesforce), read Nov 10, 2026.
+Steps follow [Make's setup guide ↗](https://www.make.com/integrations/salesforce/quickbooks), read Dec 19, 2026.
 
-**Limitations:** This calculator models Salesforce Professional with the $25/user API add-on plus Make Core; Enterprise includes API access without the add-on. Breadwinner's own price, from $310 a month, isn't included. Each Make scenario runs one way.
+### What syncs between Salesforce Sales Cloud and QuickBooks Online, and its limits
 
-Sources (checked Nov 4, 2026; setup guide read again for the steps on Nov 10, 2026): [Make: Salesforce app ↗](https://apps.make.com/salesforce) · [Salesforce developers: Supported editions ↗](https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-compatible-editions.html) · [Breadwinner: Pricing ↗](https://breadwinner.com/pricing) · [Make: QuickBooks app ↗](https://apps.make.com/quickbooks)
+Each scenario runs one way, trigger → action; the reverse direction (for example new QuickBooks customers becoming Salesforce contacts, another Make template) needs its own scenario. What syncs is only what you build: there is no automatic two-way alignment of customers, products, invoices, and payments like a native accounting sync provides, and duplicate handling, field mapping, and error checking are yours to configure. Dedicated AppExchange apps exist as an alternative route and are priced separately; they are not included in this page's total.
+
+### What it costs to connect Salesforce Sales Cloud and QuickBooks Online
+
+Minimum plans on this page: Salesforce Professional plus the API add-on ($100 + $25 per seat/mo in the site data), QuickBooks Online Simple Start ($38/mo), and Make Core ($10.59/mo). For 10 seats the total is $1,298.59/mo. The hidden cost here is the connector itself plus the Salesforce API add-on: Enterprise includes API access, Professional does not. Model your own team size in the [Salesforce Sales Cloud + QuickBooks Online integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=quickbooks&seats=10).
+
+Sources (checked Dec 19, 2026): [Make: Salesforce + QuickBooks integrations ↗](https://www.make.com/integrations/salesforce/quickbooks) · [Salesforce developers: Supported editions ↗](https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-compatible-editions.html)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -78,7 +84,7 @@ Image: [Salesforce Sales Cloud + QuickBooks Online integration cost summary: $1,
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Last checked: Nov 4, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Nov 3, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -150,7 +156,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Salesforce Sales Cloud + QuickBooks Online is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Last checked: Nov 4, 2026 (exceptions listed at the top)
+Requirements checked: Dec 19, 2026; prices: Nov 3, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

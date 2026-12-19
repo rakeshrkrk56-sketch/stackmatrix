@@ -7,29 +7,29 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 11 pair calculators below · integration requirements checked Nov 3, 2026 to Nov 12, 2026; 2 with a plan still unconfirmed (HubSpot and Airtable). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 11 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 19, 2026; 1 with a plan still unconfirmed (Airtable). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
-This page collects the 11 Mailchimp integrations in the StackCostMatrix index: which Mailchimp plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 8 of the 11 connect natively and 3 need a connector such as Make or Zapier. By minimum Mailchimp plan, the count is Free (7), Standard (2) and Essentials (2). Ten-seat totals run from $0.00/mo (Mailchimp + Slack) to $1,270.00/mo (Salesforce + Mailchimp).
+This page collects the 11 Mailchimp integrations in the StackCostMatrix index: which Mailchimp plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 8 of the 11 connect natively and 3 need a connector such as Make or Zapier. By minimum Mailchimp plan, the count is Free (8), Essentials (2) and Standard (1). Ten-seat totals run from $0.00/mo (HubSpot + Mailchimp) to $1,270.00/mo (Salesforce + Mailchimp).
 
 Mailchimp Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
 | Integration | Type | Min. Mailchimp plan | Other tool's plan | 10-seat total | Checked |
 | --- | --- | --- | --- | --- | --- |
+| [HubSpot + Mailchimp](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/) | Native | Free | Free | $0.00 | Dec 19, 2026 |
 | [Mailchimp + Slack](https://stackcostmatrix.com/stack/mailchimp-and-slack/) | Native | Free | Free | $0.00 | Nov 12, 2026 |
 | [Stripe + Mailchimp](https://stackcostmatrix.com/stack/stripe-and-mailchimp/) | Middleware Data Mapper for Mailchimp $15/mo | Free | Standard | $15.00 | Nov 3, 2026 |
-| [HubSpot + Mailchimp](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/) | Native | Standard | Free | $20.00 | Nov 3, 2026 (Mailchimp plan unconfirmed) |
 | [QuickBooks + Mailchimp](https://stackcostmatrix.com/stack/quickbooks-and-mailchimp/) | Native | Free | Simple Start | $38.00 | Nov 3, 2026 |
 | [Mailchimp + Calendly](https://stackcostmatrix.com/stack/mailchimp-and-calendly/) | Native | Free | Standard | $120.00 | Nov 8, 2026 |
-| [Monday.com + Mailchimp](https://stackcostmatrix.com/stack/monday-and-mailchimp/) | Native | Free | Standard | $140.00 | Nov 12, 2026 |
-| [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/) | Native | Free | Lite | $140.00 | Nov 3, 2026 |
+| [Monday.com + Mailchimp](https://stackcostmatrix.com/stack/monday-and-mailchimp/) | Native | Free | Standard | $140.00 | Dec 19, 2026 |
 | [Asana + Mailchimp](https://stackcostmatrix.com/stack/asana-and-mailchimp/) | Middleware Zapier Professional $29.99/mo | Essentials | Starter | $177.89 | Nov 3, 2026 |
 | [Mailchimp + Airtable](https://stackcostmatrix.com/stack/mailchimp-and-airtable/) | Middleware Make Core $10.59/mo | Essentials | Team | $263.59 | Nov 3, 2026 (Mailchimp plan unconfirmed) |
 | [Intercom + Mailchimp](https://stackcostmatrix.com/stack/intercom-and-mailchimp/) | Native | Free | Essential | $390.00 | Nov 12, 2026 |
+| [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/) | Native | Free | Growth | $390.00 | Dec 19, 2026 |
 | [Salesforce + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/) | Native | Standard | Professional | $1,270.00 | Nov 3, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: Mailchimp integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Mailchimp $1,270.00; Intercom + Mailchimp $390.00; Mailchimp + Airtable $263.59; Asana + Mailchimp $177.89; Monday.com + Mailchimp $140.00; Pipedrive + Mailchimp $140.00; Mailchimp + Calendly $120.00; QuickBooks + Mailchimp $38.00; HubSpot + Mailchimp $20.00; Stripe + Mailchimp $15.00; Mailchimp + Slack $0.00
+Chart: Mailchimp integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Mailchimp $1,270.00; Intercom + Mailchimp $390.00; Pipedrive + Mailchimp $390.00; Mailchimp + Airtable $263.59; Asana + Mailchimp $177.89; Monday.com + Mailchimp $140.00; Mailchimp + Calendly $120.00; QuickBooks + Mailchimp $38.00; Stripe + Mailchimp $15.00; HubSpot + Mailchimp $0.00; Mailchimp + Slack $0.00
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 
@@ -39,7 +39,7 @@ Image: [Mailchimp integration costs summary: 11 integrations priced, from $0 to 
 
 ## Which Mailchimp integrations force a plan upgrade?
 
-4 of the 11 integrations need a more expensive Mailchimp plan than Free, Mailchimp's cheapest plan with API access. The extra Mailchimp cost at 10 seats: HubSpot + Mailchimp needs Standard (+$20.00/mo); Salesforce + Mailchimp needs Standard (+$20.00/mo); Asana + Mailchimp needs Essentials (+$13.00/mo); Mailchimp + Airtable needs Essentials (+$13.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index, and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) prices any pair at your team size.
+3 of the 11 integrations need a more expensive Mailchimp plan than Free, Mailchimp's cheapest plan with API access. The extra Mailchimp cost at 10 seats: Salesforce + Mailchimp needs Standard (+$20.00/mo); Asana + Mailchimp needs Essentials (+$13.00/mo); Mailchimp + Airtable needs Essentials (+$13.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index, and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) prices any pair at your team size.
 
 ## Which Mailchimp integrations need Make or Zapier?
 
@@ -54,9 +54,9 @@ Which Mailchimp plans include API access and webhooks?
 | Plan | Price | API access | Webhooks | Integrations that need it |
 | --- | --- | --- | --- | --- |
 | Essentials | $13/mo | Yes Verified Nov 3, 2026 | No Verified Nov 3, 2026 | 2 |
-| Standard | $20/mo | Yes Verified Nov 3, 2026 | Yes Verified Nov 3, 2026 | 2 |
+| Standard | $20/mo | Yes Verified Nov 3, 2026 | Yes Verified Nov 3, 2026 | 1 |
 | Premium | $350/mo | Not checked here (no pair needs this plan) | Not checked here (no pair needs this plan) | 0 |
-| Free | Free | Yes Verified Nov 3, 2026 | No Verified Nov 3, 2026 | 7 |
+| Free | Free | Yes Verified Nov 3, 2026 | No Verified Nov 3, 2026 | 8 |
 
 ## Vendor sources
 
@@ -90,7 +90,7 @@ Full 20-tool source index: [About StackCostMatrix →](https://stackcostmatrix.c
 
 ### Which Mailchimp plan do I need for integrations?
 
-Of the 11 Mailchimp integrations in this index, 2 work on Mailchimp's Essentials plan. The rest need a higher plan: Slack needs Mailchimp Free; Stripe needs Mailchimp Free; HubSpot needs Mailchimp Standard; QuickBooks Online needs Mailchimp Free; Calendly needs Mailchimp Free; Monday.com needs Mailchimp Free; Pipedrive needs Mailchimp Free; Intercom needs Mailchimp Free; Salesforce Sales Cloud needs Mailchimp Standard. Each pair's calculator shows the exact minimum plan on both sides.
+Of the 11 Mailchimp integrations in this index, 2 work on Mailchimp's Essentials plan. The rest need a higher plan: HubSpot needs Mailchimp Free; Slack needs Mailchimp Free; Stripe needs Mailchimp Free; QuickBooks Online needs Mailchimp Free; Calendly needs Mailchimp Free; Monday.com needs Mailchimp Free; Intercom needs Mailchimp Free; Pipedrive needs Mailchimp Free; Salesforce Sales Cloud needs Mailchimp Standard. Each pair's calculator shows the exact minimum plan on both sides.
 
 ### Which Mailchimp integrations need Zapier or Make?
 
@@ -98,4 +98,4 @@ Of the 11 Mailchimp integrations in this index, 2 work on Mailchimp's Essentials
 
 ### How much does a Mailchimp integration cost for a 10-person team?
 
-Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $0.00 (Mailchimp + Slack) to $1,270.00 (Salesforce + Mailchimp), at monthly-billing prices.
+Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $0.00 (HubSpot + Mailchimp) to $1,270.00 (Salesforce + Mailchimp), at monthly-billing prices.
