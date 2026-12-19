@@ -11,13 +11,11 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Notifications and record actions work on HubSpot's free CRM and Slack's free plan; custom Slack messages from workflows need a HubSpot Professional subscription (from $50 per seat a month). Requires HubSpot on the 'Free' plan and Slack on the 'Free' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the HubSpot + Slack integration works
+## How to connect HubSpot and Slack
 
-**Does HubSpot integrate with Slack?** Yes. The HubSpot app for Slack works on every HubSpot plan, including the free CRM: it sends HubSpot notifications to Slack and lets your team turn Slack messages into HubSpot tasks, tickets or notes.
-
-The HubSpot app for Slack sends HubSpot notifications such as reminders, mentions and form submissions to Slack, and lets your team turn Slack messages into HubSpot tasks, tickets or notes. It's available on every HubSpot plan, including the free CRM.
+**Does HubSpot integrate with Slack?** Yes. The HubSpot app for Slack, built by HubSpot, sends HubSpot notifications into Slack and lets your team work with HubSpot records without leaving Slack — for example turning a Slack message into a HubSpot task, ticket or note, and using slash commands to search and share records. You must be an administrator of the Slack workspace to install it, and only one Slack workspace can be connected to HubSpot through this integration.
 
 [Setup guide: HubSpot: Connect HubSpot and Slack ↗](https://knowledge.hubspot.com/integrations/how-do-i-use-the-slack-integration)
 
@@ -29,16 +27,25 @@ Diagram: how HubSpot and Slack connect, a native app. Drawn from the facts on th
 
 ### How do you set up HubSpot + Slack?
 
-1. Make sure you're a Super Admin (or have App Marketplace permissions) in HubSpot and an admin of the Slack workspace.
-2. In HubSpot, click the Marketplace icon, open HubSpot Marketplace, search for Slack and click Install.
-3. Review the requested permissions in Slack and allow access.
-4. If your HubSpot email differs from your Slack email, HubSpot asks you to map the two: enter your Slack email, click Verify in Slack, then click Verify in the message the HubSpot app sends you in Slack.
+1. Make sure you are an administrator for the Slack workspace you want to install the integration for; if not, ask your Slack administrator for access.
+2. In HubSpot, click the Marketplace icon in the top navigation bar, then select HubSpot Marketplace.
+3. Search for and select Slack.
+4. Click Install. You are redirected to Slack in a new browser tab.
+5. Review the requested permissions, then click Allow. You are redirected back to HubSpot, and Slack emails you confirmation that the HubSpot app is installed.
+6. If your HubSpot email differs from your Slack email, map them when prompted: enter your Slack email address, click Verify in Slack, then click Verify in the message the HubSpot app sends you in Slack (confirm within 24 hours).
+7. To check or change the mapping later, go to Settings > Integrations > Connected Apps > Slack > Settings tab > User mappings.
 
-Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/integrations/how-do-i-use-the-slack-integration), read Nov 10, 2026.
+Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/integrations/how-do-i-use-the-slack-integration), read Dec 19, 2026.
 
-**Limitations:** One Slack workspace can connect per HubSpot account, private channels need the app added to each one, and custom Slack messages sent from HubSpot workflows need a Professional or Enterprise subscription because workflows do. Slack's free plan allows up to 10 app installations.
+### What syncs between HubSpot and Slack, and its limits
 
-Sources (checked Nov 3, 2026; setup guide read again for the steps on Nov 10, 2026): [HubSpot: Connect HubSpot and Slack ↗](https://knowledge.hubspot.com/integrations/how-do-i-use-the-slack-integration) · [HubSpot Marketplace: Slack ↗](https://ecosystem.hubspot.com/marketplace/listing/slack) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
+This is a two-way working integration rather than a record sync: HubSpot notifications (such as reminders, mentions, form submissions and live chat) arrive in Slack, while Slack messages can become HubSpot tasks, tickets or notes and records can be viewed, created and updated from Slack. HubSpot requests access to public and private channel content to support live chat with website visitors, Slack member information to associate Slack actions with the correct HubSpot user, and uses reactions for live-chat message status. Only one Slack workspace connects per HubSpot account, although Slack Connect channels can be used in the integration. Notifications go to the Slack account your HubSpot user is mapped to, so unmapped or mismatched emails mean missed notifications. On Slack Free, the app counts toward the limit of 10 third-party or custom app installations, and free workspaces keep only 90 days of searchable message and file history. Turning on Slack's Approved Apps setting prevents non-administrators from removing the HubSpot app and disconnecting the integration unexpectedly.
+
+### What it costs to connect HubSpot and Slack
+
+This connection runs on HubSpot Free plus Slack Free, $0/mo for 10 seats, and nothing in the vendor docs checked contradicts a free-tier setup. The practical ceiling is Slack Free's 10-app limit rather than a paywall on the connector itself. Model your own team size in the [HubSpot + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=slack&seats=10).
+
+Sources (checked Dec 19, 2026): [HubSpot: Connect HubSpot and Slack ↗](https://knowledge.hubspot.com/integrations/how-do-i-use-the-slack-integration) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -80,7 +87,7 @@ Image: [HubSpot + Slack integration cost summary: $0 a month for 10 seats, nothi
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -148,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 HubSpot + Slack is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

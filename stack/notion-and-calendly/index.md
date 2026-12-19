@@ -141,7 +141,7 @@ Embedding doesn't sync bookings. Logging meetings in a Notion database needs Mak
 
 More integrations for the same two tools, each with its connection type and what it costs a 10-person team. The full lists: [all 7 Notion integrations](https://stackcostmatrix.com/notion-integrations-cost/) and [all 10 Calendly integrations](https://stackcostmatrix.com/calendly-integrations-cost/).
 
-- [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/): Native, $254.90 a month for 10 seats
+- [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/): Native, $374.90 a month for 10 seats
 - [Slack + Notion](https://stackcostmatrix.com/stack/slack-and-notion/): Native, $120.00 a month for 10 seats
 - [ClickUp + Notion](https://stackcostmatrix.com/stack/clickup-and-notion/): Native, $120.00 a month for 10 seats
 - [Xero + Calendly](https://stackcostmatrix.com/stack/xero-and-calendly/): Middleware, $176.99 a month for 10 seats

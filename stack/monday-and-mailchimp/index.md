@@ -11,15 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 monday.com's own Mailchimp integration adds Mailchimp subscribers to boards, turns board contacts into subscribers and posts campaign stats; Mailchimp lists it as free, and monday.com's integrations start on its Standard plan. Requires Monday.com on the 'Standard' plan and Mailchimp on the 'Free' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Monday.com + Mailchimp integration works
+## How to connect Monday.com and Mailchimp
 
-**Does Monday.com integrate with Mailchimp?** Yes. monday.com builds a Mailchimp integration that syncs leads and subscribers both ways and brings campaign notifications and stats into your boards. Mailchimp's directory lists it as free; on monday.com, integrations start on the Standard plan, with 250 integration actions a month.
+**Does Monday.com integrate with Mailchimp?** Yes. monday.com builds a Mailchimp integration, set up per board from recipe templates: new Mailchimp subscribers can become board items, email addresses on a board can be added to a Mailchimp list, and campaign statistics can land on the board after a send. The catch is volume — integrations start on monday.com's Standard plan with 250 integration actions a month for the whole account, and monday.com itself warns that a daily two-way sync may not fit that allowance.
 
-From a board's integrations section you connect Mailchimp and pick a recipe: add new Mailchimp subscribers to monday.com, turn contacts and incoming leads on a board into Mailchimp subscribers, or get notified with stats after a campaign is sent.
-
-[Setup guide: monday.com: Mailchimp integration ↗](https://monday.com/integrations/mailchimp)
+[Setup guide: https://support.monday.com/hc/en-us/articles/360002427080-Mailchimp-Integration ↗](https://support.monday.com/hc/en-us/articles/360002427080-Mailchimp-Integration)
 
 Diagram of how Monday.com and Mailchimp connect. Monday.com: Standard plan · $140/mo for 10 seats. Mailchimp: Free plan · $0/mo for 10 seats. Both ways: leads and subscribers. Mailchimp to Monday.com: campaign notifications and stats. Native app, 2-way, no connector fee.
 
@@ -29,15 +27,22 @@ Diagram: how Monday.com and Mailchimp connect, a native app. Drawn from the fact
 
 ### How do you set up Monday.com + Mailchimp?
 
-1. In monday.com, open the board's integrations section.
-2. Connect your Mailchimp account.
-3. Set up the recipe that fits your use case, such as adding new subscribers to the board.
+1. Open the board you want to connect and click Integrate at the upper right. On the board's automation page, open the Create tab and search for Mailchimp, or click the Mailchimp integration banner to see its templates.
+2. Pick a template — for example, "When contact is subscribed to this list, create an item in this group", or the template that adds an email from a board column to a Mailchimp list.
+3. Connect the accounts when prompted: log in with your Mailchimp credentials and click Allow to authorize monday.com to access your Mailchimp account.
+4. Fill in the template — which Mailchimp list, which board group the items or statistics go to, and for campaign stats, how long after sending to measure (hours, days or weeks) — then save/update the automation. You can set up several automations, for example to track different stages of the same campaign.
 
-Steps follow [Mailchimp's setup guide ↗](https://mailchimp.com/integrations/monday/), read Nov 12, 2026.
+Steps follow [Mailchimp's setup guide ↗](https://mailchimp.com/integrations/monday/), read Dec 19, 2026.
 
-**Limitations:** monday.com's Basic plan doesn't include integrations; Standard includes 250 integration actions a month and Pro 25,000, so a busy list may need Pro. monday.com's help centre can't be read from here, so the recipes come from monday.com's and Mailchimp's listing pages. Neither names a Mailchimp plan, so this page uses Mailchimp Free.
+### What syncs between Monday.com and Mailchimp, and its limits
 
-Sources (checked Nov 12, 2026): [monday.com: Mailchimp integration ↗](https://monday.com/integrations/mailchimp) · [Mailchimp: monday.com integration ↗](https://mailchimp.com/integrations/monday/) · [monday.com: Pricing ↗](https://monday.com/pricing)
+Subscribers flow into monday.com as new items in the group you chose; in the other direction, an email added to (or changed in) a board's Email Column creates a contact in the chosen Mailchimp list. Campaign statistics arrive as an item, with the stats in the item's updates section, some time after the campaign is sent. Two limits matter. First, the email-to-list template adds only the email address: if the Mailchimp list has other required fields (merge fields), the template will not work. Second, actions: automations and integrations are only available on Standard and up; Standard includes 250 automation actions and 250 integration actions per month per account, Pro raises both to 25,000, and monday.com notes 250 actions is typically exhausted within days for accounts that notify multiple people or map multiple columns. Mailchimp's directory lists the integration itself as free.
+
+### What it costs to connect Monday.com and Mailchimp
+
+This page models Monday.com Standard and Mailchimp Free at $140/mo for 10 seats. That total holds only while 250 integration actions a month covers your list growth and campaign volume; a busy list is the realistic reason this pair ends up on Monday.com Pro instead. Model your own team size in the [Monday.com + Mailchimp integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=monday&b=mailchimp&seats=10).
+
+Sources (checked Dec 19, 2026): [https://support.monday.com/hc/en-us/articles/360002427080-Mailchimp-Integration ↗](https://support.monday.com/hc/en-us/articles/360002427080-Mailchimp-Integration) · [https://support.monday.com/hc/en-us/articles/360002826680-Automations-and-integrations-pricing ↗](https://support.monday.com/hc/en-us/articles/360002826680-Automations-and-integrations-pricing) · [Mailchimp: monday.com integration ↗](https://mailchimp.com/integrations/monday/)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -79,7 +84,7 @@ Image: [Monday.com + Mailchimp integration cost summary: $140 a month for 10 sea
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -147,7 +152,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Monday.com + Mailchimp is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

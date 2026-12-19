@@ -11,13 +11,11 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 HubSpot's own QuickBooks Online integration syncs contacts, products and invoices on every HubSpot plan, including the free CRM, and shows QuickBooks payments on HubSpot deals; it supports U.S. QuickBooks accounts only. Requires HubSpot on the 'Free' plan and QuickBooks Online on the 'Simple Start' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 4, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026) · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026) · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the HubSpot + QuickBooks Online integration works
+## How to connect HubSpot and QuickBooks Online
 
-**Does HubSpot integrate with QuickBooks Online?** Yes. HubSpot builds a QuickBooks Online integration, available on every HubSpot plan including the free CRM, that keeps customers, products, invoices and payments aligned between the two.
-
-Once connected, contacts, products and invoices sync between HubSpot and QuickBooks Online according to your sync settings, and you can see QuickBooks payment information on the related HubSpot deals. Products are matched on their SKU, so products without one aren't synced by default.
+**Does HubSpot integrate with QuickBooks Online?** Yes. HubSpot builds its own QuickBooks Online app, installed from the HubSpot Marketplace. It syncs contacts with QuickBooks customers, products with Products & Services, invoices, and credit memos, in the direction you choose for each object, and shows QuickBooks payment information on related HubSpot deals.
 
 [Setup guide: HubSpot: Connect HubSpot and QuickBooks Online ↗](https://knowledge.hubspot.com/integrations/connect-hubspot-and-quickbooks-online)
 
@@ -29,16 +27,25 @@ Diagram: how HubSpot and QuickBooks Online connect, a native app. Drawn from the
 
 ### How do you set up HubSpot + QuickBooks Online?
 
-1. Make sure you're a Super Admin or have App Marketplace permissions in HubSpot.
-2. In HubSpot, click the Marketplace icon, select HubSpot Marketplace, search for QuickBooks Online and click Install.
-3. Click Connect to QuickBooks Online and log in with your QuickBooks details.
-4. Choose your sync settings and review the mapped fields.
+1. In HubSpot, click the Marketplace icon in the top navigation bar and select HubSpot Marketplace.
+2. Search for QuickBooks Online, select the app, and click Install.
+3. Click Connect to QuickBooks Online and enter your QuickBooks Online login details. A QuickBooks sandbox account cannot be connected.
+4. Go to Settings > Integrations > Connected apps, click QuickBooks Online, and open the CRM syncs tab.
+5. Click Set up your sync, choose the QuickBooks Online object to sync (the HubSpot object updates automatically), and use the sync-direction arrows to pick one-way or two-way.
+6. Click Next, choose data conflict resolution (HubSpot data wins, or QuickBooks Online data wins), review the mapped fields and switch off any you do not want synced.
+7. Review the recommended filters on the Limit screen, then turn the sync on. Repeat for each object you want to sync.
 
-Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/integrations/connect-hubspot-and-quickbooks-online), read Nov 10, 2026.
+Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/integrations/connect-hubspot-and-quickbooks-online), read Dec 19, 2026.
 
-**Limitations:** The integration doesn't yet support non-U.S. QuickBooks Online accounts. Some edits to invoices created in HubSpot, such as adding or removing line items, changing prices or adding tax, have to be made in HubSpot, or the invoice fails to sync. Adding your own field mappings needs Data Hub Starter or higher.
+### What syncs between HubSpot and QuickBooks Online, and its limits
 
-Sources (checked Nov 4, 2026; setup guide read again for the steps on Nov 10, 2026): [HubSpot: Connect HubSpot and QuickBooks Online ↗](https://knowledge.hubspot.com/integrations/connect-hubspot-and-quickbooks-online)
+The sync pairs are Contact ⇔ Customer, Product ⇔ Products & Services, Invoice ⇔ Invoice, and Credit Memos ⇔ Credit Memos. HubSpot recommends syncing products one-way from QuickBooks Online to HubSpot; products are matched on SKU, and by default only products with an SKU sync. After the first sync, changes from HubSpot are detected within a few minutes and changes from QuickBooks every 30 minutes; a Sync now button forces an update. Limits that matter: the integration does not yet support non-U.S. QuickBooks Online accounts. Some edits to HubSpot-created invoices — adding or removing line items, changing pricing, removing a payment, adding tax — cannot be made in QuickBooks Online and must be made in HubSpot or the invoice fails to sync. Payments applied to more than one invoice do not sync to HubSpot, and only payments created after you connect the app sync. Adding your own field mappings needs Data Hub Starter, Professional, or Enterprise.
+
+### What it costs to connect HubSpot and QuickBooks Online
+
+Minimum plans on this page: HubSpot Free ($0) and QuickBooks Online Simple Start ($38/mo in the site data). For 10 seats the total is $38/mo, with no connector fee, because QuickBooks is priced per company, not per seat. The hidden costs are the U.S.-only account restriction and Data Hub if you need custom field mappings. Model your own team size in the [HubSpot + QuickBooks Online integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=quickbooks&seats=10).
+
+Sources (checked Dec 19, 2026): [HubSpot: Connect HubSpot and QuickBooks Online ↗](https://knowledge.hubspot.com/integrations/connect-hubspot-and-quickbooks-online)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -80,7 +87,7 @@ Image: [HubSpot + QuickBooks Online integration cost summary: $38 a month for 10
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 4, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Plan requirements
 
@@ -148,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 HubSpot + QuickBooks Online is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 4, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 
