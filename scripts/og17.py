@@ -87,6 +87,15 @@ def cards():
     out["integration-tax-2026"] = (f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}body{{padding:36px 64px 40px}}h1{{font-size:50px;margin:4px 0 0}}.k{{font-size:24px}}</style></head><body>'
                                    f'<div class="top"><img src="%%LOGO%%">StackCostMatrix</div>'
                                    f'<div><div class="k">The Integration Tax 2026, for 10 seats</div><h1>The most expensive SaaS integrations to connect</h1></div>{bars}</body></html>')
+    # versus-cost pages (2026-12-19): choosing one tool, priced at the working tier
+    for key, title, items in [
+        ("hubspot-vs-salesforce-cost", "HubSpot vs Salesforce", [("$90 vs $100", "Professional vs Pro Suite, per seat", False), ("+$25/user", "Salesforce API add-on on Pro Suite", True), ("$20 vs $25", "Starter list prices, per seat", False)]),
+        ("asana-vs-monday-cost", "Asana vs Monday.com", [("$10.99 vs $12", "Starter vs Standard, per seat", False), ("250 actions", "Monday Standard automation cap", True), ("Unlimited", "Asana Starter automations", False)]),
+        ("quickbooks-vs-xero-cost", "QuickBooks vs Xero", [("$85 vs $59", "Essentials vs Growing, a month", False), ("3-user cap", "QuickBooks Essentials", True), ("Unlimited users", "every Xero plan", False)]),
+        ("clickup-vs-monday-cost", "ClickUp vs Monday.com", [("$17 vs $12", "Business vs Standard, per seat", False), ("10-seat bucket", "Monday bills 7 people for 10", True), ("Exact seats", "ClickUp billing", False)]),
+    ]:
+        if os.path.exists(f"{key}/index.html"):
+            out[key] = page("Versus cost, 2026", title, boxes(items), small=True)
     # the site's own share image (og-image.png), for the homepage and pages without a card
     n_extra = sum(1 for _, d, v in pairs if v["UP"] > 0.004); n_tools = len({t["slug"] for _, d, v in pairs for t in d["tools"]})
     out[HOME] = page("An independent price index, checked on each vendor's own pages", "What a SaaS integration really costs", boxes([

@@ -19,14 +19,14 @@ Which Salesforce plans include API access and webhooks?
 | --- | --- | --- | --- | --- | --- |
 | Starter | $25/seat/mo | No | N/A (no API access) | No | — |
 | Professional | $100/seat/mo | Add-on API add-on, sold through a Salesforce account executive (modeled here at $25/user) | 100,000 + 1,000 per Salesforce license / 24 h (with API access) | No Change Data Capture isn't available on Professional | — |
-| Enterprise | $165/seat/mo | Yes | 100,000 + 1,000 per Salesforce license / 24 h | Yes Change Data Capture (change events) | — |
-| Unlimited | $330/seat/mo | Yes | 100,000 + 5,000 per Salesforce license / 24 h | Yes Change Data Capture (change events) | — |
+| Enterprise | $195/seat/mo | Yes | 100,000 + 1,000 per Salesforce license / 24 h | Yes Change Data Capture (change events) | — |
+| Unlimited | $395/seat/mo | Yes | 100,000 + 5,000 per Salesforce license / 24 h | Yes Change Data Capture (change events) | — |
 
 Salesforce publishes annual-billing rates only, so prices are per month, billed annually.
 
 Each user also needs the "API Enabled" permission; without org API access Salesforce returns API\_DISABLED\_FOR\_ORG. Limits apply to the whole org, not per user, and you can buy extra API calls. For 10 Salesforce licenses that's 110,000 calls a day on Enterprise and 150,000 on Unlimited.
 
-Chart: Salesforce plans: monthly price for 10 seats and whether the API is included: Starter (no API) $250.00; Professional (API as a paid add-on) $1,250.00; Enterprise (API included) $1,650.00; Unlimited (API included) $3,300.00
+Chart: Salesforce plans: monthly price for 10 seats and whether the API is included: Starter (no API) $250.00; Professional (API as a paid add-on) $1,250.00; Enterprise (API included) $1,950.00; Unlimited (API included) $3,950.00
 
 Salesforce monthly price for 10 seats by plan. Green: API included; amber: paid add-on (included in the bar); grey: no API.
 

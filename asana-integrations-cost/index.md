@@ -96,3 +96,7 @@ Of the 10 Asana integrations in this index, 9 work on Asana's Starter plan. The 
 ### How much does a Asana integration cost for a 10-person team?
 
 Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $134.90 (Asana + Slack) to $1,554.90 (Asana + Salesforce), at monthly-billing prices.
+
+## Compare costs
+
+Choosing between tools instead of connecting them? See [Asana vs Monday.com cost](https://stackcostmatrix.com/asana-vs-monday-cost/) for the true price at 5, 10 and 25 seats.

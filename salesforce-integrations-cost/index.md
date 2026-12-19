@@ -17,21 +17,21 @@ Complete 2026 Salesforce Integration Cost & API Tier Matrix
 
 | Integration | Type | API add-on needed? | 10-seat total | Checked |
 | --- | --- | --- | --- | --- |
-| [Salesforce + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | No — needs Enterprise (API included) | $1,737.50 | Nov 3, 2026 |
+| [Salesforce + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | No — needs Enterprise (API included) | $2,037.50 | Nov 3, 2026 |
 | [Salesforce + Stripe](https://stackcostmatrix.com/stack/salesforce-and-stripe/) | Native | Yes — +$25/user/mo on Professional | $1,250.00 | Nov 3, 2026 |
 | [Salesforce + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/) | Native | Yes — +$25/user/mo on Professional | $1,270.00 | Nov 3, 2026 |
 | [Salesforce + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/) | Native | Yes — +$25/user/mo on Professional | $1,800.00 | Dec 19, 2026 |
 | [Salesforce + HubSpot](https://stackcostmatrix.com/stack/hubspot-and-salesforce/) | Native | Yes — +$25/user/mo on Professional | $1,750.00 | Nov 3, 2026 |
 | [Salesforce Sales Cloud + QuickBooks Online](https://stackcostmatrix.com/stack/salesforce-and-quickbooks/) | Middleware | Yes — +$25/user/mo on Professional | $1,298.59 | Dec 19, 2026 |
 | [Pipedrive + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/pipedrive-and-salesforce/) | Middleware | Yes — +$25/user/mo on Professional | $1,400.59 | Nov 4, 2026 |
-| [Salesforce Sales Cloud + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/) | Native | No — needs Enterprise (API included) | $1,850.00 | Nov 12, 2026 |
+| [Salesforce Sales Cloud + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/) | Native | No — needs Enterprise (API included) | $2,150.00 | Nov 12, 2026 |
 | [Intercom + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/intercom-and-salesforce/) | Native | Yes — +$25/user/mo on Professional | $2,240.00 | Nov 12, 2026 |
 | [Asana + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/asana-and-salesforce/) | Native | Yes — +$25/user/mo on Professional | $1,554.90 | Nov 12, 2026 |
 | [Salesforce Sales Cloud + Airtable](https://stackcostmatrix.com/stack/salesforce-and-airtable/) | Native | Yes — +$25/user/mo on Professional | $1,790.00 | Nov 12, 2026 |
 | [Salesforce Sales Cloud + Xero](https://stackcostmatrix.com/stack/salesforce-and-xero/) | Middleware | Yes — +$25/user/mo on Professional | $1,287.59 | Dec 19, 2026 |
 | [ClickUp + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/clickup-and-salesforce/) | Middleware | Yes — +$25/user/mo on Professional | $1,260.59 | Nov 12, 2026 |
 
-Chart: Salesforce integration costs: monthly cost for 10 seats on the plans each integration needs: Intercom + Salesforce Sales Cloud $2,240.00; Salesforce Sales Cloud + Calendly $1,850.00; Salesforce Sales Cloud + Zendesk $1,800.00; Salesforce Sales Cloud + Airtable $1,790.00; HubSpot + Salesforce Sales Cloud $1,750.00; Salesforce Sales Cloud + Slack $1,737.50; Asana + Salesforce Sales Cloud $1,554.90; Pipedrive + Salesforce Sales Cloud $1,400.59; Salesforce Sales Cloud + QuickBooks Online $1,298.59; Salesforce Sales Cloud + Xero $1,287.59; Salesforce Sales Cloud + Mailchimp $1,270.00; ClickUp + Salesforce Sales Cloud $1,260.59; Salesforce Sales Cloud + Stripe $1,250.00
+Chart: Salesforce integration costs: monthly cost for 10 seats on the plans each integration needs: Intercom + Salesforce Sales Cloud $2,240.00; Salesforce Sales Cloud + Calendly $2,150.00; Salesforce Sales Cloud + Slack $2,037.50; Salesforce Sales Cloud + Zendesk $1,800.00; Salesforce Sales Cloud + Airtable $1,790.00; HubSpot + Salesforce Sales Cloud $1,750.00; Asana + Salesforce Sales Cloud $1,554.90; Pipedrive + Salesforce Sales Cloud $1,400.59; Salesforce Sales Cloud + QuickBooks Online $1,298.59; Salesforce Sales Cloud + Xero $1,287.59; Salesforce Sales Cloud + Mailchimp $1,270.00; ClickUp + Salesforce Sales Cloud $1,260.59; Salesforce Sales Cloud + Stripe $1,250.00
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 
@@ -107,3 +107,7 @@ On Professional, yes: in this index Professional ($100/user/month) needs a $25/u
 ### What's the cheapest way to integrate Salesforce with other tools?
 
 Salesforce Starter has no API access in this index, so middleware can't run on it either. The cheapest API-capable setup is usually Professional plus the $25/user add-on; Slack is the exception, because Salesforce's current Slack app needs Enterprise. Each calculator below compares native and middleware totals at your team size.
+
+## Compare costs
+
+Choosing between tools instead of connecting them? See [HubSpot vs Salesforce cost](https://stackcostmatrix.com/hubspot-vs-salesforce-cost/) for the true price at 5, 10 and 25 seats.

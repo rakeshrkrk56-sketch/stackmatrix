@@ -5,7 +5,7 @@
 # After it prints BUILD OK, run: bash scripts/check_all.sh
 set -u
 cd "$(dirname "$0")/.."
-STEPS=("pairfix.py apply" prices27.py polish32.py hubs.py apipages.py hspro.py research.py calculator.py ui13.py homefaq.py polish18.py polish19.py polish20.py polish21.py polish22.py polish26.py polish30.py polish31.py links24.py about25.py "analytics29.py text" og17.py ux18.py site16.py agent17.py "analytics29.py tag" sitemap16.py security.py)
+STEPS=("pairfix.py apply" prices27.py polish32.py polish33.py hubs.py apipages.py hspro.py research.py calculator.py ui13.py homefaq.py polish18.py polish19.py polish20.py polish21.py polish22.py polish26.py polish30.py polish31.py links24.py versus.py about25.py "analytics29.py text" og17.py ux18.py site16.py agent17.py "analytics29.py tag" sitemap16.py security.py)
 run() {
   for c in "${STEPS[@]}"; do
     out=$(python3 scripts/$c 2>&1) || { echo "FAILED: $c"; echo "$out" | tail -15; return 1; }

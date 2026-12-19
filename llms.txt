@@ -34,6 +34,13 @@ Costs are for a 10-person team at monthly-billing list prices unless a page says
 - [Zendesk Integration Costs (2026): Plans & Hidden Fees](https://stackcostmatrix.com/zendesk-integrations-cost/)
 - [CRM integration pricing guide](https://stackcostmatrix.com/crm-integration-pricing-guide/)
 
+## Versus cost (choosing one tool)
+
+- [HubSpot vs Salesforce Cost (2026): Which CRM Is Cheaper?](https://stackcostmatrix.com/hubspot-vs-salesforce-cost/)
+- [Asana vs Monday.com Cost (2026): Which Is Cheaper per Seat?](https://stackcostmatrix.com/asana-vs-monday-cost/)
+- [QuickBooks vs Xero Cost (2026): Which Is Cheaper for Small Business?](https://stackcostmatrix.com/quickbooks-vs-xero-cost/)
+- [ClickUp vs Monday.com Cost (2026): Seat Buckets vs Exact Seats](https://stackcostmatrix.com/clickup-vs-monday-cost/)
+
 ## API and webhook access by plan
 
 - [ActiveCampaign API & Webhook Access by Plan (2026)](https://stackcostmatrix.com/activecampaign-api-access/)
@@ -120,10 +127,10 @@ Costs are for a 10-person team at monthly-billing list prices unless a page says
 - [QuickBooks Online + Mailchimp](https://stackcostmatrix.com/stack/quickbooks-and-mailchimp/): native, needs QuickBooks Online Simple Start + Mailchimp Free, $38/mo for 10 seats
 - [QuickBooks Online + Slack](https://stackcostmatrix.com/stack/quickbooks-and-slack/): middleware, needs QuickBooks Online Simple Start + Slack Free, $67.99/mo for 10 seats
 - [Salesforce Sales Cloud + Airtable](https://stackcostmatrix.com/stack/salesforce-and-airtable/): native, needs Salesforce Sales Cloud Professional + Airtable Business, $1,790/mo for 10 seats
-- [Salesforce Sales Cloud + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/): native, needs Salesforce Sales Cloud Enterprise + Calendly Teams, $1,850/mo for 10 seats
+- [Salesforce Sales Cloud + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/): native, needs Salesforce Sales Cloud Enterprise + Calendly Teams, $2,150/mo for 10 seats
 - [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/): native, needs Salesforce Sales Cloud Professional + Mailchimp Standard, $1,270/mo for 10 seats
 - [Salesforce Sales Cloud + QuickBooks Online](https://stackcostmatrix.com/stack/salesforce-and-quickbooks/): middleware, needs Salesforce Sales Cloud Professional + QuickBooks Online Simple Start, $1,298.59/mo for 10 seats
-- [Salesforce Sales Cloud + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/): native, needs Salesforce Sales Cloud Enterprise + Slack Pro, $1,737.5/mo for 10 seats
+- [Salesforce Sales Cloud + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/): native, needs Salesforce Sales Cloud Enterprise + Slack Pro, $2,037.5/mo for 10 seats
 - [Salesforce Sales Cloud + Stripe](https://stackcostmatrix.com/stack/salesforce-and-stripe/): native, needs Salesforce Sales Cloud Professional + Stripe Standard, $1,250/mo for 10 seats
 - [Salesforce Sales Cloud + Xero](https://stackcostmatrix.com/stack/salesforce-and-xero/): middleware, needs Salesforce Sales Cloud Professional + Xero Early, $1,287.59/mo for 10 seats
 - [Salesforce Sales Cloud + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/): native, needs Salesforce Sales Cloud Professional + Zendesk Suite Team, $1,800/mo for 10 seats
