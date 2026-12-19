@@ -38,7 +38,7 @@ Image: [Asana integration costs summary: 10 integrations priced, from $134.90 to
 
 ## Which Asana integrations force a plan upgrade?
 
-1 of the 10 integrations needs a more expensive Asana plan than Starter, Asana's cheapest plan with API access. The extra Asana cost at 10 seats: Asana + Salesforce needs Advanced (+$170.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index.
+1 of the 10 integrations needs a more expensive Asana plan than Starter, Asana's cheapest plan with API access. The extra Asana cost at 10 seats: Asana + Salesforce needs Advanced (+$170.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index, and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) prices any pair at your team size.
 
 ## Which Asana integrations need Make or Zapier?
 

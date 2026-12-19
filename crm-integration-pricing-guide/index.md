@@ -79,7 +79,7 @@ The 14 most expensive of 37 integrations. Monthly cost for 10 seats, both tools 
 
 Image: [CRM integration costs for HubSpot, Salesforce and Pipedrive summary: 37 integrations priced, from $0 to $2,240 a month for 10 seats](https://stackcostmatrix.com/og/crm-integration-pricing-guide.jpg)
 
-Related research: the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs in the index.
+Related research: the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/), the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs in the index and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/), which prices any pair of tools at your team size.
 
 ## Verified pricing & API documentation sources
 

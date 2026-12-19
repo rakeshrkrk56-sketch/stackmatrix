@@ -39,7 +39,7 @@ Image: [Pipedrive integration costs summary: 11 integrations priced, from $140 t
 
 ## Which Pipedrive integrations force a plan upgrade?
 
-2 of the 11 integrations need a more expensive Pipedrive plan than Lite, Pipedrive's cheapest plan with API access. The extra Pipedrive cost at 10 seats: Pipedrive + Slack needs Growth (+$250.00/mo); ActiveCampaign + Pipedrive needs Growth (+$250.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index.
+2 of the 11 integrations need a more expensive Pipedrive plan than Lite, Pipedrive's cheapest plan with API access. The extra Pipedrive cost at 10 seats: Pipedrive + Slack needs Growth (+$250.00/mo); ActiveCampaign + Pipedrive needs Growth (+$250.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index, and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) prices any pair at your team size.
 
 ## Which Pipedrive integrations need Make or Zapier?
 

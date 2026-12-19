@@ -39,7 +39,7 @@ Monthly cost for 10 seats, both tools plus any connector. Navy bars are native i
 
 Image: [Salesforce integration costs summary: 13 integrations priced, from $1,250 to $2,240 a month for 10 seats](https://stackcostmatrix.com/og/salesforce-integrations-cost.jpg)
 
-Related research: the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), which sets HubSpot, Salesforce and Pipedrive side by side and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs in the index.
+Related research: the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), which sets HubSpot, Salesforce and Pipedrive side by side, the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs in the index and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/), which prices any pair of tools at your team size.
 
 ## Does Salesforce Professional need a paid API add-on?
 

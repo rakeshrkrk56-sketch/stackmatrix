@@ -42,7 +42,7 @@ The 14 most expensive of 16 integrations. Monthly cost for 10 seats, both tools 
 
 Image: [HubSpot integration costs summary: 16 integrations priced, from $0 to $1,750 a month for 10 seats](https://stackcostmatrix.com/og/hubspot-integrations-cost.jpg)
 
-Related research: the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), which sets HubSpot, Salesforce and Pipedrive side by side and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs in the index.
+Related research: the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), which sets HubSpot, Salesforce and Pipedrive side by side, the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs in the index and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/), which prices any pair of tools at your team size.
 
 ## Which HubSpot integrations need a Professional plan?
 

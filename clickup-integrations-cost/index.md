@@ -35,7 +35,7 @@ Image: [ClickUp integration costs summary: 7 integrations priced, from $0 to $1,
 
 ## Which ClickUp integrations force a plan upgrade?
 
-1 of the 7 integrations needs a more expensive ClickUp plan than Free, ClickUp's cheapest plan with API access. The extra ClickUp cost at 10 seats: HubSpot + ClickUp needs Core (+$120.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index.
+1 of the 7 integrations needs a more expensive ClickUp plan than Free, ClickUp's cheapest plan with API access. The extra ClickUp cost at 10 seats: HubSpot + ClickUp needs Core (+$120.00/mo). That gap is the hidden cost: you pay it every month even if you only wanted the integration. Each pair's "Hidden Cost Trap" box shows the full breakdown. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index, and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) prices any pair at your team size.
 
 ## Which ClickUp integrations need Make or Zapier?
 
