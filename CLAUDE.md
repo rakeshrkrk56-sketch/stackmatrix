@@ -6,7 +6,7 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
 ## What this is
 - https://stackcostmatrix.com: an independent index of what B2B software integrations really cost.
 - Static HTML, served by GitHub Pages straight from `main`. No build step, no framework.
-- 90 pair pages (`stack/<a>-and-<b>/`), 18 tool hubs, 18 API pages, a research report, guides. 134 pages in all.
+- 90 pair pages (`stack/<a>-and-<b>/`), 18 tool hubs, 18 API pages, a research report, an integration cost calculator, guides. 135 pages in all.
 - 18 tools, so 153 possible pairs; 90 are covered. The plan (owner agreed Nov 12, 2026): fill the grid in batches of
   15 to 25 verified pairs, one PR each, then add tools a few at a time (35 to 40 tools at most, not hundreds).
 
@@ -34,6 +34,7 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
 | New pairs, batches 1 and 2 (all their facts, steps and diagram labels) | `pairdata22.py`, `pairdata23.py`; pages built once by `newpairs22/23.py`, wired by `wire22/23.py` |
 | Diagram labels | `pairdata20.py` |
 | Hubs, API pages, HubSpot guide, report | `hubs.py`, `apipages.py` + `apidata.py`, `hspro.py`, `research.py` |
+| Integration cost calculator (`/integration-cost-calculator/`, embeddable) | `calculator.py` (dataset read from the pair pages' calc-data, so prices follow the pair pages) |
 | Theme, navigation, homepage chart and finder | `ui13.py` (see "Theme" in `scripts/README.md`) |
 | About page "How this site is made" (keep every sentence true) | `about25.py` |
 | Links between pages: related cards, link lists, guide tables, footer | `links24.py` (rules in `scripts/README.md`, "Links between pages"); checked by `linkcheck.py` |
@@ -298,3 +299,4 @@ rediscover it. Details live in `scripts/README.md`. Update the "State" section a
   is $0 extra) and, toggled on, measured over the cheapest plan of any kind instead of the cheapest API plan
   (the report's hidden-cost definition, `model.compute` UP). It now opens on UP with the toggle on; the JS
   bundle baseline matches. PR open, owner to merge.
+- Dec 19, 2026, later: `calculator.py` builds `/integration-cost-calculator/` (any two of the 18 tools, team size, required plans, connector fee, hidden cost, Make alternative, `?a=&b=&seats=` deep links, `?embed=1` iframe with attribution) from the pair pages' calc-data; pairs outside the 90 show a labelled unverified Make-route estimate. The report gained a calculator lead box and a "When middleware beats native" section (17 of 58 native pairs cheaper via Make on paper, Calendly counted at Standard because its webhooks need it); footer, homepage, hubs and the hand-written guides link to the calculator; sitemap 134 URLs. No price, requirement or checked date changed. PR open, owner to merge.

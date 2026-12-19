@@ -90,6 +90,41 @@ def legend(items):
     return '<div class="mt-4 flex flex-wrap items-center gap-4 text-xs text-slate-600">' + "".join(
         f'<span class="flex items-center gap-2"><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:{c}"></span>{esc(t)}</span>' for c, t in items) + "</div>"
 
+def mw_floor(D, slug):
+    """Cheapest plan a Make/Zapier route can use. Calendly's webhooks need Standard, so its free plan doesn't count."""
+    if slug == "calendly":
+        v = D["tools"][slug]["plans"]["Standard"]
+        return "Standard", cost(dict(tier_name="Standard", base=v.get("monthly_base_usd", 0),
+                                     perSeat=v.get("monthly_per_seat_usd", 0), minSeats=v.get("min_seats", 1)), slug)
+    return floor_plan(D, slug)
+
+def middleware_section(D, rows):
+    """Native pairs that are cheaper on paper via Make: cheapest connector-usable plans + Make Core."""
+    from model import MAKE_MONTHLY
+    native = [r for r in rows if r["native"]]
+    wins = []
+    for r in native:
+        alt = sum(mw_floor(D, x["slug"])[1] for x in r["parts"]) + MAKE_MONTHLY
+        if alt < r["total"] - 0.005:
+            wins.append((r, alt, r["total"] - alt))
+    wins.sort(key=lambda w: -w[2])
+    top = wins[:8]
+    trs = "".join(
+        f'<tr class="border-t border-slate-100"> <td class="px-4 py-3 font-medium"><a href="/stack/{r["slug"]}/" class="text-slate-900 hover:text-indigo-700">{esc(r["label"])}</a></td> '
+        f'{TD}{money(r["total"])}</td> {TD}{money(alt)}</td> {TD}<strong>{money(save)}</strong></td> </tr>'
+        for r, alt, save in top)
+    return (f'{H2}When middleware beats native</h2> '
+            f'{P}Native is usually sold as the grown-up option, but {len(wins)} of the {len(native)} native integrations in this index are cheaper on paper '
+            f'routed through Make: each tool stays on the cheapest plan a connector can use, plus Make Core at ${MAKE_MONTHLY} a month, instead of upgrading '
+            f'for the native connector. The biggest saving is {esc(wins[0][0]["label"])} at {money(wins[0][2])} a month for 10 seats. '
+            f'The trade-offs are real: sync is usually one-way per automation, connector bills grow with task volume, and a third party sits between your tools. '
+            f'The <a href="/integration-cost-calculator/" {LINK}>integration cost calculator</a> shows both routes for every pair at your team size.</p>'
+            f'<div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm"> <table class="spec-matrix w-full min-w-[560px] text-sm" style="font-variant-numeric:tabular-nums"> '
+            f'<thead class="bg-slate-50"> <tr class="text-left"> {TH}Integration</th> {TH}Native total / mo</th> {TH}Via Make / mo</th> {TH}Saving / mo</th> </tr> </thead> '
+            f'<tbody> {trs} </tbody> </table> </div> '
+            f'<p class="mt-3 text-sm text-slate-500">Top {len(top)} of {len(wins)}, 10 seats, monthly-billing list prices. Make Core task limits not modelled.</p>')
+
+
 def build():
     D, rows = dataset(); S = stats(rows)
     title = "The Integration Tax 2026: Hidden Costs of SaaS Integrations"
@@ -105,6 +140,11 @@ def build():
              tile("When a plan upgrade is forced", f"{rng}/mo", f"middle half of {S['forced']} integrations · median {money(S['forced_median'])} · 10 seats") +
              tile("When only a connector is needed", f"{crng}/mo", f"{S['conn_n']} integrations (Make, Zapier, Data Mapper)") +
              tile("Highest integration tax", f"{m0(S['max_tax'])}/mo", maxl) + ' </div>')
+
+    calc_box = ('<div class="mt-6 rounded-xl border border-indigo-200 bg-indigo-50 p-6"> <h2 class="text-lg font-bold">Check your pair</h2> '
+                '<p class="mt-2 text-sm leading-relaxed text-slate-700">The <a href="/integration-cost-calculator/" class="font-medium text-indigo-600 hover:underline">True Cost of Integration Calculator</a> '
+                'prices any two of the 18 tools at your team size: the plans the integration really needs, any connector fee, and the hidden cost. '
+                'It is free to embed on your own site with attribution.</p> </div>')
     # findings
     top_tool = S["by_tool"][0]
     cal = next((x for x in S["by_tool"] if x[0] == "calendly"), None)
@@ -194,7 +234,9 @@ def build():
     cite = (f'<div class="mt-10 rounded-xl border border-indigo-200 bg-indigo-50 p-6"> <h2 class="text-lg font-bold">Use this research</h2> '
             f'<p class="mt-2 text-sm leading-relaxed text-slate-700">The data is open under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" {LINK}>CC BY 4.0</a>: reuse it, including commercially, with a credit and a link. '
             f'Download the full dataset: <a href="/data/integration-pairs.json" {LINK}>integration-pairs.json</a>.</p> '
-            f'<p class="mt-3 text-sm text-slate-700"><strong>Suggested citation:</strong> StackCostMatrix, &ldquo;The Integration Tax 2026: Hidden Costs of SaaS Integrations,&rdquo; November 3, 2026 (updated November 14, 2026), {URL}</p> </div>')
+            f'<p class="mt-3 text-sm leading-relaxed text-slate-700">Embed the <a href="/integration-cost-calculator/" {LINK}>integration cost calculator</a> on your site: '
+            f'the snippet on that page loads it in an iframe with an attribution link back here.</p> '
+            f'<p class="mt-3 text-sm text-slate-700"><strong>Suggested citation:</strong> StackCostMatrix, &ldquo;The Integration Tax 2026: Hidden Costs of SaaS Integrations,&rdquo; November 3, 2026 (updated December 19, 2026), {URL}</p> </div>')
     # FAQ
     faqs = [
         ("What is the integration tax?", f"It's the extra monthly cost of connecting two SaaS tools: any plan upgrade an integration forces above each tool's cheapest plan with API access, plus any connector fee for a service such as Make or Zapier. Across {S['n']} popular integrations, {S['taxed']} have one."),
@@ -210,15 +252,15 @@ def build():
              'el.addEventListener("mouseleave",hide);el.addEventListener("focus",function(){show(null,el)});el.addEventListener("blur",hide);});})();</script>')
     body = (f'<section class="mx-auto max-w-4xl"> '
             f'<h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">\nThe Integration Tax 2026: What Connecting SaaS Tools Really Costs\n</h1> '
-            f'<p class="mt-3 text-sm text-slate-500">StackCostMatrix · Published Nov 3, 2026 · Updated Nov 14, 2026: now covers all {S["n"]} integrations in the index ({n_new} added since publication), so every figure changed; the earlier figures are in the About page changelog · Prices re-checked {PRICES_TXT}, with no changes; Zendesk is priced at its annual-billing rates, the only ones its page shows (each pair page names any older date); plan requirements checked Nov 3 to Nov 12, 2026 · Edited by <a href="/about/#editor" class="font-medium text-indigo-600 hover:underline">Rakesh Kumar</a></p> '
-            f'{P}{lead}</p> {tiles} {figure} {findings} {share_chart} {kinds} {chart1} {chart2} {table} {meth} {cite}{faq_html} </section> {tipjs} ')
+            f'<p class="mt-3 text-sm text-slate-500">StackCostMatrix · Published Nov 3, 2026 · Updated Dec 19, 2026: added the integration cost calculator and the middleware comparison; Nov 14, 2026: covers all {S["n"]} integrations in the index ({n_new} added since publication), so every figure changed; the earlier figures are in the About page changelog · Prices re-checked {PRICES_TXT}, with no changes; Zendesk is priced at its annual-billing rates, the only ones its page shows (each pair page names any older date); plan requirements checked Nov 3 to Nov 12, 2026 · Edited by <a href="/about/#editor" class="font-medium text-indigo-600 hover:underline">Rakesh Kumar</a></p> '
+            f'{P}{lead}</p> {calc_box} {tiles} {figure} {findings} {share_chart} {kinds} {chart1} {chart2} {middleware_section(D, rows)} {table} {meth} {cite}{faq_html} </section> {tipjs} ')
     ld = [
         {"@context": "https://schema.org", "@type": "Article", "headline": "The Integration Tax 2026: What Connecting SaaS Tools Really Costs", "description": desc,
          "author": {"@type": "Organization", "name": "StackCostMatrix", "url": f"{SITE}/"}, "publisher": {"@type": "Organization", "name": "StackCostMatrix", "url": f"{SITE}/", "logo": f"{SITE}/icon-512.png"},
-         "datePublished": "2026-11-03", "dateModified": max("2026-11-28", PRICES_DATE), "mainEntityOfPage": URL, "image": f"{SITE}/og/integration-tax-2026.jpg", "inLanguage": "en", "isBasedOn": {"@id": f"{SITE}/#dataset"}},
+         "datePublished": "2026-11-03", "dateModified": max("2026-12-19", PRICES_DATE), "mainEntityOfPage": URL, "image": f"{SITE}/og/integration-tax-2026.jpg", "inLanguage": "en", "isBasedOn": {"@id": f"{SITE}/#dataset"}},
         {"@context": "https://schema.org", "@type": "Dataset", "@id": f"{URL}#dataset", "isBasedOn": {"@id": f"{SITE}/#dataset"}, "isAccessibleForFree": True, "name": "StackCostMatrix Integration Tax 2026", "description": f"Monthly integration tax (forced plan upgrades plus connector fees) for {S['n']} B2B SaaS integrations at 10 seats, derived from vendor-verified plan requirements and prices checked 2026-11-03.",
-         "url": URL, "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@id": f"{SITE}/#organization"}, "publisher": {"@id": f"{SITE}/#organization"}, "temporalCoverage": "2026-11-03/" + max("2026-11-28", PRICES_DATE),
-         "dateModified": max("2026-11-28", PRICES_DATE), "keywords": ["SaaS pricing", "integration cost", "API access", "webhooks", "Zapier", "Make"],
+         "url": URL, "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@id": f"{SITE}/#organization"}, "publisher": {"@id": f"{SITE}/#organization"}, "temporalCoverage": "2026-11-03/" + max("2026-12-19", PRICES_DATE),
+         "dateModified": max("2026-12-19", PRICES_DATE), "keywords": ["SaaS pricing", "integration cost", "API access", "webhooks", "Zapier", "Make"],
          "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{SITE}/data/integration-pairs.json"}]},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
@@ -254,7 +296,8 @@ def update_home_card():
             f'That&#39;s {S["up_share"]:.0f}% of the extra cost in this index, typically {rng} a month for 10 seats when an upgrade is forced.</li> '
             f'<li><strong>A connector fee.</strong> There&#39;s no native app, so you pay for a service such as Make or Zapier: ${S["conn_min"]:.2f}–${S["conn_max"]:.2f} a month at list price.</li> '
             f'<li><strong>Building it yourself.</strong> A custom integration written against both APIs. This index doesn&#39;t measure that; the report says why and quotes one outside estimate.</li> </ol> '
-            f'<p class="mt-4"><a href="/integration-tax-2026/" class="font-medium text-indigo-600 hover:underline">SaaS integration costs explained: The Integration Tax 2026 →</a></p> </section> ')
+            f'<p class="mt-4"><a href="/integration-tax-2026/" class="font-medium text-indigo-600 hover:underline">SaaS integration costs explained: The Integration Tax 2026 →</a> '
+            f'<a href="/integration-cost-calculator/" class="font-medium text-indigo-600 hover:underline">Price your pair with the integration cost calculator →</a></p> </section> ')
     h = re.sub(r'<section class="mt-12" aria-label="What a SaaS integration costs" data-cost="1">.*?</section> ', "", h, flags=re.S)
     anchor = '<section class="mt-12" id="tools" aria-label="Integration costs by tool">'
     assert h.count(anchor) == 1
