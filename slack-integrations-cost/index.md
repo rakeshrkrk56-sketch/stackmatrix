@@ -1,6 +1,6 @@
 # Slack Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
-> Slack integration costs in 2026: the minimum Slack plan, native vs middleware and 10-seat totals for 17 connections, from $0 to $1,737.50/mo.
+> Slack integration costs in 2026: the minimum Slack plan, native vs middleware and 10-seat totals for 17 connections, from $0 to $2,037.50/mo.
 
 Source page: https://stackcostmatrix.com/slack-integrations-cost/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,7 +9,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Built from the 17 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 19, 2026; 1 with a plan still unconfirmed (Salesforce Sales Cloud). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
-This page collects the 17 Slack integrations in the StackCostMatrix index: which Slack plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 15 of the 17 connect natively and 2 need a connector such as Make or Zapier. By minimum Slack plan, the count is Free (16) and Pro (1). Ten-seat totals run from $0.00/mo (Slack + Airtable) to $1,737.50/mo (Salesforce + Slack).
+This page collects the 17 Slack integrations in the StackCostMatrix index: which Slack plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 15 of the 17 connect natively and 2 need a connector such as Make or Zapier. By minimum Slack plan, the count is Free (16) and Pro (1). Ten-seat totals run from $0.00/mo (Slack + Airtable) to $2,037.50/mo (Salesforce + Slack).
 
 Slack Free is enough for most of these. [Monday.com + Slack](https://stackcostmatrix.com/stack/monday-and-slack/) is native: it needs Monday Standard, Slack stays on Free, and the stack is $140 a month for 10 seats. [Slack + Zendesk](https://stackcostmatrix.com/stack/slack-and-zendesk/) is native too, on Slack Free with Zendesk Suite Team, $550 a month for 10 seats.
 
@@ -33,17 +33,17 @@ Slack Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Slack + Intercom](https://stackcostmatrix.com/stack/slack-and-intercom/) | Native | Free | Essential | $390.00 | Nov 3, 2026 |
 | [Pipedrive + Slack](https://stackcostmatrix.com/stack/pipedrive-and-slack/) | Native | Free | Growth | $390.00 | Dec 19, 2026 |
 | [Slack + Zendesk](https://stackcostmatrix.com/stack/slack-and-zendesk/) | Native | Free | Suite Team | $550.00 | Dec 19, 2026 |
-| [Salesforce + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | Pro | Enterprise | $1,737.50 | Nov 3, 2026 (Salesforce edition unconfirmed) |
+| [Salesforce + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | Pro | Enterprise | $2,037.50 | Nov 3, 2026 (Salesforce edition unconfirmed) |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: Slack integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Slack $1,737.50; Slack + Zendesk $550.00; Slack + Intercom $390.00; Pipedrive + Slack $390.00; Freshdesk + Slack $230.00; Monday.com + Slack $140.00; Asana + Slack $134.90; Slack + Notion $120.00; QuickBooks + Slack $67.99; ActiveCampaign + Slack $49.00; Xero + Slack $37.59; Slack + Airtable $0.00; Slack + Calendly $0.00; ClickUp + Slack $0.00; HubSpot + Slack $0.00; Mailchimp + Slack $0.00; Stripe + Slack $0.00
+Chart: Slack integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Slack $2,037.50; Slack + Zendesk $550.00; Slack + Intercom $390.00; Pipedrive + Slack $390.00; Freshdesk + Slack $230.00; Monday.com + Slack $140.00; Asana + Slack $134.90; Slack + Notion $120.00; QuickBooks + Slack $67.99; ActiveCampaign + Slack $49.00; Xero + Slack $37.59; Slack + Airtable $0.00; Slack + Calendly $0.00; ClickUp + Slack $0.00; HubSpot + Slack $0.00; Mailchimp + Slack $0.00; Stripe + Slack $0.00
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 
  
 
-Image: [Slack integration costs summary: 17 integrations priced, from $0 to $1,737.50 a month for 10 seats](https://stackcostmatrix.com/og/slack-integrations-cost.jpg)
+Image: [Slack integration costs summary: 17 integrations priced, from $0 to $2,037.50 a month for 10 seats](https://stackcostmatrix.com/og/slack-integrations-cost.jpg)
 
 ## Which Slack integrations force a plan upgrade?
 
@@ -105,4 +105,4 @@ Of the 17 Slack integrations in this index, 16 work on Slack's Free plan. The re
 
 ### How much does a Slack integration cost for a 10-person team?
 
-Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $0.00 (Slack + Airtable) to $1,737.50 (Salesforce + Slack), at monthly-billing prices.
+Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $0.00 (Slack + Airtable) to $2,037.50 (Salesforce + Slack), at monthly-billing prices.
