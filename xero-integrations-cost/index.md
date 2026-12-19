@@ -38,7 +38,7 @@ Image: [Xero integration costs summary: 10 integrations priced, from $27 to $1,2
 
 ## Does Xero force an upgrade?
 
-Not for any of the 10 integrations here: each one works on Xero's cheapest plan with API access, so the integration itself adds no Xero upgrade cost. Any extra cost comes from the other tool's plan or from a connector fee, shown in the table above. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index.
+Not for any of the 10 integrations here: each one works on Xero's cheapest plan with API access, so the integration itself adds no Xero upgrade cost. Any extra cost comes from the other tool's plan or from a connector fee, shown in the table above. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index, and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) prices any pair at your team size.
 
 ## Which Xero integrations need Make or Zapier?
 

@@ -43,7 +43,7 @@ Image: [Stripe integration costs summary: 13 integrations priced, from $0 to $1,
 
 ## Does Stripe force an upgrade?
 
-Not for any of the 13 integrations here: each one works on Stripe's cheapest plan with API access, so the integration itself adds no Stripe upgrade cost. Any extra cost comes from the other tool's plan or from a connector fee, shown in the table above. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index.
+Not for any of the 13 integrations here: each one works on Stripe's cheapest plan with API access, so the integration itself adds no Stripe upgrade cost. Any extra cost comes from the other tool's plan or from a connector fee, shown in the table above. The [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/) adds these costs up across all 90 pairs in the index, and the [integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/) prices any pair at your team size.
 
 ## Which Stripe integrations need Make or Zapier?
 
