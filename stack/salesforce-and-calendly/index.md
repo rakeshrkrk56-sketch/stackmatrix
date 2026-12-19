@@ -1,6 +1,6 @@
 # Salesforce Sales Cloud + Calendly Integration (2026): How It Works, Setup & True Cost
 
-> How the Salesforce Sales Cloud + Calendly integration works and how to set it up, plus the plans it needs and the 10-seat cost ($1,850/mo).
+> How the Salesforce Sales Cloud + Calendly integration works and how to set it up, plus the plans it needs and the 10-seat cost ($2,150/mo).
 
 Source page: https://stackcostmatrix.com/stack/salesforce-and-calendly/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -21,7 +21,7 @@ As invitees schedule, cancel or reschedule, the package creates and updates Sale
 
 [Setup guide: Calendly: How to integrate Calendly with Salesforce ↗](https://calendly.com/help/how-to-integrate-calendly-with-salesforce)
 
-Diagram of how Salesforce Sales Cloud and Calendly connect. Calendly: Teams plan · $200/mo for 10 seats. Salesforce Sales Cloud: Enterprise plan · $1,650/mo for 10 seats. Calendly to Salesforce Sales Cloud: bookings create or update leads and events. Native app, 1-way, no connector fee.
+Diagram of how Salesforce Sales Cloud and Calendly connect. Calendly: Teams plan · $200/mo for 10 seats. Salesforce Sales Cloud: Enterprise plan · $1,950/mo for 10 seats. Calendly to Salesforce Sales Cloud: bookings create or update leads and events. Native app, 1-way, no connector fee.
 
 Diagram: how Salesforce Sales Cloud and Calendly connect, a native app. Drawn from the facts on this page.
 
@@ -45,8 +45,8 @@ Sources (checked Nov 12, 2026): [Calendly: How to integrate Calendly with Salesf
 
 ## Default 10-seat TCO summary
 
-**Native integration costs $1,850.00/mo ($22,200.00/yr)** for a 10-seat team —
-Salesforce Sales Cloud 'Enterprise' ($1,650.00/mo) + Calendly 'Teams' ($200.00/mo),
+**Native integration costs $2,150.00/mo ($25,800.00/yr)** for a 10-seat team —
+Salesforce Sales Cloud 'Enterprise' ($1,950.00/mo) + Calendly 'Teams' ($200.00/mo),
 no middleware required.
 Alternative: skip the native tier upgrade and run via Make/Zapier middleware for ~$1,380.59/mo all-in (adds a third-party dependency).
 
@@ -56,7 +56,7 @@ Alternative: skip the native tier upgrade and run via Make/Zapier middleware for
 
 The connector routes are cheaper on paper because they skip the forced plan upgrade. The trade-off: you swap the native connector for a third-party automation you build and maintain, sync stays 1-way per automation, and the connector bills by usage.
 
-Chart: Salesforce Sales Cloud + Calendly: monthly cost for 10 seats by route: Native connector $1,850.00; Make Core route $1,380.59; Zapier Professional route $1,399.99
+Chart: Salesforce Sales Cloud + Calendly: monthly cost for 10 seats by route: Native connector $2,150.00; Make Core route $1,380.59; Zapier Professional route $1,399.99
 
 Monthly cost for 10 seats by route, Salesforce Sales Cloud + Calendly.
 
@@ -66,13 +66,13 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native Salesforce Sales Cloud + Calendly connector | Salesforce Sales Cloud 'Enterprise' + Calendly 'Teams' | $1,850.00 | 1-way (Calendly → Salesforce) |
+| Native Salesforce Sales Cloud + Calendly connector | Salesforce Sales Cloud 'Enterprise' + Calendly 'Teams' | $2,150.00 | 1-way (Calendly → Salesforce) |
 | Make Core on the cheapest plans it can use | Salesforce Sales Cloud 'Professional' + Calendly 'Standard' + Make | $1,380.59 | 1-way per scenario |
 | Zapier Professional on the cheapest plans it can use | Salesforce Sales Cloud 'Professional' + Calendly 'Standard' + Zapier | $1,399.99 | 1-way per Zap |
 
 Connector prices are monthly-billing list prices: Zapier Professional $29.99 (zapier.com/pricing) and Make Core $10.59 (from third-party pricing reviews, because make.com blocks automated checks). Both bill by usage, so high volumes cost more.
 
-Image: [Salesforce Sales Cloud + Calendly integration cost summary: $1,850 a month for 10 seats, $600 of it is the hidden cost to connect; plans needed: Salesforce Sales Cloud Enterprise and Calendly Teams](https://stackcostmatrix.com/og/salesforce-and-calendly.jpg)
+Image: [Salesforce Sales Cloud + Calendly integration cost summary: $2,150 a month for 10 seats, $900 of it is the hidden cost to connect; plans needed: Salesforce Sales Cloud Enterprise and Calendly Teams](https://stackcostmatrix.com/og/salesforce-and-calendly.jpg)
 
 ## ✓ Verified Vendor Facts
 
@@ -96,7 +96,7 @@ Calendly minimum tier
 Middleware fee
 :   None
 
-The hidden cost is a forced plan upgrade: Salesforce Sales Cloud needs 'Enterprise', $400/mo more than 'Professional', its cheapest plan with API access; Calendly needs 'Teams', $200/mo more than 'Free', its cheapest plan with API access. That adds $600/mo for 10 seats just to connect the two tools. Running the same connection through Make on the cheapest plans it can use (Calendly on 'Standard', because its free plan has no webhooks, which Make's and Zapier's Calendly triggers need) would cost about $1,380.59/mo in total instead of $1,850/mo, but you'd give up the native connector.
+The hidden cost is a forced plan upgrade: Salesforce Sales Cloud needs 'Enterprise', $700/mo more than 'Professional', its cheapest plan with API access; Calendly needs 'Teams', $200/mo more than 'Free', its cheapest plan with API access. That adds $900/mo for 10 seats just to connect the two tools. Running the same connection through Make on the cheapest plans it can use (Calendly on 'Standard', because its free plan has no webhooks, which Make's and Zapier's Calendly triggers need) would cost about $1,380.59/mo in total instead of $2,150/mo, but you'd give up the native connector.
 
  [Skip the native tier upgrade: connect Salesforce Sales Cloud + Calendly via Make.com middleware instead](https://stackcostmatrix.com/go/make) 
 
@@ -126,15 +126,15 @@ Some outbound links may earn us a referral commission at no extra cost to you. [
 
 ### What are the minimum plan tiers required for the Salesforce Sales Cloud + Calendly integration?
 
-To unlock the native integration, Salesforce Sales Cloud must be on the 'Enterprise' plan or higher and Calendly must be on the 'Teams' plan or higher. Salesforce Sales Cloud's cheapest plan with API access is 'Professional', so 'Enterprise' is a $400/mo upgrade at 10 seats. Calendly's cheapest plan with API access is 'Free', so 'Teams' is a $200/mo upgrade at 10 seats.
+To unlock the native integration, Salesforce Sales Cloud must be on the 'Enterprise' plan or higher and Calendly must be on the 'Teams' plan or higher. Salesforce Sales Cloud's cheapest plan with API access is 'Professional', so 'Enterprise' is a $700/mo upgrade at 10 seats. Calendly's cheapest plan with API access is 'Free', so 'Teams' is a $200/mo upgrade at 10 seats.
 
 ### How much does the Salesforce Sales Cloud + Calendly stack cost per month for a 10-person team?
 
-At 10 seats with the required tiers (Salesforce Sales Cloud 'Enterprise' + Calendly 'Teams'), the stack costs $1,850.00 per month.
+At 10 seats with the required tiers (Salesforce Sales Cloud 'Enterprise' + Calendly 'Teams'), the stack costs $2,150.00 per month.
 
 ### Is the Salesforce Sales Cloud + Calendly integration native, and would Make or Zapier be cheaper?
 
-The Salesforce Sales Cloud + Calendly connection is native — no third-party middleware subscription is required. Connecting through Make on the cheapest plans it can use (Calendly on 'Standard', because its free plan has no webhooks, which Make's and Zapier's Calendly triggers need) would cost about $1,380.59/month in total instead of $1,850.00, but you'd replace the native connector with a third-party automation.
+The Salesforce Sales Cloud + Calendly connection is native — no third-party middleware subscription is required. Connecting through Make on the cheapest plans it can use (Calendly on 'Standard', because its free plan has no webhooks, which Make's and Zapier's Calendly triggers need) would cost about $1,380.59/month in total instead of $2,150.00, but you'd replace the native connector with a third-party automation.
 
 ### What are the limitations of the Salesforce Sales Cloud + Calendly integration?
 
@@ -145,7 +145,7 @@ It needs Calendly Teams or higher and Salesforce Enterprise or higher, so Calend
 More integrations for the same two tools, each with its connection type and what it costs a 10-person team. The full lists: [all 13 Salesforce integrations](https://stackcostmatrix.com/salesforce-integrations-cost/) and [all 10 Calendly integrations](https://stackcostmatrix.com/calendly-integrations-cost/).
 
 - [Asana + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/asana-and-salesforce/): Native, $1,554.90 a month for 10 seats
-- [Salesforce Sales Cloud + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/): Native, $1,737.50 a month for 10 seats
+- [Salesforce Sales Cloud + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/): Native, $2,037.50 a month for 10 seats
 - [ClickUp + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/clickup-and-salesforce/): Middleware, $1,260.59 a month for 10 seats
 - [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/): Middleware, $270.59 a month for 10 seats
 - [ActiveCampaign + Calendly](https://stackcostmatrix.com/stack/activecampaign-and-calendly/): Native, $169.00 a month for 10 seats

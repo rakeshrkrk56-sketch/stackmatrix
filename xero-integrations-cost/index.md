@@ -97,3 +97,7 @@ Of the 10 Xero integrations in this index, 10 work on Xero's Early plan. None ne
 ### How much does a Xero integration cost for a 10-person team?
 
 Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $27.00 (HubSpot + Xero) to $1,287.59 (Salesforce + Xero), at monthly-billing prices.
+
+## Compare costs
+
+Choosing between tools instead of connecting them? See [QuickBooks vs Xero cost](https://stackcostmatrix.com/quickbooks-vs-xero-cost/) for the true price at 5, 10 and 25 seats.
