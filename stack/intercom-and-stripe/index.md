@@ -1,6 +1,6 @@
 # Intercom + Stripe Integration (2026): How It Works, Setup & True Cost
 
-> How the Intercom + Stripe integration works, how to set it up, and the plans it needs: Intercom Essential + Stripe Standard, $390/mo for 10 seats.
+> How the Intercom + Stripe integration works, how to set it up, and the plans it needs: Intercom Essential + Stripe Standard, $290/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/intercom-and-stripe/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -19,7 +19,7 @@ Install Stripe from the Intercom App Store and turn on sync. Intercom imports ea
 
 [Setup guide: Intercom help: Stripe app ↗](https://www.intercom.com/help/en/articles/1829591-stripe-app)
 
-Diagram of how Intercom and Stripe connect. Intercom: Essential plan · $390/mo for 10 seats. Stripe: Standard plan · $0/mo for 10 seats. Stripe to Intercom: plan, balance, delinquency attributes. Intercom to Stripe: customers added or linked from the inbox. Native app, 2-way, no connector fee.
+Diagram of how Intercom and Stripe connect. Intercom: Essential plan · $290/mo for 10 seats. Stripe: Standard plan · $0/mo for 10 seats. Stripe to Intercom: plan, balance, delinquency attributes. Intercom to Stripe: customers added or linked from the inbox. Native app, 2-way, no connector fee.
 
 Diagram: how Intercom and Stripe connect, a native app. Drawn from the facts on this page.
 
@@ -42,10 +42,10 @@ Sources (checked Nov 8, 2026; setup guide read again for the steps on Nov 10, 20
 
 ## Default 10-seat TCO summary
 
-**Native integration costs $390.00/mo ($4,680.00/yr)** for a 10-seat team —
-Intercom 'Essential' ($390.00/mo) + Stripe 'Standard' ($0.00/mo),
+**Native integration costs $290.00/mo ($3,480.00/yr)** for a 10-seat team —
+Intercom 'Essential' ($290.00/mo) + Stripe 'Standard' ($0.00/mo),
 no middleware required.
-Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capable tiers ($400.59/mo all-in) — the native path is cheaper.
+Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capable tiers ($300.59/mo all-in) — the native path is cheaper.
 
  
 
@@ -53,7 +53,7 @@ Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capab
 
 The native connector is the cheapest route here and the only one with 2-way sync. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
 
-Chart: Intercom + Stripe: monthly cost for 10 seats by route: Native connector $390.00; Make Core route $400.59; Zapier Professional route $419.99
+Chart: Intercom + Stripe: monthly cost for 10 seats by route: Native connector $290.00; Make Core route $300.59; Zapier Professional route $319.99
 
 Monthly cost for 10 seats by route, Intercom + Stripe.
 
@@ -63,13 +63,13 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native Intercom + Stripe connector | Intercom 'Essential' + Stripe 'Standard' | $390.00 | 2-way |
-| Make Core on the cheapest API plans | Intercom 'Essential' + Stripe 'Standard' + Make | $400.59 | 1-way per scenario |
-| Zapier Professional on the cheapest API plans | Intercom 'Essential' + Stripe 'Standard' + Zapier | $419.99 | 1-way per Zap |
+| Native Intercom + Stripe connector | Intercom 'Essential' + Stripe 'Standard' | $290.00 | 2-way |
+| Make Core on the cheapest API plans | Intercom 'Essential' + Stripe 'Standard' + Make | $300.59 | 1-way per scenario |
+| Zapier Professional on the cheapest API plans | Intercom 'Essential' + Stripe 'Standard' + Zapier | $319.99 | 1-way per Zap |
 
 Connector prices are monthly-billing list prices: Zapier Professional $29.99 (zapier.com/pricing) and Make Core $10.59 (from third-party pricing reviews, because make.com blocks automated checks). Both bill by usage, so high volumes cost more.
 
-Image: [Intercom + Stripe integration cost summary: $390 a month for 10 seats, nothing extra to connect; plans needed: Intercom Essential and Stripe Standard](https://stackcostmatrix.com/og/intercom-and-stripe.jpg)
+Image: [Intercom + Stripe integration cost summary: $290 a month for 10 seats, nothing extra to connect; plans needed: Intercom Essential and Stripe Standard](https://stackcostmatrix.com/og/intercom-and-stripe.jpg)
 
 ## ✓ Verified Vendor Facts
 
@@ -119,15 +119,15 @@ Some outbound links may earn us a referral commission at no extra cost to you. [
 
 ### What are the minimum plan tiers required for the Intercom + Stripe integration?
 
-To unlock the native integration, Intercom must be on the 'Essential' plan or higher and Stripe must be on the 'Standard' plan or higher. Those are each tool's cheapest plan with API access (Intercom 'Essential' at $390/mo and Stripe 'Standard' at $0/mo for 10 seats), so the integration doesn't force an upgrade.
+To unlock the native integration, Intercom must be on the 'Essential' plan or higher and Stripe must be on the 'Standard' plan or higher. Those are each tool's cheapest plan with API access (Intercom 'Essential' at $290/mo and Stripe 'Standard' at $0/mo for 10 seats), so the integration doesn't force an upgrade.
 
 ### How much does the Intercom + Stripe stack cost per month for a 10-person team?
 
-At 10 seats with the required tiers (Intercom 'Essential' + Stripe 'Standard'), the stack costs $390.00 per month.
+At 10 seats with the required tiers (Intercom 'Essential' + Stripe 'Standard'), the stack costs $290.00 per month.
 
 ### Is the Intercom + Stripe integration native, and would Make or Zapier be cheaper?
 
-The Intercom + Stripe connection is native — no third-party middleware subscription is required. Make would cost about $400.59/month on the cheapest API plans, more than the native route, so it only makes sense if you already use it.
+The Intercom + Stripe connection is native — no third-party middleware subscription is required. Make would cost about $300.59/month on the cheapest API plans, more than the native route, so it only makes sense if you already use it.
 
 ### What are the limitations of the Intercom + Stripe integration?
 
@@ -137,9 +137,9 @@ Customers are matched by email address. Only live-mode Stripe data syncs, not te
 
 More integrations for the same two tools, each with its connection type and what it costs a 10-person team. The full lists: [all 8 Intercom integrations](https://stackcostmatrix.com/intercom-integrations-cost/) and [all 13 Stripe integrations](https://stackcostmatrix.com/stripe-integrations-cost/).
 
-- [Intercom + HubSpot](https://stackcostmatrix.com/stack/intercom-and-hubspot/): Native, $390.00 a month for 10 seats
-- [Intercom + Calendly](https://stackcostmatrix.com/stack/intercom-and-calendly/): Native, $390.00 a month for 10 seats
-- [Pipedrive + Intercom](https://stackcostmatrix.com/stack/pipedrive-and-intercom/): Native, $530.00 a month for 10 seats
+- [Intercom + HubSpot](https://stackcostmatrix.com/stack/intercom-and-hubspot/): Native, $290.00 a month for 10 seats
+- [Intercom + Calendly](https://stackcostmatrix.com/stack/intercom-and-calendly/): Native, $290.00 a month for 10 seats
+- [Pipedrive + Intercom](https://stackcostmatrix.com/stack/pipedrive-and-intercom/): Native, $430.00 a month for 10 seats
 - [Zendesk + Stripe](https://stackcostmatrix.com/stack/zendesk-and-stripe/): Middleware, $560.59 a month for 10 seats
 - [Stripe + Mailchimp](https://stackcostmatrix.com/stack/stripe-and-mailchimp/): Middleware, $15.00 a month for 10 seats
 - [Stripe + Slack](https://stackcostmatrix.com/stack/stripe-and-slack/): Native, $0.00 a month for 10 seats

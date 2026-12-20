@@ -9,13 +9,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / HubSpot + Stripe 
 
-Stripe connects as a payment processor on any HubSpot plan for quotes, invoices and payment links; Stripe's per-transaction fees still apply. Requires HubSpot on the 'Free' plan and Stripe on the 'Standard' plan.
+Stripe connects natively in two ways: as a payment processor for quotes, invoices and payment links (a 0.75% HubSpot platform fee applies on top of Stripe's fees, and the route is unavailable in India), and via the Stripe Data Sync app, where only Customers and Contacts sync both ways and invoices, products, subscriptions and payment transactions flow one way from Stripe to HubSpot. Requires HubSpot on the 'Free' plan and Stripe on the 'Standard' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the HubSpot + Stripe integration works
+## How to connect HubSpot and Stripe
 
-You can connect Stripe as a payment processor in HubSpot and collect payments through HubSpot quotes, invoices and payment links on any HubSpot plan. HubSpot's separate Stripe Data Sync app keeps Stripe customers and HubSpot contacts in sync.
+**Does HubSpot integrate with Stripe?** Yes, natively, but there are two different HubSpot routes and they are not interchangeable. Connecting Stripe as a payment processor lets you collect one-time and recurring payments from HubSpot contracts, invoices, payment links, quotes and subscriptions. The separate HubSpot-built Stripe Data Sync app syncs Stripe records into HubSpot without enabling payment processing. Only customers and contacts sync both ways; the other synced objects flow one way, from Stripe to HubSpot, and the payments route carries transaction fees, so neither route is simply free two-way sync.
 
 [Setup guide: HubSpot: Connect Stripe as a payment processor ↗](https://knowledge.hubspot.com/payment-processing/connect-your-stripe-account-as-a-payment-processor-in-hubspot)
 
@@ -27,18 +27,25 @@ Diagram: how HubSpot and Stripe connect, a native app. Drawn from the facts on t
 
 ### How do you set up HubSpot + Stripe?
 
-1. In HubSpot, go to Revenue > Payments (it may sit under More) and click Set up payments.
-2. Select Integrate with a Stripe payment processing account and click Next.
-3. Choose your company's country, tick the checkbox to agree to the Stripe Payment Processing Terms and click Next.
-4. On Stripe, enter the email address and password for your Stripe account and complete two-factor authentication.
-5. Select a business you've already set up in Stripe (or register your business) and click Connect.
-6. Review your personal and business information and click Agree and submit. You're sent back to HubSpot.
+1. For payments, in HubSpot go to Revenue, then Payments, and click Set up payments.
+2. Choose "Integrate with a Stripe payment processing account", select your country, agree to the Stripe Payment Processing Terms, and continue.
+3. On Stripe's screens, log in, complete two-factor authentication, pick or register your business, review your details and click Agree and submit; you are returned to HubSpot.
+4. Configure account currencies, payment methods (cards, and bank debit or BNPL where your Stripe merchant location allows) and the buyer checkout experience.
+5. For data sync instead, as a Super Admin or a user with App Marketplace permissions, open the HubSpot Marketplace, search for Stripe, click Install, log in to Stripe and Allow access.
+6. In Settings, then Integrations, then Connected Apps, open Stripe and click Set up your sync.
+7. Choose each object pair, set its direction, review the default field mappings and sync rules and filters, then save and sync.
 
-Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/payment-processing/connect-your-stripe-account-as-a-payment-processor-in-hubspot), read Nov 10, 2026.
+Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/payment-processing/connect-your-stripe-account-as-a-payment-processor-in-hubspot), read Dec 19, 2026.
 
-**Limitations:** Stripe's per-transaction processing fees still apply and aren't included in the cost above. Invoices and subscriptions you create in HubSpot aren't created in Stripe, the processor option isn't offered in every country (India is one exception), and custom field mappings in Data Sync need Operations Hub (now Data Hub) Starter.
+### What syncs between HubSpot and Stripe, and its limits
 
-Sources (checked Nov 3, 2026; setup guide read again for the steps on Nov 10, 2026): [HubSpot: Connect Stripe as a payment processor ↗](https://knowledge.hubspot.com/payment-processing/connect-your-stripe-account-as-a-payment-processor-in-hubspot) · [HubSpot Marketplace: Stripe Data Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/stripe-data-sync)
+In the Data Sync app, Stripe Customers and HubSpot Contacts sync bi-directionally, while Invoices, Products, Subscriptions (to custom objects), Stripe data (to Data Studio) and Payment Transactions (to custom objects) sync one way, from Stripe to HubSpot. Historical data syncs first, then updates. On the payments route, invoices and subscriptions created in HubSpot are not created in Stripe, although the gross amount and fees for collected payments do sync to Stripe. HubSpot payments and Stripe cannot both be connected at once; disconnecting one to connect the other cancels HubSpot-managed subscriptions.
+
+### What it costs to connect HubSpot and Stripe
+
+This page models HubSpot Free with Stripe Standard, a 10-seat total of $0/mo with no connector fee — but that excludes transaction costs. Collecting payments through Stripe in HubSpot adds a 0.75% HubSpot platform fee on top of Stripe's own processing fees (other fees and taxes may apply), and that payments route is unavailable in India, among other countries. Data Sync's default mappings may fit the $0 model, but custom mappings force Data Hub Starter or above and subscription sync forces Enterprise. Model your own team size in the [HubSpot + Stripe integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=stripe&seats=10).
+
+Sources (checked Dec 19, 2026): [HubSpot: Connect Stripe as a payment processor ↗](https://knowledge.hubspot.com/payment-processing/connect-your-stripe-account-as-a-payment-processor-in-hubspot) · [HubSpot Marketplace: Stripe Data Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/stripe-data-sync) · [HubSpot: Use Stripe with HubSpot ↗](https://knowledge.hubspot.com/payment-processing/use-stripe-with-hubspot) · [HubSpot: Connect and use HubSpot Data Sync ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -53,7 +60,7 @@ Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capab
 
 ## Native vs middleware for HubSpot + Stripe
 
-The native connector is the cheapest route here and the only one with 2-way sync. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
+The native connector is the cheapest route here. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
 
 Chart: HubSpot + Stripe: monthly cost for 10 seats by route: Native connector $0.00; Make Core route $10.59; Zapier Professional route $29.99
 
@@ -65,7 +72,7 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native HubSpot + Stripe connector | HubSpot 'Free' + Stripe 'Standard' | $0.00 | 2-way |
+| Native HubSpot + Stripe connector | HubSpot 'Free' + Stripe 'Standard' | $0.00 | 2-way (Customers ↔ Contacts only; other objects 1-way Stripe → HubSpot) |
 | Make Core on the cheapest API plans | HubSpot 'Free' + Stripe 'Standard' + Make | $10.59 | 1-way per scenario |
 | Zapier Professional on the cheapest API plans | HubSpot 'Free' + Stripe 'Standard' + Zapier | $29.99 | 1-way per Zap |
 
@@ -80,7 +87,7 @@ Image: [HubSpot + Stripe integration cost summary: $0 a month for 10 seats, noth
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -104,7 +111,7 @@ Side-by-side spec matrix
 | Spec | HubSpot | Stripe |
 | --- | --- | --- |
 | Connection type | Native   Source: [HubSpot docs ↗](https://developers.hubspot.com/docs/api/overview) · [Stripe docs ↗](https://docs.stripe.com/api) · Verified Nov 3, 2026 | |
-| Data sync direction | 2-way | |
+| Data sync direction | 2-way (Customers ↔ Contacts only; other objects 1-way Stripe → HubSpot) | |
 | Setup time | 1–3 hours (difficulty 2/5) | |
 | Native integration supported | Yes — official native app/connector | |
 | API available (distinct from native app) | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [HubSpot API docs ↗](https://developers.hubspot.com/docs/api/overview) · Verified Oct 17, 2026 | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Stripe API docs ↗](https://docs.stripe.com/api) · Verified Oct 17, 2026 |
@@ -133,7 +140,7 @@ The HubSpot + Stripe connection is native — no third-party middleware subscrip
 
 ### What are the limitations of the HubSpot + Stripe integration?
 
-Stripe's per-transaction processing fees still apply and aren't included in the cost above. Invoices and subscriptions you create in HubSpot aren't created in Stripe, the processor option isn't offered in every country (India is one exception), and custom field mappings in Data Sync need Operations Hub (now Data Hub) Starter.
+Custom field mappings in Data Sync need Operations/Data Hub Starter or above, and syncing Subscriptions requires Enterprise, because it uses custom objects. The payments route allows one Stripe account per HubSpot account and vice versa, all Brands must use that account, and sandbox, developer and partner-demo accounts cannot be connected. Stripe payment processing is unavailable in several countries, including India, Brazil, Indonesia, Malaysia, Nigeria, South Africa, Thailand and the UAE. Creating and editing quotes needs a Revenue Hub subscription and seat, and payment workflows need Professional or Enterprise. The HubSpot processor page checked on Dec 19, 2026 does not state a minimum HubSpot plan for connecting Stripe as a payment processor.
 
 ## Integrations related to HubSpot + Stripe
 
@@ -148,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 HubSpot + Stripe is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

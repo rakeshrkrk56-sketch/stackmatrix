@@ -1,6 +1,6 @@
 # Intercom + Mailchimp Integration (2026): How It Works, Setup & True Cost
 
-> How the Intercom + Mailchimp integration works, how to set it up, and the plans it needs: Intercom Essential + Mailchimp Free, $390/mo for 10 seats.
+> How the Intercom + Mailchimp integration works, how to set it up, and the plans it needs: Intercom Essential + Mailchimp Free, $290/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/intercom-and-mailchimp/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -21,7 +21,7 @@ Mailchimp Subscribe adds a sign-up card to the Messenger home, or agents send it
 
 [Setup guide: Intercom: Mailchimp Subscribe app ↗](https://www.intercom.com/help/en/articles/1829462-mailchimp-subscribe-app-capture-new-subscribers)
 
-Diagram of how Intercom and Mailchimp connect. Intercom: Essential plan · $390/mo for 10 seats. Mailchimp: Free plan · $0/mo for 10 seats. Intercom to Mailchimp: new subscribers from the Messenger. Both ways: unsubscribes (Mailchimp Sync). Native app, 2-way, no connector fee.
+Diagram of how Intercom and Mailchimp connect. Intercom: Essential plan · $290/mo for 10 seats. Mailchimp: Free plan · $0/mo for 10 seats. Intercom to Mailchimp: new subscribers from the Messenger. Both ways: unsubscribes (Mailchimp Sync). Native app, 2-way, no connector fee.
 
 Diagram: how Intercom and Mailchimp connect, a native app. Drawn from the facts on this page.
 
@@ -44,10 +44,10 @@ Sources (checked Nov 12, 2026): [Intercom: Mailchimp Subscribe app ↗](https://
 
 ## Default 10-seat TCO summary
 
-**Native integration costs $390.00/mo ($4,680.00/yr)** for a 10-seat team —
-Intercom 'Essential' ($390.00/mo) + Mailchimp 'Free' ($0.00/mo),
+**Native integration costs $290.00/mo ($3,480.00/yr)** for a 10-seat team —
+Intercom 'Essential' ($290.00/mo) + Mailchimp 'Free' ($0.00/mo),
 no middleware required.
-Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capable tiers ($400.59/mo all-in) — the native path is cheaper.
+Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capable tiers ($300.59/mo all-in) — the native path is cheaper.
 
  
 
@@ -55,7 +55,7 @@ Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capab
 
 The native connector is the cheapest route here and the only one with 2-way sync. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
 
-Chart: Intercom + Mailchimp: monthly cost for 10 seats by route: Native connector $390.00; Make Core route $400.59; Zapier Professional route $419.99
+Chart: Intercom + Mailchimp: monthly cost for 10 seats by route: Native connector $290.00; Make Core route $300.59; Zapier Professional route $319.99
 
 Monthly cost for 10 seats by route, Intercom + Mailchimp.
 
@@ -65,13 +65,13 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native Intercom + Mailchimp connector | Intercom 'Essential' + Mailchimp 'Free' | $390.00 | 2-way |
-| Make Core on the cheapest API plans | Intercom 'Essential' + Mailchimp 'Free' + Make | $400.59 | 1-way per scenario |
-| Zapier Professional on the cheapest API plans | Intercom 'Essential' + Mailchimp 'Free' + Zapier | $419.99 | 1-way per Zap |
+| Native Intercom + Mailchimp connector | Intercom 'Essential' + Mailchimp 'Free' | $290.00 | 2-way |
+| Make Core on the cheapest API plans | Intercom 'Essential' + Mailchimp 'Free' + Make | $300.59 | 1-way per scenario |
+| Zapier Professional on the cheapest API plans | Intercom 'Essential' + Mailchimp 'Free' + Zapier | $319.99 | 1-way per Zap |
 
 Connector prices are monthly-billing list prices: Zapier Professional $29.99 (zapier.com/pricing) and Make Core $10.59 (from third-party pricing reviews, because make.com blocks automated checks). Both bill by usage, so high volumes cost more.
 
-Image: [Intercom + Mailchimp integration cost summary: $390 a month for 10 seats, nothing extra to connect; plans needed: Intercom Essential and Mailchimp Free](https://stackcostmatrix.com/og/intercom-and-mailchimp.jpg)
+Image: [Intercom + Mailchimp integration cost summary: $290 a month for 10 seats, nothing extra to connect; plans needed: Intercom Essential and Mailchimp Free](https://stackcostmatrix.com/og/intercom-and-mailchimp.jpg)
 
 ## ✓ Verified Vendor Facts
 
@@ -121,15 +121,15 @@ Some outbound links may earn us a referral commission at no extra cost to you. [
 
 ### What are the minimum plan tiers required for the Intercom + Mailchimp integration?
 
-To unlock the native integration, Intercom must be on the 'Essential' plan or higher and Mailchimp must be on the 'Free' plan or higher. Those are each tool's cheapest plan with API access (Intercom 'Essential' at $390/mo and Mailchimp 'Free' at $0/mo for 10 seats), so the integration doesn't force an upgrade.
+To unlock the native integration, Intercom must be on the 'Essential' plan or higher and Mailchimp must be on the 'Free' plan or higher. Those are each tool's cheapest plan with API access (Intercom 'Essential' at $290/mo and Mailchimp 'Free' at $0/mo for 10 seats), so the integration doesn't force an upgrade.
 
 ### How much does the Intercom + Mailchimp stack cost per month for a 10-person team?
 
-At 10 seats with the required tiers (Intercom 'Essential' + Mailchimp 'Free'), the stack costs $390.00 per month.
+At 10 seats with the required tiers (Intercom 'Essential' + Mailchimp 'Free'), the stack costs $290.00 per month.
 
 ### Is the Intercom + Mailchimp integration native, and would Make or Zapier be cheaper?
 
-The Intercom + Mailchimp connection is native — no third-party middleware subscription is required. Make would cost about $400.59/month on the cheapest API plans, more than the native route, so it only makes sense if you already use it.
+The Intercom + Mailchimp connection is native — no third-party middleware subscription is required. Make would cost about $300.59/month on the cheapest API plans, more than the native route, so it only makes sense if you already use it.
 
 ### What are the limitations of the Intercom + Mailchimp integration?
 
@@ -139,11 +139,11 @@ A Mailchimp list with required merge fields can't be used with the Subscribe app
 
 More integrations for the same two tools, each with its connection type and what it costs a 10-person team. The full lists: [all 8 Intercom integrations](https://stackcostmatrix.com/intercom-integrations-cost/) and [all 11 Mailchimp integrations](https://stackcostmatrix.com/mailchimp-integrations-cost/).
 
-- [Intercom + ActiveCampaign](https://stackcostmatrix.com/stack/intercom-and-activecampaign/): Middleware, $415.59 a month for 10 seats
-- [Slack + Intercom](https://stackcostmatrix.com/stack/slack-and-intercom/): Native, $390.00 a month for 10 seats
-- [Intercom + Calendly](https://stackcostmatrix.com/stack/intercom-and-calendly/): Native, $390.00 a month for 10 seats
+- [Intercom + ActiveCampaign](https://stackcostmatrix.com/stack/intercom-and-activecampaign/): Middleware, $315.59 a month for 10 seats
+- [Slack + Intercom](https://stackcostmatrix.com/stack/slack-and-intercom/): Native, $290.00 a month for 10 seats
+- [Intercom + Calendly](https://stackcostmatrix.com/stack/intercom-and-calendly/): Native, $290.00 a month for 10 seats
 - [Mailchimp + Slack](https://stackcostmatrix.com/stack/mailchimp-and-slack/): Native, $0.00 a month for 10 seats
-- [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/): Native, $1,270.00 a month for 10 seats
+- [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/): Middleware, $1,295.00 a month for 10 seats
 - [Mailchimp + Calendly](https://stackcostmatrix.com/stack/mailchimp-and-calendly/): Native, $120.00 a month for 10 seats
 
 Intercom + Mailchimp is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.

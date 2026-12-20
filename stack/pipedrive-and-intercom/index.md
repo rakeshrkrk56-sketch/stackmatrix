@@ -1,6 +1,6 @@
 # Pipedrive + Intercom Integration (2026): How It Works, Setup & True Cost
 
-> How the Pipedrive + Intercom integration works, how to set it up, and the plans it needs: Pipedrive Lite + Intercom Essential, $530/mo for 10 seats.
+> How the Pipedrive + Intercom integration works, how to set it up, and the plans it needs: Pipedrive Lite + Intercom Essential, $430/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/pipedrive-and-intercom/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -21,7 +21,7 @@ Clicking Create Deal in a lead's or user's profile creates a deal in the first s
 
 [Setup guide: Intercom: Pipedrive app ↗](https://www.intercom.com/help/en/articles/2535853-pipedrive-app)
 
-Diagram of how Pipedrive and Intercom connect. Pipedrive: Lite plan · $140/mo for 10 seats. Intercom: Essential plan · $390/mo for 10 seats. Intercom to Pipedrive: deals and conversations. Pipedrive to Intercom: deal details in the inbox. Native app, 2-way, no connector fee.
+Diagram of how Pipedrive and Intercom connect. Pipedrive: Lite plan · $140/mo for 10 seats. Intercom: Essential plan · $290/mo for 10 seats. Intercom to Pipedrive: deals and conversations. Pipedrive to Intercom: deal details in the inbox. Native app, 2-way, no connector fee.
 
 Diagram: how Pipedrive and Intercom connect, a native app. Drawn from the facts on this page.
 
@@ -43,10 +43,10 @@ Sources (checked Nov 12, 2026): [Intercom: Pipedrive app ↗](https://www.interc
 
 ## Default 10-seat TCO summary
 
-**Native integration costs $530.00/mo ($6,360.00/yr)** for a 10-seat team —
-Pipedrive 'Lite' ($140.00/mo) + Intercom 'Essential' ($390.00/mo),
+**Native integration costs $430.00/mo ($5,160.00/yr)** for a 10-seat team —
+Pipedrive 'Lite' ($140.00/mo) + Intercom 'Essential' ($290.00/mo),
 no middleware required.
-Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capable tiers ($540.59/mo all-in) — the native path is cheaper.
+Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capable tiers ($440.59/mo all-in) — the native path is cheaper.
 
  
 
@@ -54,7 +54,7 @@ Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capab
 
 The native connector is the cheapest route here and the only one with 2-way sync. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
 
-Chart: Pipedrive + Intercom: monthly cost for 10 seats by route: Native connector $530.00; Make Core route $540.59; Zapier Professional route $559.99
+Chart: Pipedrive + Intercom: monthly cost for 10 seats by route: Native connector $430.00; Make Core route $440.59; Zapier Professional route $459.99
 
 Monthly cost for 10 seats by route, Pipedrive + Intercom.
 
@@ -64,13 +64,13 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native Pipedrive + Intercom connector | Pipedrive 'Lite' + Intercom 'Essential' | $530.00 | 2-way |
-| Make Core on the cheapest API plans | Pipedrive 'Lite' + Intercom 'Essential' + Make | $540.59 | 1-way per scenario |
-| Zapier Professional on the cheapest API plans | Pipedrive 'Lite' + Intercom 'Essential' + Zapier | $559.99 | 1-way per Zap |
+| Native Pipedrive + Intercom connector | Pipedrive 'Lite' + Intercom 'Essential' | $430.00 | 2-way |
+| Make Core on the cheapest API plans | Pipedrive 'Lite' + Intercom 'Essential' + Make | $440.59 | 1-way per scenario |
+| Zapier Professional on the cheapest API plans | Pipedrive 'Lite' + Intercom 'Essential' + Zapier | $459.99 | 1-way per Zap |
 
 Connector prices are monthly-billing list prices: Zapier Professional $29.99 (zapier.com/pricing) and Make Core $10.59 (from third-party pricing reviews, because make.com blocks automated checks). Both bill by usage, so high volumes cost more.
 
-Image: [Pipedrive + Intercom integration cost summary: $530 a month for 10 seats, nothing extra to connect; plans needed: Pipedrive Lite and Intercom Essential](https://stackcostmatrix.com/og/pipedrive-and-intercom.jpg)
+Image: [Pipedrive + Intercom integration cost summary: $430 a month for 10 seats, nothing extra to connect; plans needed: Pipedrive Lite and Intercom Essential](https://stackcostmatrix.com/og/pipedrive-and-intercom.jpg)
 
 ## ✓ Verified Vendor Facts
 
@@ -120,15 +120,15 @@ Some outbound links may earn us a referral commission at no extra cost to you. [
 
 ### What are the minimum plan tiers required for the Pipedrive + Intercom integration?
 
-To unlock the native integration, Pipedrive must be on the 'Lite' plan or higher and Intercom must be on the 'Essential' plan or higher. Those are each tool's cheapest plan with API access (Pipedrive 'Lite' at $140/mo and Intercom 'Essential' at $390/mo for 10 seats), so the integration doesn't force an upgrade.
+To unlock the native integration, Pipedrive must be on the 'Lite' plan or higher and Intercom must be on the 'Essential' plan or higher. Those are each tool's cheapest plan with API access (Pipedrive 'Lite' at $140/mo and Intercom 'Essential' at $290/mo for 10 seats), so the integration doesn't force an upgrade.
 
 ### How much does the Pipedrive + Intercom stack cost per month for a 10-person team?
 
-At 10 seats with the required tiers (Pipedrive 'Lite' + Intercom 'Essential'), the stack costs $530.00 per month.
+At 10 seats with the required tiers (Pipedrive 'Lite' + Intercom 'Essential'), the stack costs $430.00 per month.
 
 ### Is the Pipedrive + Intercom integration native, and would Make or Zapier be cheaper?
 
-The Pipedrive + Intercom connection is native — no third-party middleware subscription is required. Make would cost about $540.59/month on the cheapest API plans, more than the native route, so it only makes sense if you already use it.
+The Pipedrive + Intercom connection is native — no third-party middleware subscription is required. Make would cost about $440.59/month on the cheapest API plans, more than the native route, so it only makes sense if you already use it.
 
 ### What are the limitations of the Pipedrive + Intercom integration?
 
@@ -142,8 +142,8 @@ More integrations for the same two tools, each with its connection type and what
 - [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/): Native, $390.00 a month for 10 seats
 - [Pipedrive + Slack](https://stackcostmatrix.com/stack/pipedrive-and-slack/): Native, $390.00 a month for 10 seats
 - [Intercom + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/intercom-and-salesforce/): Native, $2,240.00 a month for 10 seats
-- [Intercom + HubSpot](https://stackcostmatrix.com/stack/intercom-and-hubspot/): Native, $390.00 a month for 10 seats
-- [Intercom + ActiveCampaign](https://stackcostmatrix.com/stack/intercom-and-activecampaign/): Middleware, $415.59 a month for 10 seats
+- [Intercom + HubSpot](https://stackcostmatrix.com/stack/intercom-and-hubspot/): Native, $290.00 a month for 10 seats
+- [Intercom + ActiveCampaign](https://stackcostmatrix.com/stack/intercom-and-activecampaign/): Middleware, $315.59 a month for 10 seats
 
 Pipedrive + Intercom is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 

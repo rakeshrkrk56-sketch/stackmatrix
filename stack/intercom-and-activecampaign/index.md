@@ -1,6 +1,6 @@
 # Intercom + ActiveCampaign Integration (2026): How It Works, Setup & True Cost
 
-> How the Intercom + ActiveCampaign integration works and how to set it up, plus the plans it needs and the 10-seat cost ($415.59/mo).
+> How the Intercom + ActiveCampaign integration works and how to set it up, plus the plans it needs and the 10-seat cost ($315.59/mo).
 
 Source page: https://stackcostmatrix.com/stack/intercom-and-activecampaign/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -21,7 +21,7 @@ With Make, a scenario watches Intercom for events, such as a lead getting an ema
 
 [Setup guide: Make: Intercom app ↗](https://apps.make.com/intercom)
 
-Diagram of how Intercom and ActiveCampaign connect. Intercom: Essential plan · $390/mo for 10 seats. ActiveCampaign: Starter plan · $15/mo for 10 seats. Intercom sends a trigger (lead gets an email address) to Make Core ($10.59/mo), which performs an action in ActiveCampaign (create or update the contact). Each automation runs one way.
+Diagram of how Intercom and ActiveCampaign connect. Intercom: Essential plan · $290/mo for 10 seats. ActiveCampaign: Starter plan · $15/mo for 10 seats. Intercom sends a trigger (lead gets an email address) to Make Core ($10.59/mo), which performs an action in ActiveCampaign (create or update the contact). Each automation runs one way.
 
 Diagram: how Intercom and ActiveCampaign connect, through Make Core, shown with the example automation described above. Drawn from the facts on this page.
 
@@ -45,8 +45,8 @@ Sources (checked Nov 12, 2026): [ActiveCampaign: Intercom integration ↗](https
 
 ## Default 10-seat TCO summary
 
-**Middleware integration costs $415.59/mo ($4,987.08/yr)** for a 10-seat team —
-Intercom 'Essential' ($390.00/mo) + ActiveCampaign 'Starter' ($15.00/mo)
+**Middleware integration costs $315.59/mo ($3,787.08/yr)** for a 10-seat team —
+Intercom 'Essential' ($290.00/mo) + ActiveCampaign 'Starter' ($15.00/mo)
 + $10.59/mo middleware. No native connector exists for this pair.
 
  
@@ -55,7 +55,7 @@ Intercom 'Essential' ($390.00/mo) + ActiveCampaign 'Starter' ($15.00/mo)
 
 There's no native Intercom + ActiveCampaign connector, so a connector such as Make or Zapier is the integration rather than an alternative. Each automation runs one way (a trigger in one tool, an action in the other), and the connector's bill grows with the number of tasks or operations you run.
 
-Chart: Intercom + ActiveCampaign: monthly cost for 10 seats by route: Make Core (modeled here) $415.59; Zapier Professional instead $434.99
+Chart: Intercom + ActiveCampaign: monthly cost for 10 seats by route: Make Core (modeled here) $315.59; Zapier Professional instead $334.99
 
 Monthly cost for 10 seats by route, Intercom + ActiveCampaign.
 
@@ -65,12 +65,12 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Make Core (modeled here) | Intercom 'Essential' + ActiveCampaign 'Starter' | $415.59 | 1-way per automation |
-| Zapier Professional instead | Intercom 'Essential' + ActiveCampaign 'Starter' | $434.99 | 1-way per automation |
+| Make Core (modeled here) | Intercom 'Essential' + ActiveCampaign 'Starter' | $315.59 | 1-way per automation |
+| Zapier Professional instead | Intercom 'Essential' + ActiveCampaign 'Starter' | $334.99 | 1-way per automation |
 
 Connector prices are monthly-billing list prices: Zapier Professional $29.99 (zapier.com/pricing) and Make Core $10.59 (from third-party pricing reviews, because make.com blocks automated checks). Both bill by usage, so high volumes cost more.
 
-Image: [Intercom + ActiveCampaign integration cost summary: $415.59 a month for 10 seats, $10.59 of it is the hidden cost to connect; plans needed: Intercom Essential and ActiveCampaign Starter](https://stackcostmatrix.com/og/intercom-and-activecampaign.jpg)
+Image: [Intercom + ActiveCampaign integration cost summary: $315.59 a month for 10 seats, $10.59 of it is the hidden cost to connect; plans needed: Intercom Essential and ActiveCampaign Starter](https://stackcostmatrix.com/og/intercom-and-activecampaign.jpg)
 
 ## ✓ Verified Vendor Facts
 
@@ -124,11 +124,11 @@ Some outbound links may earn us a referral commission at no extra cost to you. [
 
 ### What are the minimum plan tiers required for the Intercom + ActiveCampaign integration?
 
-To unlock the integration, Intercom must be on the 'Essential' plan or higher and ActiveCampaign must be on the 'Starter' plan or higher. Those are each tool's cheapest plan with API access (Intercom 'Essential' at $390/mo and ActiveCampaign 'Starter' at $15/mo for 10 seats), so the integration doesn't force an upgrade.
+To unlock the integration, Intercom must be on the 'Essential' plan or higher and ActiveCampaign must be on the 'Starter' plan or higher. Those are each tool's cheapest plan with API access (Intercom 'Essential' at $290/mo and ActiveCampaign 'Starter' at $15/mo for 10 seats), so the integration doesn't force an upgrade.
 
 ### How much does the Intercom + ActiveCampaign stack cost per month for a 10-person team?
 
-At 10 seats with the required tiers (Intercom 'Essential' + ActiveCampaign 'Starter' + $10.59/month middleware), the stack costs $415.59 per month.
+At 10 seats with the required tiers (Intercom 'Essential' + ActiveCampaign 'Starter' + $10.59/month middleware), the stack costs $315.59 per month.
 
 ### Why does Intercom + ActiveCampaign need middleware, and what does it cost?
 
@@ -142,9 +142,9 @@ Each Make scenario runs one way. Make's ActiveCampaign guide says the app needs 
 
 More integrations for the same two tools, each with its connection type and what it costs a 10-person team. The full lists: [all 8 Intercom integrations](https://stackcostmatrix.com/intercom-integrations-cost/) and [all 10 ActiveCampaign integrations](https://stackcostmatrix.com/activecampaign-integrations-cost/).
 
-- [Intercom + Mailchimp](https://stackcostmatrix.com/stack/intercom-and-mailchimp/): Native, $390.00 a month for 10 seats
+- [Intercom + Mailchimp](https://stackcostmatrix.com/stack/intercom-and-mailchimp/): Native, $290.00 a month for 10 seats
 - [Intercom + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/intercom-and-salesforce/): Native, $2,240.00 a month for 10 seats
-- [Slack + Intercom](https://stackcostmatrix.com/stack/slack-and-intercom/): Native, $390.00 a month for 10 seats
+- [Slack + Intercom](https://stackcostmatrix.com/stack/slack-and-intercom/): Native, $290.00 a month for 10 seats
 - [Freshdesk + ActiveCampaign](https://stackcostmatrix.com/stack/freshdesk-and-activecampaign/): Middleware, $255.59 a month for 10 seats
 - [ActiveCampaign + Slack](https://stackcostmatrix.com/stack/activecampaign-and-slack/): Native, $49.00 a month for 10 seats
 - [ActiveCampaign + Calendly](https://stackcostmatrix.com/stack/activecampaign-and-calendly/): Native, $169.00 a month for 10 seats

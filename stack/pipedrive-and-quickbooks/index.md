@@ -9,15 +9,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Pipedrive + QuickBooks Online 
 
-Pipedrive's own QuickBooks integration creates QuickBooks invoices from Pipedrive deals and shows whether they're paid or overdue on the deal; it needs a paying or trial account in both tools, and it works with QuickBooks Online only. Requires Pipedrive on the 'Lite' plan and QuickBooks Online on the 'Simple Start' plan.
+Pipedrive's QuickBooks app is an invoicing bridge, not a general record sync: invoices created from a Pipedrive deal are sent to QuickBooks Online and invoice payment statuses flow back into Pipedrive, while product edits do not sync in either direction. Requires Pipedrive on the 'Lite' plan and QuickBooks on the 'Simple Start' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 4, 2026 · Prices checked · Nov 3, 2026 (Pipedrive prices: from an indexed copy of its pricing page; QuickBooks prices: Nov 4, 2026) · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Nov 3, 2026 (Pipedrive prices: from an indexed copy of its pricing page; QuickBooks prices: Nov 4, 2026) · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Pipedrive + QuickBooks Online integration works
+## How to connect Pipedrive and QuickBooks Online
 
-**Does Pipedrive integrate with QuickBooks Online?** Yes. Pipedrive's own QuickBooks integration lets you create QuickBooks invoices from a Pipedrive deal and shows whether they're paid or overdue back on the deal. It works with QuickBooks Online only.
-
-You create an invoice from the deal detail view in Pipedrive, using the deal's contact and products, and it's sent to your QuickBooks account without copying anything by hand. The invoice's status, such as paid or overdue, then updates on the deal in Pipedrive.
+**Does Pipedrive integrate with QuickBooks Online?** Yes, through Pipedrive's QuickBooks integration app in the Pipedrive Marketplace. It is an invoicing bridge, not a general record sync: you create invoices from a Pipedrive deal and send them to QuickBooks Online (Desktop is not supported), and invoice statuses (Open, Paid, Voided, Overdue, Partially paid) flow back into Pipedrive so you can see payment state without leaving the deal. QuickBooks is no longer supported in Pipedrive Marketplace for France, as QuickBooks exited France on December 31, 2023.
 
 [Setup guide: Pipedrive: QuickBooks integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-quickbooks)
 
@@ -29,15 +27,24 @@ Diagram: how Pipedrive and QuickBooks Online connect, a native app. Drawn from t
 
 ### How do you set up Pipedrive + QuickBooks Online?
 
-1. In Pipedrive, open the account menu, go to Tools and apps > Invoicing and click Install next to QuickBooks.
-2. Finish the installation in the Pipedrive Marketplace and grant access to your QuickBooks account.
-3. Open a deal and create an invoice from the deal detail view; if Pipedrive shows a warning on the To field, link the contact to a QuickBooks customer.
+1. In Pipedrive, open the account menu (top right), go to Tools and apps, then Invoicing, and click Install next to QuickBooks.
+2. Complete the installation in the Pipedrive Marketplace and grant access; after your QuickBooks login is confirmed you return to Pipedrive settings.
+3. Configure the field mapping used to auto-populate invoices: Contact (Pipedrive suggests Organization - Name), Address (Organization - Address), Email (Person - Email), optional Customer tax ID from a custom field, default Due date offset, Default tax rate, and Default income account. Tax rate and account can be overridden per invoice.
+4. Set user access (only you, or all users, can issue and manage invoices) and click Save.
+5. To invoice, open any deal, go to the Invoice tab, click + Invoice, and review the three sections: Customer details, Invoice details (tax, issue/due dates, currency, invoice number), and Invoice items (products linked to the deal populate automatically).
+6. If a warning icon shows on the customer field, link the contact to an existing QuickBooks customer or create a new one and click Confirm. Then click Create invoice to send it to QuickBooks.
 
-Steps follow [Pipedrive's setup guide ↗](https://support.pipedrive.com/en/article/pipedrive-integration-quickbooks), read Nov 10, 2026.
+Steps follow [Pipedrive's setup guide ↗](https://support.pipedrive.com/en/article/pipedrive-integration-quickbooks), read Dec 19, 2026.
 
-**Limitations:** It needs an active paying or trial account with both Pipedrive and QuickBooks, and it works with QuickBooks Online only. Pipedrive no longer supports it in France. Keep products up to date in both tools before creating invoices.
+### What syncs between Pipedrive and QuickBooks Online, and its limits
 
-Sources (checked Nov 4, 2026; setup guide read again for the steps on Nov 10, 2026): [Pipedrive: QuickBooks integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-quickbooks) · [Pipedrive: Invoicing feature ↗](https://support.pipedrive.com/en/article/invoicing-feature-in-pipedrive)
+Invoices go Pipedrive → QuickBooks and their statuses come back. From the deal you can download the PDF, send the invoice by email (sent from QuickBooks), copy a payment link (only if QuickBooks online payments are enabled and the invoice has an email), void, delete (which deletes in both systems), unlink, or open it in QuickBooks. Customer address, email and tax ID can optionally be pushed into QuickBooks. There is no general contact or deal sync.
+
+### What it costs to connect Pipedrive and QuickBooks Online
+
+This page models Pipedrive Lite with QuickBooks Simple Start: $178/mo for 10 seats, with no middleware fee. Pipedrive's documentation names no plan minimums, so those plan assumptions are modelled rather than confirmed. The connection is an invoicing bridge (invoices out, payment status back), not a general two-way record sync. Model your own team size in the [Pipedrive + QuickBooks Online integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=quickbooks&seats=10).
+
+Sources (checked Dec 19, 2026): [Pipedrive: QuickBooks integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-quickbooks)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -52,7 +59,7 @@ Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capab
 
 ## Native vs middleware for Pipedrive + QuickBooks Online
 
-The native connector is the cheapest route here and the only one with 2-way sync. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
+The native connector is the cheapest route here. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
 
 Chart: Pipedrive + QuickBooks Online: monthly cost for 10 seats by route: Native connector $178.00; Make Core route $188.59; Zapier Professional route $207.99
 
@@ -64,7 +71,7 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native Pipedrive + QuickBooks Online connector | Pipedrive 'Lite' + QuickBooks Online 'Simple Start' | $178.00 | 2-way |
+| Native Pipedrive + QuickBooks Online connector | Pipedrive 'Lite' + QuickBooks Online 'Simple Start' | $178.00 | 2-way (invoices Pipedrive → QuickBooks, payment status back) |
 | Make Core on the cheapest API plans | Pipedrive 'Lite' + QuickBooks Online 'Simple Start' + Make | $188.59 | 1-way per scenario |
 | Zapier Professional on the cheapest API plans | Pipedrive 'Lite' + QuickBooks Online 'Simple Start' + Zapier | $207.99 | 1-way per Zap |
 
@@ -79,7 +86,7 @@ Image: [Pipedrive + QuickBooks Online integration cost summary: $178 a month for
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Last checked: Nov 4, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Nov 3, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Plan requirements
 
@@ -103,7 +110,7 @@ Side-by-side spec matrix
 | Spec | Pipedrive | QuickBooks Online |
 | --- | --- | --- |
 | Connection type | Native   Source: [Pipedrive docs ↗](https://developers.pipedrive.com/docs/api/v1) · [QuickBooks Online docs ↗](https://developer.intuit.com/app/developer/qbo/docs/get-started) · Verified Nov 4, 2026 | |
-| Data sync direction | 2-way | |
+| Data sync direction | 2-way (invoices Pipedrive → QuickBooks, payment status back) | |
 | Setup time | 1–3 hours (difficulty 2/5) | |
 | Native integration supported | Yes — official native app/connector | |
 | API available (distinct from native app) | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Pipedrive API docs ↗](https://developers.pipedrive.com/docs/api/v1) · Verified Oct 17, 2026 | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [QuickBooks Online API docs ↗](https://developer.intuit.com/app/developer/qbo/docs/get-started) · Verified Oct 17, 2026 |
@@ -132,13 +139,13 @@ The Pipedrive + QuickBooks Online connection is native — no third-party middle
 
 ### What are the limitations of the Pipedrive + QuickBooks Online integration?
 
-It needs an active paying or trial account with both Pipedrive and QuickBooks, and it works with QuickBooks Online only. Pipedrive no longer supports it in France. Keep products up to date in both tools before creating invoices.
+Product changes do not sync: editing an existing product in Pipedrive is not reflected in QuickBooks and vice versa, so keep both product lists up to date manually and expect a warning icon until each item is linked. Currency is mandatory and must match the currency saved on the QuickBooks contact; multi-currency billing must first be enabled in QuickBooks with contacts saved in the right currency. Pipedrive's article names no plan requirements on either side (only QuickBooks Online, not Desktop), so this page models Pipedrive Lite and QuickBooks Simple Start without a vendor-confirmed minimum.
 
 ## Integrations related to Pipedrive + QuickBooks Online
 
 More integrations for the same two tools, each with its connection type and what it costs a 10-person team. The full lists: [all 11 Pipedrive integrations](https://stackcostmatrix.com/pipedrive-integrations-cost/) and [all 9 QuickBooks integrations](https://stackcostmatrix.com/quickbooks-integrations-cost/).
 
-- [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/): Middleware, $177.59 a month for 10 seats
+- [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/): Middleware, $193.00 a month for 10 seats
 - [Pipedrive + Asana](https://stackcostmatrix.com/stack/pipedrive-and-asana/): Native, $274.90 a month for 10 seats
 - [HubSpot + Pipedrive](https://stackcostmatrix.com/stack/hubspot-and-pipedrive/): Middleware, $150.59 a month for 10 seats
 - [Salesforce Sales Cloud + QuickBooks Online](https://stackcostmatrix.com/stack/salesforce-and-quickbooks/): Middleware, $1,298.59 a month for 10 seats
@@ -147,7 +154,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Pipedrive + QuickBooks Online is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Last checked: Nov 4, 2026 (exceptions listed at the top)
+Requirements checked: Dec 19, 2026; prices: Nov 3, 2026 (exceptions listed at the top)
 
 ## Verified sources
 
