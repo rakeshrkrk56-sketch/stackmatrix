@@ -141,7 +141,7 @@ More integrations for the same two tools, each with its connection type and what
 - [HubSpot + Asana](https://stackcostmatrix.com/stack/hubspot-and-asana/): Native, $634.90 a month for 10 seats
 - [HubSpot + Slack](https://stackcostmatrix.com/stack/hubspot-and-slack/): Native, $0.00 a month for 10 seats
 - [HubSpot + ClickUp](https://stackcostmatrix.com/stack/hubspot-and-clickup/): Native, $120.00 a month for 10 seats
-- [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/): Middleware, $270.59 a month for 10 seats
+- [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/): Native, $260.00 a month for 10 seats
 - [Salesforce Sales Cloud + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/): Native, $2,150.00 a month for 10 seats
 - [Stripe + Calendly](https://stackcostmatrix.com/stack/stripe-and-calendly/): Native, $120.00 a month for 10 seats
 

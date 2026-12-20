@@ -1,6 +1,6 @@
 # Airtable + QuickBooks Online Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Airtable + QuickBooks Online runs via middleware (+$10.59/mo) on Airtable Team and QuickBooks Online Simple Start: $288.59/mo for 10 seats.
+> How the Airtable + QuickBooks Online integration works and how to set it up, plus the plans it needs and the 10-seat cost ($288.59/mo).
 
 Source page: https://stackcostmatrix.com/stack/airtable-and-quickbooks/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -11,11 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Make Core can bridge Airtable and QuickBooks invoices with any QuickBooks Online plan, but Airtable's Free plan allows only 1,000 API calls a month, too few for an ongoing sync, so this models Airtable Team. Requires Airtable on the 'Team' plan and QuickBooks Online on the 'Simple Start' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Airtable + QuickBooks Online integration works
+## How to connect Airtable and QuickBooks Online
 
-Airtable and QuickBooks Online don't have a native integration. An automation tool such as Make or Zapier connects them, for example creating a QuickBooks invoice from an Airtable record or logging paid invoices back in Airtable.
+**Does Airtable integrate with QuickBooks Online?** Not natively: no first-party Airtable → QuickBooks connector was found in either vendor's documentation. Airtable's own use-case material shows QuickBooks data reaching Airtable via Zapier, and QuickBooks' app store surfaces third-party bridges rather than an Airtable-built app. The practical route is middleware such as Make: build a scenario where an Airtable trigger (for example, a record reaching a ready to invoice state) runs QuickBooks actions such as creating a bill, credit memo, or customer. Each scenario is one-directional, trigger to action; a second scenario is needed for the reverse flow.
+
+[Setup guide: Make: Airtable and QuickBooks integration ↗](https://www.make.com/integrations/airtable/quickbooks)
 
 Diagram of how Airtable and QuickBooks Online connect. Airtable: Team plan · $240/mo for 10 seats. QuickBooks Online: Simple Start plan · $38/mo for 10 seats. Airtable sends a trigger (an Airtable record) to Make Core ($10.59/mo), which performs an action in QuickBooks Online (create an invoice). Each automation runs one way.
 
@@ -25,19 +27,23 @@ Diagram: how Airtable and QuickBooks Online connect, through Make Core, shown wi
 
 ### How do you set up Airtable + QuickBooks Online?
 
-1. Log in to Make, create a scenario and add the Airtable module Watch Records as the trigger. Watch Records needs a Created Time or Last Modified Time field in the table. Pick Created Time as the trigger field to catch new records only.
-2. Connect Airtable: click Add next to Connection type and choose Airtable OAuth, click Save, then click Add a base, pick the base and click Grant access.
-3. Add the QuickBooks module Create an Invoice. Connect QuickBooks: click Create a connection, click Save and sign in to QuickBooks if prompted.
-4. Fill in the customer and the other invoice fields with values from the Airtable record. Make points to QuickBooks' Invoice API reference for what each invoice field means.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. Register for Make (new users start on a free account) and create a new scenario, Make's unit of automation, built from modules connected by field mapping.
+2. Add the Airtable module as the trigger and create the connection to your Airtable account, then select the base and table whose records should drive the flow.
+3. Add the QuickBooks module as the action (Make's Airtable-QuickBooks page lists actions including Create a Bill, Create a Credit Card Payment, and Create a Credit Memo, alongside Airtable record actions such as bulk create, update and upsert) and connect your QuickBooks Online company.
+4. Map Airtable fields to the QuickBooks fields: customer, amounts, dates, line items. Store the QuickBooks ID returned by the action back on the Airtable record (an Airtable update-record step) so later scenarios can match records instead of creating duplicates.
+5. Test with a single record, check the result in QuickBooks, then schedule and activate the scenario. If you also need QuickBooks → Airtable (for example payment status), build that as a separate scenario with QuickBooks as the trigger.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/airtable), read Nov 11, 2026.
+Steps follow [Make's setup guide ↗](https://www.make.com/integrations/airtable/quickbooks), read Dec 19, 2026.
 
-**Limitations:** Each Make or Zapier scenario runs one way. Every Make run that reads or writes Airtable uses API calls. Airtable's Free plan allows 1,000 a month and Team 100,000; a scenario that checks Airtable every 15 minutes uses about 2,880 a month, so this calculator models Team ($24/seat billed monthly, $20 billed annually). Free works only for very low-volume syncs.
+### What syncs between Airtable and QuickBooks Online, and its limits
 
-[Setup guide: Make: Airtable app ↗](https://apps.make.com/airtable)
+Only what you map moves: this is trigger-to-action automation, not a maintained two-way sync, so edits, deletions, and duplicates are your scenario's responsibility, and matching on stored QuickBooks IDs is essential. Make's Airtable-QuickBooks page lists QuickBooks actions including Create a Bill, Create a Credit Card Payment, and Create a Credit Memo, alongside Airtable record actions such as bulk create, update and upsert; invoice-creation module specifics were not verified from Make's own page.
 
-Sources (checked Nov 3, 2026; Make's guides for the steps read on Nov 11, 2026): [Airtable: Managing API call limits ↗](https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable) · [Airtable: Create a webhook ↗](https://airtable.com/developers/web/api/create-a-webhook) · [Make: QuickBooks app ↗](https://apps.make.com/quickbooks) · [Make: Airtable app ↗](https://apps.make.com/airtable) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+### What it costs to connect Airtable and QuickBooks Online
+
+This page models Airtable Team with QuickBooks Simple Start plus Make: $288.59/mo for 10 seats, including Make at $10.59/mo. Airtable Team is modelled for its API quota (100,000 calls per workspace per month versus 1,000 on Free), not because Make requires it, and the QuickBooks Simple Start minimum is modelled rather than vendor-confirmed. Model your own team size in the [Airtable + QuickBooks Online integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=airtable&b=quickbooks&seats=10).
+
+Sources (checked Dec 19, 2026): [Make: Airtable and QuickBooks integration ↗](https://www.make.com/integrations/airtable/quickbooks) · [Airtable: Managing API call limits ↗](https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -77,7 +83,7 @@ Image: [Airtable + QuickBooks Online integration cost summary: $288.59 a month f
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -134,7 +140,7 @@ The Airtable + QuickBooks Online connection runs through middleware: neither ven
 
 ### What are the limitations of the Airtable + QuickBooks Online integration?
 
-Each Make or Zapier scenario runs one way. Every Make run that reads or writes Airtable uses API calls. Airtable's Free plan allows 1,000 a month and Team 100,000; a scenario that checks Airtable every 15 minutes uses about 2,880 a month, so this calculator models Team ($24/seat billed monthly, $20 billed annually). Free works only for very low-volume syncs.
+Airtable API limits apply because Make's requests consume your workspace's Public API quota: the Team plan allows 100,000 API calls per workspace per month (Free: 1,000), with a rate limit of 5 requests per second per base on all plans; exceeding the Team cap throttles calls to 2 requests per second until the monthly reset. Polling-style triggers also consume calls even when nothing changes, so trigger frequency is a real cost driver at volume. Airtable Team is a quota and practicality choice, not a documented gate, since Make can connect to lower Airtable plans, and no vendor page states a minimum QuickBooks plan for Make's modules.
 
 ## Integrations related to Airtable + QuickBooks Online
 
@@ -149,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Airtable + QuickBooks Online is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

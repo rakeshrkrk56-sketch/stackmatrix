@@ -11,15 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Asana's own Salesforce integration lets Asana rules create or update tasks when something happens in Salesforce, such as a won opportunity; Asana lists it on its Advanced, Enterprise and Enterprise+ tiers. Requires Asana on the 'Advanced' plan and Salesforce Sales Cloud on the 'Professional' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Asana + Salesforce Sales Cloud integration works
+## How to connect Asana and Salesforce Sales Cloud
 
-**Does Asana integrate with Salesforce Sales Cloud?** Yes. Asana builds a Salesforce integration that works through Asana Rules: a Salesforce event triggers a rule that creates or updates tasks. It's on Asana's Advanced, Enterprise and Enterprise+ tiers. The older Asana app on the Salesforce AppExchange is deprecated and no longer supported.
+**Does Asana integrate with Salesforce Sales Cloud?** Yes, natively — inside Asana, not Salesforce. The supported route is the Salesforce app in Asana, built on Asana Rules: a Salesforce record being created or updated triggers Asana actions such as creating a task and keeping its fields in sync. It is available on Asana Advanced, Enterprise and Enterprise+. The legacy Asana app on Salesforce AppExchange is deprecated and unsupported, so do not install that.
 
-In an Asana project you build a rule with a Salesforce trigger, for example an opportunity being closed or won, and an action such as creating a task or adding a comment or collaborator when a linked opportunity changes. Asana suggests it for hand-offs and intake when opportunities are closed or won, and for mapping revenue data into Asana to track pipeline progress.
-
-[Setup guide: Asana: Salesforce + Asana ↗](https://asana.com/apps/salesforce)
+[Setup guide: Asana: Salesforce app ↗](https://asana.com/apps/salesforce)
 
 Diagram of how Asana and Salesforce Sales Cloud connect. Salesforce Sales Cloud: Professional + API add-on · $1,250/mo for 10 seats. Asana: Advanced plan · $304.90/mo for 10 seats. Salesforce Sales Cloud to Asana: opportunity events trigger Asana rules. Native app, 1-way, no connector fee.
 
@@ -29,16 +27,23 @@ Diagram: how Asana and Salesforce Sales Cloud connect, a native app. Drawn from 
 
 ### How do you set up Asana + Salesforce Sales Cloud?
 
-1. Install Salesforce for Asana with your Salesforce admin, following Asana's installation guide.
-2. In your Asana project, click the Customize menu, then Rules > Add.
-3. Under rule triggers, select the Salesforce trigger from the external triggers tab.
-4. Select an action, such as Create a task, and click Publish rule.
+1. Work with your Salesforce admin first: the user creating rules must authorise via OAuth into Salesforce and hold the Salesforce permissions Asana lists, including Customize Application, Run flows, Manage flows, Modify Metadata Through Metadata API Functions, and Enable System Mode Flow Activation. Asana recommends its detailed installation guide for this part.
+2. In an Asana project, click Customize, then Rules, then Add.
+3. Under external triggers, select the Salesforce trigger "Salesforce record created or updated" and set conditions: object (opportunity, account, case, campaign, custom objects, etc.), field, and value conditions such as stage or amount thresholds.
+4. Choose an action — for example "Create a task and keep in sync" — and map Salesforce fields to Asana task fields and custom fields.
+5. Click Publish rule. For stage-specific creation (only when an opportunity reaches Proposal, say), Asana requires two rules: one creation rule at that stage and a second background sync rule for all opportunities.
 
-Steps follow [Asana's setup guide ↗](https://asana.com/apps/salesforce), read Nov 12, 2026.
+Steps follow [Asana help's setup guide ↗](https://help.asana.com/s/article/salesforce-in-asana-rules), read Dec 19, 2026.
 
-**Limitations:** It needs Asana Advanced or higher, so Asana Starter teams have to upgrade. Asana's app page doesn't say which Salesforce editions it supports, and its installation guide couldn't be read for this page, so this page models Salesforce Professional with the API add-on, the cheapest edition with API access; check the edition with your Salesforce admin. The legacy AppExchange app is no longer supported.
+### What syncs between Asana and Salesforce Sales Cloud, and its limits
 
-Sources (checked Nov 12, 2026): [Asana: Salesforce + Asana ↗](https://asana.com/apps/salesforce)
+Direction is Salesforce to Asana: record events create or update tasks, add comments or collaborators, and mapped fields stay updated when Salesforce changes. Field mapping is 1-to-1, and concatenated text-plus-variable values do not update. Supported variable types include string, textarea and picklist, date and datetime, currency, integer, long, percent and rich textarea; single- and multi-select custom fields are not supported in field syncing. Linking a Salesforce record to a task requires OAuth authorisation plus access to that record, data moves via the Salesforce API, and there is no Asana-to-Salesforce write-back in this integration.
+
+### What it costs to connect Asana and Salesforce Sales Cloud
+
+This page models Asana Advanced with Salesforce Professional, a 10-seat total of $1,554.90/mo with no connector fee. Asana Advanced as the minimum is confirmed on Asana's app page; the Salesforce Professional assumption is not — Asana's pages name no minimum Salesforce edition, so treat the total as modelled, not verified as sufficient, until the Salesforce-side edition and API requirements are checked. Model your own team size in the [Asana + Salesforce Sales Cloud integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=salesforce&seats=10).
+
+Sources (checked Dec 19, 2026): [Asana: Salesforce app ↗](https://asana.com/apps/salesforce) · [Asana help: Salesforce in Asana Rules ↗](https://help.asana.com/s/article/salesforce-in-asana-rules)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -80,7 +85,7 @@ Image: [Asana + Salesforce Sales Cloud integration cost summary: $1,554.90 a mon
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -137,7 +142,7 @@ The Asana + Salesforce Sales Cloud connection is native — no third-party middl
 
 ### What are the limitations of the Asana + Salesforce Sales Cloud integration?
 
-It needs Asana Advanced or higher, so Asana Starter teams have to upgrade. Asana's app page doesn't say which Salesforce editions it supports, and its installation guide couldn't be read for this page, so this page models Salesforce Professional with the API add-on, the cheapest edition with API access; check the edition with your Salesforce admin. The legacy AppExchange app is no longer supported.
+Asana Advanced is the confirmed minimum on the Asana side. The Salesforce-side minimum edition is not stated on the Asana pages checked on Dec 19, 2026: the user creating rules must authorise via OAuth and hold Salesforce permissions including Customize Application, Run flows, Manage flows, Modify Metadata Through Metadata API Functions, and Enable System Mode Flow Activation, and whether Salesforce Professional alone provides those permissions and API access, or an add-on or higher edition is needed, is unverified.
 
 ## Integrations related to Asana + Salesforce Sales Cloud
 
@@ -152,7 +157,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Asana + Salesforce Sales Cloud is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

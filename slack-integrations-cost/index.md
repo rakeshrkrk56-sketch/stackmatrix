@@ -19,7 +19,7 @@ Slack Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | --- | --- | --- | --- | --- | --- |
 | [Slack + Airtable](https://stackcostmatrix.com/stack/slack-and-airtable/) | Native | Free | Free | $0.00 | Dec 19, 2026 |
 | [Slack + Calendly](https://stackcostmatrix.com/stack/slack-and-calendly/) | Native | Free | Free | $0.00 | Nov 3, 2026 |
-| [ClickUp + Slack](https://stackcostmatrix.com/stack/clickup-and-slack/) | Native | Free | Free | $0.00 | Nov 3, 2026 |
+| [ClickUp + Slack](https://stackcostmatrix.com/stack/clickup-and-slack/) | Native | Free | Free | $0.00 | Dec 19, 2026 |
 | [HubSpot + Slack](https://stackcostmatrix.com/stack/hubspot-and-slack/) | Native | Free | Free | $0.00 | Dec 19, 2026 |
 | [Mailchimp + Slack](https://stackcostmatrix.com/stack/mailchimp-and-slack/) | Native | Free | Free | $0.00 | Nov 12, 2026 |
 | [Stripe + Slack](https://stackcostmatrix.com/stack/stripe-and-slack/) | Native | Free | Standard | $0.00 | Nov 3, 2026 |
@@ -29,15 +29,15 @@ Slack Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Slack + Notion](https://stackcostmatrix.com/stack/slack-and-notion/) | Native | Free | Plus | $120.00 | Dec 19, 2026 |
 | [Asana + Slack](https://stackcostmatrix.com/stack/asana-and-slack/) | Native | Free | Starter | $134.90 | Dec 19, 2026 |
 | [Monday.com + Slack](https://stackcostmatrix.com/stack/monday-and-slack/) | Native | Free | Standard | $140.00 | Dec 19, 2026 |
-| [Freshdesk + Slack](https://stackcostmatrix.com/stack/freshdesk-and-slack/) | Native | Free | Growth | $230.00 | Nov 3, 2026 |
-| [Slack + Intercom](https://stackcostmatrix.com/stack/slack-and-intercom/) | Native | Free | Essential | $390.00 | Nov 3, 2026 |
+| [Freshdesk + Slack](https://stackcostmatrix.com/stack/freshdesk-and-slack/) | Native | Free | Growth | $230.00 | Dec 19, 2026 |
+| [Slack + Intercom](https://stackcostmatrix.com/stack/slack-and-intercom/) | Native | Free | Essential | $290.00 | Dec 19, 2026 |
 | [Pipedrive + Slack](https://stackcostmatrix.com/stack/pipedrive-and-slack/) | Native | Free | Growth | $390.00 | Dec 19, 2026 |
 | [Slack + Zendesk](https://stackcostmatrix.com/stack/slack-and-zendesk/) | Native | Free | Suite Team | $550.00 | Dec 19, 2026 |
 | [Salesforce + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | Pro | Enterprise | $2,037.50 | Nov 3, 2026 (Salesforce edition unconfirmed) |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: Slack integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Slack $2,037.50; Slack + Zendesk $550.00; Slack + Intercom $390.00; Pipedrive + Slack $390.00; Freshdesk + Slack $230.00; Monday.com + Slack $140.00; Asana + Slack $134.90; Slack + Notion $120.00; QuickBooks + Slack $67.99; ActiveCampaign + Slack $49.00; Xero + Slack $37.59; Slack + Airtable $0.00; Slack + Calendly $0.00; ClickUp + Slack $0.00; HubSpot + Slack $0.00; Mailchimp + Slack $0.00; Stripe + Slack $0.00
+Chart: Slack integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Slack $2,037.50; Slack + Zendesk $550.00; Pipedrive + Slack $390.00; Slack + Intercom $290.00; Freshdesk + Slack $230.00; Monday.com + Slack $140.00; Asana + Slack $134.90; Slack + Notion $120.00; QuickBooks + Slack $67.99; ActiveCampaign + Slack $49.00; Xero + Slack $37.59; Slack + Airtable $0.00; Slack + Calendly $0.00; ClickUp + Slack $0.00; HubSpot + Slack $0.00; Mailchimp + Slack $0.00; Stripe + Slack $0.00
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 

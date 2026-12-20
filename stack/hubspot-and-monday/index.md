@@ -11,13 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 monday.com's native HubSpot recipes create board items from HubSpot companies, deals and contacts; two-way sync is a separate app that needs Data Hub Starter. Requires HubSpot on the 'Free' plan and Monday.com on the 'Standard' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the HubSpot + Monday.com integration works
+## How to connect HubSpot and Monday.com
 
-monday.com's HubSpot integration offers recipes that create monday.com board items from HubSpot companies, deals and contacts, so delivery or onboarding teams can pick up work as soon as it's sold.
+**Does HubSpot integrate with Monday.com?** Yes. monday.com's own HubSpot integration syncs HubSpot contacts, companies and deals into monday.com boards, one-way from HubSpot to monday.com. It needs monday.com Standard, Pro or Enterprise and a HubSpot Super Admin to set up. A separate HubSpot-built Data Sync app offers two-way sync, but it requires HubSpot Data Hub Starter or above to activate, so it is not the free route modelled here.
 
-[Setup guide: HubSpot Marketplace: monday.com ↗](https://ecosystem.hubspot.com/marketplace/listing/monday-com-203938)
+[Setup guide: monday.com: HubSpot Integration ↗](https://support.monday.com/hc/en-us/articles/360010254440-HubSpot-Integration)
 
 Diagram of how HubSpot and Monday.com connect. HubSpot: Free plan · $0/mo for 10 seats. Monday.com: Standard plan · $140/mo for 10 seats. HubSpot to Monday.com: companies, deals, contacts become items. Native app, 1-way, no connector fee.
 
@@ -25,9 +25,26 @@ Diagram: how HubSpot and Monday.com connect, a native app. Drawn from the facts 
 
  
 
-**Limitations:** It needs monday.com Standard or Pro. HubSpot's separate monday.com Data Sync app adds two-way sync, but activating it needs Data Hub Starter.
+### How do you set up HubSpot + Monday.com?
 
-Sources (checked Nov 3, 2026): [HubSpot Marketplace: monday.com ↗](https://ecosystem.hubspot.com/marketplace/listing/monday-com-203938) · [HubSpot Marketplace: monday.com Data Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/mondaycom-data-sync)
+1. In monday.com, open the board that should receive HubSpot data and click Integrate at the upper right.
+2. From the board Automations page, search for or scroll to the HubSpot integration and click it.
+3. Choose one of the templates offered, for contacts, companies or deals.
+4. Connect your monday.com account to your HubSpot account when prompted, logging in to HubSpot as a Super Admin.
+5. Customize the template and map the HubSpot contact, company or deal fields onto monday.com board columns.
+6. Finish setup. monday.com automatically adds an integration column to the board that maintains the connection and cannot be edited.
+
+Steps follow [monday.com's setup guide ↗](https://support.monday.com/hc/en-us/articles/360010254440-HubSpot-Integration), read Dec 19, 2026.
+
+### What syncs between HubSpot and Monday.com, and its limits
+
+Changes to non-custom (default) HubSpot fields are reflected in monday.com. Full-sync fields are narrow: for companies, domain name and name; for deals, deal name, pipeline, deal stage, amount, close date and deal owner (mapped as the owner ID, not the name); for contacts, email, first name, last name, contact owner and job title. All fields, including custom fields, can be mapped onto a new monday.com item, but ongoing sync occurs only for non-custom fields. monday.com recommends no more than one HubSpot template per board (extra templates can go on other boards), connecting the same HubSpot portal to multiple monday.com users or accounts is not supported, and the integration is not available on monday.com's AU server.
+
+### What it costs to connect HubSpot and Monday.com
+
+This page models HubSpot Free with monday.com Standard: $140/mo for 10 seats, with no connector fee. monday.com's Standard minimum is verified in monday.com's own help article; neither that article nor the monday.com-built Marketplace listing states a minimum HubSpot plan, so HubSpot Free is the modelled assumption rather than a vendor-confirmed minimum. The separate two-way HubSpot Data Sync app requires Data Hub Starter or above and is not the route priced here. Model your own team size in the [HubSpot + Monday.com integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=monday&seats=10).
+
+Sources (checked Dec 19, 2026): [monday.com: HubSpot Integration ↗](https://support.monday.com/hc/en-us/articles/360010254440-HubSpot-Integration) · [HubSpot Marketplace: monday.com ↗](https://ecosystem.hubspot.com/marketplace/listing/monday-com-203938) · [HubSpot Marketplace: monday.com Data Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/mondaycom-data-sync)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -69,7 +86,7 @@ Image: [HubSpot + Monday.com integration cost summary: $140 a month for 10 seats
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -122,7 +139,7 @@ The HubSpot + Monday.com connection is native — no third-party middleware subs
 
 ### What are the limitations of the HubSpot + Monday.com integration?
 
-It needs monday.com Standard or Pro. HubSpot's separate monday.com Data Sync app adds two-way sync, but activating it needs Data Hub Starter.
+The monday.com-built route modelled here is one-way, HubSpot to monday.com, and ongoing sync covers non-custom HubSpot fields only. Two-way sync is a separate HubSpot Data Sync app that requires Data Hub Starter or above. Neither monday.com's help article nor the monday.com-built Marketplace listing states a minimum HubSpot plan, so this page models HubSpot Free; a HubSpot Super Admin is required to set the integration up.
 
 ## Integrations related to HubSpot + Monday.com
 
@@ -137,7 +154,7 @@ More integrations for the same two tools, each with its connection type and what
 
 HubSpot + Monday.com is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

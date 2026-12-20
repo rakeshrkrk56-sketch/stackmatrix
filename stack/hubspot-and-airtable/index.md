@@ -9,17 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / HubSpot + Airtable 
 
-HubSpot's own Airtable data sync shares Airtable records with HubSpot both ways, but its Marketplace listing says activating the sync needs a paid Data Hub Starter subscription. Requires HubSpot on the 'Starter' plan and Airtable on the 'Free' plan.
+HubSpot's certified Airtable Data Sync app syncs records two-way in near real time, but activating the sync requires a paid Data Hub Starter subscription on top of the plans modelled here. The $200/mo total for HubSpot Starter plus Airtable Free does not include Data Hub Starter, and the sync will not activate without it. Requires HubSpot on the 'Starter' plan and Airtable on the 'Free' plan, plus paid Data Hub Starter.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the HubSpot + Airtable integration works
+## How to connect HubSpot and Airtable
 
-**Does HubSpot integrate with Airtable?** Yes. HubSpot builds an Airtable data sync app that shares Airtable records with HubSpot both ways, but its Marketplace listing says activating the sync needs a paid Data Hub Starter subscription; without it you can only try out the field mappings.
+**Does HubSpot integrate with Airtable?** Yes, but with a catch. HubSpot builds and certifies an Airtable app for its Data Sync engine that can sync records two-way in near real time with custom field mappings and historical backfill, but activating the sync requires a paid Data Hub Starter subscription. You can install the app and try field mappings without it; the sync will not turn on. A separate one-way alternative is HubSpot Workflows, which can create Airtable rows from HubSpot triggers, with no flow back from Airtable.
 
-When a record is created or updated in either app, the change is shared with the other, and existing records sync as soon as you turn it on. Airtable describes two main uses: syncing contacts and syncing company information. HubSpot checks for changes on its side every five minutes and recommends a HubSpot object for each Airtable table you pick.
-
-[Setup guide: HubSpot Marketplace: Airtable (Data Sync) ↗](https://ecosystem.hubspot.com/marketplace/apps/airtable-data-sync4)
+[Setup guide: HubSpot Marketplace: Airtable Data Sync app ↗](https://ecosystem.hubspot.com/marketplace/apps/airtable-data-sync4)
 
 Diagram of how HubSpot and Airtable connect. HubSpot: Starter plan · $200/mo for 10 seats. Airtable: Free plan · $0/mo for 10 seats. Both ways: contacts, companies and other records. Native app, 2-way, no connector fee.
 
@@ -29,16 +27,25 @@ Diagram: how HubSpot and Airtable connect, a native app. Drawn from the facts on
 
 ### How do you set up HubSpot + Airtable?
 
-1. Make sure you're a Super Admin or have App Marketplace permissions in HubSpot, and that the account has Data Hub Starter, which Airtable's listing says activating the sync needs.
-2. In HubSpot, click the Marketplace icon in the top navigation bar, select HubSpot Marketplace, search for Airtable and click Install.
-3. In the dialog box, click Next, log in to your Airtable account, review the requested access permissions and click Allow.
-4. Pick the Airtable table to sync; HubSpot recommends a HubSpot object for it. Review the field mappings and the sync direction, then turn the sync on.
+1. Prepare the Airtable table first: HubSpot requires a Last modified time field (keep the default All editable fields and Include a time field settings), an Email field in email format if you are syncing contacts, and text fields formatted as Single line text to map to HubSpot properties.
+2. In HubSpot (Super Admin or App Marketplace permission required), open the Marketplace, search for the Airtable app, click Install, log in to Airtable, review permissions and click Allow.
+3. Go to Settings, then Integrations, then Connected Apps, open the Airtable app and click Set up your sync.
+4. Select the Airtable table and the corresponding HubSpot object (HubSpot recommends an object for spreadsheet-style apps; you can override it).
+5. Choose the sync direction: two-way, only to HubSpot, or only to Airtable. Set the data-conflict rule for which app wins when values disagree.
+6. Review field mappings and add custom mappings if needed (custom mappings also require a paid Data Hub subscription).
+7. On the Limit page, set filters for which records sync in each direction, then review and click Save and sync. The initial sync indexes existing records in both apps and HubSpot emails you when it completes; after that, records sync within about 10 minutes of a change. Activating the sync requires a paid Data Hub Starter subscription.
 
-Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync), read Nov 12, 2026.
+Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync), read Dec 19, 2026.
 
-**Limitations:** Activating the sync needs Data Hub Starter; this page models it at HubSpot's Starter price of $20 per seat a month for 10 seats. HubSpot's listing asks for an Airtable subscription without naming a plan, so this page assumes Airtable's Free plan. Custom field mappings also need Data Hub Starter or above.
+### What syncs between HubSpot and Airtable, and its limits
 
-Sources (checked Nov 12, 2026): [HubSpot Marketplace: Airtable (Data Sync) ↗](https://ecosystem.hubspot.com/marketplace/apps/airtable-data-sync4) · [HubSpot: Connect and use HubSpot data sync ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync) · [Airtable: Integrating HubSpot with Airtable ↗](https://support.airtable.com/docs/integrating-hubspot-with-airtable)
+Airtable's help page describes two use cases, contacts and companies, while HubSpot's marketplace listing shows a wider shared-data table (contacts, companies, products, calls, email activities, meetings, notes, tasks, tickets, plus deals, invoices and orders), so object coverage appears to have expanded beyond Airtable's documentation. Matching is by email for contacts and name/domain for companies; duplicate identifiers mean only the first record syncs. Filters only limit the initial sync; once a record is synced it keeps syncing. Deleted records can be resynced or restored from the sync health view, and after the initial sync, records sync within about 10 minutes of a change.
+
+### What it costs to connect HubSpot and Airtable
+
+This page models HubSpot Starter with Airtable Free at $200/mo for 10 seats, but that $200 does not include the required paid Data Hub Starter subscription, so the true cost of a working two-way sync is higher and the sync will not activate without Data Hub Starter. The Data Hub Starter price was not verified for this page, so no corrected total is shown. Model your own team size in the [HubSpot + Airtable integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=airtable&seats=10).
+
+Sources (checked Dec 19, 2026): [HubSpot Marketplace: Airtable Data Sync app ↗](https://ecosystem.hubspot.com/marketplace/apps/airtable-data-sync4) · [Airtable: Integrating HubSpot with Airtable ↗](https://support.airtable.com/docs/integrating-hubspot-with-airtable) · [HubSpot: Connect and use HubSpot Data Sync ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync) · [HubSpot: Data Sync authentication ↗](https://knowledge.hubspot.com/integrations/data-sync-authentication) · [Airtable: Managing API call limits ↗](https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -80,7 +87,7 @@ Image: [HubSpot + Airtable integration cost summary: $200 a month for 10 seats, 
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -137,7 +144,7 @@ The HubSpot + Airtable connection is native — no third-party middleware subscr
 
 ### What are the limitations of the HubSpot + Airtable integration?
 
-Activating the sync needs Data Hub Starter; this page models it at HubSpot's Starter price of $20 per seat a month for 10 seats. HubSpot's listing asks for an Airtable subscription without naming a plan, so this page assumes Airtable's Free plan. Custom field mappings also need Data Hub Starter or above.
+A paid Data Hub Starter subscription is required to activate the sync, and custom field mappings also require a paid Data Hub subscription. On the Airtable side, third-party API usage counts against your workspace quota: Free allows only 1,000 API calls per workspace per month, which a busy two-way sync can exhaust. Exact direction support per object was not fully legible in HubSpot's fetched listing.
 
 ## Integrations related to HubSpot + Airtable
 
@@ -152,7 +159,7 @@ More integrations for the same two tools, each with its connection type and what
 
 HubSpot + Airtable is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

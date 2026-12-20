@@ -9,17 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / ClickUp + Salesforce Sales Cloud 
 
-There's no native ClickUp–Salesforce connector: ClickUp's own Salesforce page points to Zapier, and Make Core also links them through Salesforce's API, which Professional Edition gets only as a paid add-on. Requires ClickUp on the 'Free' plan and Salesforce Sales Cloud on the 'Professional' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+ClickUp now has a native Salesforce Sync, but it is in beta and needs Business Plus or above, so this page models the cheaper Make route on ClickUp Free, linking through Salesforce's API, which Professional Edition gets only as a paid add-on. Requires ClickUp on the 'Free' plan and Salesforce Sales Cloud on the 'Professional' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the ClickUp + Salesforce Sales Cloud integration works
+## How to connect ClickUp and Salesforce Sales Cloud
 
-**Does ClickUp integrate with Salesforce Sales Cloud?** Not natively. ClickUp's own Salesforce page offers to connect the two through Zapier, for example to create ClickUp tasks from Salesforce actions and update Salesforce records as tasks are completed. Make does the same through Salesforce's API, which Professional Edition only gets as a paid add-on.
+**Does ClickUp integrate with Salesforce Sales Cloud?** Two routes exist. The cheapest verified route is middleware: a Make scenario watches Salesforce and creates ClickUp tasks, and it runs on ClickUp Free. ClickUp also offers a native Salesforce Sync integration, but it is in beta and only on Business Plus, Enterprise and Max plans; it two-way syncs accounts and opportunities with ClickUp tasks. ClickUp's public integration page still pitches setting up "in minutes with Zapier", which suggests the native sync is not its mainstream route yet.
 
-With Make, a scenario watches Salesforce, for example for a won opportunity, and creates a ClickUp task for the team that delivers; another can watch ClickUp and update the Salesforce record when the task is done. Each scenario runs one way. Make's Salesforce guide notes that not all Salesforce editions have API access.
-
-[Setup guide: Make: Salesforce app ↗](https://apps.make.com/salesforce)
+[Setup guide: ClickUp: Salesforce integration ↗](https://clickup.com/integrations/salesforce)
 
 Diagram of how ClickUp and Salesforce Sales Cloud connect. Salesforce Sales Cloud: Professional + API add-on · $1,250/mo for 10 seats. ClickUp: Free plan · $0/mo for 10 seats. Salesforce Sales Cloud sends a trigger (opportunity won) to Make Core ($10.59/mo), which performs an action in ClickUp (create a task). Each automation runs one way.
 
@@ -29,18 +27,23 @@ Diagram: how ClickUp and Salesforce Sales Cloud connect, through Make Core, show
 
 ### How do you set up ClickUp + Salesforce Sales Cloud?
 
-1. Make sure your Salesforce org has API access: Enterprise and Unlimited include it, Professional needs the API add-on.
-2. Log in to Make, create a scenario and add the Salesforce module Watch records as the trigger.
-3. Connect Salesforce: click Create a connection, choose the Salesforce connection type, say whether you're using a Salesforce Sandbox, click Save and sign in.
-4. Add a ClickUp module that creates a task. Connect ClickUp: click Create a connection, click Save and sign in to ClickUp if prompted.
-5. Map the Salesforce fields into the task's name, list and description.
-6. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. For the Make route modelled here, register for Make and create a scenario, or start from Make's template "Create ClickUp tasks from new opportunities in Salesforce".
+2. Connect your Salesforce account as the trigger (for example, watch records created or updated in the Opportunity object) and your ClickUp account as the action (create a task in a chosen list).
+3. Map Salesforce fields (opportunity name, stage, amount, close date) into the ClickUp task, test with one record, then turn the scenario on.
+4. For the native beta route instead, a Workspace owner or admin on Business Plus or above opens ClickUp's App Center, selects Salesforce Sync, and submits the beta "Contact Us" form.
+5. Once accepted, click Manage, then Sign In with Salesforce, then Connect, then Start Sync, using a ClickUp account whose email matches a Salesforce user with API access and full account and opportunity permissions.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/salesforce), read Nov 12, 2026.
+Steps follow [Make's setup guide ↗](https://www.make.com/integrations/clickup/salesforce), read Dec 19, 2026.
 
-**Limitations:** This calculator models Salesforce Professional with the $25/user API add-on plus Make Core; Enterprise includes API access without the add-on. ClickUp's page suggests Zapier, which would cost more. Each Make scenario runs one way.
+### What syncs between ClickUp and Salesforce Sales Cloud, and its limits
 
-Sources (checked Nov 12, 2026): [ClickUp: Salesforce integration ↗](https://clickup.com/integrations/salesforce) · [Make: Salesforce app ↗](https://apps.make.com/salesforce) · [Make: ClickUp app ↗](https://apps.make.com/clickup) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+On the Make route, whatever you map syncs — typically new or updated Salesforce opportunities becoming ClickUp tasks. Each scenario run is one-way, trigger to action; reverse updates need a second scenario, and there is no continuous two-way sync. On the native beta route, Salesforce accounts (only if related to an opportunity) and opportunities become tasks in a new Salesforce Space; account and opportunity names and opportunity statuses sync both ways, other fields land in the task description, creating a task in those Lists creates the Salesforce record and vice versa, the initial sync can take hours, and deleting a synced task stops sync without deleting the Salesforce record.
+
+### What it costs to connect ClickUp and Salesforce Sales Cloud
+
+This page models the Make route: ClickUp Free with Salesforce Professional (modelled with the $25/user/mo API add-on) plus Make at $10.59/mo, a 10-seat total of $1,260.59/mo. That remains cheaper than the native beta sync, which would replace Make's fee with a ClickUp Business Plus or higher upgrade for every seat; the native route is disclosed here but not modelled in the total. Model your own team size in the [ClickUp + Salesforce Sales Cloud integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=clickup&b=salesforce&seats=10).
+
+Sources (checked Dec 19, 2026): [ClickUp: Salesforce integration ↗](https://clickup.com/integrations/salesforce) · [ClickUp help: Salesforce Sync integration ↗](https://help.clickup.com/hc/en-us/articles/29231790107031-Salesforce-Sync-integration) · [Make: ClickUp and Salesforce ↗](https://www.make.com/integrations/clickup/salesforce)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -81,7 +84,7 @@ Image: [ClickUp + Salesforce Sales Cloud integration cost summary: $1,260.59 a m
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -138,7 +141,7 @@ The ClickUp + Salesforce Sales Cloud connection runs through middleware: neither
 
 ### What are the limitations of the ClickUp + Salesforce Sales Cloud integration?
 
-This calculator models Salesforce Professional with the $25/user API add-on plus Make Core; Enterprise includes API access without the add-on. ClickUp's page suggests Zapier, which would cost more. Each Make scenario runs one way.
+The native Salesforce Sync is beta-only and gated to ClickUp Business Plus, Enterprise and Max, and it needs a ClickUp account whose email matches a Salesforce user with API access and full account and opportunity permissions. Whether Salesforce Professional includes that API access without an add-on was not confirmed on the pages checked on Dec 19, 2026, and neither were Make's operation limits at the modelled tier; Make volume is bounded by your Make plan's operations.
 
 ## Integrations related to ClickUp + Salesforce Sales Cloud
 
@@ -153,7 +156,7 @@ More integrations for the same two tools, each with its connection type and what
 
 ClickUp + Salesforce Sales Cloud is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

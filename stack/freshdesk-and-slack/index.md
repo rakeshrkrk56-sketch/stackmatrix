@@ -11,13 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Freshdesk lists its Slack integration on Growth and above; Slack's free plan is enough on the Slack side. Requires Freshdesk on the 'Growth' plan and Slack on the 'Free' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Freshdesk + Slack integration works
+## How to connect Freshdesk and Slack
 
-Freshdesk's Slack app posts new-ticket and ticket-update notifications to the Slack channels you map to Freshdesk groups, lets you create tickets from Slack messages, and syncs collaboration threads in Slack back to Freshdesk.
+**Does Freshdesk integrate with Slack?** Yes. Install the Freshdesk app in Slack: ticket notifications land in mapped Slack channels, agents can create and update tickets without leaving Slack, and thread replies sync back to Freshdesk as private notes — a genuinely two-way setup. The catch is on the Freshdesk side: the installer needs Freshdesk admin privileges and a Freshdesk plan with API access, which this page models as Freshdesk Growth with Slack Free.
 
-[Setup guide: Freshdesk: The latest Slack app ↗](https://support.freshdesk.com/support/solutions/articles/50000001687-simplifying-collaboration-using-the-latest-slack-app)
+[Setup guide: Freshdesk: Simplifying collaboration using the latest Slack app ↗](https://support.freshdesk.com/support/solutions/articles/50000001687-simplifying-collaboration-using-the-latest-slack-app)
 
 Diagram of how Freshdesk and Slack connect. Freshdesk: Growth plan · $230/mo for 10 seats. Slack: Free plan · $0/mo for 10 seats. Freshdesk to Slack: ticket notifications. Slack to Freshdesk: tickets from messages, thread replies. Native app, 2-way, no connector fee.
 
@@ -27,18 +27,24 @@ Diagram: how Freshdesk and Slack connect, a native app. Drawn from the facts on 
 
 ### How do you set up Freshdesk + Slack?
 
-1. A Freshdesk admin installs the app first. Freshdesk says the admin must be on a Freshdesk plan that provides API access.
-2. Log in to your Slack workspace and click Apps in the left pane to open the app directory.
-3. Search for Freshdesk and click Add, then click Add to Slack and Allow.
-4. On the app's home page, go to Settings and click Proceed to link your Freshdesk domain.
-5. Enter your Freshdesk domain (for example company.freshdesk.com) and a valid Freshdesk API key, then click OK.
-6. Back in Settings, click Connect to map each Freshdesk group to the Slack channel that should get its ticket notifications.
+1. Log in to your Slack workspace, open Apps in the left pane, search for "Freshdesk" and click Add, then "Add to Slack". The installer needs Freshdesk admin privileges and a Freshdesk plan with API access.
+2. Click Allow on the permission request.
+3. From the app home page, open Settings and click Proceed to link your Freshdesk domain.
+4. Enter your Freshdesk domain (for example company.freshdesk.com) and a valid Freshdesk API key, then click OK.
+5. In Settings, map Freshdesk groups to Slack channels with Connect, so ticket notifications post to the right channels. Public and private channels both work, but you can only map private channels you belong to. This adds the Freshdesk bot to the channel; it can read and write only where it is added. You can optionally push only tickets of a chosen priority.
+6. Each agent then connects their own account: Apps, then Freshdesk, then Settings, and enter their own Freshdesk API key. Only Freshdesk admins can change the group-to-channel mapping.
 
-Steps follow [Freshdesk's setup guide ↗](https://support.freshdesk.com/support/solutions/articles/50000001687-simplifying-collaboration-using-the-latest-slack-app), read Nov 10, 2026.
+Steps follow [Freshdesk's setup guide ↗](https://support.freshdesk.com/support/solutions/articles/50000001687-simplifying-collaboration-using-the-latest-slack-app), read Dec 19, 2026.
 
-**Limitations:** Freshdesk lists Slack integration on Growth and above, and the installing admin needs a plan with API access. You can't map multiple Slack channels to one Freshdesk group, and only Freshdesk agents can invite other Slack members to collaborate on a ticket.
+### What syncs between Freshdesk and Slack, and its limits
 
-Sources (checked Nov 3, 2026; setup guide read again for the steps on Nov 10, 2026): [Freshdesk: The latest Slack app ↗](https://support.freshdesk.com/support/solutions/articles/50000001687-simplifying-collaboration-using-the-latest-slack-app) · [Freshdesk: Overview of collaboration ↗](https://support.freshdesk.com/support/solutions/articles/50000006589-overview-of-collaboration)
+Mapped channels receive notifications on new tickets and ticket updates. Agents click Collaborate to pull other Slack members (who do not need Freshdesk accounts) into a ticket thread; replies in that thread are added to Freshdesk as a private note with a link back to the Slack thread. In the other direction, a reply or private note in Freshdesk sends a notification to the mapped Slack channel, but notes and replies from Freshdesk to Slack are truncated to 250 characters, and inline images and attachments sync as links. Agents can quick-update agent, group, status and priority from Slack with the Update button, create tickets from messages, shortcuts or the search bar, and see their open and pending tickets on the app home tab. There is no limit on how many Slack members can collaborate on a ticket.
+
+### What it costs to connect Freshdesk and Slack
+
+This page models Freshdesk Growth with Slack Free: $230/mo for 10 seats, with no connector fee. Growth is supported by Freshdesk's own API rate-limit table (Free gets 0 API calls per minute, Growth 100); Slack's listing states no Slack plan requirement, so the Free floor on the Slack side is not vendor-confirmed. Model your own team size in the [Freshdesk + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=freshdesk&b=slack&seats=10).
+
+Sources (checked Dec 19, 2026): [Freshdesk: Simplifying collaboration using the latest Slack app ↗](https://support.freshdesk.com/support/solutions/articles/50000001687-simplifying-collaboration-using-the-latest-slack-app) · [Freshdesk: What are the rate limits for the API calls to Freshdesk? ↗](https://support.freshdesk.com/support/solutions/articles/225439-what-are-the-rate-limits-for-the-api-calls-to-freshdesk) · [Slack Marketplace: Freshdesk ↗](https://slack.com/marketplace/AV2AU01M2)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -80,7 +86,7 @@ Image: [Freshdesk + Slack integration cost summary: $230 a month for 10 seats, n
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -133,7 +139,7 @@ The Freshdesk + Slack connection is native — no third-party middleware subscri
 
 ### What are the limitations of the Freshdesk + Slack integration?
 
-Freshdesk lists Slack integration on Growth and above, and the installing admin needs a plan with API access. You can't map multiple Slack channels to one Freshdesk group, and only Freshdesk agents can invite other Slack members to collaborate on a ticket.
+Freshdesk's API rate-limit table gives the Free plan 0 API calls per minute and Growth 100 per minute, and the Slack app FAQ says "all plans providing API access", which supports Growth as the Freshdesk minimum. Slack's marketplace listing states no Slack plan requirement in the page text we could read, so Slack Free eligibility is this page's model, not vendor-confirmed. One Slack channel cannot map to multiple Freshdesk groups (the mapping is one channel per group), ticket filtering is by priority only, non-agents cannot update tickets, updates can take up to 5 minutes to appear in Slack, and tickets cannot be linked to each other in Slack. Freshdesk also has an older Slack app for custom-event notifications; running both means duplicate notifications, and Freshdesk recommends against it.
 
 ## Integrations related to Freshdesk + Slack
 
@@ -141,14 +147,14 @@ More integrations for the same two tools, each with its connection type and what
 
 - [Freshdesk + HubSpot](https://stackcostmatrix.com/stack/freshdesk-and-hubspot/): Native, $230.00 a month for 10 seats
 - [Freshdesk + ActiveCampaign](https://stackcostmatrix.com/stack/freshdesk-and-activecampaign/): Middleware, $255.59 a month for 10 seats
-- [Slack + Intercom](https://stackcostmatrix.com/stack/slack-and-intercom/): Native, $390.00 a month for 10 seats
+- [Slack + Intercom](https://stackcostmatrix.com/stack/slack-and-intercom/): Native, $290.00 a month for 10 seats
 - [Slack + Zendesk](https://stackcostmatrix.com/stack/slack-and-zendesk/): Native, $550.00 a month for 10 seats
 - [Mailchimp + Slack](https://stackcostmatrix.com/stack/mailchimp-and-slack/): Native, $0.00 a month for 10 seats
 - [ActiveCampaign + Slack](https://stackcostmatrix.com/stack/activecampaign-and-slack/): Native, $49.00 a month for 10 seats
 
 Freshdesk + Slack is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 
