@@ -17,7 +17,7 @@ Stripe Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
 | Integration | Type | Min. Stripe plan | Other tool's plan | 10-seat total | Checked |
 | --- | --- | --- | --- | --- | --- |
-| [HubSpot + Stripe](https://stackcostmatrix.com/stack/hubspot-and-stripe/) | Native | Standard | Free | $0.00 | Nov 3, 2026 |
+| [HubSpot + Stripe](https://stackcostmatrix.com/stack/hubspot-and-stripe/) | Native | Standard | Free | $0.00 | Dec 19, 2026 |
 | [Stripe + Slack](https://stackcostmatrix.com/stack/stripe-and-slack/) | Native | Standard | Free | $0.00 | Nov 3, 2026 |
 | [ClickUp + Stripe](https://stackcostmatrix.com/stack/clickup-and-stripe/) | Middleware Make Core $10.59/mo | Standard | Free | $10.59 | Nov 3, 2026 |
 | [Stripe + Mailchimp](https://stackcostmatrix.com/stack/stripe-and-mailchimp/) | Middleware Data Mapper for Mailchimp $15/mo | Standard | Free | $15.00 | Nov 3, 2026 |
@@ -27,13 +27,13 @@ Stripe Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Stripe + Calendly](https://stackcostmatrix.com/stack/stripe-and-calendly/) | Native | Standard | Standard | $120.00 | Nov 12, 2026 |
 | [Notion + Stripe](https://stackcostmatrix.com/stack/notion-and-stripe/) | Middleware Make Core $10.59/mo | Standard | Plus | $130.59 | Nov 3, 2026 (Notion plan unconfirmed) |
 | [Airtable + Stripe](https://stackcostmatrix.com/stack/airtable-and-stripe/) | Middleware Make Core $10.59/mo | Standard | Team | $250.59 | Nov 3, 2026 |
-| [Intercom + Stripe](https://stackcostmatrix.com/stack/intercom-and-stripe/) | Native | Standard | Essential | $390.00 | Nov 3, 2026 |
+| [Intercom + Stripe](https://stackcostmatrix.com/stack/intercom-and-stripe/) | Native | Standard | Essential | $290.00 | Nov 3, 2026 |
 | [Zendesk + Stripe](https://stackcostmatrix.com/stack/zendesk-and-stripe/) | Middleware Make Core $10.59/mo | Standard | Suite Team | $560.59 | Nov 3, 2026 |
 | [Salesforce + Stripe](https://stackcostmatrix.com/stack/salesforce-and-stripe/) | Native | Standard | Professional | $1,250.00 | Nov 3, 2026 (Salesforce edition unconfirmed) |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: Stripe integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Stripe $1,250.00; Zendesk + Stripe $560.59; Intercom + Stripe $390.00; Airtable + Stripe $250.59; Notion + Stripe $130.59; Stripe + Calendly $120.00; ActiveCampaign + Stripe $49.00; Stripe + QuickBooks $48.59; Stripe + Xero $27.00; Stripe + Mailchimp $15.00; ClickUp + Stripe $10.59; HubSpot + Stripe $0.00; Stripe + Slack $0.00
+Chart: Stripe integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Stripe $1,250.00; Zendesk + Stripe $560.59; Intercom + Stripe $290.00; Airtable + Stripe $250.59; Notion + Stripe $130.59; Stripe + Calendly $120.00; ActiveCampaign + Stripe $49.00; Stripe + QuickBooks $48.59; Stripe + Xero $27.00; Stripe + Mailchimp $15.00; ClickUp + Stripe $10.59; HubSpot + Stripe $0.00; Stripe + Slack $0.00
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 

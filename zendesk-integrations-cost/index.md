@@ -24,7 +24,7 @@ Zendesk Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Monday.com + Zendesk](https://stackcostmatrix.com/stack/monday-and-zendesk/) | Native | Suite Team | Standard | $690.00 | Nov 3, 2026 |
 | [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/) | Native | Suite Team | Lite | $690.00 | Dec 19, 2026 |
 | [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/) | Middleware Zapier Professional $29.99/mo | Suite Team | Plus | $699.99 | Nov 3, 2026 (Notion plan unconfirmed) |
-| [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/) | Native | Suite Team | Business | $1,090.00 | Nov 12, 2026 |
+| [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/) | Native | Suite Team | Business | $1,090.00 | Dec 19, 2026 |
 | [Salesforce + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/) | Native | Suite Team | Professional | $1,800.00 | Dec 19, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.

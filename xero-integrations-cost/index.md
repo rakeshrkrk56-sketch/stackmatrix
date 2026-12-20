@@ -22,13 +22,13 @@ Xero Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Xero + ActiveCampaign](https://stackcostmatrix.com/stack/xero-and-activecampaign/) | Middleware Make Core $10.59/mo | Early | Starter | $52.59 | Nov 3, 2026 |
 | [Xero + Asana](https://stackcostmatrix.com/stack/xero-and-asana/) | Middleware Make Core $10.59/mo | Early | Starter | $172.49 | Nov 12, 2026 |
 | [Xero + Calendly](https://stackcostmatrix.com/stack/xero-and-calendly/) | Middleware Zapier Professional $29.99/mo | Early | Standard | $176.99 | Nov 3, 2026 |
-| [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/) | Middleware Make Core $10.59/mo | Early | Lite | $177.59 | Nov 8, 2026 |
+| [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/) | Middleware Middleware $26/mo | Early | Lite | $193.00 | Dec 19, 2026 |
 | [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/) | Middleware Make Core $10.59/mo | Early | Suite Team | $587.59 | Nov 12, 2026 |
 | [Salesforce + Xero](https://stackcostmatrix.com/stack/salesforce-and-xero/) | Middleware Make Core $10.59/mo | Early | Professional | $1,287.59 | Dec 19, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: Xero integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Xero $1,287.59; Xero + Zendesk $587.59; Pipedrive + Xero $177.59; Xero + Calendly $176.99; Xero + Asana $172.49; Xero + ActiveCampaign $52.59; Xero + Airtable $37.59; Xero + Slack $37.59; HubSpot + Xero $27.00; Stripe + Xero $27.00
+Chart: Xero integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Xero $1,287.59; Xero + Zendesk $587.59; Pipedrive + Xero $193.00; Xero + Calendly $176.99; Xero + Asana $172.49; Xero + ActiveCampaign $52.59; Xero + Airtable $37.59; Xero + Slack $37.59; HubSpot + Xero $27.00; Stripe + Xero $27.00
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 
@@ -42,7 +42,7 @@ Not for any of the 10 integrations here: each one works on Xero's cheapest plan 
 
 ## Which Xero integrations need Make or Zapier?
 
-8 of the 10 have no native connector and run through a third-party service: Xero + Airtable (Make Core, $10.59/mo); Xero + Slack (Make Core, $10.59/mo); Xero + ActiveCampaign (Make Core, $10.59/mo); Xero + Asana (Make Core, $10.59/mo); Xero + Calendly (Zapier Professional, $29.99/mo); Pipedrive + Xero (Make Core, $10.59/mo); Xero + Zendesk (Make Core, $10.59/mo); Salesforce + Xero (Make Core, $10.59/mo). Connector fees are the monthly-billing price; the calculators use the lower annual-billing price (Make Core $9, Zapier Professional $19.99, Data Mapper $12.75) when you switch on annual billing. Real usage can push Make or Zapier onto a bigger plan, so check your expected volume.
+8 of the 10 have no native connector and run through a third-party service: Xero + Airtable (Make Core, $10.59/mo); Xero + Slack (Make Core, $10.59/mo); Xero + ActiveCampaign (Make Core, $10.59/mo); Xero + Asana (Make Core, $10.59/mo); Xero + Calendly (Zapier Professional, $29.99/mo); Pipedrive + Xero (Middleware, $26.00/mo); Xero + Zendesk (Make Core, $10.59/mo); Salesforce + Xero (Make Core, $10.59/mo). Connector fees are the monthly-billing price; the calculators use the lower annual-billing price (Make Core $9, Zapier Professional $19.99, Data Mapper $12.75) when you switch on annual billing. Real usage can push Make or Zapier onto a bigger plan, so check your expected volume.
 
 ## Which Xero plans include API access and webhooks?
 
@@ -92,7 +92,7 @@ Of the 10 Xero integrations in this index, 10 work on Xero's Early plan. None ne
 
 ### Which Xero integrations need Zapier or Make?
 
-8 of the 10 have no native connector: Airtable (Make Core, $10.59/month); Slack (Make Core, $10.59/month); ActiveCampaign (Make Core, $10.59/month); Asana (Make Core, $10.59/month); Calendly (Zapier Professional, $29.99/month); Pipedrive (Make Core, $10.59/month); Zendesk (Make Core, $10.59/month); Salesforce Sales Cloud (Make Core, $10.59/month).
+8 of the 10 have no native connector: Airtable (Make Core, $10.59/month); Slack (Make Core, $10.59/month); ActiveCampaign (Make Core, $10.59/month); Asana (Make Core, $10.59/month); Calendly (Zapier Professional, $29.99/month); Pipedrive (Middleware, $26.00/month); Zendesk (Make Core, $10.59/month); Salesforce Sales Cloud (Make Core, $10.59/month).
 
 ### How much does a Xero integration cost for a 10-person team?
 
