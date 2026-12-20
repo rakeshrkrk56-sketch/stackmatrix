@@ -17,12 +17,12 @@ Airtable Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | --- | --- | --- | --- | --- | --- |
 | [Slack + Airtable](https://stackcostmatrix.com/stack/slack-and-airtable/) | Native | Free | Free | $0.00 | Dec 19, 2026 |
 | [Xero + Airtable](https://stackcostmatrix.com/stack/xero-and-airtable/) | Middleware Make Core $10.59/mo | Free | Early | $37.59 | Nov 12, 2026 |
-| [HubSpot + Airtable](https://stackcostmatrix.com/stack/hubspot-and-airtable/) | Native | Free | Starter | $200.00 | Nov 12, 2026 |
+| [HubSpot + Airtable](https://stackcostmatrix.com/stack/hubspot-and-airtable/) | Native | Free | Starter | $200.00 | Dec 19, 2026 |
 | [Airtable + Stripe](https://stackcostmatrix.com/stack/airtable-and-stripe/) | Middleware Make Core $10.59/mo | Team | Standard | $250.59 | Nov 3, 2026 |
 | [Mailchimp + Airtable](https://stackcostmatrix.com/stack/mailchimp-and-airtable/) | Middleware Make Core $10.59/mo | Team | Essentials | $263.59 | Nov 3, 2026 (Mailchimp plan unconfirmed) |
-| [Airtable + QuickBooks](https://stackcostmatrix.com/stack/airtable-and-quickbooks/) | Middleware Make Core $10.59/mo | Team | Simple Start | $288.59 | Nov 3, 2026 |
-| [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/) | Native | Business | Suite Team | $1,090.00 | Nov 12, 2026 |
-| [Salesforce + Airtable](https://stackcostmatrix.com/stack/salesforce-and-airtable/) | Native | Business | Professional | $1,790.00 | Nov 12, 2026 |
+| [Airtable + QuickBooks](https://stackcostmatrix.com/stack/airtable-and-quickbooks/) | Middleware Make Core $10.59/mo | Team | Simple Start | $288.59 | Dec 19, 2026 |
+| [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/) | Native | Business | Suite Team | $1,090.00 | Dec 19, 2026 |
+| [Salesforce + Airtable](https://stackcostmatrix.com/stack/salesforce-and-airtable/) | Native | Business | Professional | $1,790.00 | Dec 19, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 

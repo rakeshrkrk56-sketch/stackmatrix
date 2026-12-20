@@ -20,11 +20,11 @@ Asana Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Xero + Asana](https://stackcostmatrix.com/stack/xero-and-asana/) | Middleware Make Core $10.59/mo | Starter | Early | $172.49 | Nov 12, 2026 |
 | [Asana + Mailchimp](https://stackcostmatrix.com/stack/asana-and-mailchimp/) | Middleware Zapier Professional $29.99/mo | Starter | Essentials | $177.89 | Nov 3, 2026 |
 | [Asana + QuickBooks](https://stackcostmatrix.com/stack/asana-and-quickbooks/) | Middleware Make Core $10.59/mo | Starter | Simple Start | $183.49 | Nov 3, 2026 |
-| [Pipedrive + Asana](https://stackcostmatrix.com/stack/pipedrive-and-asana/) | Native | Starter | Lite | $274.90 | Nov 12, 2026 |
+| [Pipedrive + Asana](https://stackcostmatrix.com/stack/pipedrive-and-asana/) | Native | Starter | Lite | $274.90 | Dec 19, 2026 |
 | [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/) | Native | Starter | Business | $374.90 | Dec 19, 2026 |
-| [HubSpot + Asana](https://stackcostmatrix.com/stack/hubspot-and-asana/) | Native | Starter | Professional | $634.90 | Nov 3, 2026 |
+| [HubSpot + Asana](https://stackcostmatrix.com/stack/hubspot-and-asana/) | Native | Starter | Professional | $634.90 | Dec 19, 2026 |
 | [Zendesk + Asana](https://stackcostmatrix.com/stack/zendesk-and-asana/) | Native | Starter | Suite Team | $684.90 | Nov 12, 2026 |
-| [Asana + Salesforce](https://stackcostmatrix.com/stack/asana-and-salesforce/) | Native | Advanced | Professional | $1,554.90 | Nov 12, 2026 |
+| [Asana + Salesforce](https://stackcostmatrix.com/stack/asana-and-salesforce/) | Native | Advanced | Professional | $1,554.90 | Dec 19, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 

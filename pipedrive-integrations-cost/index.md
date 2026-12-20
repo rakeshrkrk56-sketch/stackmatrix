@@ -7,29 +7,29 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 11 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 19, 2026; 2 with a plan still unconfirmed (Calendly and ActiveCampaign). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 11 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 19, 2026; 1 with a plan still unconfirmed (ActiveCampaign). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
-This page collects the 11 Pipedrive integrations in the StackCostMatrix index: which Pipedrive plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 7 of the 11 connect natively and 4 need a connector such as Make or Zapier. By minimum Pipedrive plan, the count is Lite (8) and Growth (3). Ten-seat totals run from $150.59/mo (HubSpot + Pipedrive) to $1,400.59/mo (Pipedrive + Salesforce).
+This page collects the 11 Pipedrive integrations in the StackCostMatrix index: which Pipedrive plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 8 of the 11 connect natively and 3 need a connector such as Make or Zapier. By minimum Pipedrive plan, the count is Lite (8) and Growth (3). Ten-seat totals run from $150.59/mo (HubSpot + Pipedrive) to $1,400.59/mo (Pipedrive + Salesforce).
 
 Pipedrive Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
 | Integration | Type | Min. Pipedrive plan | Other tool's plan | 10-seat total | Checked |
 | --- | --- | --- | --- | --- | --- |
 | [HubSpot + Pipedrive](https://stackcostmatrix.com/stack/hubspot-and-pipedrive/) | Middleware Make Core $10.59/mo | Lite | Free | $150.59 | Nov 3, 2026 |
-| [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/) | Middleware Make Core $10.59/mo | Lite | Early | $177.59 | Nov 8, 2026 |
-| [Pipedrive + QuickBooks](https://stackcostmatrix.com/stack/pipedrive-and-quickbooks/) | Native | Lite | Simple Start | $178.00 | Nov 4, 2026 |
-| [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/) | Middleware Make Core $10.59/mo | Lite | Standard | $270.59 | Nov 3, 2026 (Pipedrive plan unconfirmed) |
-| [Pipedrive + Asana](https://stackcostmatrix.com/stack/pipedrive-and-asana/) | Native | Lite | Starter | $274.90 | Nov 12, 2026 |
+| [Pipedrive + QuickBooks](https://stackcostmatrix.com/stack/pipedrive-and-quickbooks/) | Native | Lite | Simple Start | $178.00 | Dec 19, 2026 |
+| [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/) | Middleware Middleware $26/mo | Lite | Early | $193.00 | Dec 19, 2026 |
+| [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/) | Native | Lite | Standard | $260.00 | Dec 19, 2026 |
+| [Pipedrive + Asana](https://stackcostmatrix.com/stack/pipedrive-and-asana/) | Native | Lite | Starter | $274.90 | Dec 19, 2026 |
 | [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/) | Native | Growth | Free | $390.00 | Dec 19, 2026 |
 | [Pipedrive + Slack](https://stackcostmatrix.com/stack/pipedrive-and-slack/) | Native | Growth | Free | $390.00 | Dec 19, 2026 |
 | [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/) | Native | Growth | Starter | $405.00 | Nov 3, 2026 (Pipedrive plan unconfirmed) |
-| [Pipedrive + Intercom](https://stackcostmatrix.com/stack/pipedrive-and-intercom/) | Native | Lite | Essential | $530.00 | Nov 12, 2026 |
+| [Pipedrive + Intercom](https://stackcostmatrix.com/stack/pipedrive-and-intercom/) | Native | Lite | Essential | $430.00 | Nov 12, 2026 |
 | [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/) | Native | Lite | Suite Team | $690.00 | Dec 19, 2026 |
 | [Pipedrive + Salesforce](https://stackcostmatrix.com/stack/pipedrive-and-salesforce/) | Middleware Make Core $10.59/mo | Lite | Professional | $1,400.59 | Nov 4, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: Pipedrive integrations: monthly cost for 10 seats on the plans each needs: Pipedrive + Salesforce $1,400.59; Pipedrive + Zendesk $690.00; Pipedrive + Intercom $530.00; ActiveCampaign + Pipedrive $405.00; Pipedrive + Mailchimp $390.00; Pipedrive + Slack $390.00; Pipedrive + Asana $274.90; Pipedrive + Calendly $270.59; Pipedrive + QuickBooks $178.00; Pipedrive + Xero $177.59; HubSpot + Pipedrive $150.59
+Chart: Pipedrive integrations: monthly cost for 10 seats on the plans each needs: Pipedrive + Salesforce $1,400.59; Pipedrive + Zendesk $690.00; Pipedrive + Intercom $430.00; ActiveCampaign + Pipedrive $405.00; Pipedrive + Mailchimp $390.00; Pipedrive + Slack $390.00; Pipedrive + Asana $274.90; Pipedrive + Calendly $260.00; Pipedrive + Xero $193.00; Pipedrive + QuickBooks $178.00; HubSpot + Pipedrive $150.59
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 
@@ -43,7 +43,7 @@ Image: [Pipedrive integration costs summary: 11 integrations priced, from $150.5
 
 ## Which Pipedrive integrations need Make or Zapier?
 
-4 of the 11 have no native connector and run through a third-party service: HubSpot + Pipedrive (Make Core, $10.59/mo); Pipedrive + Xero (Make Core, $10.59/mo); Pipedrive + Calendly (Make Core, $10.59/mo); Pipedrive + Salesforce (Make Core, $10.59/mo). Connector fees are the monthly-billing price; the calculators use the lower annual-billing price (Make Core $9, Zapier Professional $19.99, Data Mapper $12.75) when you switch on annual billing. Real usage can push Make or Zapier onto a bigger plan, so check your expected volume.
+3 of the 11 have no native connector and run through a third-party service: HubSpot + Pipedrive (Make Core, $10.59/mo); Pipedrive + Xero (Middleware, $26.00/mo); Pipedrive + Salesforce (Make Core, $10.59/mo). Connector fees are the monthly-billing price; the calculators use the lower annual-billing price (Make Core $9, Zapier Professional $19.99, Data Mapper $12.75) when you switch on annual billing. Real usage can push Make or Zapier onto a bigger plan, so check your expected volume.
 
 ## Which Pipedrive plans include API access and webhooks?
 
@@ -94,7 +94,7 @@ Of the 11 Pipedrive integrations in this index, 8 work on Pipedrive's Lite plan.
 
 ### Which Pipedrive integrations need Zapier or Make?
 
-4 of the 11 have no native connector: HubSpot (Make Core, $10.59/month); Xero (Make Core, $10.59/month); Calendly (Make Core, $10.59/month); Salesforce Sales Cloud (Make Core, $10.59/month).
+3 of the 11 have no native connector: HubSpot (Make Core, $10.59/month); Xero (Middleware, $26.00/month); Salesforce Sales Cloud (Make Core, $10.59/month).
 
 ### How much does a Pipedrive integration cost for a 10-person team?
 
