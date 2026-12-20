@@ -19,10 +19,10 @@ QuickBooks Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [QuickBooks + Mailchimp](https://stackcostmatrix.com/stack/quickbooks-and-mailchimp/) | Native | Simple Start | Free | $38.00 | Nov 3, 2026 |
 | [Stripe + QuickBooks](https://stackcostmatrix.com/stack/stripe-and-quickbooks/) | Middleware Make Core $10.59/mo | Simple Start | Standard | $48.59 | Nov 3, 2026 |
 | [QuickBooks + Slack](https://stackcostmatrix.com/stack/quickbooks-and-slack/) | Middleware Zapier Professional $29.99/mo | Simple Start | Free | $67.99 | Nov 3, 2026 |
-| [Pipedrive + QuickBooks](https://stackcostmatrix.com/stack/pipedrive-and-quickbooks/) | Native | Simple Start | Lite | $178.00 | Nov 4, 2026 |
+| [Pipedrive + QuickBooks](https://stackcostmatrix.com/stack/pipedrive-and-quickbooks/) | Native | Simple Start | Lite | $178.00 | Dec 19, 2026 |
 | [Asana + QuickBooks](https://stackcostmatrix.com/stack/asana-and-quickbooks/) | Middleware Make Core $10.59/mo | Simple Start | Starter | $183.49 | Nov 3, 2026 |
-| [Monday.com + QuickBooks](https://stackcostmatrix.com/stack/monday-and-quickbooks/) | Middleware Make Core $10.59/mo | Simple Start | Standard | $188.59 | Nov 3, 2026 |
-| [Airtable + QuickBooks](https://stackcostmatrix.com/stack/airtable-and-quickbooks/) | Middleware Make Core $10.59/mo | Simple Start | Team | $288.59 | Nov 3, 2026 |
+| [Monday.com + QuickBooks](https://stackcostmatrix.com/stack/monday-and-quickbooks/) | Middleware Make Core $10.59/mo | Simple Start | Standard | $188.59 | Dec 19, 2026 |
+| [Airtable + QuickBooks](https://stackcostmatrix.com/stack/airtable-and-quickbooks/) | Middleware Make Core $10.59/mo | Simple Start | Team | $288.59 | Dec 19, 2026 |
 | [Salesforce + QuickBooks](https://stackcostmatrix.com/stack/salesforce-and-quickbooks/) | Middleware Make Core $10.59/mo | Simple Start | Professional | $1,298.59 | Dec 19, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.

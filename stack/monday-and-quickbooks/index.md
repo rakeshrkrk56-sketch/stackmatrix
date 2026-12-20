@@ -1,6 +1,6 @@
 # Monday.com + QuickBooks Online Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Monday.com + QuickBooks Online runs via middleware (+$10.59/mo) on Monday.com Standard and QuickBooks Online Simple Start: $188.59/mo for 10 seats.
+> How the Monday.com + QuickBooks Online integration works and how to set it up, plus the plans it needs and the 10-seat cost ($188.59/mo).
 
 Source page: https://stackcostmatrix.com/stack/monday-and-quickbooks/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,13 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Monday.com + QuickBooks Online 
 
-No native connector; monday.com includes integrations from its Standard plan, with 250 integration actions a month (Pro raises this to 25,000), and Make works with any QuickBooks plan. Requires Monday.com on the 'Standard' plan and QuickBooks Online on the 'Simple Start' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+monday.com has a native QuickBooks integration, but only on its Ultimate plan; the route costed here instead routes monday.com Standard and QuickBooks Simple Start through Make, building one trigger-to-action scenario at a time, for example creating a QuickBooks invoice or customer from a monday.com item event. Requires Monday.com on the 'Standard' plan and QuickBooks Online on the 'Simple Start' plan. Route it through Make ($10.59/mo).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Monday.com + QuickBooks Online integration works
+## How to connect Monday.com and QuickBooks Online
 
-There's no native link, so a Make scenario connects monday.com and QuickBooks through their APIs, for example creating a QuickBooks invoice when a monday.com item moves to 'Done', or adding a payment status column update when an invoice is paid.
+**Does Monday.com integrate with QuickBooks Online?** There are two routes. Via Make, the route costed on this page, you build a trigger-to-action scenario, for example a monday.com item event creating a QuickBooks customer, invoice or bill, on monday.com Standard plus QuickBooks Simple Start plus a Make plan. But monday.com also has its own native QuickBooks integration, gated to the Ultimate plan, which sends customers from monday.com to QuickBooks and brings invoices and products and services back into monday.com.
+
+[Setup guide: monday.com: QuickBooks Integration ↗](https://support.monday.com/hc/en-us/articles/25274611229330-QuickBooks-Integration)
 
 Diagram of how Monday.com and QuickBooks Online connect. Monday.com: Standard plan · $140/mo for 10 seats. QuickBooks Online: Simple Start plan · $38/mo for 10 seats. Monday.com sends a trigger (item moves to 'Done') to Make Core ($10.59/mo), which performs an action in QuickBooks Online (create an invoice). Each automation runs one way.
 
@@ -25,19 +27,25 @@ Diagram: how Monday.com and QuickBooks Online connect, through Make Core, shown 
 
 ### How do you set up Monday.com + QuickBooks Online?
 
-1. Log in to Make, create a scenario and add the monday.com module Watch Board's Column Values as the trigger.
-2. Connect monday.com: click Create a connection, choose monday.com as the connection type, paste your Personal API Token from monday.com into the API key field and click Save. If the module has an instant tag, click Create a webhook first.
-3. Add the QuickBooks module Create an Invoice. Connect QuickBooks: click Create a connection, click Save and sign in to QuickBooks if prompted.
-4. Fill in the customer and the other invoice fields with values from the monday.com item. Make points to QuickBooks' Invoice API reference for what each invoice field means.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. Make route, verified at module and scenario level only, because Make's page did not render its full trigger and action list or a step-by-step setup: register for Make (new users start on a free account) and create a scenario, a workflow made of modules that transfer and transform data between apps.
+2. Add a monday.com trigger module and connect your monday.com account, then add a QuickBooks action module (Make lists actions such as Create a Customer, Create a Bill and Create a Credit Memo) and connect QuickBooks.
+3. Map fields between modules, linking the data retrieved by one module to the next, then run and activate the scenario.
+4. Native route on monday.com Ultimate: first, as monday.com recommends, in QuickBooks turn off custom transaction numbers and turn on locking of closed accounting periods, and export Customers/Suppliers, Items and Reports to CSV and import them into a new or existing monday.com board.
+5. On the board, click Automate or Integrate, search for QuickBooks, and choose an integration template.
+6. Click QuickBooks account, then Connect, sign in via Intuit, and agree to the permissions.
+7. Back in monday.com, customize which monday.com fields connect to which QuickBooks fields.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/monday), read Nov 11, 2026.
+Steps follow [monday.com's setup guide ↗](https://support.monday.com/hc/en-us/articles/25274611229330-QuickBooks-Integration), read Dec 19, 2026.
 
-**Limitations:** Sync is one-way per scenario. monday.com's Standard plan includes 250 integration actions a month (Pro raises this to 25,000), and Make counts each run against its own monthly credits.
+### What syncs between Monday.com and QuickBooks Online, and its limits
 
-[Setup guide: Make: monday.com app ↗](https://apps.make.com/monday)
+Native sync is split-direction, not full two-way: monday.com to QuickBooks carries Customer fields only (display name required; title, bill-to email, phone, company, open balance, billing address, city, postal code and country/state optional), while QuickBooks to monday.com carries Invoice fields (balance, currency, customer, discount, document number, shareable link, private note, total and tax) and Product/Service fields (description, name, price, quantity on hand, SKU and type). Supported monday.com column types outbound are text, date, email, numbers, status, long text and item ID; formula, phone, connect boards, link, files, dropdown, location, tags and timeline columns are not supported. Make scenarios can do things the native route cannot, such as creating invoices from board items, but only what you explicitly build, one trigger-to-action flow at a time.
 
-Sources (checked Nov 8, 2026; Make's guides for the steps read on Nov 11, 2026): [monday.com developers: API reference ↗](https://developer.monday.com/api-reference/docs) · [Intuit developers: QuickBooks Online API ↗](https://developer.intuit.com/app/developer/qbo/docs/get-started) · [Make: monday.com app ↗](https://apps.make.com/monday) · [Make: QuickBooks app ↗](https://apps.make.com/quickbooks) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+### What it costs to connect Monday.com and QuickBooks Online
+
+This page models the Make route: monday.com Standard plus QuickBooks Simple Start plus Make at $10.59/mo, a 10-seat total of $188.59/mo including the connector fee. The alternative is monday.com's native QuickBooks integration on the Ultimate plan, with no Make fee; that route is not the one priced here, so compare the Ultimate upgrade against the Standard-plus-Make total before choosing. Make's page did not verify the $10.59 tier's credit allowance or the plan eligibility of the two apps, so treat the Make fee as the modelled connector cost. Model your own team size in the [Monday.com + QuickBooks Online integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=monday&b=quickbooks&seats=10).
+
+Sources (checked Dec 19, 2026): [monday.com: QuickBooks Integration ↗](https://support.monday.com/hc/en-us/articles/25274611229330-QuickBooks-Integration) · [Make: QuickBooks and monday.com integrations ↗](https://www.make.com/integrations/quickbooks/monday)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -77,7 +85,7 @@ Image: [Monday.com + QuickBooks Online integration cost summary: $188.59 a month
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -134,7 +142,7 @@ The Monday.com + QuickBooks Online connection runs through middleware: neither v
 
 ### What are the limitations of the Monday.com + QuickBooks Online integration?
 
-Sync is one-way per scenario. monday.com's Standard plan includes 250 integration actions a month (Pro raises this to 25,000), and Make counts each run against its own monthly credits.
+Middleware is not required: monday.com's native QuickBooks integration exists, but only on the Ultimate plan, and its sync is split-direction, customers out and invoices and products in. The Make route modelled here is one-way per scenario, trigger to action, and does only what you build. Make's page did not confirm QuickBooks Simple Start eligibility, monday.com Standard eligibility for Make triggers, or the exact module list, so this page models those plans as the assumed minimums.
 
 ## Integrations related to Monday.com + QuickBooks Online
 
@@ -149,7 +157,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Monday.com + QuickBooks Online is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

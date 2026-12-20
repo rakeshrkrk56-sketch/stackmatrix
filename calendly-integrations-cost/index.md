@@ -7,9 +7,9 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 10 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 19, 2026; 1 with a plan still unconfirmed (Pipedrive). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 10 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 19, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
-This page collects the 10 Calendly integrations in the StackCostMatrix index: which Calendly plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 7 of the 10 connect natively and 3 need a connector such as Make or Zapier. By minimum Calendly plan, the count is Standard (7), Free (2) and Teams (1). Ten-seat totals run from $0.00/mo (Slack + Calendly) to $2,150.00/mo (Salesforce + Calendly).
+This page collects the 10 Calendly integrations in the StackCostMatrix index: which Calendly plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 8 of the 10 connect natively and 2 need a connector such as Make or Zapier. By minimum Calendly plan, the count is Standard (7), Free (2) and Teams (1). Ten-seat totals run from $0.00/mo (Slack + Calendly) to $2,150.00/mo (Salesforce + Calendly).
 
 Calendly Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
@@ -22,13 +22,13 @@ Calendly Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [ActiveCampaign + Calendly](https://stackcostmatrix.com/stack/activecampaign-and-calendly/) | Native | Standard | Plus | $169.00 | Dec 19, 2026 |
 | [Xero + Calendly](https://stackcostmatrix.com/stack/xero-and-calendly/) | Middleware Zapier Professional $29.99/mo | Standard | Early | $176.99 | Nov 3, 2026 |
 | [Notion + Calendly](https://stackcostmatrix.com/stack/notion-and-calendly/) | Middleware Make Core $10.59/mo | Standard | Plus | $250.59 | Nov 3, 2026 |
-| [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/) | Middleware Make Core $10.59/mo | Standard | Lite | $270.59 | Nov 3, 2026 (Pipedrive plan unconfirmed) |
-| [Intercom + Calendly](https://stackcostmatrix.com/stack/intercom-and-calendly/) | Native | Free | Essential | $390.00 | Nov 12, 2026 |
+| [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/) | Native | Standard | Lite | $260.00 | Dec 19, 2026 |
+| [Intercom + Calendly](https://stackcostmatrix.com/stack/intercom-and-calendly/) | Native | Free | Essential | $290.00 | Nov 12, 2026 |
 | [Salesforce + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/) | Native | Teams | Enterprise | $2,150.00 | Nov 12, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: Calendly integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Calendly $2,150.00; Intercom + Calendly $390.00; Pipedrive + Calendly $270.59; Notion + Calendly $250.59; Xero + Calendly $176.99; ActiveCampaign + Calendly $169.00; HubSpot + Calendly $120.00; Mailchimp + Calendly $120.00; Stripe + Calendly $120.00; Slack + Calendly $0.00
+Chart: Calendly integrations: monthly cost for 10 seats on the plans each needs: Salesforce + Calendly $2,150.00; Intercom + Calendly $290.00; Pipedrive + Calendly $260.00; Notion + Calendly $250.59; Xero + Calendly $176.99; ActiveCampaign + Calendly $169.00; HubSpot + Calendly $120.00; Mailchimp + Calendly $120.00; Stripe + Calendly $120.00; Slack + Calendly $0.00
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 
@@ -42,7 +42,7 @@ Image: [Calendly integration costs summary: 10 integrations priced, from $0 to $
 
 ## Which Calendly integrations need Make or Zapier?
 
-3 of the 10 have no native connector and run through a third-party service: Xero + Calendly (Zapier Professional, $29.99/mo); Notion + Calendly (Make Core, $10.59/mo); Pipedrive + Calendly (Make Core, $10.59/mo). Connector fees are the monthly-billing price; the calculators use the lower annual-billing price (Make Core $9, Zapier Professional $19.99, Data Mapper $12.75) when you switch on annual billing. Real usage can push Make or Zapier onto a bigger plan, so check your expected volume.
+2 of the 10 have no native connector and run through a third-party service: Xero + Calendly (Zapier Professional, $29.99/mo); Notion + Calendly (Make Core, $10.59/mo). Connector fees are the monthly-billing price; the calculators use the lower annual-billing price (Make Core $9, Zapier Professional $19.99, Data Mapper $12.75) when you switch on annual billing. Real usage can push Make or Zapier onto a bigger plan, so check your expected volume.
 
 ## Which Calendly plans include API access and webhooks?
 
@@ -92,7 +92,7 @@ Of the 10 Calendly integrations in this index, 7 work on Calendly's Standard pla
 
 ### Which Calendly integrations need Zapier or Make?
 
-3 of the 10 have no native connector: Xero (Zapier Professional, $29.99/month); Notion (Make Core, $10.59/month); Pipedrive (Make Core, $10.59/month).
+2 of the 10 have no native connector: Xero (Zapier Professional, $29.99/month); Notion (Make Core, $10.59/month).
 
 ### How much does a Calendly integration cost for a 10-person team?
 

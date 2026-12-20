@@ -1,6 +1,6 @@
 # Pipedrive + Xero Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Pipedrive + Xero runs via middleware (+$10.59/mo) on Pipedrive Lite and Xero Early: $177.59/mo for 10 seats.
+> How the Pipedrive + Xero integration works, how to set it up, and the plans it needs: Pipedrive Lite + Xero Early, $193/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/pipedrive-and-xero/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,43 +9,48 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Pipedrive + Xero 
 
-Pipedrive's own Xero integration is no longer available; the Xero app in Pipedrive's Marketplace is a paid third-party app (Cloudify, free for the first 30 syncs), so this models Make Core turning won deals into Xero invoices. Requires Pipedrive on the 'Lite' plan and Xero on the 'Early' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+Pipedrive's own Xero integration is no longer available; the Xero app in Pipedrive's Marketplace is a paid third-party app by Cloudify (free for the first 30 syncs), turning deals into draft Xero invoices, so this models Cloudify Starter, its cheapest invoice tier. Requires Pipedrive on the 'Lite' plan and Xero on the 'Early' plan. Route it through Cloudify Starter ($26/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 8, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Pipedrive + Xero integration works
+## How to connect Pipedrive and Xero
 
-Pipedrive's own Xero integration is no longer offered. The Xero app in Pipedrive's Marketplace is built by Cloudify: it creates Xero invoices or quotes when a deal reaches a pipeline stage you choose and shows the invoice status (draft, awaiting payment or paid) on the deal. This page models the cheaper connector route, a Make scenario that creates a Xero invoice for each won deal.
+**Does Pipedrive integrate with Xero?** Through the Xero app in the Pipedrive Marketplace, built by Cloudify ApS — a third-party app, not a Pipedrive- or Xero-built native integration. It turns Pipedrive deals into Xero invoices and quotes, automatically at a chosen pipeline stage or one-click manually, and on its higher tiers shows live invoice status back in Pipedrive. It starts with 30 free syncs, then Cloudify charges its own subscription for the whole company, not per seat.
 
-Diagram of how Pipedrive and Xero connect. Pipedrive: Lite plan · $140/mo for 10 seats. Xero: Early plan · $27/mo for 10 seats. Pipedrive sends a trigger (deal won) to Make Core ($10.59/mo), which performs an action in Xero (create an invoice). Each automation runs one way.
+[Setup guide: Pipedrive Marketplace: Xero by Cloudify ↗](https://www.pipedrive.com/en/marketplace/app/xero/b217602d14d86f39)
 
-Diagram: how Pipedrive and Xero connect, through Make Core, shown with the example automation described above. Drawn from the facts on this page.
+Diagram of how Pipedrive and Xero connect. Pipedrive: Lite plan · $140/mo for 10 seats. Xero: Early plan · $27/mo for 10 seats. Pipedrive sends a trigger (deal won) to Cloudify Starter ($26.00/mo), which performs an action in Xero (create an invoice). Each automation runs one way.
+
+Diagram: how Pipedrive and Xero connect, through Cloudify Starter, shown with the example automation described above. Drawn from the facts on this page.
 
  
 
 ### How do you set up Pipedrive + Xero?
 
-1. Log in to Make, create a scenario and add the Pipedrive CRM module Watch Deals as the trigger.
-2. Connect Pipedrive: click Create a connection, click Save and sign in to Pipedrive if prompted.
-3. Add the Xero module Create an Invoice. Connect Xero: click Create a connection, click Save and sign in to Xero if prompted. Create an Invoice needs the accounting.transactions, accounting.contacts and accounting.settings permissions. You can choose the connection's scopes under Show advanced settings.
-4. Fill in the invoice's fields with values from the deal.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. In the Pipedrive Marketplace, install Xero: select your Pipedrive company and click Allow and Install, then "Let's get started".
+2. Click Connect to Xero, sign in with your Xero credentials, select your organisation and allow access; you are redirected to the final setup screen.
+3. Choose "Yes, setup automation" to create rules — pick a pipeline, the deal stage that triggers creation, and whether to generate a draft invoice or draft quote, then Add Pipeline and complete setup (customer and product settings auto-configure, or customise them).
+4. Or choose "I'll do it manually" for one-click invoice creation from any deal.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/pipedrive), read Nov 11, 2026.
+Steps follow [Pipedrive Marketplace's setup guide ↗](https://www.pipedrive.com/en/marketplace/app/xero/b217602d14d86f39), read Dec 19, 2026.
 
-**Limitations:** Cloudify's app is free for the first 30 syncs and paid after that (its price isn't listed in the Marketplace). The Make route is one-way and you build the field mapping yourself.
+### What syncs between Pipedrive and Xero, and its limits
 
-[Setup guide: Make: Pipedrive app ↗](https://apps.make.com/pipedrive)
+Deals become draft Xero invoices or quotes — never auto-sent; you review and send them from Xero. Customer and product data sync Pipedrive to Xero only, not back. Invoice status (draft, awaiting payment, paid) is visible in Pipedrive on the Growth tier and above, with bulk sync from the Cloudify dashboard, replay of failed syncs, and sync activity logged on the deal. If a product is missing in Xero you can do nothing, use a default product, or auto-create it. Failed attempts do not count against usage; only successful invoice and quote creations do.
 
-Sources (checked Nov 8, 2026; Make's guides for the steps read on Nov 11, 2026): [Pipedrive Marketplace: Xero (by Cloudify) ↗](https://www.pipedrive.com/en/marketplace/app/xero/b217602d14d86f39) · [Xero developers ↗](https://developer.xero.com/) · [Make: Pipedrive app ↗](https://apps.make.com/pipedrive) · [Make: Xero app ↗](https://apps.make.com/xero) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+### What it costs to connect Pipedrive and Xero
+
+This page models Pipedrive Lite with Xero Early plus Cloudify Starter at $26/mo (annual billing), a 10-seat total of $193.59/mo. Starter is the cheapest Cloudify tier that creates invoices — the $13/mo tier syncs contacts only — and it covers 100 invoice syncs a month with no status updates back in Pipedrive; seeing invoice status needs Growth at $42/mo, which takes the total to $209.59/mo. The first 30 syncs are free. Model your own team size in the [Pipedrive + Xero integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=xero&seats=10).
+
+Sources (checked Dec 19, 2026): [Pipedrive Marketplace: Xero by Cloudify ↗](https://www.pipedrive.com/en/marketplace/app/xero/b217602d14d86f39) · [Cloudify docs: Choose subscription plans ↗](https://docs.cloudify.biz/pipedrive/xero/getting-started/choose-subscription-plans) · [Cloudify docs: FAQs ↗](https://docs.cloudify.biz/pipedrive/xero/get-the-most-out-of-the-app/faqs-frequently-asked-questions)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
 ## Default 10-seat TCO summary
 
-**Middleware integration costs $177.59/mo ($2,131.08/yr)** for a 10-seat team —
+**Middleware integration costs $193.00/mo ($2,316.00/yr)** for a 10-seat team —
 Pipedrive 'Lite' ($140.00/mo) + Xero 'Early' ($27.00/mo)
-+ $10.59/mo middleware. No native connector exists for this pair.
++ $26.00/mo middleware. No native connector exists for this pair.
 
  
 
@@ -53,7 +58,7 @@ Pipedrive 'Lite' ($140.00/mo) + Xero 'Early' ($27.00/mo)
 
 There's no native Pipedrive + Xero connector, so a connector such as Make or Zapier is the integration rather than an alternative. Each automation runs one way (a trigger in one tool, an action in the other), and the connector's bill grows with the number of tasks or operations you run.
 
-Chart: Pipedrive + Xero: monthly cost for 10 seats by route: Make Core (modeled here) $177.59; Zapier Professional instead $196.99
+Chart: Pipedrive + Xero: monthly cost for 10 seats by route: Cloudify Starter (modeled here) $193.00; Zapier Professional instead $196.99
 
 Monthly cost for 10 seats by route, Pipedrive + Xero.
 
@@ -63,12 +68,12 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Make Core (modeled here) | Pipedrive 'Lite' + Xero 'Early' | $177.59 | 1-way per automation |
+| Cloudify Starter (modeled here) | Pipedrive 'Lite' + Xero 'Early' | $193.00 | 1-way per automation |
 | Zapier Professional instead | Pipedrive 'Lite' + Xero 'Early' | $196.99 | 1-way per automation |
 
 Connector prices are monthly-billing list prices: Zapier Professional $29.99 (zapier.com/pricing) and Make Core $10.59 (from third-party pricing reviews, because make.com blocks automated checks). Both bill by usage, so high volumes cost more.
 
-Image: [Pipedrive + Xero integration cost summary: $177.59 a month for 10 seats, $10.59 of it is the hidden cost to connect; plans needed: Pipedrive Lite and Xero Early](https://stackcostmatrix.com/og/pipedrive-and-xero.jpg)
+Image: [Pipedrive + Xero integration cost summary: $193 a month for 10 seats, $26 of it is the hidden cost to connect; plans needed: Pipedrive Lite and Xero Early](https://stackcostmatrix.com/og/pipedrive-and-xero.jpg)
 
 ## ✓ Verified Vendor Facts
 
@@ -77,11 +82,11 @@ Image: [Pipedrive + Xero integration cost summary: $177.59 a month for 10 seats,
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 8, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
-Requires Pipedrive on the 'Lite' plan or higher — Requires Xero on the 'Early' plan or higher — Plus $10.59/month middleware on top of both tools.
+Requires Pipedrive on the 'Lite' plan or higher — Requires Xero on the 'Early' plan or higher — Plus $26.00/month middleware on top of both tools.
 
 Pipedrive minimum tier
 :   'Lite'
@@ -90,13 +95,9 @@ Xero minimum tier
 :   'Early'
 
 Middleware fee
-:   $10.59/mo
+:   $26.00/mo
 
-The hidden cost here is the connector: there's no native Pipedrive + Xero app, so you pay for Make Core ($10.59/mo) on top of both tools.
-
- [Connect Pipedrive + Xero via Make.com — the middleware this integration runs on](https://stackcostmatrix.com/go/make) 
-
-Affiliate link — we may earn a commission at no extra cost to you.
+The hidden cost here is the connector: there's no native Pipedrive + Xero app, so you pay for Cloudify Starter ($26/mo) on top of both tools.
 
 ## Side-by-side spec matrix
 
@@ -105,7 +106,7 @@ Side-by-side spec matrix
 | Spec | Pipedrive | Xero |
 | --- | --- | --- |
 | Connection type | Middleware   Source: [Pipedrive docs ↗](https://developers.pipedrive.com/docs/api/v1) · [Xero docs ↗](https://developer.xero.com/) · Verified Nov 8, 2026 | |
-| Data sync direction | 1-way (trigger → action) | |
+| Data sync direction | 1-way (Pipedrive → Xero) | |
 | Setup time | 1–3 hours (difficulty 2/5) | |
 | Native integration supported | No — requires middleware (Zapier / Make) | |
 | API available (distinct from native app) | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Pipedrive API docs ↗](https://developers.pipedrive.com/docs/api/v1) · Verified Oct 17, 2026 | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Xero API docs ↗](https://developer.xero.com/) · Verified Oct 17, 2026 |
@@ -126,15 +127,15 @@ To unlock the integration, Pipedrive must be on the 'Lite' plan or higher and Xe
 
 ### How much does the Pipedrive + Xero stack cost per month for a 10-person team?
 
-At 10 seats with the required tiers (Pipedrive 'Lite' + Xero 'Early' + $10.59/month middleware), the stack costs $177.59 per month.
+At 10 seats with the required tiers (Pipedrive 'Lite' + Xero 'Early' + $26.00/month middleware), the stack costs $193.00 per month.
 
 ### Why does Pipedrive + Xero need middleware, and what does it cost?
 
-The Pipedrive + Xero connection runs through middleware: neither vendor offers a native app for this pair, so this page models Make Core at $10.59 per month on top of both tools. Sync is one-way (a trigger in one tool runs an action in the other).
+The Pipedrive + Xero connection runs through middleware: neither vendor offers a native app for this pair, so this page models Cloudify Starter at $26.00 per month on top of both tools. Sync is one-way (a trigger in one tool runs an action in the other).
 
 ### What are the limitations of the Pipedrive + Xero integration?
 
-Cloudify's app is free for the first 30 syncs and paid after that (its price isn't listed in the Marketplace). The Make route is one-way and you build the field mapping yourself.
+Only one Xero organisation can be connected to one Pipedrive account at a time. After 30 one-time free syncs, Cloudify charges (annual billing) $13/mo for Customer Sync (contacts only, no invoices), $26/mo for Starter (100 invoice syncs/mo, no status updates or bulk sync), $42/mo for Growth (200/mo, adds status updates and bulk sync), $67/mo for Professional (400/mo, adds splitting) and $110/mo for Scale (800/mo); monthly billing is higher. No Pipedrive or Xero minimum-plan gate for the Cloudify app was stated on the pages checked on Dec 19, 2026.
 
 ## Integrations related to Pipedrive + Xero
 
@@ -149,7 +150,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Pipedrive + Xero is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 8, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

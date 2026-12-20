@@ -15,11 +15,11 @@ Monday.com Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
 | Integration | Type | Min. Monday.com plan | Other tool's plan | 10-seat total | Checked |
 | --- | --- | --- | --- | --- | --- |
-| [HubSpot + Monday.com](https://stackcostmatrix.com/stack/hubspot-and-monday/) | Native | Standard | Free | $140.00 | Nov 3, 2026 |
+| [HubSpot + Monday.com](https://stackcostmatrix.com/stack/hubspot-and-monday/) | Native | Standard | Free | $140.00 | Dec 19, 2026 |
 | [Monday.com + Mailchimp](https://stackcostmatrix.com/stack/monday-and-mailchimp/) | Native | Standard | Free | $140.00 | Dec 19, 2026 |
 | [Monday.com + Slack](https://stackcostmatrix.com/stack/monday-and-slack/) | Native | Standard | Free | $140.00 | Dec 19, 2026 |
 | [Monday.com + ActiveCampaign](https://stackcostmatrix.com/stack/monday-and-activecampaign/) | Middleware Make Core $10.59/mo | Standard | Starter | $165.59 | Nov 12, 2026 |
-| [Monday.com + QuickBooks](https://stackcostmatrix.com/stack/monday-and-quickbooks/) | Middleware Make Core $10.59/mo | Standard | Simple Start | $188.59 | Nov 3, 2026 |
+| [Monday.com + QuickBooks](https://stackcostmatrix.com/stack/monday-and-quickbooks/) | Middleware Make Core $10.59/mo | Standard | Simple Start | $188.59 | Dec 19, 2026 |
 | [Monday.com + Zendesk](https://stackcostmatrix.com/stack/monday-and-zendesk/) | Native | Standard | Suite Team | $690.00 | Nov 3, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.

@@ -11,13 +11,11 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Pipedrive's own Asana integration creates an Asana task or project when a deal is won, lost or moved to a chosen stage, with the deal's title, value, contacts, notes and attachments; data flows one way. Requires Pipedrive on the 'Lite' plan and Asana on the 'Starter' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Pipedrive + Asana integration works
+## How to connect Pipedrive and Asana
 
-**Does Pipedrive integrate with Asana?** Yes. Pipedrive builds an Asana integration that creates Asana tasks or projects from Pipedrive deals. It runs one way, from Pipedrive to Asana.
-
-A rule sets the trigger, a deal won, lost or moved to a stage you choose in a pipeline, and what to send: the deal title, value, contact details, pinned notes and attachments. It then creates a task in an Asana project, optionally assigned to someone, or a new project. Pipedrive's Automations add four ready-made Asana templates, one of them for new leads.
+**Does Pipedrive integrate with Asana?** Yes. Install the Asana integration from Pipedrive's Marketplace and create a rule: when a deal is won, lost, or moved to a chosen stage, Pipedrive creates a task or project in Asana with the deal details you select. It is explicitly one-directional, Pipedrive to Asana, and supports one rule per admin user. This page models it as native on Pipedrive Lite plus Asana Starter, though neither vendor page we checked states those plan minimums.
 
 [Setup guide: Pipedrive: Asana integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-asana)
 
@@ -29,16 +27,28 @@ Diagram: how Pipedrive and Asana connect, a native app. Drawn from the facts on 
 
 ### How do you set up Pipedrive + Asana?
 
-1. In the Pipedrive Marketplace, open the Asana integration, click Install now (or Authorize), choose who can use it and click Next.
-2. Review the permissions and click Allow and install, then sign in to Asana and click Allow.
-3. Open the Account menu > Tools and apps > Asana, and choose the trigger (deal won, lost or moved to a stage) and the pipeline.
-4. Choose the deal details to send and whether to create a task or a project, pick the Asana workspace and project, and click Save changes.
+1. Make sure you have account-settings access in Pipedrive.
+2. Go to the Asana page in Pipedrive's Marketplace and click "Install now" (or open the Marketplace directly, select Asana, and click "Authorize").
+3. Choose the company and who can use the integration: all users, only me, or specific users (select them, optionally notify by email), then click Next.
+4. Review the permissions and click "Allow and install".
+5. Sign in to Asana if prompted (or create an account), then click Allow to grant Pipedrive access to your Asana account.
+6. Open Account menu, then Tools and apps, then Asana in Pipedrive to configure the rule.
+7. Pick the trigger under "Pipedrive event": deal is won, deal is lost, or deal is moved (specify the stage). Specifying the pipeline is required.
+8. Choose which details transfer into Asana: deal title (always included), deal value, contact details of a person or organisation, pinned notes, and attachments — toggle off anything you do not want sent.
+9. Choose what gets created. For a task: select the Asana workspace or organisation and project, and optionally an assignee. For a project: select the workspace or organisation and optionally the team (note the attachments option switches off automatically for projects).
+10. Click "Save changes". Every deal matching the rule now creates the Asana task or project.
 
-Steps follow [Pipedrive's setup guide ↗](https://support.pipedrive.com/en/article/pipedrive-integration-asana), read Nov 12, 2026.
+Steps follow [Pipedrive's setup guide ↗](https://support.pipedrive.com/en/article/pipedrive-integration-asana), read Dec 19, 2026.
 
-**Limitations:** It's one-way, from Pipedrive to Asana; each admin user can create one rule, and projects can't carry attachments. Pipedrive's Asana templates in Automations need its Growth plan or higher; the article names no plan for the basic rule, so this page models Pipedrive Lite. Asana is modeled at Starter, the cheapest Asana plan this site prices.
+### What syncs between Pipedrive and Asana, and its limits
 
-Sources (checked Nov 12, 2026): [Pipedrive: Asana integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-asana)
+Only the fields you toggle on travel with the deal — deal title is always included, and you can add deal value, contact details of a person or organisation, pinned notes, and attachments — and nothing flows back from Asana to Pipedrive: Pipedrive states plainly that the integration is one-directional. Each admin user gets one rule; a company with several Pipedrive admins can run several concurrent rules, one per admin. Beyond the basic rule, Pipedrive offers four Asana automation templates (add tasks when moving deals, hand over won deals, offboard lost deals, warm new leads), but the Automations feature itself requires Pipedrive Growth or higher, so template-based flows are not available on Lite. Asana's own app page describes the same behaviour and notes the integration is built by a third-party developer from Asana's perspective, with support via Pipedrive. Asana's page says "create a project/task for every new deal/lead", but Pipedrive's documented triggers for the basic rule are won, lost or moved; new-lead creation appears only in the Growth-gated automation templates.
+
+### What it costs to connect Pipedrive and Asana
+
+This page models Pipedrive Lite with Asana Starter: $274.90/mo for 10 seats, with no connector fee. Neither vendor states a plan minimum for the basic rule, so both floors are this page's model rather than vendor-confirmed requirements; Pipedrive's Asana automation templates do need Pipedrive Growth or higher. Model your own team size in the [Pipedrive + Asana integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=asana&seats=10).
+
+Sources (checked Dec 19, 2026): [Pipedrive: Asana integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-asana) · [Asana: Pipedrive app ↗](https://asana.com/apps/pipedrive)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -80,7 +90,7 @@ Image: [Pipedrive + Asana integration cost summary: $274.90 a month for 10 seats
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Plan requirements
 
@@ -133,22 +143,22 @@ The Pipedrive + Asana connection is native — no third-party middleware subscri
 
 ### What are the limitations of the Pipedrive + Asana integration?
 
-It's one-way, from Pipedrive to Asana; each admin user can create one rule, and projects can't carry attachments. Pipedrive's Asana templates in Automations need its Growth plan or higher; the article names no plan for the basic rule, so this page models Pipedrive Lite. Asana is modeled at Starter, the cheapest Asana plan this site prices.
+You need account-settings access in Pipedrive. Pipedrive's article states no plan requirement for the basic rule (only that Automations templates need Growth or higher), and Asana's app page states no plan requirement either, so Pipedrive Lite and Asana Starter as the floors are this page's model, not vendor-confirmed; whether Asana's free Personal plan works with this integration was not confirmed from a primary source.
 
 ## Integrations related to Pipedrive + Asana
 
 More integrations for the same two tools, each with its connection type and what it costs a 10-person team. The full lists: [all 11 Pipedrive integrations](https://stackcostmatrix.com/pipedrive-integrations-cost/) and [all 10 Asana integrations](https://stackcostmatrix.com/asana-integrations-cost/).
 
 - [Pipedrive + QuickBooks Online](https://stackcostmatrix.com/stack/pipedrive-and-quickbooks/): Native, $178.00 a month for 10 seats
-- [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/): Middleware, $270.59 a month for 10 seats
-- [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/): Middleware, $177.59 a month for 10 seats
+- [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/): Native, $260.00 a month for 10 seats
+- [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/): Middleware, $193.00 a month for 10 seats
 - [Asana + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/asana-and-salesforce/): Native, $1,554.90 a month for 10 seats
 - [HubSpot + Asana](https://stackcostmatrix.com/stack/hubspot-and-asana/): Native, $634.90 a month for 10 seats
 - [Asana + ActiveCampaign](https://stackcostmatrix.com/stack/asana-and-activecampaign/): Middleware, $160.49 a month for 10 seats
 
 Pipedrive + Asana is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

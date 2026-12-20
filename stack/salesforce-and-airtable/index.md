@@ -11,15 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Airtable's own Salesforce sync copies a Salesforce report into an Airtable table, one way, manually or about every hour; it's only on Airtable's Business and Enterprise Scale plans. Requires Salesforce Sales Cloud on the 'Professional' plan and Airtable on the 'Business' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Salesforce Sales Cloud + Airtable integration works
+## How to connect Salesforce Sales Cloud and Airtable
 
-**Does Salesforce Sales Cloud integrate with Airtable?** Yes. Airtable builds a Salesforce sync integration that brings a Salesforce report into Airtable as a synced table. It runs one way, from Salesforce to Airtable, and it's only on Airtable's Business and Enterprise Scale plans.
+**Does Salesforce Sales Cloud integrate with Airtable?** Yes. Use Airtable's built-in Salesforce sync integration. It copies a Salesforce report (not Salesforce objects directly) into a new synced table in an Airtable base. The sync is strictly one-way, Salesforce → Airtable, and synced fields are read-only in Airtable. It is available only on Airtable Business and Enterprise Scale plans, and you need Owner/Creator permission in the destination base. Automatic sync runs about every hour, or you can sync manually.
 
-You pick a Salesforce report and a unique ID column, and Airtable creates a read-only synced table that refreshes manually or automatically, about every hour. Fields you add to the table yourself stay editable. To send data back, Airtable's Salesforce automation actions can create or update a Salesforce record when something happens in the base.
-
-[Setup guide: Airtable: Sync integration: Salesforce ↗](https://support.airtable.com/docs/airtable-sync-integration-salesforce)
+[Setup guide: Airtable: Salesforce sync integration ↗](https://support.airtable.com/docs/airtable-sync-integration-salesforce)
 
 Diagram of how Salesforce Sales Cloud and Airtable connect. Salesforce Sales Cloud: Professional + API add-on · $1,250/mo for 10 seats. Airtable: Business plan · $540/mo for 10 seats. Salesforce Sales Cloud to Airtable: a Salesforce report as a synced table. Native app, 1-way, no connector fee.
 
@@ -29,16 +27,25 @@ Diagram: how Salesforce Sales Cloud and Airtable connect, a native app. Drawn fr
 
 ### How do you set up Salesforce Sales Cloud + Airtable?
 
-1. Have a Salesforce report with the records you want, and make sure the Salesforce user who connects it has the View and Run Report permissions on that report.
-2. In the Airtable base, click + Add or import and choose Salesforce; if it isn't listed, click the more sources option at the bottom and search for it.
-3. Select or link your Salesforce account, then choose the report and its unique ID column.
-4. Pick the primary field, choose to sync all fields or specific ones, set how often to sync and how deleted records are handled, then create the synced table.
+1. In Salesforce first, build (or ask your Salesforce admin to build) a report containing exactly the records you want in Airtable. The person connecting the sync must personally have both View and Run Report permissions on that report; a report a colleague can see is not enough.
+2. Prefer report filters that will not change. Records that stop matching the filter are deleted from Airtable on the next sync, along with comments and any extra field data added in Airtable.
+3. In Airtable, open the destination base and click + Add or import, then choose Salesforce (scroll to more sources and search if it is not listed).
+4. Link a new Salesforce account or select an already-connected one, and approve the OAuth access. Airtable requests the Salesforce api scope (plus id, refresh\_token, chatter\_api); there is no separate plugin to install in Salesforce. If your org restricts connected apps, this step is where it will fail, so test the account link before building anything else.
+5. Choose the report. If prompted, pick a Unique ID column that is truly unique and will never change; it cannot be changed after the table is created, and duplicate values mean some rows silently will not sync.
+6. Choose the primary field (also fixed after creation), then sync All fields or toggle Specific fields.
+7. Set sync frequency (manual or automatic, roughly hourly) and whether deleted source rows are removed from Airtable (default: removed), then click Create table.
 
-Steps follow [Airtable's setup guide ↗](https://support.airtable.com/docs/airtable-sync-integration-salesforce), read Nov 12, 2026.
+Steps follow [Airtable's setup guide ↗](https://support.airtable.com/docs/airtable-sync-integration-salesforce), read Dec 19, 2026.
 
-**Limitations:** It needs Airtable Business or Enterprise Scale, so Free and Team workspaces can't use it. If a report's filters change, records that no longer match are deleted from Airtable along with anything added to them, and the unique ID and primary field can't be changed after the table is created. The sync stops if the connecting Salesforce user is deactivated. Airtable reads the report through Salesforce's API, so this page models Salesforce Professional with the API add-on.
+### What syncs between Salesforce Sales Cloud and Airtable, and its limits
 
-Sources (checked Nov 12, 2026): [Airtable: Sync integration: Salesforce ↗](https://support.airtable.com/docs/airtable-sync-integration-salesforce)
+Whatever columns the Salesforce report contains sync into the Airtable table, up to 10,000 rows and 100 columns per synced table. Joined reports are not supported; grouped reports sync only the first three grouping levels. Text values are truncated by Salesforce's API to at most 255 characters. Fields you add yourself in Airtable stay editable and survive refreshes, so use them for Airtable-side status or notes. Nothing edited in the synced table flows back to Salesforce; for targeted write-back, Airtable offers separate Salesforce automation actions (Create record / Update record), which should not be used to imitate a two-way sync, because a blank field in an update action clears that field in Salesforce.
+
+### What it costs to connect Salesforce Sales Cloud and Airtable
+
+This page models Salesforce Professional with Airtable Business: $1,790/mo for 10 seats, with no connector fee. The Airtable side is the forced upgrade, since the sync is unavailable on Airtable Free and Team. Airtable confirms the Business minimum; the Salesforce Professional assumption is modelled, not confirmed by Airtable's documentation. Model your own team size in the [Salesforce Sales Cloud + Airtable integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=airtable&seats=10).
+
+Sources (checked Dec 19, 2026): [Airtable: Salesforce sync integration ↗](https://support.airtable.com/docs/airtable-sync-integration-salesforce)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -80,7 +87,7 @@ Image: [Salesforce Sales Cloud + Airtable integration cost summary: $1,790 a mon
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -137,7 +144,7 @@ The Salesforce Sales Cloud + Airtable connection is native — no third-party mi
 
 ### What are the limitations of the Salesforce Sales Cloud + Airtable integration?
 
-It needs Airtable Business or Enterprise Scale, so Free and Team workspaces can't use it. If a report's filters change, records that no longer match are deleted from Airtable along with anything added to them, and the unique ID and primary field can't be changed after the table is created. The sync stops if the connecting Salesforce user is deactivated. Airtable reads the report through Salesforce's API, so this page models Salesforce Professional with the API add-on.
+Airtable Business or Enterprise Scale is required; Free and Team workspaces cannot use this sync at all. Salesforce's reporting API allows 500 report executions per hour across all products, and each hourly sync of 2,000 rows counts as one execution, so many large synced tables can hit the quota and pause. If the connecting Salesforce user is deactivated, the sync stops. Airtable's page names no Salesforce edition, so this page models Salesforce Professional; whether Professional needs a paid API add-on for this connection was not confirmed on a vendor page.
 
 ## Integrations related to Salesforce Sales Cloud + Airtable
 
@@ -152,7 +159,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Salesforce Sales Cloud + Airtable is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

@@ -11,11 +11,11 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ClickUp's Slack integration is on every ClickUp plan, including Free Forever, and works with Slack's free plan. Requires ClickUp on the 'Free' plan and Slack on the 'Free' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the ClickUp + Slack integration works
+## How to connect ClickUp and Slack
 
-ClickUp's Slack integration lets you create tasks from Slack channels or direct messages, add Slack messages as comments on tasks, and sync ClickUp activity from Spaces, Folders and Lists to Slack channels. ClickUp says it's available on every plan.
+**Does ClickUp integrate with Slack?** Yes. ClickUp's native Slack integration works on every ClickUp plan, including Free, with no middleware fee. It is two-way in effect: ClickUp activity posts into Slack channels, and tasks can be created or commented on from Slack. A ClickUp Workspace connects to only one Slack workspace at a time.
 
 [Setup guide: ClickUp: Intro to the integration with Slack ↗](https://help.clickup.com/hc/en-us/articles/6304922742295-Intro-to-the-integration-with-Slack)
 
@@ -25,9 +25,25 @@ Diagram: how ClickUp and Slack connect, a native app. Drawn from the facts on th
 
  
 
-**Limitations:** Guests and limited members can't use it. With a Workspace connection, activity can only sync to public Slack channels (a personal connection can also use private ones), and Slack's free plan allows up to 10 app installations.
+### How do you set up ClickUp + Slack?
 
-Sources (checked Nov 3, 2026): [ClickUp: Intro to the integration with Slack ↗](https://help.clickup.com/hc/en-us/articles/6304922742295-Intro-to-the-integration-with-Slack) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
+1. In ClickUp, open the App Center, search for Slack and select it.
+2. Select the Personal or Workspace tab (only Workspace owners and admins can enable a Workspace connection), click Connect, sign in to Slack to authorize access, and click Done.
+3. To sync activity, on the App Center Slack page click Add next to Sync ClickUp Activity to Channels, using the Workspace tab for a Workspace connection.
+4. Select a Space, Folder, Subfolder or List, then select the Slack channel that should receive activity messages.
+5. Choose the activity types to send, such as new tasks, status changes, comments, attachments and assignee changes, and options such as Assigned to me and Include Private. For a private channel under a personal connection, give ClickUp access with the /invite @ClickUp command in Slack.
+
+Steps follow [ClickUp's setup guide ↗](https://help.clickup.com/hc/en-us/articles/6304922742295-Intro-to-the-integration-with-Slack), read Dec 19, 2026.
+
+### What syncs between ClickUp and Slack, and its limits
+
+ClickUp Spaces, Folders, Subfolders and Lists can sync activity to Slack channels; personal connections support public and private channels, while Workspace connections support public channels only. From Slack you can create ClickUp tasks, add a Slack message as a task comment, and see previews of task and Doc links, although private-task links posted in a channel are visible to everyone in it. Guests and limited members cannot use the integration. ClickUp Brain in Slack is a paid-plan feature, so the free route excludes it. Connected Search can index selected public channels back up to one year, with indexing taking up to 24 hours, and new Slack channels may take about 5 minutes to appear in ClickUp.
+
+### What it costs to connect ClickUp and Slack
+
+ClickUp confirms the Slack integration is available on every ClickUp plan, and the Slack Marketplace listing confirms it is free for all ClickUp plans including Free Forever, so this page models ClickUp Free with Slack Free: $0/mo for 10 seats, with no connector fee. ClickUp's docs do not state a minimum Slack plan, so Slack Free rests on the absence of a stated requirement rather than an explicit vendor guarantee. ClickUp Brain in Slack is a paid-plan feature and is excluded from this total. Model your own team size in the [ClickUp + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=clickup&b=slack&seats=10).
+
+Sources (checked Dec 19, 2026): [ClickUp: Intro to the integration with Slack ↗](https://help.clickup.com/hc/en-us/articles/6304922742295-Intro-to-the-integration-with-Slack) · [ClickUp: Connect an app ↗](https://help.clickup.com/hc/en-us/articles/31096074478359-Connect-an-app) · [ClickUp: Sync ClickUp activity with Slack channels ↗](https://help.clickup.com/hc/en-us/articles/6304985978903-Sync-ClickUp-activity-with-Slack-channels)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -69,7 +85,7 @@ Image: [ClickUp + Slack integration cost summary: $0 a month for 10 seats, nothi
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -122,7 +138,7 @@ The ClickUp + Slack connection is native — no third-party middleware subscript
 
 ### What are the limitations of the ClickUp + Slack integration?
 
-Guests and limited members can't use it. With a Workspace connection, activity can only sync to public Slack channels (a personal connection can also use private ones), and Slack's free plan allows up to 10 app installations.
+A ClickUp Workspace connects to only one Slack workspace at a time, Workspace connections sync to public channels only, and guests and limited members cannot use the integration. ClickUp Brain in Slack needs a paid ClickUp plan, so it is not part of the $0 route. ClickUp's docs name no minimum Slack plan, so this page models Slack Free.
 
 ## Integrations related to ClickUp + Slack
 
@@ -137,7 +153,7 @@ More integrations for the same two tools, each with its connection type and what
 
 ClickUp + Slack is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

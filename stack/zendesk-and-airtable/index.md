@@ -11,15 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Airtable's own Zendesk sync copies the tickets in a Zendesk view into an Airtable table, one way, manually or about every hour; Airtable lists it as a premium sync for its Business and Enterprise Scale plans only. Requires Zendesk on the 'Suite Team' plan and Airtable on the 'Business' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Dec 19, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Zendesk + Airtable integration works
+## How to connect Zendesk and Airtable
 
-**Does Zendesk integrate with Airtable?** Yes. Airtable builds a Zendesk sync that brings the tickets from a Zendesk view into Airtable as a synced table. It runs one way, from Zendesk to Airtable, and it's a premium sync on Airtable's Business and Enterprise Scale plans only.
+**Does Zendesk integrate with Airtable?** Yes. Use Airtable's built-in Zendesk sync integration. It copies tickets from a Zendesk view you choose into a synced table in an Airtable base, one-way Zendesk → Airtable; changes in Airtable never flow back. It requires Airtable Business or Enterprise Scale and Owner/Creator permission in the destination base. Sync manually or automatically about every hour.
 
-You connect your Zendesk account, pick a Zendesk view, and Airtable creates a synced table of its tickets that refreshes manually or automatically about every hour. By default it syncs 14 common fields, among them subject, status, assignee, priority, requester, tags and due date; you can sync all fields instead, custom ones included. Changes made in Airtable don't go back to Zendesk.
-
-[Setup guide: Airtable: Sync integration: Zendesk ↗](https://support.airtable.com/docs/airtable-sync-integration-zendesk)
+[Setup guide: Airtable: Zendesk sync integration ↗](https://support.airtable.com/docs/airtable-sync-integration-zendesk)
 
 Diagram of how Zendesk and Airtable connect. Zendesk: Suite Team plan · $550/mo for 10 seats. Airtable: Business plan · $540/mo for 10 seats. Zendesk to Airtable: tickets from a Zendesk view. Native app, 1-way, no connector fee.
 
@@ -29,16 +27,24 @@ Diagram: how Zendesk and Airtable connect, a native app. Drawn from the facts on
 
 ### How do you set up Zendesk + Airtable?
 
-1. In the Airtable base, click + Add or import, scroll to the bottom of the list and click the more sources option, then search for Zendesk and click it.
-2. Click Select account and pick a connected Zendesk account, or click + Connect new Zendesk account, enter your company's subdomain and sign in.
-3. Click the Select View dropdown, choose the Zendesk view whose tickets you want and click Next.
-4. Choose to sync specific fields (the default) or all fields, set how often to sync and whether deleted records are removed, then click Create table.
+1. In Zendesk, create or pick a filtered ticket view containing exactly the tickets you want in Airtable; the view is the sync source, so its conditions decide what lands in the base.
+2. In Airtable, open the destination base, click + Add or import, scroll to more sources, search for and click Zendesk.
+3. Select a previously connected Zendesk account, or click + Connect new Zendesk account, enter your company's Zendesk subdomain, and complete the authentication window (username/password depending on your sign-in setup).
+4. Click the Select View dropdown and choose your Zendesk view.
+5. Choose All fields (including custom fields and fields added later) or Specific fields, the default, with 14 common ticket fields pre-toggled: Subject, Status, Assignee, Description, Type, Priority, Created, Updated, Requester, Via, Tags, Followers, ID, and Due date (Due date exists only on Task tickets).
+6. Set sync frequency (manual or automatic, about hourly) and whether records deleted or hidden in the view are removed from Airtable (default: removed), then click Create table.
 
-Steps follow [Airtable's setup guide ↗](https://support.airtable.com/docs/airtable-sync-integration-zendesk), read Nov 12, 2026.
+Steps follow [Airtable's setup guide ↗](https://support.airtable.com/docs/airtable-sync-integration-zendesk), read Dec 19, 2026.
 
-**Limitations:** It needs Airtable Business or Enterprise Scale, so it forces Business. It's one-way: changes made in Airtable can't be synced back to Zendesk. Each synced table follows one Zendesk view, and Zendesk's Due date field only applies to tickets of the Task type. Airtable doesn't name a Zendesk plan, so this page uses Suite Team, Zendesk's cheapest plan with API access.
+### What syncs between Zendesk and Airtable, and its limits
 
-Sources (checked Nov 12, 2026): [Airtable: Sync integration: Zendesk ↗](https://support.airtable.com/docs/airtable-sync-integration-zendesk) · [Airtable: Sync integrations overview ↗](https://support.airtable.com/docs/airtable-sync-integrations-overview)
+Ticket fields from the chosen Zendesk view sync into Airtable, up to 10,000 records per synced table. A view with more than 10,000 tickets syncs incompletely with no batching, so split it into multiple views of 10,000 tickets or fewer, each synced as its own table, and watch your Airtable plan's per-base record limit too. The default Zendesk Organization field does not sync even with All fields selected, because it stores a reference to a separate organization record rather than a text value, so do not expect company name on every ticket row.
+
+### What it costs to connect Zendesk and Airtable
+
+This page models Zendesk Suite Team with Airtable Business: $1,090/mo for 10 seats, with no connector fee. The Airtable Business requirement is the forced upgrade, since the sync is unavailable on Airtable Free and Team. Airtable confirms the Business minimum; the Zendesk Suite Team assumption is modelled, not confirmed by Airtable's documentation. Model your own team size in the [Zendesk + Airtable integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=zendesk&b=airtable&seats=10).
+
+Sources (checked Dec 19, 2026): [Airtable: Zendesk sync integration ↗](https://support.airtable.com/docs/airtable-sync-integration-zendesk)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -80,7 +86,7 @@ Image: [Zendesk + Airtable integration cost summary: $1,090 a month for 10 seats
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -137,7 +143,7 @@ The Zendesk + Airtable connection is native — no third-party middleware subscr
 
 ### What are the limitations of the Zendesk + Airtable integration?
 
-It needs Airtable Business or Enterprise Scale, so it forces Business. It's one-way: changes made in Airtable can't be synced back to Zendesk. Each synced table follows one Zendesk view, and Zendesk's Due date field only applies to tickets of the Task type. Airtable doesn't name a Zendesk plan, so this page uses Suite Team, Zendesk's cheapest plan with API access.
+Airtable Business or Enterprise Scale is required; Free and Team workspaces cannot use this sync. Airtable can only display the oldest 1,000 views the connecting user can access, so a newer view may not appear in the picker. If the user who set up the sync is deactivated or deleted, the sync stops until someone reconnects it under their own login. Airtable's page names no Zendesk plan, so this page models Zendesk Suite Team; nothing found contradicts Team, but no vendor page confirms it is sufficient.
 
 ## Integrations related to Zendesk + Airtable
 
@@ -152,7 +158,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Zendesk + Airtable is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 19, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

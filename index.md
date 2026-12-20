@@ -17,7 +17,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 - [Salesforce Sales Cloud + Stripe: $1,250 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/salesforce-and-stripe/)
 - [Mailchimp + Slack: $0 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/mailchimp-and-slack/)
 - [HubSpot + Mailchimp: $0 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/)
-- [Salesforce Sales Cloud + Mailchimp: $1,270 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/)
+- [Salesforce Sales Cloud + Mailchimp: $1,295 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/)
 - [Stripe + Mailchimp: $15 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/stripe-and-mailchimp/)
 - [Pipedrive + Slack: $390 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/pipedrive-and-slack/)
 - [HubSpot + Pipedrive: $151 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/hubspot-and-pipedrive/)
@@ -43,13 +43,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 - [Salesforce Sales Cloud + Calendly: $2,150 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/salesforce-and-calendly/)
 - [Stripe + Calendly: $120 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/stripe-and-calendly/)
 - [Mailchimp + Calendly: $120 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/mailchimp-and-calendly/)
-- [Pipedrive + Calendly: $271 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/pipedrive-and-calendly/)
+- [Pipedrive + Calendly: $260 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/pipedrive-and-calendly/)
 - [ActiveCampaign + Calendly: $169 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/activecampaign-and-calendly/)
 - [Xero + Slack: $38 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/xero-and-slack/)
 - [HubSpot + Xero: $27 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/hubspot-and-xero/)
 - [Salesforce Sales Cloud + Xero: $1,288 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/salesforce-and-xero/)
 - [Stripe + Xero: $27 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/stripe-and-xero/)
-- [Pipedrive + Xero: $178 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/pipedrive-and-xero/)
+- [Pipedrive + Xero: $193 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/pipedrive-and-xero/)
 - [Xero + Zendesk: $588 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/xero-and-zendesk/)
 - [Xero + ActiveCampaign: $53 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/xero-and-activecampaign/)
 - [Xero + Asana: $172 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/xero-and-asana/)
@@ -69,14 +69,14 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 - [Zendesk + Airtable: $1,090 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/zendesk-and-airtable/)
 - [Xero + Airtable: $38 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/xero-and-airtable/)
 - [Airtable + QuickBooks Online: $289 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/airtable-and-quickbooks/)
-- [Slack + Intercom: $390 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/slack-and-intercom/)
-- [Intercom + HubSpot: $390 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/intercom-and-hubspot/)
+- [Slack + Intercom: $290 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/slack-and-intercom/)
+- [Intercom + HubSpot: $290 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/intercom-and-hubspot/)
 - [Intercom + Salesforce Sales Cloud: $2,240 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/intercom-and-salesforce/)
-- [Intercom + Stripe: $390 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/intercom-and-stripe/)
-- [Intercom + Mailchimp: $390 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/intercom-and-mailchimp/)
-- [Pipedrive + Intercom: $530 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/pipedrive-and-intercom/)
-- [Intercom + ActiveCampaign: $416 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/intercom-and-activecampaign/)
-- [Intercom + Calendly: $390 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/intercom-and-calendly/)
+- [Intercom + Stripe: $290 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/intercom-and-stripe/)
+- [Intercom + Mailchimp: $290 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/intercom-and-mailchimp/)
+- [Pipedrive + Intercom: $430 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/pipedrive-and-intercom/)
+- [Intercom + ActiveCampaign: $316 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/intercom-and-activecampaign/)
+- [Intercom + Calendly: $290 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/intercom-and-calendly/)
 - [ClickUp + Slack: $0 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/clickup-and-slack/)
 - [HubSpot + ClickUp: $120 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/hubspot-and-clickup/)
 - [ClickUp + Salesforce Sales Cloud: $1,261 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/clickup-and-salesforce/)
@@ -130,7 +130,7 @@ Read the guide →](https://stackcostmatrix.com/crm-integration-pricing-guide/)
 
 It depends which of three bills you mean. Connecting two tools you already pay for is often free: 36 of the 90 integrations in our 2026 report add no cost at all. When there is a cost, it's one of these.
 
-1. **A plan upgrade.** The integration only works on a higher plan of one of the tools. That's 95% of the extra cost in this index, typically $120–$264 a month for 10 seats when an upgrade is forced.
+1. **A plan upgrade.** The integration only works on a higher plan of one of the tools. That's 94% of the extra cost in this index, typically $120–$264 a month for 10 seats when an upgrade is forced.
 2. **A connector fee.** There's no native app, so you pay for a service such as Make or Zapier: $10.59–$29.99 a month at list price.
 3. **Building it yourself.** A custom integration written against both APIs. This index doesn't measure that; the report says why and quotes one outside estimate.
 
@@ -182,7 +182,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/hubspot-and-s
 
  Native
 
-Stripe connects as a payment processor on any HubSpot plan for quotes, invoices and…
+Stripe connects natively in two ways: as a payment processor for quotes, invoices and…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/hubspot-and-stripe/)[### HubSpot + Mailchimp
 
@@ -222,15 +222,15 @@ Pipedrive's own Xero integration is no longer available; the Xero app in Pipedri
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/pipedrive-and-xero/)[### Pipedrive + Calendly
 
- Middleware
+ Native
 
-Neither Pipedrive nor Calendly builds a native integration; third-party Pipedrive…
+Pipedrive's built-in Outfunnel sync records Calendly meetings in Pipedrive as contacts,…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/pipedrive-and-calendly/)[### Pipedrive + QuickBooks Online
 
  Native
 
-Pipedrive's own QuickBooks integration creates QuickBooks invoices from Pipedrive deals…
+Pipedrive's QuickBooks app is an invoicing bridge, not a general record sync: invoices…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/pipedrive-and-quickbooks/)[### Pipedrive + Salesforce Sales Cloud
 
@@ -270,9 +270,9 @@ Big trap: Salesforce Starter has no API access - you must be on Professional…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/salesforce-and-stripe/)[### Salesforce Sales Cloud + Mailchimp
 
- Native
+ Middleware
 
-Trap: deep campaign-member sync requires Salesforce Professional ($100/user/mo, plus a…
+Mailchimp's native Salesforce app is legacy-only for integrations set up before 1 May…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/)[### Salesforce Sales Cloud + Zendesk
 
@@ -320,7 +320,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/monday-and-ze
 
  Middleware
 
-No native connector; monday.com includes integrations from its Standard plan, with 250…
+monday.com has a native QuickBooks integration, but only on its Ultimate plan; the route…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/monday-and-quickbooks/)[### Monday.com + Mailchimp
 
@@ -368,7 +368,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/clickup-and-a
 
  Middleware
 
-There's no native ClickUp–Salesforce connector: ClickUp's own Salesforce page points to…
+ClickUp now has a native Salesforce Sync, but it is in beta and needs Business Plus or…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/clickup-and-salesforce/)[### Asana + Slack
 
@@ -572,7 +572,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/intercom-and-
 
  Native
 
-Intercom's own Salesforce app creates Salesforce leads from Intercom, syncs data and…
+Intercom's own Salesforce app syncs leads, contacts and their attributes, with the sync…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/intercom-and-salesforce/)[### Intercom + Mailchimp
 
@@ -704,7 +704,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/hubspot-and-x
 
  Native
 
-HubSpot's own Airtable data sync shares Airtable records with HubSpot both ways, but its…
+HubSpot's certified Airtable Data Sync app syncs records two-way in near real time, but…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/hubspot-and-airtable/)[### HubSpot + Notion
 
@@ -723,7 +723,7 @@ plans. Below are the hidden-cost patterns we see most often.
 
 What are hidden API tier costs?
 
-Hidden API tier costs are the extra subscription fees you pay because an integration only works on a higher plan of one of the tools. In our 2026 research, 54 of 90 popular integrations add a hidden monthly cost, and forced plan upgrades make up 95% of it: typically $120–$264 a month for a 10-person team when an upgrade is forced, against $10.59–$29.99 for a connector such as Make or Zapier. The full figures are in The Integration Tax 2026 report on this site.
+Hidden API tier costs are the extra subscription fees you pay because an integration only works on a higher plan of one of the tools. In our 2026 research, 54 of 90 popular integrations add a hidden monthly cost, and forced plan upgrades make up 94% of it: typically $120–$264 a month for a 10-person team when an upgrade is forced, against $10.59–$29.99 for a connector such as Make or Zapier. The full figures are in The Integration Tax 2026 report on this site.
 
   What is a webhook paywall?
 

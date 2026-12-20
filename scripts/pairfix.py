@@ -145,6 +145,12 @@ PAIRS.update(PAIRS32); COPY.update(COPY32)
 MODIFIED.update({_p: DATE32 for _p in COPY32})
 from pairdata33 import TOOL_TIERS33, SUMMARY33   # 2026-12-19: Salesforce Enterprise/Unlimited repriced (versus pilot)
 TOOL_TIERS.update(TOOL_TIERS33)
+from pairdata34 import COPY34, PAIRS34, DATE34, TOOL_TIERS34, MW34   # 2026-12-19/20: how-to-connect batch 2 (20 pages) + repairs
+PAIRS.update(PAIRS34); COPY.update(COPY34)
+MODIFIED.update({_p: DATE34 for _p in COPY34})
+TOOL_TIERS.update(TOOL_TIERS34)
+MW7.pop("pipedrive-and-calendly", None)   # native Outfunnel sync now; no Make fee
+MW7.update(MW34)
 for _p, (_a, _b) in SUMMARY33.items():
     assert _a in PAIRS[_p]["summary"] or _b in PAIRS[_p]["summary"], _p
     PAIRS[_p] = dict(PAIRS[_p], summary=PAIRS[_p]["summary"].replace(_a, _b))
@@ -200,7 +206,7 @@ def build_facts():
     if ("xero", "Growing") in facts: facts.setdefault(("xero", "Established"), facts[("xero", "Growing")])
     return facts
 
-CONNECTOR = {10.59: "Make Core", 29.99: "Zapier Professional", 15: "Data Mapper for Mailchimp"}
+CONNECTOR = {10.59: "Make Core", 29.99: "Zapier Professional", 15: "Data Mapper for Mailchimp", 25: "Beaufort 12", 26: "Cloudify Starter"}
 def m0(x): return money(x).replace(".00", "")
 
 def upgrades(d):
@@ -332,6 +338,8 @@ from pairdata23 import FLOW23, VIA23
 FLOW20.update(FLOW23); VIA20.update(VIA23)
 from pairdata32 import FLOW32
 FLOW20.update(FLOW32)
+from pairdata34 import FLOW34, VIA34
+FLOW20.update(FLOW34); VIA20.update(VIA34)
 def flow_figure(v, d, pair, sync):
     """The connection diagram under "How it works": which tool sends what to which, through what, on which plans."""
     A, B = d["tools"]; names = {A["slug"]: v["na"], B["slug"]: v["nb"]}; sync = html.unescape(sync)

@@ -9,7 +9,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Built from the 10 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 19, 2026; 1 with a plan still unconfirmed (Pipedrive). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
-This page collects the 10 ActiveCampaign integrations in the StackCostMatrix index: which ActiveCampaign plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 4 of the 10 connect natively and 6 need a connector such as Make or Zapier. By minimum ActiveCampaign plan, the count is Starter (7) and Plus (3). Ten-seat totals run from $25.59/mo (ClickUp + ActiveCampaign) to $415.59/mo (Intercom + ActiveCampaign).
+This page collects the 10 ActiveCampaign integrations in the StackCostMatrix index: which ActiveCampaign plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 4 of the 10 connect natively and 6 need a connector such as Make or Zapier. By minimum ActiveCampaign plan, the count is Starter (7) and Plus (3). Ten-seat totals run from $25.59/mo (ClickUp + ActiveCampaign) to $405.00/mo (ActiveCampaign + Pipedrive).
 
 ActiveCampaign Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
@@ -23,18 +23,18 @@ ActiveCampaign Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Monday.com + ActiveCampaign](https://stackcostmatrix.com/stack/monday-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Standard | $165.59 | Nov 12, 2026 |
 | [ActiveCampaign + Calendly](https://stackcostmatrix.com/stack/activecampaign-and-calendly/) | Native | Plus | Standard | $169.00 | Dec 19, 2026 |
 | [Freshdesk + ActiveCampaign](https://stackcostmatrix.com/stack/freshdesk-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Growth | $255.59 | Nov 12, 2026 |
+| [Intercom + ActiveCampaign](https://stackcostmatrix.com/stack/intercom-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Essential | $315.59 | Nov 12, 2026 |
 | [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/) | Native | Starter | Growth | $405.00 | Nov 3, 2026 (Pipedrive plan unconfirmed) |
-| [Intercom + ActiveCampaign](https://stackcostmatrix.com/stack/intercom-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Essential | $415.59 | Nov 12, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
-Chart: ActiveCampaign integrations: monthly cost for 10 seats on the plans each needs: Intercom + ActiveCampaign $415.59; ActiveCampaign + Pipedrive $405.00; Freshdesk + ActiveCampaign $255.59; ActiveCampaign + Calendly $169.00; Monday.com + ActiveCampaign $165.59; Asana + ActiveCampaign $160.49; Xero + ActiveCampaign $52.59; ActiveCampaign + Slack $49.00; ActiveCampaign + Stripe $49.00; ClickUp + ActiveCampaign $25.59
+Chart: ActiveCampaign integrations: monthly cost for 10 seats on the plans each needs: ActiveCampaign + Pipedrive $405.00; Intercom + ActiveCampaign $315.59; Freshdesk + ActiveCampaign $255.59; ActiveCampaign + Calendly $169.00; Monday.com + ActiveCampaign $165.59; Asana + ActiveCampaign $160.49; Xero + ActiveCampaign $52.59; ActiveCampaign + Slack $49.00; ActiveCampaign + Stripe $49.00; ClickUp + ActiveCampaign $25.59
 
 Monthly cost for 10 seats, both tools plus any connector. Navy bars are native integrations; teal bars need a connector.
 
  
 
-Image: [ActiveCampaign integration costs summary: 10 integrations priced, from $25.59 to $415.59 a month for 10 seats](https://stackcostmatrix.com/og/activecampaign-integrations-cost.jpg)
+Image: [ActiveCampaign integration costs summary: 10 integrations priced, from $25.59 to $405 a month for 10 seats](https://stackcostmatrix.com/og/activecampaign-integrations-cost.jpg)
 
 ## Which ActiveCampaign integrations force a plan upgrade?
 
@@ -96,4 +96,4 @@ Of the 10 ActiveCampaign integrations in this index, 7 work on ActiveCampaign's 
 
 ### How much does a ActiveCampaign integration cost for a 10-person team?
 
-Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $25.59 (ClickUp + ActiveCampaign) to $415.59 (Intercom + ActiveCampaign), at monthly-billing prices.
+Including both tools' minimum plans and any connector fee, the 10-seat monthly totals range from $25.59 (ClickUp + ActiveCampaign) to $405.00 (ActiveCampaign + Pipedrive), at monthly-billing prices.
