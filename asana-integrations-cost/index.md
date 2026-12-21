@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 10 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 19, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 10 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 20, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 10 Asana integrations in the StackCostMatrix index: which Asana plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 6 of the 10 connect natively and 4 need a connector such as Make or Zapier. By minimum Asana plan, the count is Starter (9) and Advanced (1). Ten-seat totals run from $134.90/mo (Asana + Slack) to $1,554.90/mo (Asana + Salesforce).
 
@@ -23,7 +23,7 @@ Asana Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Pipedrive + Asana](https://stackcostmatrix.com/stack/pipedrive-and-asana/) | Native | Starter | Lite | $274.90 | Dec 19, 2026 |
 | [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/) | Native | Starter | Business | $374.90 | Dec 19, 2026 |
 | [HubSpot + Asana](https://stackcostmatrix.com/stack/hubspot-and-asana/) | Native | Starter | Professional | $634.90 | Dec 19, 2026 |
-| [Zendesk + Asana](https://stackcostmatrix.com/stack/zendesk-and-asana/) | Native | Starter | Suite Team | $684.90 | Nov 12, 2026 |
+| [Zendesk + Asana](https://stackcostmatrix.com/stack/zendesk-and-asana/) | Native | Starter | Suite Team | $684.90 | Dec 20, 2026 |
 | [Asana + Salesforce](https://stackcostmatrix.com/stack/asana-and-salesforce/) | Native | Advanced | Professional | $1,554.90 | Dec 19, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.

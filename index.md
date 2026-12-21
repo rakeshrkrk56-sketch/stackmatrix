@@ -236,13 +236,13 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/pipedrive-and
 
  Middleware
 
-Pipedrive and Salesforce don't build an integration with each other; Make Core connects…
+Neither vendor builds a connector for the other, so Make bridges both APIs one scenario…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/pipedrive-and-salesforce/)[### Pipedrive + Intercom
 
  Native
 
-Intercom's own Pipedrive app creates Pipedrive deals from a lead's profile, syncs later…
+Intercom's own Pipedrive app (free on Pipedrive's Marketplace) creates Pipedrive deals…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/pipedrive-and-intercom/)[### Pipedrive + Zendesk
 
@@ -266,7 +266,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/salesforce-an
 
  Native
 
-Big trap: Salesforce Starter has no API access - you must be on Professional…
+Stripe's own app for Salesforce Platform syncs Stripe Billing data into Salesforce, and…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/salesforce-and-stripe/)[### Salesforce Sales Cloud + Mailchimp
 
@@ -470,13 +470,13 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/stripe-and-ca
 
  Native
 
-ActiveCampaign's native Pipedrive integration is included on every ActiveCampaign plan:…
+ActiveCampaign's native Pipedrive integration is two separate one-way options — importing…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/)[### ActiveCampaign + Stripe
 
  Native
 
-ActiveCampaign's own Stripe integration copies Stripe customers, orders and subscriptions…
+ActiveCampaign's native Stripe integration syncs Stripe data one way into ActiveCampaign…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/activecampaign-and-stripe/)[### ActiveCampaign + Calendly
 
@@ -488,7 +488,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/activecampaig
 
  Native
 
-ActiveCampaign's own Slack integration posts real-time alerts from its automations to…
+Two native routes: the Slack CXA app posts automation alerts from ActiveCampaign to Slack…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/activecampaign-and-slack/)[### Mailchimp + Airtable
 
@@ -518,13 +518,13 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/zendesk-and-n
 
  Middleware
 
-Zendesk webhooks are available on every Suite plan from Team up, so Make Core can bridge…
+No first-party Zendesk–Stripe connector exists, so the route costed here is a Make…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/zendesk-and-stripe/)[### Zendesk + Asana
 
  Native
 
-Asana's own Zendesk integration lets agents create or link Asana tasks from a ticket and…
+Asana's integration lets agents create or link Asana tasks from a Zendesk ticket, with…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/zendesk-and-asana/)[### Zendesk + Airtable
 
@@ -578,13 +578,13 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/intercom-and-
 
  Native
 
-Intercom's Mailchimp apps add Messenger and chat sign-ups to a Mailchimp audience, show…
+Two Intercom-built apps: Mailchimp Subscribe captures Messenger and chat sign-ups into a…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/intercom-and-mailchimp/)[### Intercom + ActiveCampaign
 
  Middleware
 
-There's no native Intercom–ActiveCampaign link: ActiveCampaign's app directory lists…
+There is no native Intercom–ActiveCampaign app: ActiveCampaign's listing describes…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/intercom-and-activecampaign/)[### Notion + Calendly
 
@@ -656,7 +656,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/xero-and-asan
 
  Middleware
 
-There's no native Xero–Airtable link: Airtable's sync integrations don't include Xero,…
+There is no native Xero and Airtable link: Airtable's sync integrations do not include…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/xero-and-airtable/)[### HubSpot + Salesforce Sales Cloud
 
@@ -668,7 +668,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/hubspot-and-s
 
  Middleware
 
-Pipedrive opens its REST API on every plan including Lite ($14/seat), and HubSpot Free…
+There is no native two-way sync app between HubSpot and Pipedrive: middleware such as…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/hubspot-and-pipedrive/)[### HubSpot + Monday.com
 
@@ -710,7 +710,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/hubspot-and-a
 
  Native
 
-HubSpot's own Notion data sync shares records between Notion and HubSpot both ways, but…
+HubSpot's own Notion data-sync app links a Notion database to a HubSpot object and can…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/hubspot-and-notion/)
 

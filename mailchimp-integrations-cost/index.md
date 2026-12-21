@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 11 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 19, 2026; 1 with a plan still unconfirmed (Airtable). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 11 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 20, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 11 Mailchimp integrations in the StackCostMatrix index: which Mailchimp plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 7 of the 11 connect natively and 4 need a connector such as Make or Zapier. By minimum Mailchimp plan, the count is Free (8), Essentials (2) and Standard (1). Ten-seat totals run from $0.00/mo (HubSpot + Mailchimp) to $1,295.00/mo (Salesforce + Mailchimp).
 
@@ -17,13 +17,13 @@ Mailchimp Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | --- | --- | --- | --- | --- | --- |
 | [HubSpot + Mailchimp](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/) | Native | Free | Free | $0.00 | Dec 19, 2026 |
 | [Mailchimp + Slack](https://stackcostmatrix.com/stack/mailchimp-and-slack/) | Native | Free | Free | $0.00 | Nov 12, 2026 |
-| [Stripe + Mailchimp](https://stackcostmatrix.com/stack/stripe-and-mailchimp/) | Middleware Data Mapper for Mailchimp $15/mo | Free | Standard | $15.00 | Nov 3, 2026 |
+| [Stripe + Mailchimp](https://stackcostmatrix.com/stack/stripe-and-mailchimp/) | Middleware Data Mapper for Mailchimp $15/mo | Free | Standard | $15.00 | Dec 20, 2026 |
 | [QuickBooks + Mailchimp](https://stackcostmatrix.com/stack/quickbooks-and-mailchimp/) | Native | Free | Simple Start | $38.00 | Nov 3, 2026 |
 | [Mailchimp + Calendly](https://stackcostmatrix.com/stack/mailchimp-and-calendly/) | Native | Free | Standard | $120.00 | Nov 8, 2026 |
 | [Monday.com + Mailchimp](https://stackcostmatrix.com/stack/monday-and-mailchimp/) | Native | Free | Standard | $140.00 | Dec 19, 2026 |
 | [Asana + Mailchimp](https://stackcostmatrix.com/stack/asana-and-mailchimp/) | Middleware Zapier Professional $29.99/mo | Essentials | Starter | $177.89 | Nov 3, 2026 |
-| [Mailchimp + Airtable](https://stackcostmatrix.com/stack/mailchimp-and-airtable/) | Middleware Make Core $10.59/mo | Essentials | Team | $263.59 | Nov 3, 2026 (Mailchimp plan unconfirmed) |
-| [Intercom + Mailchimp](https://stackcostmatrix.com/stack/intercom-and-mailchimp/) | Native | Free | Essential | $290.00 | Nov 12, 2026 |
+| [Mailchimp + Airtable](https://stackcostmatrix.com/stack/mailchimp-and-airtable/) | Middleware Make Core $10.59/mo | Essentials | Team | $263.59 | Dec 20, 2026 |
+| [Intercom + Mailchimp](https://stackcostmatrix.com/stack/intercom-and-mailchimp/) | Native | Free | Essential | $290.00 | Dec 20, 2026 |
 | [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/) | Native | Free | Growth | $390.00 | Dec 19, 2026 |
 | [Salesforce + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/) | Middleware Middleware $25/mo | Standard | Professional | $1,295.00 | Dec 19, 2026 |
 

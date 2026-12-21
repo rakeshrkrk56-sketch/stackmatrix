@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 10 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 19, 2026; 1 with a plan still unconfirmed (Pipedrive). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 10 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 20, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 10 ActiveCampaign integrations in the StackCostMatrix index: which ActiveCampaign plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 4 of the 10 connect natively and 6 need a connector such as Make or Zapier. By minimum ActiveCampaign plan, the count is Starter (7) and Plus (3). Ten-seat totals run from $25.59/mo (ClickUp + ActiveCampaign) to $405.00/mo (ActiveCampaign + Pipedrive).
 
@@ -16,15 +16,15 @@ ActiveCampaign Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | Integration | Type | Min. ActiveCampaign plan | Other tool's plan | 10-seat total | Checked |
 | --- | --- | --- | --- | --- | --- |
 | [ClickUp + ActiveCampaign](https://stackcostmatrix.com/stack/clickup-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Free | $25.59 | Nov 12, 2026 |
-| [ActiveCampaign + Slack](https://stackcostmatrix.com/stack/activecampaign-and-slack/) | Native | Plus | Free | $49.00 | Nov 12, 2026 |
-| [ActiveCampaign + Stripe](https://stackcostmatrix.com/stack/activecampaign-and-stripe/) | Native | Plus | Standard | $49.00 | Nov 8, 2026 |
+| [ActiveCampaign + Slack](https://stackcostmatrix.com/stack/activecampaign-and-slack/) | Native | Plus | Free | $49.00 | Dec 20, 2026 |
+| [ActiveCampaign + Stripe](https://stackcostmatrix.com/stack/activecampaign-and-stripe/) | Native | Plus | Standard | $49.00 | Dec 20, 2026 |
 | [Xero + ActiveCampaign](https://stackcostmatrix.com/stack/xero-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Early | $52.59 | Nov 3, 2026 |
 | [Asana + ActiveCampaign](https://stackcostmatrix.com/stack/asana-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Starter | $160.49 | Nov 12, 2026 |
 | [Monday.com + ActiveCampaign](https://stackcostmatrix.com/stack/monday-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Standard | $165.59 | Nov 12, 2026 |
 | [ActiveCampaign + Calendly](https://stackcostmatrix.com/stack/activecampaign-and-calendly/) | Native | Plus | Standard | $169.00 | Dec 19, 2026 |
 | [Freshdesk + ActiveCampaign](https://stackcostmatrix.com/stack/freshdesk-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Growth | $255.59 | Nov 12, 2026 |
-| [Intercom + ActiveCampaign](https://stackcostmatrix.com/stack/intercom-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Essential | $315.59 | Nov 12, 2026 |
-| [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/) | Native | Starter | Growth | $405.00 | Nov 3, 2026 (Pipedrive plan unconfirmed) |
+| [Intercom + ActiveCampaign](https://stackcostmatrix.com/stack/intercom-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Essential | $315.59 | Dec 20, 2026 |
+| [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/) | Native | Starter | Growth | $405.00 | Dec 20, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 
