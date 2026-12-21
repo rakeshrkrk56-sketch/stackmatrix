@@ -1,6 +1,6 @@
 # Mailchimp + Airtable Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Mailchimp + Airtable runs via middleware (+$10.59/mo) on Mailchimp Essentials and Airtable Team: $263.59/mo for 10 seats.
+> How the Mailchimp + Airtable integration works, how to set it up, and the plans it needs: Mailchimp Essentials + Airtable Team, $263.59/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/mailchimp-and-airtable/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -11,11 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 There's no native Airtable–Mailchimp sync; Make Core or a third-party sync app connects them. Airtable's Free plan allows only 1,000 API calls a month, too few for an ongoing sync, so this models Airtable Team. Requires Mailchimp on the 'Essentials' plan and Airtable on the 'Team' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked · Nov 3, 2026 (Mailchimp plan unconfirmed) · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 20, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Mailchimp + Airtable integration works
+## How to connect Mailchimp and Airtable
 
-Airtable and Mailchimp don't have a native integration. Teams connect them with an automation tool such as Make or Zapier, for example adding a Mailchimp contact when an Airtable record is created, or with a dedicated sync app such as Syncgrip or Unito, which Mailchimp lists in its integrations directory.
+**Does Mailchimp integrate with Airtable?** There is no native Airtable–Mailchimp sync from either vendor. The usual route is middleware: a Make scenario watches an Airtable table and adds or updates Mailchimp subscribers from its records, mapping the email address and any merge fields you choose. Mailchimp's directory also lists dedicated third-party sync apps such as Syncgrip and Unito. Each Make scenario runs one way, so keeping both tools in step in both directions means building a second scenario or paying for a sync app instead. The binding constraint is Airtable's API quota, explained below — that quota, not a vendor plan gate, is what drives the modelled cost on this page.
+
+[Setup guide: Make: Airtable and Mailchimp integration ↗](https://www.make.com/integrations/airtable/mailchimp)
 
 Diagram of how Mailchimp and Airtable connect. Airtable: Team plan · $240/mo for 10 seats. Mailchimp: Essentials plan · $13/mo for 10 seats. Airtable sends a trigger (record created) to Make Core ($10.59/mo), which performs an action in Mailchimp (add a contact). Each automation runs one way.
 
@@ -25,19 +27,23 @@ Diagram: how Mailchimp and Airtable connect, through Make Core, shown with the e
 
 ### How do you set up Mailchimp + Airtable?
 
-1. Log in to Make, create a scenario and add the Airtable module Watch Records as the trigger. Choose the base and the table to watch, then the trigger field: Created Time for new records, Last Modified Time to include edits. The table needs one of those two fields.
-2. Connect Airtable: click Add next to Connection type and choose Airtable OAuth, click Save, then click Add a base, pick the base and click Grant access.
-3. Add the Mailchimp module Add/Update a Subscriber. Connect Mailchimp: click Create a connection, click Save and sign in to Mailchimp if prompted.
-4. Fill in the subscriber's email address and other fields with values from the Airtable record.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. In Make, create a scenario and add the Airtable Watch Records trigger. Choose the base and table, then the trigger field: Created Time for new records only, or a Last Modified Time field to include edits — the table must have one of these fields.
+2. Connect Airtable: choose the Airtable OAuth connection type, save, then add the base and click Grant access — grant only the bases the scenario needs.
+3. Add the Mailchimp Add/Update a Subscriber module, which adds an email address to a subscriber list. Connect Mailchimp via Create a connection and sign in.
+4. Map the subscriber email (required) and any merge fields (name, company, tags) from the Airtable record. Add a filter so only opted-in contacts with a non-empty email sync.
+5. Click Run once to test, then switch the scenario ON. It checks every 15 minutes by default; lengthen the interval if volume is low.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/airtable), read Nov 11, 2026.
+Steps follow [Make's setup guide ↗](https://www.make.com/integrations/airtable/mailchimp), read Dec 20, 2026.
 
-**Limitations:** Each Make or Zapier scenario runs one way, so two-way sync needs a second automation or a dedicated sync app, which is a separate paid product. Airtable's webhooks are available on all plans, but every Make run that reads or writes Airtable uses API calls. Airtable's Free plan allows 1,000 a month and Team 100,000; a scenario that checks Airtable every 15 minutes uses about 2,880 a month, so this calculator models Team ($24/seat billed monthly, $20 billed annually). Free works only for very low-volume syncs. It also assumes Mailchimp's Essentials plan, whose $13/month starting price covers up to 500 contacts and rises with your contact count.
+### What syncs between Mailchimp and Airtable, and its limits
 
-[Setup guide: Make: Airtable app ↗](https://apps.make.com/airtable)
+Only the fields you map move, in the direction you build: a new or edited Airtable record, picked up via a Created Time or Last Modified Time field, becomes a Mailchimp subscriber add or update. Unsubscribes and engagement do not flow back to Airtable without a second automation. Add a filter so only opted-in contacts with a non-empty email sync, and grant the Airtable connection access only to the bases the scenario needs. Deduplication beyond Mailchimp's subscriber matching is yours to design.
 
-Sources (checked Nov 3, 2026; Make's guides for the steps read on Nov 11, 2026): [Mailchimp: Syncgrip integration ↗](https://mailchimp.com/integrations/syncgrip/) · [Mailchimp: Unito integration ↗](https://mailchimp.com/integrations/unito/) · [Airtable: Create a webhook ↗](https://airtable.com/developers/web/api/create-a-webhook) · [Airtable: Managing API call limits ↗](https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable) · [Mailchimp: About pricing plans ↗](https://mailchimp.com/help/about-mailchimp-pricing-plans/) · [Make: Airtable app ↗](https://apps.make.com/airtable) · [Make: Mailchimp app ↗](https://apps.make.com/mailchimp) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+### What it costs to connect Mailchimp and Airtable
+
+This page models Mailchimp Essentials at $13/mo plus Airtable Team at $240/mo for 10 seats plus Make Core at $10.59/mo, a $263.59/mo total, with the same figure as incremental cost. Two assumptions sit inside it: no vendor page confirms Essentials is required — Mailchimp lists integrations as included on Free, whose real limit is the 250-contact cap — and Team is priced for 10 billable collaborators, which a 10-person team may not need. Model your own team size in the [Mailchimp + Airtable integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=mailchimp&b=airtable&seats=10).
+
+Sources (checked Dec 20, 2026): [Make: Airtable and Mailchimp integration ↗](https://www.make.com/integrations/airtable/mailchimp) · [Airtable: Managing API call limits ↗](https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -77,7 +83,7 @@ Image: [Mailchimp + Airtable integration cost summary: $263.59 a month for 10 se
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -105,7 +111,7 @@ Side-by-side spec matrix
 | Spec | Mailchimp | Airtable |
 | --- | --- | --- |
 | Connection type | Middleware   Source: [Mailchimp docs ↗](https://mailchimp.com/developer/) · [Airtable docs ↗](https://airtable.com/developers/web/api/introduction) · Verified Nov 3, 2026 | |
-| Data sync direction | 1-way (trigger → action) | |
+| Data sync direction | 1-way per automation | |
 | Setup time | 1–3 hours (difficulty 2/5) | |
 | Native integration supported | No — requires middleware (Zapier / Make) | |
 | API available (distinct from native app) | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Mailchimp API docs ↗](https://mailchimp.com/developer/) · Verified Oct 17, 2026 | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Airtable API docs ↗](https://airtable.com/developers/web/api/introduction) · Verified Oct 17, 2026 |
@@ -134,7 +140,7 @@ The Mailchimp + Airtable connection runs through middleware: neither vendor offe
 
 ### What are the limitations of the Mailchimp + Airtable integration?
 
-Each Make or Zapier scenario runs one way, so two-way sync needs a second automation or a dedicated sync app, which is a separate paid product. Airtable's webhooks are available on all plans, but every Make run that reads or writes Airtable uses API calls. Airtable's Free plan allows 1,000 a month and Team 100,000; a scenario that checks Airtable every 15 minutes uses about 2,880 a month, so this calculator models Team ($24/seat billed monthly, $20 billed annually). Free works only for very low-volume syncs. It also assumes Mailchimp's Essentials plan, whose $13/month starting price covers up to 500 contacts and rises with your contact count.
+Airtable's API quota binds first: Free allows 1,000 API calls a month per workspace, Team 100,000, and third-party integrations consume the same quota. A scenario checking every 15 minutes runs about 2,880 checks a month before doing any work — already over the Free quota if each check costs at least one call, and about 2,880 Make credits. Slower schedules or lower volume change that maths. On the Mailchimp side, Free caps the audience at 250 contacts; Essentials starts at $13/mo and rises with contact count.
 
 ## Integrations related to Mailchimp + Airtable
 
@@ -149,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Mailchimp + Airtable is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

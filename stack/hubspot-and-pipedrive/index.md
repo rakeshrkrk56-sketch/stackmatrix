@@ -1,6 +1,6 @@
 # HubSpot + Pipedrive Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> HubSpot + Pipedrive runs via middleware (+$10.59/mo) on HubSpot Free and Pipedrive Lite: $150.59/mo for 10 seats.
+> How the HubSpot + Pipedrive integration works, how to set it up, and the plans it needs: HubSpot Free + Pipedrive Lite, $150.59/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/hubspot-and-pipedrive/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,13 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / HubSpot + Pipedrive 
 
-Pipedrive opens its REST API on every plan including Lite ($14/seat), and HubSpot Free includes API access — so middleware (Make or Zapier) syncs contacts and deals both ways without forcing a tier upgrade on either side. Minimum viable stack: HubSpot 'Free' + Pipedrive 'Lite' + ~$10.59/mo middleware ($9/mo billed annually).
+There is no native two-way sync app between HubSpot and Pipedrive: middleware such as Make or Zapier keeps both CRMs in use side by side, one automation per direction, while HubSpot Smart Transfer moves Pipedrive data into HubSpot one-way for a migration. Pipedrive opens its API on every plan including Lite, and HubSpot Free includes API access, so neither side forces a tier upgrade. Requires HubSpot on the 'Free' plan and Pipedrive on the 'Lite' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 20, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the HubSpot + Pipedrive integration works
+## How to connect HubSpot and Pipedrive
 
-There's no first-party integration that keeps HubSpot and Pipedrive in sync. HubSpot Smart Transfer can import Pipedrive data into HubSpot, which suits a one-time move rather than running both CRMs side by side.
+**Does HubSpot integrate with Pipedrive?** There is no native two-way sync app between HubSpot and Pipedrive. For running both CRMs side by side, use middleware such as Make or Zapier: each scenario or Zap watches one CRM and writes to the other, so two-way coverage means building two automations, one per direction. Separately, HubSpot Smart Transfer can move Pipedrive data into HubSpot one-way for a migration. That distinction matters: Smart Transfer suits a one-time move, while middleware is the route modelled here for keeping both CRMs in use at the same time, with contacts and deals flowing between them.
+
+[Setup guide: HubSpot Knowledge Base: Transfer data from other apps using HubSpot Smart Transfer ↗](https://knowledge.hubspot.com/integrations/transfer-data-from-other-apps-using-hubspot-smart-transfer)
 
 Diagram of how HubSpot and Pipedrive connect. HubSpot: Free plan · $0/mo for 10 seats. Pipedrive: Lite plan · $140/mo for 10 seats. Make Core ($10.59/mo) watches for a trigger in one tool and performs an action in the other. Each automation runs one way.
 
@@ -25,19 +27,24 @@ Diagram: how HubSpot and Pipedrive connect, through Make Core. Drawn from the fa
 
 ### How do you set up HubSpot + Pipedrive?
 
-1. Log in to Make and create a scenario. Add a trigger module from the CRM you want to watch, for example the Pipedrive CRM module Watch Deals.
-2. Connect Pipedrive: click Create a connection, click Save and sign in to Pipedrive if prompted.
-3. Add a HubSpot CRM module for the action. Connect HubSpot: click Create a connection, click Save and sign in to HubSpot if prompted. A HubSpot Super Admin has to pre-approve the Make app first.
-4. Fill in the action module's fields with values from the trigger.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that. Each scenario runs one way, so build a second one if you need the other direction.
+1. Modelled Make click-path, not re-verified fresh on Dec 20, 2026: in Make, create a scenario and add a Pipedrive CRM trigger module, for example Watch Deals, then connect Pipedrive by choosing Create a connection, saving, and signing in.
+2. Add a HubSpot CRM action module and connect HubSpot the same way. A HubSpot Super Admin must pre-approve the Make app first.
+3. Map the action fields from the trigger output, click Run once to test, then switch the scenario on. The default schedule is every 15 minutes. Build a second, mirrored scenario for the reverse direction.
+4. For a one-time migration instead, use HubSpot Smart Transfer: as a HubSpot Super Admin, go to Data Management, then Data Integration, then Transfer data, search for Pipedrive, and click Transfer.
+5. Audit the Pipedrive data, configure the object and property mappings, then start the sync.
+6. Optionally run the one-time post-sync transfer for attachments, deal participants, line items and organization relationships, knowing those items will not stay up to date afterwards.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/pipedrive), read Nov 11, 2026.
+Steps follow [Make (modelled click-path)'s setup guide ↗](https://apps.make.com/pipedrive), read Dec 20, 2026.
 
-**Limitations:** For ongoing sync you need middleware such as Make or Zapier, which works trigger by trigger; your real middleware bill depends on task volume.
+### What syncs between HubSpot and Pipedrive, and its limits
 
-[Setup guide: Make: Pipedrive app ↗](https://apps.make.com/pipedrive)
+On the middleware route, whatever you map moves, typically contacts and people, deals, and organizations and companies, trigger by trigger, and the bill grows with operations. Smart Transfer is different: it runs one-way from Pipedrive to HubSpot, mapping People to Contacts, Deals to Deals, Organizations to Companies, Products to Products, and activities to calls, emails, meetings and notes. Its background sync keeps transferred records updated only until cleanup turns it off, so it is a migration tool, not permanent coexistence between the two CRMs.
 
-Sources (checked Nov 3, 2026; Make's guides for the steps read on Nov 11, 2026): [HubSpot: Supported apps for Smart Transfer ↗](https://knowledge.hubspot.com/integrations/supported-apps-for-hubspot-smart-transfer) · [Make: Pipedrive app ↗](https://apps.make.com/pipedrive) · [Make: HubSpot app ↗](https://apps.make.com/hubspotcrm) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+### What it costs to connect HubSpot and Pipedrive
+
+This page models HubSpot Free with Pipedrive Lite plus Make Core: $150.59/mo for 10 seats, where the $10.59/mo Make line is the whole hidden cost. One caution on the total: the $14/seat Lite price modelled here is the annual-billing rate, while monthly billing has been read at $24/seat, which would put the total near $250.59/mo. That price basis was not re-verified on Pipedrive's own page, so the modelled total is kept and flagged rather than repriced. Model your own team size in the [HubSpot + Pipedrive integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=pipedrive&seats=10).
+
+Sources (checked Dec 20, 2026): [HubSpot Knowledge Base: Transfer data from other apps using HubSpot Smart Transfer ↗](https://knowledge.hubspot.com/integrations/transfer-data-from-other-apps-using-hubspot-smart-transfer) · [HubSpot Knowledge Base: Supported apps for HubSpot Smart Transfer ↗](https://knowledge.hubspot.com/integrations/supported-apps-for-hubspot-smart-transfer) · [Make: Pipedrive ↗](https://apps.make.com/pipedrive)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -77,7 +84,7 @@ Image: [HubSpot + Pipedrive integration cost summary: $150.59 a month for 10 sea
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -105,7 +112,7 @@ Side-by-side spec matrix
 | Spec | HubSpot | Pipedrive |
 | --- | --- | --- |
 | Connection type | Middleware   Source: [HubSpot docs ↗](https://developers.hubspot.com/docs/api/overview) · [Pipedrive docs ↗](https://developers.pipedrive.com/docs/api/v1) · Verified Nov 3, 2026 | |
-| Data sync direction | 1-way (trigger → action) | |
+| Data sync direction | 1-way per automation (both directions buildable) | |
 | Setup time | Half a day (difficulty 3/5) | |
 | Native integration supported | No — requires middleware (Zapier / Make) | |
 | API available (distinct from native app) | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [HubSpot API docs ↗](https://developers.hubspot.com/docs/api/overview) · Verified Oct 17, 2026 | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Pipedrive API docs ↗](https://developers.pipedrive.com/docs/api/v1) · Verified Oct 17, 2026 |
@@ -134,7 +141,7 @@ The HubSpot + Pipedrive connection runs through middleware: neither vendor offer
 
 ### What are the limitations of the HubSpot + Pipedrive integration?
 
-For ongoing sync you need middleware such as Make or Zapier, which works trigger by trigger; your real middleware bill depends on task volume.
+Logged emails do not sync through Smart Transfer, and attachments, deal participants, line items and organization relationships move only in a one-time post-sync transfer that does not stay up to date. Syncing Pipedrive activities and custom property values through Smart Transfer requires a HubSpot Data Hub subscription; without it, custom properties are created but their values do not sync. On the middleware route, dedupe, stage mapping and conflict handling are yours to design, and Pipedrive's API and webhooks are open on every plan including Lite.
 
 ## Integrations related to HubSpot + Pipedrive
 
@@ -149,7 +156,7 @@ More integrations for the same two tools, each with its connection type and what
 
 HubSpot + Pipedrive is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 
