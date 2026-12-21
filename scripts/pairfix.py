@@ -151,6 +151,9 @@ MODIFIED.update({_p: DATE34 for _p in COPY34})
 from pairdata35 import COPY35, PAIRS35, DATE35   # 2026-12-20/21: how-to-connect batch 3 (20 pages) + disclosure repairs
 PAIRS.update(PAIRS35); COPY.update(COPY35)
 MODIFIED.update({_p: DATE35 for _p in COPY35})
+from pairdata36 import COPY36, PAIRS36, DATE36   # 2026-12-21: how-to-connect batch 4 (20 pages) + disclosure repairs
+PAIRS.update(PAIRS36); COPY.update(COPY36)
+MODIFIED.update({_p: DATE36 for _p in COPY36})
 TOOL_TIERS.update(TOOL_TIERS34)
 MW7.pop("pipedrive-and-calendly", None)   # native Outfunnel sync now; no Make fee
 MW7.update(MW34)
@@ -345,6 +348,8 @@ from pairdata34 import FLOW34, VIA34
 FLOW20.update(FLOW34); VIA20.update(VIA34)
 from pairdata35 import FLOW35
 FLOW20.update(FLOW35)
+from pairdata36 import FLOW36, VIA36
+FLOW20.update(FLOW36); VIA20.update(VIA36)
 def flow_figure(v, d, pair, sync):
     """The connection diagram under "How it works": which tool sends what to which, through what, on which plans."""
     A, B = d["tools"]; names = {A["slug"]: v["na"], B["slug"]: v["nb"]}; sync = html.unescape(sync)

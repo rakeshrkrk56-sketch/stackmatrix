@@ -1,6 +1,6 @@
 # Notion + Calendly Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Notion + Calendly runs via middleware (+$10.59/mo) on Notion Plus and Calendly Standard: $250.59/mo for 10 seats.
+> How the Notion + Calendly integration works, how to set it up, and the plans it needs: Notion Plus + Calendly Standard, $250.59/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/notion-and-calendly/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,13 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Notion + Calendly 
 
-Notion can embed Calendly booking pages, but there's no native sync; logging bookings in Notion needs Make or Zapier, and Calendly webhooks need its Standard plan. Requires Notion on the 'Plus' plan and Calendly on the 'Standard' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+Notion can embed Calendly booking pages natively, but logging bookings in a Notion database needs Make or Zapier. Requires Notion on the 'Plus' plan and Calendly on the 'Standard' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually). Both gates are modelled, not verified: Calendly now says webhooks work on Free, while Make still says its module needs a paid plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Notion + Calendly integration works
+## How to connect Notion and Calendly
 
-Notion's Calendly integration lets you paste a Calendly booking page link into Notion and embed it, so teammates or clients can book time from a Notion page.
+**Does Notion integrate with Calendly?** Two different things hide under this pair. Booking from Notion is native: Notion's own Calendly connection (Made by Notion) embeds a Calendly booking page in a Notion page. Logging bookings into a Notion database is not native — that needs middleware such as Make, with a Calendly trigger creating a Notion database item, one way per scenario, and that is the route this page models. There is also a newer Calendly MCP connection for Notion AI on Business/Enterprise plans, which lets Notion AI review event types, availability and scheduled events; it is not a database sync.
+
+[Setup guide: Notion: Calendly integration ↗](https://www.notion.com/integrations/calendly)
 
 Diagram of how Notion and Calendly connect. Calendly: Standard plan · $120/mo for 10 seats. Notion: Plus plan · $120/mo for 10 seats. Calendly sends a trigger (meeting booked) to Make Core ($10.59/mo), which performs an action in Notion (log it in a database). Each automation runs one way.
 
@@ -25,20 +27,24 @@ Diagram: how Notion and Calendly connect, through Make Core, shown with the exam
 
 ### How do you set up Notion + Calendly?
 
-1. In Notion, create an internal integration: go to Settings & Members > Connections > Develop or manage integrations, click New Integration, then copy its token under Secrets. Add the databases Make should see to that integration.
-2. Log in to Make, create a scenario and add the Calendly module Watch events as the trigger. It triggers when a Calendly event is created or canceled, and Make says it needs a paid Calendly subscription because webhooks aren't part of Calendly's free plans.
-3. Connect Calendly: click Create a connection, click Save and sign in to Calendly if prompted. If the module has an instant tag, click Create a webhook first.
-4. Add a Notion module that creates a database item. Connect Notion: click Create a connection, choose Notion Internal as the connection type, paste the internal integration token and click Save.
-5. Fill in the database item's properties with values from the Calendly event.
-6. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. For the native embed, copy a Calendly event booking page link or profile page link, paste it into a Notion page and select Create embed. That is the whole setup.
+2. To log bookings in Notion via Make, first create a Notion integration: Settings & Members, then Connections, then Develop or manage integrations, click New Integration, name it and submit, then under Secrets click Show and copy the internal integration token. A workspace owner is required.
+3. Share the target database with that integration: open the database, click the ... menu, then Add connections, search for the integration and click Confirm. Without this the database does not appear in Make.
+4. In Make, create a scenario and add the Calendly Watch events module, which triggers when an event is created or canceled. For an instant module, click Create a webhook, then Create a connection, click Save, and authenticate to Calendly if prompted.
+5. Add a Notion module that creates a database item. Click Create a connection, set Connection type to Notion Internal, paste the token, click Save, then map Calendly event and invitee fields into the database properties.
+6. Click Run once to test, then switch the scenario on.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/calendly), read Nov 11, 2026.
+Steps follow [Make's Calendly and Notion documentation's setup guide ↗](https://apps.make.com/calendly), read Dec 21, 2026.
 
-**Limitations:** Embedding doesn't sync bookings. Logging meetings in a Notion database needs Make or Zapier, and Calendly's webhooks need a paid Calendly plan from Standard up.
+### What syncs between Notion and Calendly, and its limits
 
-[Setup guide: Make: Calendly app ↗](https://apps.make.com/calendly)
+The embed syncs nothing — it is a booking window, and bookings still live in Calendly. The Make route syncs only the fields you map, Calendly to Notion, per scenario; cancellations arrive as their own trigger event, so updating or deleting the matching Notion row needs a second scenario or filter you build yourself.
 
-Sources (checked Nov 3, 2026; Make's guides for the steps read on Nov 11, 2026): [Notion: Calendly integration ↗](https://www.notion.com/integrations/calendly) · [Calendly: API overview ↗](https://calendly.com/help/calendly-api-overview) · [Make: Calendly app ↗](https://apps.make.com/calendly) · [Make: Notion app ↗](https://apps.make.com/notion) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+### What it costs to connect Notion and Calendly
+
+This page models Notion Plus at $120/mo and Calendly Standard at $120/mo for 10 seats, plus Make Core at $10.59/mo ($9 billed annually): $250.59/mo in total, a $130.59 incremental cost. Treat both plan lines as modelled, not verified minimums, for the reasons above: if Calendly Free webhooks work in Make and Notion Free connections suffice, the same route could cost little more than the connector fee. The embed-only route needs no connector at all. Model your own team size in the [Notion + Calendly integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=notion&b=calendly&seats=10).
+
+Sources (checked Dec 21, 2026): [Notion: Calendly integration ↗](https://www.notion.com/integrations/calendly) · [Calendly help: Calendly API overview ↗](https://calendly.com/help/calendly-api-overview) · [Make: Calendly app documentation ↗](https://apps.make.com/calendly) · [Notion developers: Internal connections ↗](https://developers.notion.com/guides/connections-and-tokens/internal-connections)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -78,7 +84,7 @@ Image: [Notion + Calendly integration cost summary: $250.59 a month for 10 seats
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -135,7 +141,7 @@ The Notion + Calendly connection runs through middleware: neither vendor offers 
 
 ### What are the limitations of the Notion + Calendly integration?
 
-Embedding doesn't sync bookings. Logging meetings in a Notion database needs Make or Zapier, and Calendly's webhooks need a paid Calendly plan from Standard up.
+Make bills by operations, so booking volume drives cost past the base plan. The plan gates are unsettled: Calendly's help now says webhooks and the Scheduling API are available on all Calendly plans, including Free, and its November 2026 developer release note announces webhooks on all plans, while Make's Calendly documentation still says the Watch events module requires a paid Calendly subscription — whether Make's module works on Calendly Free today is unverified. Notion Plus as a requirement is likewise unverified: the embed listing names no plan, Make requires only a Notion account with admin permissions, and Notion help says workspace owners on Free and Plus can create connections.
 
 ## Integrations related to Notion + Calendly
 
@@ -150,7 +156,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Notion + Calendly is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

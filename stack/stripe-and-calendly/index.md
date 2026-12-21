@@ -9,17 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Stripe + Calendly 
 
-Calendly's own Stripe integration charges invitees when they book a paid event type; Calendly lists it on its paid plans, from Standard up. Requires Stripe on the 'Standard' plan and Calendly on the 'Standard' plan.
+Calendly's own Stripe integration charges invitees when they book a paid event type; Calendly lists it on its paid plans, from Standard up, in five currencies, with refunds handled manually in Stripe. Requires Stripe on the 'Standard' plan and Calendly on the 'Standard' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Stripe + Calendly integration works
+## How to connect Stripe and Calendly
 
-**Does Stripe integrate with Calendly?** Yes. Calendly builds a Stripe integration: connect your Stripe account in Calendly, turn on payments for an event type, and invitees pay when they book. Calendly lists it on its paid plans, from Standard up, so the free plan doesn't include it.
+**Does Stripe integrate with Calendly?** Yes — this one is native. Calendly builds its own Stripe integration: connect your Stripe account inside Calendly, turn on payment for an event type, and invitees pay when they book. Calendly lists the integration on its paid plans — Standard, Teams and Enterprise, plus legacy Professional — so the Free plan cannot take payments. There is no middleware fee; the cost is the Calendly seat price plus Stripe's normal processing fees.
 
-Each user connects their own Stripe account, then turns on Require payment to book this meeting for an event type and sets the amount and currency. Invitees can pay by card, Apple Pay, Google Pay, Link instant bank payments, or Affirm and Klarna where available, in AUD, CAD, EUR, GBP or USD. Personal event types use the host's Stripe account; shared and team event types use the organization owner's.
-
-[Setup guide: Calendly: Calendly + Stripe ↗](https://calendly.com/help/calendly-stripe)
+[Setup guide: Calendly help: Calendly + Stripe ↗](https://calendly.com/help/calendly-stripe)
 
 Diagram of how Stripe and Calendly connect. Calendly: Standard plan · $120/mo for 10 seats. Stripe: Standard plan · $0/mo for 10 seats. Calendly to Stripe: payment taken when an invitee books. Native app, 1-way, no connector fee.
 
@@ -29,16 +27,25 @@ Diagram: how Stripe and Calendly connect, a native app. Drawn from the facts on 
 
 ### How do you set up Stripe + Calendly?
 
-1. In Calendly, go to Automations, select Integrations & apps, find Stripe and connect your account; Calendly prompts you to create one if you don't have it. The Stripe account must be in live mode to take real payments.
-2. Go to the Scheduling page, choose the event type and select More options at the bottom of the editor.
-3. Expand the Payment section, toggle on Require payment to book this meeting and make sure the payment processor is set to Stripe.
-4. Enter the amount and currency, add any coupon codes, payment terms and cancellation policy, then select Save changes.
+1. Go to Automations, then select Integrations & apps.
+2. Find and select Stripe, then connect your account. If you do not have a Stripe account, Calendly prompts you to create one. Your Stripe account must be in live mode to accept real payments.
+3. Go to the Scheduling page, choose the event type, and select More options at the bottom of the editor.
+4. Expand the Payment section and toggle on 'Require payment to book this meeting'.
+5. Make sure the Payment processor is set to Stripe, then enter the amount and currency.
+6. Optionally select + Create coupon code, and customise your payment terms and cancellation policy.
+7. Select Save changes, then share the event link and make a test booking.
 
-Steps follow [Calendly's setup guide ↗](https://calendly.com/help/calendly-stripe), read Nov 12, 2026.
+Steps follow [Calendly help's setup guide ↗](https://calendly.com/help/calendly-stripe), read Dec 21, 2026.
 
-**Limitations:** Each user has to connect their own Stripe account for personal event types; admins can't connect it for them. Calendly doesn't calculate or collect VAT or sales tax, so include tax in the price or the payment terms. Payments are in five currencies only: AUD, CAD, EUR, GBP and USD.
+### What syncs between Stripe and Calendly, and its limits
 
-Sources (checked Nov 12, 2026): [Calendly: Calendly + Stripe ↗](https://calendly.com/help/calendly-stripe) · [Calendly: Payments FAQs ↗](https://calendly.com/help/payments-faq)
+This is a payment-at-booking flow, not a data sync: the invitee pays, the booking confirms, and you can view the transaction link from the event's details on the Calendar page. Supported methods are major cards, Apple Pay, Google Pay, instant bank payments with Link, and Affirm and Klarna buy-now-pay-later where available — all on by default, managed afterwards in Stripe's payment-method settings.
+
+### What it costs to connect Stripe and Calendly
+
+This page models Stripe Standard at $0 plus Calendly Standard at $120/mo for 10 seats ($12 a seat billed monthly): $120/mo in total, a $120 incremental cost over Calendly Free, before Stripe processing fees. Annual billing at $10 a seat drops the modelled total to $100/mo. Model your own team size in the [Stripe + Calendly integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=stripe&b=calendly&seats=10).
+
+Sources (checked Dec 21, 2026): [Calendly help: Calendly + Stripe ↗](https://calendly.com/help/calendly-stripe) · [Calendly blog: Stripe integration ↗](https://calendly.com/blog/stripe-integration.html)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -80,7 +87,7 @@ Image: [Stripe + Calendly integration cost summary: $120 a month for 10 seats, $
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -133,7 +140,7 @@ The Stripe + Calendly connection is native — no third-party middleware subscri
 
 ### What are the limitations of the Stripe + Calendly integration?
 
-Each user has to connect their own Stripe account for personal event types; admins can't connect it for them. Calendly doesn't calculate or collect VAT or sales tax, so include tax in the price or the payment terms. Payments are in five currencies only: AUD, CAD, EUR, GBP and USD.
+Currencies are limited to five: AUD, CAD, EUR, GBP and USD. Calendly does not process refunds — the account holder does so manually in Stripe — and refunds, tax collection and cancellation-policy enforcement are not managed by Calendly, so build tax into your price or terms. Each user must connect their own Stripe account for personal event types; admins cannot connect Stripe on behalf of other users. For shared or team event types, Calendly uses the organisation owner's connected Stripe account. Your Stripe account must be in live mode to accept real payments.
 
 ## Integrations related to Stripe + Calendly
 
@@ -148,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Stripe + Calendly is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

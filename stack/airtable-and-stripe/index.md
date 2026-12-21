@@ -1,6 +1,6 @@
 # Airtable + Stripe Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Airtable + Stripe runs via middleware (+$10.59/mo) on Airtable Team and Stripe Standard: $250.59/mo for 10 seats.
+> How the Airtable + Stripe integration works, how to set it up, and the plans it needs: Airtable Team + Stripe Standard, $250.59/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/airtable-and-stripe/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -11,11 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Airtable's Stripe integration runs through an iPaaS tool such as Make, not natively. Airtable's Free plan allows only 1,000 API calls a month, too few for an ongoing sync, so this models Airtable Team. Requires Airtable on the 'Team' plan and Stripe on the 'Standard' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Airtable + Stripe integration works
+## How to connect Airtable and Stripe
 
-Airtable and Stripe don't have a native integration. An automation tool such as Make or Zapier connects them, for example adding an Airtable record when a Stripe payment succeeds or a customer is created.
+**Does Airtable integrate with Stripe?** No native integration exists. Airtable's own Stripe page says so plainly: 'Native or iPaaS: iPaaS only', subscription 'Free+', and it sends you to Zapier to set it up. The practical route is middleware — Make, modelled here, or Zapier — for example adding an Airtable record when a Stripe payment succeeds or a customer is created, so orders and customer lists update automatically. Each scenario or Zap runs one way; refunds, failed payments and the reverse direction each need their own automation.
+
+[Setup guide: Airtable: Stripe integration ↗](https://www.airtable.com/integrations/stripe)
 
 Diagram of how Airtable and Stripe connect. Stripe: Standard plan · $0/mo for 10 seats. Airtable: Team plan · $240/mo for 10 seats. Stripe sends a trigger (payment succeeds or customer created) to Make Core ($10.59/mo), which performs an action in Airtable (add a record). Each automation runs one way.
 
@@ -25,19 +27,24 @@ Diagram: how Airtable and Stripe connect, through Make Core, shown with the exam
 
 ### How do you set up Airtable + Stripe?
 
-1. Log in to Make, create a scenario and add the Stripe module Watch Events as the trigger.
-2. Connect Stripe: click Create a connection, choose Stripe API Key or Stripe OAuth as the connection type, click Save and confirm access if prompted. If the module has an instant tag, click Create a webhook first.
-3. Add the Airtable module Create a Record. Connect Airtable: click Add next to Connection type and choose Airtable OAuth, click Save, then click Add a base, pick the base and click Grant access.
-4. In Create a Record, select the base and the table, then enter the values from the Stripe event into the record's fields.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. In Make, create a scenario and add the Stripe module Watch Events as the trigger; select the event group and events to watch, for example payment succeeded or customer created.
+2. Click Create a connection and connect Stripe (Stripe API Key or Stripe OAuth), click Save, and confirm access if prompted. If the module has an instant tag, click Create a webhook first — Make attaches the Stripe webhook automatically.
+3. Add the Airtable module Create a Record.
+4. Connect Airtable: click Add next to Connection type, choose Airtable OAuth, click Save, then on the authentication screen click Add a base, pick the base, and click Grant access.
+5. In Create a Record, select the base and table and map the Stripe event values into the record's fields, including the Stripe ID.
+6. Click Run once to test, then activate the scenario. Polling scenarios run every 15 minutes by default; instant webhook triggers fire as events happen.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/stripe), read Nov 11, 2026.
+Steps follow [Airtable integrations's setup guide ↗](https://www.airtable.com/integrations/stripe), read Dec 21, 2026.
 
-**Limitations:** Each Make or Zapier scenario runs one way. Every Make run that reads or writes Airtable uses API calls. Airtable's Free plan allows 1,000 a month and Team 100,000; a scenario that checks Airtable every 15 minutes uses about 2,880 a month, so this calculator models Team ($24/seat billed monthly, $20 billed annually). Free works only for very low-volume syncs.
+### What syncs between Airtable and Stripe, and its limits
 
-[Setup guide: Make: Stripe app ↗](https://apps.make.com/stripe)
+Only what you map: Stripe event data into Airtable fields. Nothing flows back to Stripe unless you build a second scenario, and deduplication (search-then-create or update) is yours to design, because Stripe can deliver the same event more than once. Include the Stripe ID in a field so later automations can find the record again.
 
-Sources (checked Nov 3, 2026; Make's guides for the steps read on Nov 11, 2026): [Airtable: Managing API call limits ↗](https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable) · [Airtable: Create a webhook ↗](https://airtable.com/developers/web/api/create-a-webhook) · [Make: Stripe app ↗](https://apps.make.com/stripe) · [Make: Airtable app ↗](https://apps.make.com/airtable) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+### What it costs to connect Airtable and Stripe
+
+This page models Airtable Team at $240/mo for 10 seats ($24 a seat billed monthly, $20 billed yearly), Stripe Standard at $0 and Make Core at $10.59/mo ($9 billed annually): $250.59/mo in total. Team is a volume and seat modelling choice, not a vendor requirement — Airtable lists the integration as Free+ — but because the calculator counts the forced Team upgrade, the incremental cost shown equals the full $250.59. At very low volume on Airtable Free, the same route could cost little more than the connector fee. Model your own team size in the [Airtable + Stripe integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=airtable&b=stripe&seats=10).
+
+Sources (checked Dec 21, 2026): [Airtable: Stripe integration ↗](https://www.airtable.com/integrations/stripe) · [Airtable support: Managing API call limits ↗](https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable) · [Make: Stripe + Airtable integrations ↗](https://www.make.com/integrations/stripe/airtable)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -77,7 +84,7 @@ Image: [Airtable + Stripe integration cost summary: $250.59 a month for 10 seats
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -134,7 +141,7 @@ The Airtable + Stripe connection runs through middleware: neither vendor offers 
 
 ### What are the limitations of the Airtable + Stripe integration?
 
-Each Make or Zapier scenario runs one way. Every Make run that reads or writes Airtable uses API calls. Airtable's Free plan allows 1,000 a month and Team 100,000; a scenario that checks Airtable every 15 minutes uses about 2,880 a month, so this calculator models Team ($24/seat billed monthly, $20 billed annually). Free works only for very low-volume syncs.
+Every Make run that touches Airtable spends Airtable API calls: Free allows 1,000 a month per workspace, Team 100,000, with a 5-requests-a-second per-base rate limit on all plans. A scenario checking every 15 minutes alone uses roughly 2,880 calls a month, which is why this page models Team for an ongoing sync. Free also caps at 5 editors, so a 10-seat team cannot all edit on Free regardless. Make's exact connection-type names were not re-verified in this pass.
 
 ## Integrations related to Airtable + Stripe
 
@@ -149,7 +156,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Airtable + Stripe is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

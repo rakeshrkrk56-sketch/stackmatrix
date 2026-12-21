@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 8 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 20, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 8 pair calculators below · integration requirements checked Dec 19, 2026 to Dec 21, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 8 Intercom integrations in the StackCostMatrix index: which Intercom plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 7 of the 8 connect natively and 1 needs a connector such as Make or Zapier. By minimum Intercom plan, the count is Essential (7) and Advanced (1). Ten-seat totals run from $290.00/mo (Intercom + Calendly) to $2,240.00/mo (Intercom + Salesforce).
 
@@ -15,11 +15,11 @@ Intercom Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
 | Integration | Type | Min. Intercom plan | Other tool's plan | 10-seat total | Checked |
 | --- | --- | --- | --- | --- | --- |
-| [Intercom + Calendly](https://stackcostmatrix.com/stack/intercom-and-calendly/) | Native | Essential | Free | $290.00 | Nov 12, 2026 |
+| [Intercom + Calendly](https://stackcostmatrix.com/stack/intercom-and-calendly/) | Native | Essential | Free | $290.00 | Dec 21, 2026 |
 | [Intercom + HubSpot](https://stackcostmatrix.com/stack/intercom-and-hubspot/) | Native | Essential | Free | $290.00 | Dec 19, 2026 |
 | [Intercom + Mailchimp](https://stackcostmatrix.com/stack/intercom-and-mailchimp/) | Native | Essential | Free | $290.00 | Dec 20, 2026 |
 | [Slack + Intercom](https://stackcostmatrix.com/stack/slack-and-intercom/) | Native | Essential | Free | $290.00 | Dec 19, 2026 |
-| [Intercom + Stripe](https://stackcostmatrix.com/stack/intercom-and-stripe/) | Native | Essential | Standard | $290.00 | Nov 3, 2026 |
+| [Intercom + Stripe](https://stackcostmatrix.com/stack/intercom-and-stripe/) | Native | Essential | Standard | $290.00 | Dec 21, 2026 |
 | [Intercom + ActiveCampaign](https://stackcostmatrix.com/stack/intercom-and-activecampaign/) | Middleware Make Core $10.59/mo | Essential | Starter | $315.59 | Dec 20, 2026 |
 | [Pipedrive + Intercom](https://stackcostmatrix.com/stack/pipedrive-and-intercom/) | Native | Essential | Lite | $430.00 | Dec 20, 2026 |
 | [Intercom + Salesforce](https://stackcostmatrix.com/stack/intercom-and-salesforce/) | Native | Advanced | Professional | $2,240.00 | Dec 19, 2026 |

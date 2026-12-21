@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 8 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 20, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 8 pair calculators below · integration requirements checked Dec 19, 2026 to Dec 21, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 8 Airtable integrations in the StackCostMatrix index: which Airtable plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 4 of the 8 connect natively and 4 need a connector such as Make or Zapier. By minimum Airtable plan, the count is Free (3), Team (3) and Business (2). Ten-seat totals run from $0.00/mo (Slack + Airtable) to $1,790.00/mo (Salesforce + Airtable).
 
@@ -18,7 +18,7 @@ Airtable Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Slack + Airtable](https://stackcostmatrix.com/stack/slack-and-airtable/) | Native | Free | Free | $0.00 | Dec 19, 2026 |
 | [Xero + Airtable](https://stackcostmatrix.com/stack/xero-and-airtable/) | Middleware Make Core $10.59/mo | Free | Early | $37.59 | Dec 20, 2026 |
 | [HubSpot + Airtable](https://stackcostmatrix.com/stack/hubspot-and-airtable/) | Native | Free | Starter | $200.00 | Dec 19, 2026 |
-| [Airtable + Stripe](https://stackcostmatrix.com/stack/airtable-and-stripe/) | Middleware Make Core $10.59/mo | Team | Standard | $250.59 | Nov 3, 2026 |
+| [Airtable + Stripe](https://stackcostmatrix.com/stack/airtable-and-stripe/) | Middleware Make Core $10.59/mo | Team | Standard | $250.59 | Dec 21, 2026 |
 | [Mailchimp + Airtable](https://stackcostmatrix.com/stack/mailchimp-and-airtable/) | Middleware Make Core $10.59/mo | Team | Essentials | $263.59 | Dec 20, 2026 |
 | [Airtable + QuickBooks](https://stackcostmatrix.com/stack/airtable-and-quickbooks/) | Middleware Make Core $10.59/mo | Team | Simple Start | $288.59 | Dec 19, 2026 |
 | [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/) | Native | Business | Suite Team | $1,090.00 | Dec 19, 2026 |

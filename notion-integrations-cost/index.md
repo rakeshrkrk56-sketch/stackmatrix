@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 7 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 20, 2026; 2 with a plan still unconfirmed (Stripe and Zendesk). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 7 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 21, 2026; 2 with a plan still unconfirmed (Stripe and Zendesk). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 7 Notion integrations in the StackCostMatrix index: which Notion plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 4 of the 7 connect natively and 3 need a connector such as Make or Zapier. By minimum Notion plan, the count is Plus (6) and Business (1). Ten-seat totals run from $120.00/mo (ClickUp + Notion) to $699.99/mo (Zendesk + Notion).
 
@@ -15,10 +15,10 @@ Notion Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
 | Integration | Type | Min. Notion plan | Other tool's plan | 10-seat total | Checked |
 | --- | --- | --- | --- | --- | --- |
-| [ClickUp + Notion](https://stackcostmatrix.com/stack/clickup-and-notion/) | Native | Plus | Free | $120.00 | Nov 12, 2026 |
+| [ClickUp + Notion](https://stackcostmatrix.com/stack/clickup-and-notion/) | Native | Plus | Free | $120.00 | Dec 21, 2026 |
 | [Slack + Notion](https://stackcostmatrix.com/stack/slack-and-notion/) | Native | Plus | Free | $120.00 | Dec 19, 2026 |
 | [Notion + Stripe](https://stackcostmatrix.com/stack/notion-and-stripe/) | Middleware Make Core $10.59/mo | Plus | Standard | $130.59 | Nov 3, 2026 (Notion plan unconfirmed) |
-| [Notion + Calendly](https://stackcostmatrix.com/stack/notion-and-calendly/) | Middleware Make Core $10.59/mo | Plus | Standard | $250.59 | Nov 3, 2026 |
+| [Notion + Calendly](https://stackcostmatrix.com/stack/notion-and-calendly/) | Middleware Make Core $10.59/mo | Plus | Standard | $250.59 | Dec 21, 2026 |
 | [HubSpot + Notion](https://stackcostmatrix.com/stack/hubspot-and-notion/) | Native | Plus | Starter | $320.00 | Dec 20, 2026 |
 | [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/) | Native | Business | Starter | $374.90 | Dec 19, 2026 |
 | [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/) | Middleware Zapier Professional $29.99/mo | Plus | Suite Team | $699.99 | Nov 3, 2026 (Notion plan unconfirmed) |

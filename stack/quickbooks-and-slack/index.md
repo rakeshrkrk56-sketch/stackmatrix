@@ -1,6 +1,6 @@
 # QuickBooks Online + Slack Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> QuickBooks Online + Slack runs via middleware (+$29.99/mo) on QuickBooks Online Simple Start and Slack Free: $67.99/mo for 10 seats.
+> How the QuickBooks Online + Slack integration works and how to set it up, plus the plans it needs and the 10-seat cost ($67.99/mo).
 
 Source page: https://stackcostmatrix.com/stack/quickbooks-and-slack/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,13 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / QuickBooks Online + Slack 
 
-No official QuickBooks Online app for Slack, so alerts run through Zapier Professional ($29.99/mo, or $19.99/mo billed annually), which needs a paid QuickBooks Online plan but no particular one; Slack's free plan is enough. Requires QuickBooks Online on the 'Simple Start' plan and Slack on the 'Free' plan. Route it through Zapier Professional ($29.99/mo, or $19.99/mo billed annually).
+No official QuickBooks Online app for Slack accounting alerts, so alerts run through Zapier Professional ($29.99/mo, or $19.99/mo billed annually), which needs a paid QuickBooks Online plan but no particular one; Slack's free plan is enough, subject to its 10-app limit. Requires QuickBooks Online on the 'Simple Start' plan and Slack on the 'Free' plan. Route it through Zapier Professional ($29.99/mo, or $19.99/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026) · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the QuickBooks Online + Slack integration works
+## How to connect QuickBooks Online and Slack
 
-There's no official QuickBooks Online app for Slack. Zapier connects them, for example posting a Slack message when a new invoice or customer is added in QuickBooks.
+**Does QuickBooks Online integrate with Slack?** No — there is no official QuickBooks Online app for Slack for accounting alerts; the Slack Marketplace listing that exists is QuickBooks Online Accountant project notifications, a different product. The practical route is Zapier: a QuickBooks trigger — new invoice, new customer, payment received — posts a message to a Slack channel. QuickBooks Online is a premium app on Zapier, so a paid Zapier plan is required even though Slack can stay on Free.
+
+[Setup guide: Zapier help: QuickBooks Online on Zapier ↗](https://help.zapier.com/hc/en-us/articles/8495935103885-How-to-get-started-with-QuickBooks-Online-on-Zapier)
 
 Diagram of how QuickBooks Online and Slack connect. QuickBooks Online: Simple Start plan · $38/mo for 10 seats. Slack: Free plan · $0/mo for 10 seats. QuickBooks Online sends a trigger (new invoice or customer) to Zapier Professional ($29.99/mo), which performs an action in Slack (post a message). Each automation runs one way.
 
@@ -25,19 +27,24 @@ Diagram: how QuickBooks Online and Slack connect, through Zapier Professional, s
 
 ### How do you set up QuickBooks Online + Slack?
 
-1. In Zapier, click + Create in the left sidebar and select Zap workflows to open the Zap editor.
-2. Select the Trigger step, search for QuickBooks Online and choose the trigger event, for example New Customer. In the Account field, pick your QuickBooks Online account or click Connect a new account.
-3. Click the Test tab, click Test trigger and continue with one of the test records.
-4. Add the action: choose Slack, pick the event that posts a message to a channel, connect the account and map fields from the trigger into it.
-5. Test the action, then publish the Zap to turn it on. It only processes data created after it's published.
+1. Check the prerequisites: a paid QuickBooks Online subscription, admin permissions in QuickBooks, and a paid Zapier plan.
+2. In Zapier, click + Create in the left sidebar and select Zap workflows to open the Zap editor.
+3. Select the Trigger step, search for QuickBooks Online, choose the trigger event (for example New Invoice or New Customer), then in the Account field connect your QuickBooks account and grant Zapier access.
+4. Open the Test tab, click Test trigger, and continue with a test record.
+5. Select the Action step, choose Slack, then Send Channel Message, connect your Slack account, and in the Configure tab set the required Channel and Message Text, mapping QuickBooks fields such as customer, amount and invoice number into the message.
+6. Test the action (this sends a real message to the channel), then click Publish. The Zap only processes data created after publishing.
 
-Steps follow [Zapier's setup guide ↗](https://help.zapier.com/hc/en-us/articles/8496288188429), read Nov 11, 2026.
+Steps follow [Zapier help's setup guide ↗](https://help.zapier.com/hc/en-us/articles/8495935103885-How-to-get-started-with-QuickBooks-Online-on-Zapier), read Dec 21, 2026.
 
-**Limitations:** Zapier needs a paid QuickBooks Online subscription, admin permissions in QuickBooks and a paid Zapier plan, because QuickBooks Online is a premium app on Zapier. No specific QuickBooks plan is required, so this calculator models Simple Start. QuickBooks limits its API to 500 requests per minute per company.
+### What syncs between QuickBooks Online and Slack, and its limits
 
-[Setup guide: Zapier: Get started with QuickBooks Online ↗](https://help.zapier.com/hc/en-us/articles/8495935103885)
+One way per Zap: QuickBooks events (new or updated invoice, customer, payment, bill, estimate emailed and more — Zapier lists about 25 triggers) into Slack messages. Nothing flows back into QuickBooks from Slack unless you build a separate Zap with a QuickBooks action.
 
-Sources (checked Nov 3, 2026; Zapier's guides for the steps read on Nov 11, 2026): [Zapier: Get started with QuickBooks Online ↗](https://help.zapier.com/hc/en-us/articles/8495935103885) · [Zapier Help: Set up your Zap trigger ↗](https://help.zapier.com/hc/en-us/articles/8496288188429) · [Zapier Help: What is a Zap? ↗](https://help.zapier.com/hc/en-us/articles/8496309697421-Create-Zaps)
+### What it costs to connect QuickBooks Online and Slack
+
+This page models QuickBooks Online Simple Start at $38/mo, Slack Free at $0 and Zapier Professional at $29.99/mo ($19.99 billed annually): $67.99/mo in total, a $29.99 incremental cost. No specific QuickBooks tier is named by Zapier — any paid plan works, with admin permissions — so Simple Start is the modelled floor, not a verified minimum for a 10-user company. Model your own team size in the [QuickBooks Online + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=quickbooks&b=slack&seats=10).
+
+Sources (checked Dec 21, 2026): [Zapier help: QuickBooks Online on Zapier ↗](https://help.zapier.com/hc/en-us/articles/8495935103885-How-to-get-started-with-QuickBooks-Online-on-Zapier) · [Zapier help: Slack on Zapier ↗](https://help.zapier.com/hc/en-us/articles/8495993391629-How-to-get-started-with-Slack-on-Zapier) · [Slack Marketplace: QuickBooks Online Accountant ↗](https://slack.com/marketplace/A51K8PPNX-quickbooks-online-accountant)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -77,7 +84,7 @@ Image: [QuickBooks Online + Slack integration cost summary: $67.99 a month for 1
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -134,7 +141,7 @@ The QuickBooks Online + Slack connection runs through middleware: neither vendor
 
 ### What are the limitations of the QuickBooks Online + Slack integration?
 
-Zapier needs a paid QuickBooks Online subscription, admin permissions in QuickBooks and a paid Zapier plan, because QuickBooks Online is a premium app on Zapier. No specific QuickBooks plan is required, so this calculator models Simple Start. QuickBooks limits its API to 500 requests per minute per company.
+QuickBooks API rate limits apply (500 requests a minute per company, 10 concurrent a second), only the first three string custom fields appear in API responses, and Zapier bills by tasks. On Slack Free, Zapier counts against the 10-app workspace limit, so a workspace already at 10 apps must remove one or upgrade; restricted workspaces need a workspace owner or admin to install it. QuickBooks is priced per company, not per seat, and whether 10 users fit Simple Start is unverified — the 10-seat framing does not apply to that line.
 
 ## Integrations related to QuickBooks Online + Slack
 
@@ -149,7 +156,7 @@ More integrations for the same two tools, each with its connection type and what
 
 QuickBooks Online + Slack is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

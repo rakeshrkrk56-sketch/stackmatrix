@@ -17,11 +17,11 @@ Complete 2026 Salesforce Integration Cost & API Tier Matrix
 
 | Integration | Type | API add-on needed? | 10-seat total | Checked |
 | --- | --- | --- | --- | --- |
-| [Salesforce + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | No — needs Enterprise (API included) | $2,037.50 | Nov 3, 2026 |
+| [Salesforce + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | No — needs Enterprise (API included) | $2,037.50 | Dec 21, 2026 |
 | [Salesforce + Stripe](https://stackcostmatrix.com/stack/salesforce-and-stripe/) | Native | Yes — +$25/user/mo on Professional | $1,250.00 | Dec 20, 2026 |
 | [Salesforce + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/) | Middleware | Yes — +$25/user/mo on Professional | $1,295.00 | Dec 19, 2026 |
 | [Salesforce + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/) | Native | Yes — +$25/user/mo on Professional | $1,800.00 | Dec 19, 2026 |
-| [Salesforce + HubSpot](https://stackcostmatrix.com/stack/hubspot-and-salesforce/) | Native | Yes — +$25/user/mo on Professional | $1,750.00 | Nov 3, 2026 |
+| [Salesforce + HubSpot](https://stackcostmatrix.com/stack/hubspot-and-salesforce/) | Native | Yes — +$25/user/mo on Professional | $1,750.00 | Dec 21, 2026 |
 | [Salesforce Sales Cloud + QuickBooks Online](https://stackcostmatrix.com/stack/salesforce-and-quickbooks/) | Middleware | Yes — +$25/user/mo on Professional | $1,298.59 | Dec 19, 2026 |
 | [Pipedrive + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/pipedrive-and-salesforce/) | Middleware | Yes — +$25/user/mo on Professional | $1,400.59 | Dec 20, 2026 |
 | [Salesforce Sales Cloud + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/) | Native | No — needs Enterprise (API included) | $2,150.00 | Dec 20, 2026 |

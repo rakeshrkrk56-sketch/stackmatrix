@@ -260,7 +260,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/pipedrive-and
 
  Native
 
-Big trap: Salesforce's current Slack apps need Enterprise edition or higher…
+Two native layers: the Salesforce–Slack org connection works on all Slack plans with…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/salesforce-and-slack/)[### Salesforce Sales Cloud + Stripe
 
@@ -332,7 +332,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/monday-and-ma
 
  Middleware
 
-There's no native monday.com–ActiveCampaign link: ActiveCampaign's app directory lists…
+There's no native monday.com–ActiveCampaign link: ActiveCampaign's listing describes…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/monday-and-activecampaign/)[### ClickUp + Slack
 
@@ -350,13 +350,13 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/clickup-and-z
 
  Middleware
 
-No native ClickUp–Stripe link, but ClickUp's API is available on every plan, so Make Core…
+ClickUp documents no native Stripe payment-to-task sync, but its Make integration is…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/clickup-and-stripe/)[### ClickUp + Notion
 
  Native
 
-Notion's own ClickUp connection turns pasted ClickUp links into live previews inside…
+Two native connections, neither syncing records: Notion previews pasted ClickUp links,…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/clickup-and-notion/)[### ClickUp + ActiveCampaign
 
@@ -380,13 +380,13 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/asana-and-sla
 
  Middleware
 
-No native link - Zapier Professional ($29.99/mo, or $19.99/mo billed annually) bridges…
+Asana's native Mailchimp integration was deprecated on April 15, 2026, so Zapier…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/asana-and-mailchimp/)[### Asana + QuickBooks Online
 
  Middleware
 
-No native Asana–QuickBooks link; Make Core connects them through Asana's API, whose…
+No native Asana–QuickBooks link; a Make scenario watches Asana tasks and creates…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/asana-and-quickbooks/)[### Asana + Salesforce Sales Cloud
 
@@ -404,7 +404,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/asana-and-not
 
  Middleware
 
-There's no native Asana–ActiveCampaign link: ActiveCampaign's app directory lists Asana…
+There's no native Asana–ActiveCampaign background sync: a Make scenario watches for a…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/asana-and-activecampaign/)[### Slack + Zendesk
 
@@ -422,7 +422,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/slack-and-int
 
  Native
 
-The Calendly app for Slack is available on all Calendly plans, including Free, and works…
+The Calendly app for Slack is available on all Calendly plans, including Free, with…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/slack-and-calendly/)[### Slack + Notion
 
@@ -440,7 +440,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/slack-and-air
 
  Middleware
 
-Stripe has no native QuickBooks Online connector: its QuickBooks integrations are…
+Stripe has no native QuickBooks Online sync connector: its QuickBooks integrations are…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/stripe-and-quickbooks/)[### Stripe + Xero
 
@@ -560,7 +560,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/intercom-and-
 
  Native
 
-Billing data enriches chat profiles on base plans. Requires Intercom on the 'Essential'…
+Intercom's Stripe app shows billing data in the inbox and imports Stripe attributes onto…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/intercom-and-stripe/)[### Intercom + Calendly
 
@@ -590,7 +590,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/intercom-and-
 
  Middleware
 
-Notion can embed Calendly booking pages, but there's no native sync; logging bookings in…
+Notion can embed Calendly booking pages natively, but logging bookings in a Notion…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/notion-and-calendly/)[### Notion + Stripe
 
@@ -614,7 +614,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/airtable-and-
 
  Middleware
 
-No official QuickBooks Online app for Slack, so alerts run through Zapier Professional…
+No official QuickBooks Online app for Slack accounting alerts, so alerts run through…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/quickbooks-and-slack/)[### QuickBooks Online + Mailchimp
 
@@ -626,7 +626,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/quickbooks-an
 
  Middleware
 
-ActiveCampaign's Xero connection runs through Zapier or Make, not natively; an invoice…
+ActiveCampaign's Xero connection runs through a connector — its listing names Zapier —…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/xero-and-activecampaign/)[### Xero + Calendly
 

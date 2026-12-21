@@ -9,19 +9,17 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / ClickUp + Notion 
 
-Notion's own ClickUp connection turns pasted ClickUp links into live previews inside Notion pages; Notion lists link previews as its only feature, so no data is copied or synced. Requires ClickUp on the 'Free' plan and Notion on the 'Plus' plan.
+Two native connections, neither syncing records: Notion previews pasted ClickUp links, and ClickUp searches Notion, previews its pages and can create Notion pages, on every ClickUp plan. Requires ClickUp on the 'Free' plan and Notion on the 'Plus' plan. The Notion plan is a modelling choice — no vendor page names a required Notion plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the ClickUp + Notion integration works
+## How to connect ClickUp and Notion
 
-**Does ClickUp integrate with Notion?** Only through link previews. Notion makes a ClickUp connection that shows a pasted ClickUp task as a rich, real-time preview in a Notion page. Notion lists that as its only feature; unlike its Asana connection, it has no database sync.
+**Does ClickUp integrate with Notion?** Yes — there are two native connections, one in each direction, and neither syncs records. Notion's own ClickUp connection turns a pasted ClickUp link into a rich, real-time preview inside a Notion page; Notion lists 'Preview links' as its only feature. In the other direction, ClickUp's Notion integration, available on every ClickUp plan, lets you search Notion pages and databases from ClickUp, see Notion link previews in tasks, Docs and Chat, and create a new Notion page without leaving ClickUp. If you need tasks copied into a Notion database, or edits flowing back, you still need middleware such as Make or Zapier.
 
-Paste a ClickUp link into Notion and choose Paste as preview, or type /clickup, and Notion shows the task with its latest updates. That's the whole connection: nothing is written back to ClickUp and no Notion database is created.
+[Setup guide: Notion: ClickUp integration ↗](https://www.notion.com/integrations/clickup)
 
-[Setup guide: Notion: ClickUp connection ↗](https://www.notion.com/integrations/clickup)
-
-Diagram of how ClickUp and Notion connect. ClickUp: Free plan · $0/mo for 10 seats. Notion: Plus plan · $120/mo for 10 seats. ClickUp to Notion: live previews of pasted task links. Native app, 1-way, no connector fee.
+Diagram of how ClickUp and Notion connect. ClickUp: Free plan · $0/mo for 10 seats. Notion: Plus plan · $120/mo for 10 seats. ClickUp to Notion: live previews of pasted task links. Notion to ClickUp: search, previews and page creation in ClickUp. Native app, 2-way visibility, no connector fee.
 
 Diagram: how ClickUp and Notion connect, a native app. Drawn from the facts on this page.
 
@@ -29,14 +27,23 @@ Diagram: how ClickUp and Notion connect, a native app. Drawn from the facts on t
 
 ### How do you set up ClickUp + Notion?
 
-1. Paste a ClickUp link into a Notion page and select Paste as preview, or type /clickup to paste links from a menu.
-2. The first time, authorize the ClickUp connection when Notion prompts you; after that, the preview shows the task's details.
+1. On the Notion side, copy a ClickUp link, paste it into a Notion page and select Paste as preview — or type /clickup and paste links from the menu. 'Paste as: Mention' gives a smaller inline version.
+2. First time only, follow the prompt to authorize the ClickUp connection. After that the preview shows the task's latest updates.
+3. On the ClickUp side, open the App Center, search for and select Notion.
+4. Select the Personal or Workspace tab, click Connect, sign in to Notion to authorize, and click Done. Workspace connections (owner or admin only) give everyone Connected Search; personal connections keep search private to you.
+5. To expose more Notion pages, go to Notion Settings, then Connections, click the ... menu next to ClickUp, choose Access select pages, select pages, and click Update access.
 
-Steps follow [Notion's setup guide ↗](https://www.notion.com/integrations/clickup), read Nov 12, 2026.
+Steps follow [ClickUp help's setup guide ↗](https://help.clickup.com/hc/en-us/articles/30395368157847-Notion-integration), read Dec 21, 2026.
 
-**Limitations:** It's previews only: no database sync and nothing sent back to ClickUp, so moving data between the two needs a connector such as Make or Zapier. Notion's page names no plan for either tool, so this page uses ClickUp Free and Notion Plus.
+### What syncs between ClickUp and Notion, and its limits
 
-Sources (checked Nov 12, 2026): [Notion: ClickUp connection ↗](https://www.notion.com/integrations/clickup)
+Nothing is copied or synced as records. Notion previews update as the ClickUp task changes; ClickUp previews show the Notion page or database name, teamspace and last-update date, and Connected Search indexes the titles and content of pages you grant access to. Creating a Notion page from ClickUp is the one write action.
+
+### What it costs to connect ClickUp and Notion
+
+This page models ClickUp Free at $0 plus Notion Plus at $120/mo for 10 seats ($12 a member billed monthly, $10 billed yearly): $120/mo in total, $0 incremental. Treat the Notion line as a modelling choice, not a vendor gate: if Free previews work for your workspace, the connection itself costs $0, and annual billing drops the modelled total to $100/mo. Model your own team size in the [ClickUp + Notion integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=clickup&b=notion&seats=10).
+
+Sources (checked Dec 21, 2026): [Notion: ClickUp integration ↗](https://www.notion.com/integrations/clickup) · [ClickUp help: Notion integration ↗](https://help.clickup.com/hc/en-us/articles/30395368157847-Notion-integration)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -63,7 +70,7 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native ClickUp + Notion connector | ClickUp 'Free' + Notion 'Plus' | $120.00 | 1-way (ClickUp → Notion) |
+| Native ClickUp + Notion connector | ClickUp 'Free' + Notion 'Plus' | $120.00 | 2-way visibility (previews/search both ways; no record sync) |
 | Make Core on the cheapest API plans | ClickUp 'Free' + Notion 'Plus' + Make | $130.59 | 1-way per scenario |
 | Zapier Professional on the cheapest API plans | ClickUp 'Free' + Notion 'Plus' + Zapier | $149.99 | 1-way per Zap |
 
@@ -78,7 +85,7 @@ Image: [ClickUp + Notion integration cost summary: $120 a month for 10 seats, no
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -102,7 +109,7 @@ Side-by-side spec matrix
 | Spec | ClickUp | Notion |
 | --- | --- | --- |
 | Connection type | Native   Source: [ClickUp docs ↗](https://developer.clickup.com/) · [Notion docs ↗](https://developers.notion.com/) · Verified Nov 12, 2026 | |
-| Data sync direction | 1-way (ClickUp → Notion) | |
+| Data sync direction | 2-way visibility (previews/search both ways; no record sync) | |
 | Setup time | Under 1 hour (difficulty 1/5) | |
 | Native integration supported | Yes — official native app/connector | |
 | API available (distinct from native app) | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [ClickUp API docs ↗](https://developer.clickup.com/) · Verified Oct 17, 2026 | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Notion API docs ↗](https://developers.notion.com/) · Verified Oct 17, 2026 |
@@ -131,7 +138,7 @@ The ClickUp + Notion connection is native — no third-party middleware subscrip
 
 ### What are the limitations of the ClickUp + Notion integration?
 
-It's previews only: no database sync and nothing sent back to ClickUp, so moving data between the two needs a connector such as Make or Zapier. Notion's page names no plan for either tool, so this page uses ClickUp Free and Notion Plus.
+Guests and limited members cannot use ClickUp's Notion integration. Anyone who can view a Notion page can see a preview pasted into it, so previews can expose task details beyond ClickUp's own permissions. Neither vendor page names a required Notion plan, so whether Notion Free works is unverified; ClickUp's side is confirmed on every plan, Free included.
 
 ## Integrations related to ClickUp + Notion
 
@@ -146,7 +153,7 @@ More integrations for the same two tools, each with its connection type and what
 
 ClickUp + Notion is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

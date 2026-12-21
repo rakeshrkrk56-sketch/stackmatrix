@@ -1,6 +1,6 @@
 # ClickUp + Stripe Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> ClickUp + Stripe runs via middleware (+$10.59/mo) on ClickUp Free and Stripe Standard: $10.59/mo for 10 seats.
+> How the ClickUp + Stripe integration works, how to set it up, and the plans it needs: ClickUp Free + Stripe Standard, $10.59/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/clickup-and-stripe/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,13 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / ClickUp + Stripe 
 
-No native ClickUp–Stripe link, but ClickUp's API is available on every plan, so Make Core can log Stripe events in ClickUp from the Free Forever plan. Requires ClickUp on the 'Free' plan and Stripe on the 'Standard' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+ClickUp documents no native Stripe payment-to-task sync, but its Make integration is available on every plan, so Make Core can turn Stripe events into ClickUp tasks from the Free Forever plan. Requires ClickUp on the 'Free' plan and Stripe on the 'Standard' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the ClickUp + Stripe integration works
+## How to connect ClickUp and Stripe
 
-There's no native link, so a Make scenario listens for Stripe events, such as a successful payment or a new subscription, and creates or updates a ClickUp task through ClickUp's API, for example an onboarding task for each new customer.
+**Does ClickUp integrate with Stripe?** ClickUp does not document a native Stripe sync that turns payments into tasks. The documented route is Make: ClickUp's own help centre describes Make as the glue that 'connects ClickUp with 1,000+ tools', states the Make integration is available on every ClickUp plan — Free Forever included — and Make publishes a ready-made template, 'Add new Stripe events to ClickUp as tasks.' So a Stripe payment or new subscription can create an onboarding or fulfilment task in ClickUp without upgrading ClickUp. The only paid piece in the modelled stack is Make itself.
+
+[Setup guide: ClickUp help: Create custom integrations with Make ↗](https://help.clickup.com/hc/en-us/articles/6305664103959-Create-custom-integrations-with-Make)
 
 Diagram of how ClickUp and Stripe connect. Stripe: Standard plan · $0/mo for 10 seats. ClickUp: Free plan · $0/mo for 10 seats. Stripe sends a trigger (payment or new subscription) to Make Core ($10.59/mo), which performs an action in ClickUp (create or update a task). Each automation runs one way.
 
@@ -25,19 +27,23 @@ Diagram: how ClickUp and Stripe connect, through Make Core, shown with the examp
 
 ### How do you set up ClickUp + Stripe?
 
-1. Log in to Make, create a scenario and add the Stripe module Watch Events as the trigger.
-2. Connect Stripe: click Create a connection, choose Stripe API Key or Stripe OAuth as the connection type, click Save and confirm access if prompted. If the module has an instant tag, click Create a webhook first.
-3. Add a ClickUp module that creates or updates a task. Connect ClickUp: click Create a connection, click Save and sign in to ClickUp if prompted.
-4. Fill in the task's fields with values from the Stripe event.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. In ClickUp, open the App Center, browse for and select Make, and click Install. Only Workspace owners and admins can set up integrations.
+2. Create a Make account or sign in, then create a new scenario.
+3. Add the Stripe module Watch Events as the trigger and choose the event to watch, such as a successful payment or a new subscription. Click Create a connection, choose Stripe API Key or Stripe OAuth, click Save and confirm access if prompted. If the module carries an instant tag, click Create a webhook first.
+4. Add a ClickUp action that creates or updates a task. Click Create a connection, click Save, and sign in to ClickUp if prompted. Pick the target List — some ClickUp modules need the Space, Folder or List ID.
+5. Map the task fields from the Stripe event (customer, amount, subscription), click Run once to test, then turn the scenario on. It runs every 15 minutes by default unless the trigger is instant via webhook.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/stripe), read Nov 11, 2026.
+Steps follow [ClickUp help's setup guide ↗](https://help.clickup.com/hc/en-us/articles/6305664103959-Create-custom-integrations-with-Make), read Dec 21, 2026.
 
-**Limitations:** It's one-way (Stripe → ClickUp). Stripe sends events through webhooks, so failed deliveries are retried by Stripe, but the mapping and any duplicate checks are yours to build.
+### What syncs between ClickUp and Stripe, and its limits
 
-[Setup guide: Make: Stripe app ↗](https://apps.make.com/stripe)
+One way, Stripe to ClickUp, per scenario: the event data you map becomes task name, description, assignee and custom fields. ClickUp notes tasks created by a scenario show as created by the user who set up the integration.
 
-Sources (checked Nov 8, 2026; Make's guides for the steps read on Nov 11, 2026): [Stripe docs: Webhooks ↗](https://docs.stripe.com/webhooks) · [ClickUp API: Create task ↗](https://developer.clickup.com/reference/createtask) · [Make: Stripe app ↗](https://apps.make.com/stripe) · [Make: ClickUp app ↗](https://apps.make.com/clickup) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+### What it costs to connect ClickUp and Stripe
+
+This page models ClickUp Free at $0, Stripe Standard at $0 and Make Core at $10.59/mo ($9 billed annually): $10.59/mo in total for 10 seats, a $10.59 incremental cost — one of the cheapest pairs on the site, provided your Make credit volume fits Core. Model your own team size in the [ClickUp + Stripe integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=clickup&b=stripe&seats=10).
+
+Sources (checked Dec 21, 2026): [ClickUp help: Create custom integrations with Make ↗](https://help.clickup.com/hc/en-us/articles/6305664103959-Create-custom-integrations-with-Make) · [Make: ClickUp + Stripe integrations ↗](https://www.make.com/integrations/clickup/stripe) · [ClickUp help: Trigger an Automation from an external app ↗](https://help.clickup.com/hc/en-us/articles/42089754831895-Trigger-an-Automation-from-an-external-app)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -77,7 +83,7 @@ Image: [ClickUp + Stripe integration cost summary: $10.59 a month for 10 seats, 
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -134,7 +140,7 @@ The ClickUp + Stripe connection runs through middleware: neither vendor offers a
 
 ### What are the limitations of the ClickUp + Stripe integration?
 
-It's one-way (Stripe → ClickUp). Stripe sends events through webhooks, so failed deliveries are retried by Stripe, but the mapping and any duplicate checks are yours to build.
+There is no native deduplication — if Stripe retries a webhook delivery, your scenario needs its own duplicate check, or one payment can create two tasks. Every run counts against Make credits. Only Workspace owners and admins can set up integrations; guests and limited members cannot use the Make integration. ClickUp also documents a Webhook received Automation trigger that can accept requests from apps like Stripe with no third-party connector in between, but that trigger needs the Business Plan and above, so on Free the Make route is the cheaper documented path. No Stripe page gating Make or webhooks by plan was found, so Stripe Standard is an account assumption, not a verified minimum.
 
 ## Integrations related to ClickUp + Stripe
 
@@ -149,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 ClickUp + Stripe is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

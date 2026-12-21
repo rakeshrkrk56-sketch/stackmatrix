@@ -1,6 +1,6 @@
 # Salesforce Sales Cloud + Slack Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Salesforce Sales Cloud + Slack needs Salesforce Sales Cloud Enterprise and Slack Pro: $2,037.50/mo for 10 seats, including a +$787.50/mo forced upgrade.
+> How the Salesforce Sales Cloud + Slack integration works and how to set it up, plus the plans it needs and the 10-seat cost ($2,037.50/mo).
 
 Source page: https://stackcostmatrix.com/stack/salesforce-and-slack/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,15 +9,17 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Salesforce Sales Cloud + Slack 
 
-Big trap: Salesforce's current Slack apps need Enterprise edition or higher ($195/user/mo; now sold as Core); the older Slack-built app that worked with lower editions no longer accepts new installs. Requires Salesforce Sales Cloud on the 'Enterprise' plan and Slack on the 'Pro' plan.
+Two native layers: the Salesforce–Slack org connection works on all Slack plans with standard Salesforce editions, while the Sales Cloud for Slack app needs Enterprise edition or higher ($195/user/mo; now sold as Core). This page prices the app layer. Requires Salesforce Sales Cloud on the 'Enterprise' plan and Slack on the 'Pro' plan. Salesforce Core at $195 includes Slack Business+, so the modelled Slack line may double-charge.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked · Nov 3, 2026 (Salesforce edition unconfirmed) · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Salesforce Sales Cloud + Slack integration works
+## How to connect Salesforce Sales Cloud and Slack
 
-Salesforce builds its own suite of Slack integrations that bring Salesforce records and notifications into Slack. The original Slack-built Salesforce app is no longer supported.
+**Does Salesforce Sales Cloud integrate with Slack?** Yes, native — but there are two layers, and which one you need decides the price. The Salesforce–Slack org connection (Salesforce channels, record search, view and edit, notifications) is available on all Slack plans including Free, for Salesforce standard editions and above. The older Sales Cloud for Slack app (pipeline view, sales and feed channels, record management) still requires Salesforce Enterprise, Performance, Unlimited or Developer edition. Teams that mainly want deal channels, record previews and change notifications are in layer one; teams that want reps living in a Slack pipeline view are in layer two, and only layer two carries the edition gate this page prices.
 
-Diagram of how Salesforce Sales Cloud and Slack connect. Salesforce Sales Cloud: Enterprise plan · $1,950/mo for 10 seats. Slack: Pro plan · $87.50/mo for 10 seats. Salesforce Sales Cloud to Slack: records and alerts. Slack to Salesforce Sales Cloud: messages added to records. Native app, 2-way, no connector fee.
+[Setup guide: Slack help: Connect Salesforce and Slack ↗](https://slack.com/help/articles/30754346665747-Connect-Salesforce-and-Slack)
+
+Diagram of how Salesforce Sales Cloud and Slack connect. Salesforce Sales Cloud: Enterprise plan · $1,950/mo for 10 seats. Slack: Pro plan · $87.50/mo for 10 seats. Salesforce Sales Cloud to Slack: record channels, previews and notifications. Slack to Salesforce Sales Cloud: record edits made in Slack. Native app, 2-way, no connector fee.
 
 Diagram: how Salesforce Sales Cloud and Slack connect, a native app. Drawn from the facts on this page.
 
@@ -25,19 +27,23 @@ Diagram: how Salesforce Sales Cloud and Slack connect, a native app. Drawn from 
 
 ### How do you set up Salesforce Sales Cloud + Slack?
 
-1. A Salesforce System Administrator first installs and configures the Slack app in Salesforce.
-2. Open the Salesforce page in the Slack Marketplace and click Add to Slack. On the Salesforce app landing page, click Add to Slack again.
-3. Follow the prompts to authenticate your Salesforce account and finish installing the app.
-4. In Slack, click Apps at the top of the left sidebar, then search for and select Salesforce.
-5. On the app's Home tab, click Connect Account. Once the accounts are connected, click Open Slack to return.
+1. In Slack, click your workspace name in the sidebar, hover over Tools & settings, and click Manage Salesforce Organizations.
+2. Click Connect Salesforce Org, enter your Salesforce org URL, choose Email or SAML NameID as the account mapping field, click Request Connection, then OK.
+3. In Salesforce, a System Admin selects Setup, then under Platform tools selects Slack, then Manage Slack Connection, selects the matching mapping field, agrees to the terms and clicks Approve.
+4. Back in Slack under Tools & settings, then Manage Salesforce Organizations, select the pending connection, review it and click Activate. Mapped members then get a Salesforce app in Slack with list views and notifications.
+5. Configure Salesforce channels per record type in Salesforce Setup under Slack Channels for Records, then + Add Objects. On Pro, Business+ and Enterprise you can connect up to 20 additional orgs.
 
-Steps follow [Slack's setup guide ↗](https://slack.com/help/articles/227838227-Salesforce-apps-for-Slack), read Nov 10, 2026.
+Steps follow [Slack help's setup guide ↗](https://slack.com/help/articles/30754346665747-Connect-Salesforce-and-Slack), read Dec 21, 2026.
 
-**Limitations:** Salesforce lists Enterprise, Performance, Unlimited and Developer editions for its Sales Cloud app for Slack, so Starter and Professional teams would need to upgrade or use middleware instead.
+### What syncs between Salesforce Sales Cloud and Slack, and its limits
 
-[Setup guide: Slack: Salesforce apps for Slack ↗](https://slack.com/help/articles/227838227-Salesforce-apps-for-Slack)
+Salesforce stays the system of record: members search, view and edit records (accounts, opportunities, cases, leads) in Slack under their Salesforce permissions, discuss them in record-linked Salesforce channels, and get notifications; edits in Slack reflect in Salesforce — genuinely two-way for record data, not a field sync. The Sales Cloud for Slack app adds pipeline, sales channels and feed channels such as #deals-to-watch and #deals-won.
 
-Sources (checked Nov 3, 2026; setup guide read again for the steps on Nov 10, 2026): [Slack: Salesforce apps for Slack ↗](https://slack.com/help/articles/227838227-Salesforce-apps-for-Slack) · [Salesforce Help: Enable Sales Cloud for Slack ↗](https://help.salesforce.com/s/articleView?id=slack.slack_apps_sales_enable_the_sales_cloud_for_slack_app.htm&language=en_US&type=5)
+### What it costs to connect Salesforce Sales Cloud and Slack
+
+This page models Salesforce Enterprise at $1,950/mo plus Slack Pro at $87.50/mo for 10 seats: $2,037.50/mo in total, a $787.50 incremental cost. Treat that as the modelled cost of the Sales Cloud for Slack app layer, not a verified minimum for connecting the tools: the org connection works on Slack Free with standard Salesforce editions, and Core at $195 a user billed annually includes Slack Business+, so adding Slack Pro on top may double-charge Slack. Confirm which layer you need before budgeting the Enterprise upgrade. Model your own team size in the [Salesforce Sales Cloud + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=slack&seats=10).
+
+Sources (checked Dec 21, 2026): [Slack help: Connect Salesforce and Slack ↗](https://slack.com/help/articles/30754346665747-Connect-Salesforce-and-Slack) · [Salesforce help: Sales Cloud for Slack ↗](https://help.salesforce.com/s/articleView?id=slack_apps_sell_faster_and_smarter_using_scfs_parent.htm&language=en_US&type=5) · [Salesforce: Sales pricing ↗](https://www.salesforce.com/sales/pricing/)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -79,7 +85,7 @@ Image: [Salesforce Sales Cloud + Slack integration cost summary: $2,037.50 a mon
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -136,7 +142,7 @@ The Salesforce Sales Cloud + Slack connection is native — no third-party middl
 
 ### What are the limitations of the Salesforce Sales Cloud + Slack integration?
 
-Salesforce lists Enterprise, Performance, Unlimited and Developer editions for its Sales Cloud app for Slack, so Starter and Professional teams would need to upgrade or use middleware instead.
+No Government Cloud orgs; Salesforce IP restrictions can break features; related lists need Slack Pro or above; list views, Sales Home and Workflow Builder automations need Business+ or Enterprise+. Legacy Salesforce connections in Slack were retired on March 31, 2026, so the old Marketplace 'Add to Slack' flow no longer applies. Whether Salesforce Core — the current $195 tier, which includes Slack Business+ — is the Enterprise edition the Sales Cloud app requires is unverified; Salesforce help still says Enterprise while pricing says Core.
 
 ## Integrations related to Salesforce Sales Cloud + Slack
 
@@ -151,7 +157,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Salesforce Sales Cloud + Slack is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

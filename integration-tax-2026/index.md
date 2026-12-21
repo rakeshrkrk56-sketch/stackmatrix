@@ -119,7 +119,7 @@ Number of integrations in which each tool requires a plan above its cheapest pla
 
 [ActiveCampaign](https://stackcostmatrix.com/activecampaign-integrations-cost/)3 · median +$34/mo
 
-[Salesforce](https://stackcostmatrix.com/salesforce-integrations-cost/)2 · median +$700/mo · 1 unconfirmed
+[Salesforce](https://stackcostmatrix.com/salesforce-integrations-cost/)2 · median +$700/mo
 
 [Slack](https://stackcostmatrix.com/slack-integrations-cost/)1 · median +$87.50/mo
 
@@ -159,7 +159,7 @@ All 90 integrations
 | Integration | Type | Forced upgrade | Connector fee | Integration tax / mo | Per year | Requirements |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Salesforce + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/) | Native | $900.00 | $0.00 | **$900.00** | $10,800.00 | Confirmed |
-| [Salesforce + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | $787.50 | $0.00 | **$787.50** | $9,450.00 | Salesforce plan unconfirmed |
+| [Salesforce + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | $787.50 | $0.00 | **$787.50** | $9,450.00 | Confirmed |
 | [Intercom + Salesforce](https://stackcostmatrix.com/stack/intercom-and-salesforce/) | Native | $700.00 | $0.00 | **$700.00** | $8,400.00 | Confirmed |
 | [Salesforce + Airtable](https://stackcostmatrix.com/stack/salesforce-and-airtable/) | Native | $540.00 | $0.00 | **$540.00** | $6,480.00 | Confirmed |
 | [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/) | Native | $540.00 | $0.00 | **$540.00** | $6,480.00 | Confirmed |
@@ -255,7 +255,7 @@ All 90 integrations
 
 **Baseline plans** (cheapest plan with API access, 10 seats): ActiveCampaign Starter ($15/mo); Airtable Free ($0/mo); Asana Starter ($134.90/mo); Calendly Free ($0/mo); ClickUp Free ($0/mo); Freshdesk Growth ($230/mo); HubSpot Free ($0/mo); Intercom Essential ($290/mo); Mailchimp Free ($0/mo); Monday.com Standard ($140/mo); Notion Plus ($120/mo); Pipedrive Lite ($140/mo); QuickBooks Simple Start ($38/mo); Salesforce Professional ($1,250/mo); Slack Free ($0/mo); Stripe Standard ($0/mo); Xero Early ($27/mo); Zendesk Suite Team ($550/mo).
 
-**Limitations.** HubSpot Professional is modeled as Smart CRM Professional ($50 per seat a month, $45 on annual billing), the cheapest subscription that unlocks the Salesforce connector and the Asana workflow action; other Professional Hubs cost more. Make Core's $10.59 monthly price comes from third-party pricing reviews, because make.com blocks automated checks. Salesforce's baseline includes the $25/user API add-on that Professional needs. Stripe has no plan fee, so its baseline is $0. 1 integrations include an upgrade that rests on a plan requirement we haven't confirmed yet (Salesforce + Slack), worth $700 a month in total; counting only confirmed requirements, 29 of 90 integrations force an upgrade instead of 29. Usage-based charges (Zapier tasks, Make credits, API overages) aren't included.
+**Limitations.** HubSpot Professional is modeled as Smart CRM Professional ($50 per seat a month, $45 on annual billing), the cheapest subscription that unlocks the Salesforce connector and the Asana workflow action; other Professional Hubs cost more. Make Core's $10.59 monthly price comes from third-party pricing reviews, because make.com blocks automated checks. Salesforce's baseline includes the $25/user API add-on that Professional needs. Stripe has no plan fee, so its baseline is $0. 0 integrations include an upgrade that rests on a plan requirement we haven't confirmed yet (), worth $0 a month in total; counting only confirmed requirements, 29 of 90 integrations force an upgrade instead of 29. Usage-based charges (Zapier tasks, Make credits, API overages) aren't included.
 
 **Why the headline is split.** Integrations that force a plan upgrade and those that only need a connector differ by an order of magnitude, so a single median across both swings between the two groups whenever one row changes. The figures are therefore reported per group: the range covers the middle half of the integrations in each group.
 

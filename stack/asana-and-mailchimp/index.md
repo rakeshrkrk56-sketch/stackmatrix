@@ -1,6 +1,6 @@
 # Asana + Mailchimp Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Asana + Mailchimp runs via middleware (+$29.99/mo) on Asana Starter and Mailchimp Essentials: $177.89/mo for 10 seats.
+> How the Asana + Mailchimp integration works, how to set it up, and the plans it needs: Asana Starter + Mailchimp Essentials, $177.89/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/asana-and-mailchimp/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,13 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Asana + Mailchimp 
 
-No native link - Zapier Professional ($29.99/mo, or $19.99/mo billed annually) bridges campaign events to tasks. Requires Asana on the 'Starter' plan and Mailchimp on the 'Essentials' plan for full 1-way (trigger → action) sync. Route it through Zapier Professional ($29.99/mo, or $19.99/mo billed annually).
+Asana's native Mailchimp integration was deprecated on April 15, 2026, so Zapier Professional ($29.99/mo, or $19.99/mo billed annually) now bridges task events and subscribers. Requires Asana on the 'Starter' plan and Mailchimp on the 'Essentials' plan. Route it through Zapier Professional ($29.99/mo, or $19.99/mo billed annually). Those minimums are modelled: Zapier's prerequisites allow free Asana and Mailchimp plans.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Asana + Mailchimp integration works
+## How to connect Asana and Mailchimp
 
-There's no native Asana–Mailchimp app, so a Zapier Zap links them. Common Zaps create an Asana task for each new Mailchimp subscriber or unsubscriber, or add or update a Mailchimp subscriber when a task is created or tagged in an Asana project.
+**Does Asana integrate with Mailchimp?** There is no longer a native Asana–Mailchimp integration. Asana once shipped one — a Mailchimp campaign widget in tasks plus rules that posted campaign metrics as comments — but Asana's Help Center documents its deprecation: the Mailchimp rule-based integration was deprecated on April 15, 2026, existing Mailchimp rules stopped functioning, and Asana revoked the app authorisations. Historical campaign snapshots already posted to tasks remain, but nothing new syncs natively. The working route today is middleware such as Zapier, which Asana itself recommends for workflow automation after the deprecation, and that is what this page models.
+
+[Setup guide: Asana Help Center: Deprecation of integrations ↗](https://help.asana.com/s/article/deprecation-of-integrations)
 
 Diagram of how Asana and Mailchimp connect. Asana: Starter plan · $134.90/mo for 10 seats. Mailchimp: Essentials plan · $13/mo for 10 seats. Asana sends a trigger (task created or tagged) to Zapier Professional ($29.99/mo), which performs an action in Mailchimp (add or update a subscriber). Each automation runs one way.
 
@@ -25,19 +27,23 @@ Diagram: how Asana and Mailchimp connect, through Zapier Professional, shown wit
 
 ### How do you set up Asana + Mailchimp?
 
-1. In Zapier, click + Create in the left sidebar and select Zap workflows to open the Zap editor.
-2. Select the Trigger step, search for Asana and choose the trigger event, for example New Task. In the Account field, pick your Asana account or click Connect a new account.
-3. Click the Test tab, click Test trigger and continue with one of the test records.
-4. Add the action: choose Mailchimp, pick the event that adds or updates a subscriber, connect the account and map fields from the trigger into it.
-5. Test the action, then publish the Zap to turn it on. It only processes data created after it's published.
+1. Connect both apps first if needed: in Zapier go to the Apps page, click + Add connection, search for and select Asana, click Add connection, log in to Asana and grant permission. Repeat for Mailchimp.
+2. Click + Create in the left sidebar and select Zap workflows to open the Zap editor.
+3. Select the Trigger step. For Asana to Mailchimp, choose Asana and a trigger such as New Task, Completed Task, Tag Added to Task or Task Moved to Section. For the reverse, choose Mailchimp triggers such as New Subscriber, New Unsubscriber or New or Updated Subscriber.
+4. In the Account field, pick the connected account or click Connect a new account. Click the Test tab, click Test trigger, and continue with a test record.
+5. Add the action: Add/Update Subscriber in Mailchimp, mapping the subscriber email and audience from the task, or Create Task in Asana for a Mailchimp event. Map the fields, test the action, then publish the Zap.
 
-Steps follow [Zapier's setup guide ↗](https://help.zapier.com/hc/en-us/articles/8496288188429), read Nov 11, 2026.
+Steps follow [Asana Help Center's setup guide ↗](https://help.asana.com/s/article/deprecation-of-integrations), read Dec 21, 2026.
 
-**Limitations:** Each run is one-way, from the trigger app to the action app, and every run counts toward your Zapier task allowance.
+### What syncs between Asana and Mailchimp, and its limits
 
-[Setup guide: Zapier: Asana + Mailchimp integrations ↗](https://zapier.com/apps/asana/integrations/mailchimp)
+Only the trigger-to-action pair you build: subscriber joins and unsubscribes can become Asana tasks, or task events can add or update a Mailchimp subscriber, tag them, or create a campaign draft. Campaign metrics such as open and click rates no longer flow into Asana natively — that was the deprecated widget.
 
-Sources (checked Nov 8, 2026; Zapier's guides for the steps read on Nov 11, 2026): [Zapier: Asana + Mailchimp integrations ↗](https://zapier.com/apps/asana/integrations/mailchimp) · [Asana developers: Webhooks ↗](https://developers.asana.com/docs/webhooks-guide) · [Zapier Help: Set up your Zap trigger ↗](https://help.zapier.com/hc/en-us/articles/8496288188429) · [Zapier Help: What is a Zap? ↗](https://help.zapier.com/hc/en-us/articles/8496309697421-Create-Zaps)
+### What it costs to connect Asana and Mailchimp
+
+This page models Asana Starter at $134.90/mo for 10 seats, Mailchimp Essentials at $13/mo and Zapier Professional at $29.99/mo ($19.99 billed annually): $177.89/mo in total, a $42.99 incremental cost. Treat those minimums as modelled, not verified: Zapier's own prerequisites allow an Asana free Personal account and any Mailchimp plan including Free, and whether this pair needs Zapier Professional rather than a lower tier is unverified, so the forced-upgrade reading may overstate the cost. Mailchimp's own webhook step needs Standard or Premium, but that gates Mailchimp-built webhook steps, not Zapier's app connection. Model your own team size in the [Asana + Mailchimp integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=mailchimp&seats=10).
+
+Sources (checked Dec 21, 2026): [Asana Help Center: Deprecation of integrations ↗](https://help.asana.com/s/article/deprecation-of-integrations) · [Zapier help: Asana on Zapier ↗](https://help.zapier.com/hc/en-us/articles/8495914652045-How-to-get-started-with-Asana-on-Zapier) · [Zapier help: Mailchimp on Zapier ↗](https://help.zapier.com/hc/en-us/articles/8495967673485-How-to-get-started-with-Mailchimp-on-Zapier)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -77,7 +83,7 @@ Image: [Asana + Mailchimp integration cost summary: $177.89 a month for 10 seats
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -134,7 +140,7 @@ The Asana + Mailchimp connection runs through middleware: neither vendor offers 
 
 ### What are the limitations of the Asana + Mailchimp integration?
 
-Each run is one-way, from the trigger app to the action app, and every run counts toward your Zapier task allowance.
+Zapier documents real limits: Mailchimp's Marketing API allows 10 simultaneous app connections per user; with double opt-in, Zapier-added subscribers do not appear until they confirm; duplicate emails will not proceed; and a subscribe, unsubscribe, re-add cycle will not re-trigger. Every successful action counts toward your Zapier task allowance, and a Zap only processes data created after publishing.
 
 ## Integrations related to Asana + Mailchimp
 
@@ -149,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Asana + Mailchimp is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

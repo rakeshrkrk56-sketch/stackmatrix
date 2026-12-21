@@ -1,6 +1,6 @@
 # Asana + QuickBooks Online Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Asana + QuickBooks Online runs via middleware (+$10.59/mo) on Asana Starter and QuickBooks Online Simple Start: $183.49/mo for 10 seats.
+> How the Asana + QuickBooks Online integration works and how to set it up, plus the plans it needs and the 10-seat cost ($183.49/mo).
 
 Source page: https://stackcostmatrix.com/stack/asana-and-quickbooks/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,13 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Asana + QuickBooks Online 
 
-No native Asana–QuickBooks link; Make Core connects them through Asana's API, whose webhooks aren't limited to a higher Asana plan, and Make needs only a QuickBooks account. Requires Asana on the 'Starter' plan and QuickBooks Online on the 'Simple Start' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+No native Asana–QuickBooks link; a Make scenario watches Asana tasks and creates QuickBooks invoices, or the reverse in a separate scenario. Requires Asana on the 'Starter' plan and QuickBooks Online on the 'Simple Start' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually). The Asana Starter minimum is modelled, not verified — Zapier needs only a free Personal account.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Asana + QuickBooks Online integration works
+## How to connect Asana and QuickBooks Online
 
-There's no native link, so a Make scenario connects them through both APIs. Typical uses are creating a QuickBooks invoice when an Asana task reaches a 'Ready to bill' section, or creating an Asana task when a QuickBooks invoice becomes overdue. Asana's webhooks let Make react to task changes as they happen.
+**Does Asana integrate with QuickBooks Online?** No — there is no native Asana–QuickBooks Online integration built by either vendor. Asana's own app directory surfaces only third-party connectors for QuickBooks, and Asana Community answers state plainly: 'There's no official integration, but you could consider tools like Make and Zapier.' So the working route is middleware: a Make scenario watches Asana tasks and creates the QuickBooks record, or the reverse in a separate scenario. Nothing syncs until you build that scenario and map the fields yourself.
+
+[Setup guide: Asana: App directory (connectors) ↗](https://asana.com/apps?category=connectors)
 
 Diagram of how Asana and QuickBooks Online connect. Asana: Starter plan · $134.90/mo for 10 seats. QuickBooks Online: Simple Start plan · $38/mo for 10 seats. Asana sends a trigger (task reaches 'Ready to bill') to Make Core ($10.59/mo), which performs an action in QuickBooks Online (create an invoice). Each automation runs one way.
 
@@ -25,19 +27,23 @@ Diagram: how Asana and QuickBooks Online connect, through Make Core, shown with 
 
 ### How do you set up Asana + QuickBooks Online?
 
-1. Log in to Make, create a scenario and add the Asana module Watch Tasks or Subtasks as the trigger. Choose the task type to watch (for example completed tasks) and the workspace. Make notes that this module is "available only for users with a subscription plan".
-2. Connect Asana: click Create a connection and continue to Asana; if you're already logged in to Asana, the connection is made straight away.
-3. Add the QuickBooks module Create an Invoice. Connect QuickBooks: click Create a connection, click Save and sign in to QuickBooks if prompted.
-4. Fill in the customer and the other invoice fields with values from the Asana task. Make points to QuickBooks' Invoice API reference for what each invoice field means.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. Log in to Make, create a new scenario, and add the Asana module Watch Tasks or Subtasks as the trigger. Choose the task type to watch, for example completed tasks, and the workspace.
+2. Click Create a connection and continue to Asana to authorise Make. If you are already logged in to Asana, the connection is made straight away.
+3. Add the QuickBooks module Create an Invoice. Click Create a connection, click Save, and sign in to QuickBooks if prompted.
+4. Map the invoice fields — customer, line items, amounts — from the Asana task values.
+5. Click Run once in the toolbar to test with a real task, check the invoice that lands in QuickBooks, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change the schedule.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/asana), read Nov 11, 2026.
+Steps follow [Make's Asana + QuickBooks integrations's setup guide ↗](https://www.make.com/integrations/asana/quickbooks), read Dec 21, 2026.
 
-**Limitations:** Sync is one-way per scenario, and you build and maintain the field mapping yourself. Make counts every run against your plan's monthly credits.
+### What syncs between Asana and QuickBooks Online, and its limits
 
-[Setup guide: Make: Asana app ↗](https://apps.make.com/asana)
+Only what your scenario maps: task name, assignee, dates and custom-field values can become invoice customer, items and amounts. A common pattern is creating a QuickBooks invoice when a task reaches a 'Ready to bill' section; the reverse pattern — an Asana task when a QuickBooks invoice becomes overdue — needs its own scenario with QuickBooks as the trigger. If the customer on the task does not already exist in QuickBooks, your scenario must create or match it; Make will not guess.
 
-Sources (checked Nov 8, 2026; Make's guides for the steps read on Nov 11, 2026): [Asana developers: Webhooks ↗](https://developers.asana.com/docs/webhooks-guide) · [Intuit developers: QuickBooks Online API ↗](https://developer.intuit.com/app/developer/qbo/docs/get-started) · [Make: Asana app ↗](https://apps.make.com/asana) · [Make: QuickBooks app ↗](https://apps.make.com/quickbooks) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+### What it costs to connect Asana and QuickBooks Online
+
+This page models Asana Starter at $134.90/mo for 10 seats, QuickBooks Online Simple Start at $38/mo and Make Core at $10.59/mo ($9 billed annually): $183.49/mo in total, a $10.59 incremental cost. Treat the Asana Starter minimum as modelled, not verified: Zapier's Asana help needs only an active Asana account, free Personal included, and no Asana or Make page found states Starter is required for the Watch Tasks module, so the forced-upgrade reading is unconfirmed. QuickBooks is priced per company, not per seat. Model your own team size in the [Asana + QuickBooks Online integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=quickbooks&seats=10).
+
+Sources (checked Dec 21, 2026): [Asana: App directory (connectors) ↗](https://asana.com/apps?category=connectors) · [Make: Asana + QuickBooks integrations ↗](https://www.make.com/integrations/asana/quickbooks) · [Zapier help: Asana on Zapier ↗](https://help.zapier.com/hc/en-us/articles/8495914652045-How-to-get-started-with-Asana-on-Zapier)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -77,7 +83,7 @@ Image: [Asana + QuickBooks Online integration cost summary: $183.49 a month for 
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -134,7 +140,7 @@ The Asana + QuickBooks Online connection runs through middleware: neither vendor
 
 ### What are the limitations of the Asana + QuickBooks Online integration?
 
-Sync is one-way per scenario, and you build and maintain the field mapping yourself. Make counts every run against your plan's monthly credits.
+There is no automatic two-way sync and no built-in deduplication. Each scenario runs one way, you maintain the field mapping when either tool changes, and every Make run counts against your plan's monthly credits. Make points to QuickBooks' Invoice API reference for what each invoice field means, so check required fields there before testing.
 
 ## Integrations related to Asana + QuickBooks Online
 
@@ -149,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Asana + QuickBooks Online is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

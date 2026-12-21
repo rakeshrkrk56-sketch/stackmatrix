@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 10 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 20, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 10 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 21, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 10 Xero integrations in the StackCostMatrix index: which Xero plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 2 of the 10 connect natively and 8 need a connector such as Make or Zapier. By minimum Xero plan, the count is Early (10). Ten-seat totals run from $27.00/mo (HubSpot + Xero) to $1,287.59/mo (Salesforce + Xero).
 
@@ -19,7 +19,7 @@ Xero Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Stripe + Xero](https://stackcostmatrix.com/stack/stripe-and-xero/) | Native | Early | Standard | $27.00 | Dec 19, 2026 |
 | [Xero + Airtable](https://stackcostmatrix.com/stack/xero-and-airtable/) | Middleware Make Core $10.59/mo | Early | Free | $37.59 | Dec 20, 2026 |
 | [Xero + Slack](https://stackcostmatrix.com/stack/xero-and-slack/) | Middleware Make Core $10.59/mo | Early | Free | $37.59 | Dec 20, 2026 |
-| [Xero + ActiveCampaign](https://stackcostmatrix.com/stack/xero-and-activecampaign/) | Middleware Make Core $10.59/mo | Early | Starter | $52.59 | Nov 3, 2026 |
+| [Xero + ActiveCampaign](https://stackcostmatrix.com/stack/xero-and-activecampaign/) | Middleware Make Core $10.59/mo | Early | Starter | $52.59 | Dec 21, 2026 |
 | [Xero + Asana](https://stackcostmatrix.com/stack/xero-and-asana/) | Middleware Make Core $10.59/mo | Early | Starter | $172.49 | Nov 12, 2026 |
 | [Xero + Calendly](https://stackcostmatrix.com/stack/xero-and-calendly/) | Middleware Zapier Professional $29.99/mo | Early | Standard | $176.99 | Nov 3, 2026 |
 | [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/) | Middleware Middleware $26/mo | Early | Lite | $193.00 | Dec 19, 2026 |
