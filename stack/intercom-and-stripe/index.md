@@ -9,17 +9,17 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Intercom + Stripe 
 
-Billing data enriches chat profiles on base plans. Requires Intercom on the 'Essential' plan and Stripe on the 'Standard' plan for full 2-way sync.
+Intercom's Stripe app shows billing data in the inbox and imports Stripe attributes onto Intercom users; agents can create or look up Stripe customers from Intercom, but it is not a full two-way sync. Requires Intercom on the 'Essential' plan and Stripe on the 'Standard' plan. Intercom's pages disagree on whether $29 a seat is annual or monthly billing, and its App Store labels Stripe a paid app.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Intercom + Stripe integration works
+## How to connect Intercom and Stripe
 
-Install Stripe from the Intercom App Store and turn on sync. Intercom imports each customer's Stripe data, such as plan, interval, account balance and delinquency, as custom attributes, so you can segment and message customers by billing status. Agents can see Stripe details in the inbox and add or link a customer to Stripe without leaving Intercom.
+**Does Intercom integrate with Stripe?** Yes — Intercom's own Stripe app puts billing data inside the inbox: agents see a customer's Stripe details, active subscriptions and three most recent payments next to the conversation, and Stripe attributes such as subscription plan, account balance and delinquency are imported onto Intercom users as custom data for segmentation. Fin AI Agent can also access that Stripe data. It is mostly a Stripe-to-Intercom flow with a few write-backs — you can create or look up Stripe customers from Intercom — rather than a full two-way sync of both systems.
 
 [Setup guide: Intercom help: Stripe app ↗](https://www.intercom.com/help/en/articles/1829591-stripe-app)
 
-Diagram of how Intercom and Stripe connect. Intercom: Essential plan · $290/mo for 10 seats. Stripe: Standard plan · $0/mo for 10 seats. Stripe to Intercom: plan, balance, delinquency attributes. Intercom to Stripe: customers added or linked from the inbox. Native app, 2-way, no connector fee.
+Diagram of how Intercom and Stripe connect. Intercom: Essential plan · $290/mo for 10 seats. Stripe: Standard plan · $0/mo for 10 seats. Stripe to Intercom: customer, subscription and payment data. Intercom to Stripe: create or look up customers from the inbox. Native app, 1-way, no connector fee.
 
 Diagram: how Intercom and Stripe connect, a native app. Drawn from the facts on this page.
 
@@ -27,16 +27,23 @@ Diagram: how Intercom and Stripe connect, a native app. Drawn from the facts on 
 
 ### How do you set up Intercom + Stripe?
 
-1. Find Stripe in the Intercom App Store and click Install now. You need to be an admin in Stripe; a Stripe developer account can't connect third-party apps.
-2. Connect your Stripe account. To add another account later, go to App Store > Stripe > Settings and click Add new account.
-3. Turn on sync to import your Stripe customer data into Intercom.
-4. In the inbox, click Edit apps in the right sidebar and pin Stripe so agents see billing details next to each conversation.
+1. Go to the Intercom App Store, select the Stripe app and click Install now, then follow the instructions provided.
+2. Connect your Stripe account when prompted.
+3. In the inbox, select Edit apps from the inbox sidebar and click the pin icon next to the Stripe app so agents see billing details during conversations.
+4. Decide how Intercom users get created from Stripe customers: by default both an email address and a metadata user ID are required; enabling 'Allow user creation with email only' relaxes that, and you can name the metadata field that supplies the user ID.
+5. Test in a conversation: confirm the customer's details, subscriptions and recent payments appear, and use Create new customer or Lookup in Stripe for anyone missing.
 
-Steps follow [Intercom's setup guide ↗](https://www.intercom.com/help/en/articles/1829591-stripe-app), read Nov 10, 2026.
+Steps follow [Intercom help's setup guide ↗](https://www.intercom.com/help/en/articles/1829591-stripe-app), read Dec 21, 2026.
 
-**Limitations:** Customers are matched by email address. Only live-mode Stripe data syncs, not test mode, and extra Stripe accounts sync attributes only, not the inbox app. You need to be a Stripe admin to connect it.
+### What syncs between Intercom and Stripe, and its limits
 
-Sources (checked Nov 8, 2026; setup guide read again for the steps on Nov 10, 2026): [Intercom help: Stripe app ↗](https://www.intercom.com/help/en/articles/1829591-stripe-app)
+Stripe customer data is imported into Intercom and kept in sync as it changes; Stripe's marketplace listing says key details like subscription status, card expiry, delinquency and balance are stored as custom attributes, with invoice and subscription events syncing instantly. The inbox view shows the three most recent payments, not full payment history.
+
+### What it costs to connect Intercom and Stripe
+
+This page models Intercom Essential at $290/mo for 10 seats plus Stripe Standard at $0: $290/mo in total, $0 incremental, with no connector fee modelled. Treat that as modelled, not settled: Intercom's own pages disagree on whether $29 a seat is the annual or monthly Essential price — its pricing FAQs give $39 a seat billed monthly, which would make the total $390/mo — and the 'Paid app' label above is unresolved. Fin outcomes at $0.99 each and Stripe transaction fees sit outside this total either way. Model your own team size in the [Intercom + Stripe integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=intercom&b=stripe&seats=10).
+
+Sources (checked Dec 21, 2026): [Intercom help: Stripe app ↗](https://www.intercom.com/help/en/articles/1829591-stripe-app) · [Stripe Marketplace: Intercom ↗](https://marketplace.stripe.com/apps/intercom)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -51,7 +58,7 @@ Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capab
 
 ## Native vs middleware for Intercom + Stripe
 
-The native connector is the cheapest route here and the only one with 2-way sync. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
+The native connector is the cheapest route here. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
 
 Chart: Intercom + Stripe: monthly cost for 10 seats by route: Native connector $290.00; Make Core route $300.59; Zapier Professional route $319.99
 
@@ -63,7 +70,7 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native Intercom + Stripe connector | Intercom 'Essential' + Stripe 'Standard' | $290.00 | 2-way |
+| Native Intercom + Stripe connector | Intercom 'Essential' + Stripe 'Standard' | $290.00 | 1-way (Stripe → Intercom) + create/lookup from inbox |
 | Make Core on the cheapest API plans | Intercom 'Essential' + Stripe 'Standard' + Make | $300.59 | 1-way per scenario |
 | Zapier Professional on the cheapest API plans | Intercom 'Essential' + Stripe 'Standard' + Zapier | $319.99 | 1-way per Zap |
 
@@ -78,7 +85,7 @@ Image: [Intercom + Stripe integration cost summary: $290 a month for 10 seats, n
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -102,7 +109,7 @@ Side-by-side spec matrix
 | Spec | Intercom | Stripe |
 | --- | --- | --- |
 | Connection type | Native   Source: [Intercom docs ↗](https://developers.intercom.com/) · [Stripe docs ↗](https://docs.stripe.com/api) · Verified Nov 3, 2026 | |
-| Data sync direction | 2-way | |
+| Data sync direction | 1-way (Stripe → Intercom) + create/lookup from inbox | |
 | Setup time | Under 1 hour (difficulty 1/5) | |
 | Native integration supported | Yes — official native app/connector | |
 | API available (distinct from native app) | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Intercom API docs ↗](https://developers.intercom.com/) · Verified Oct 17, 2026 | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Stripe API docs ↗](https://docs.stripe.com/api) · Verified Oct 17, 2026 |
@@ -131,7 +138,7 @@ The Intercom + Stripe connection is native — no third-party middleware subscri
 
 ### What are the limitations of the Intercom + Stripe integration?
 
-Customers are matched by email address. Only live-mode Stripe data syncs, not test mode, and extra Stripe accounts sync attributes only, not the inbox app. You need to be a Stripe admin to connect it.
+User creation is the sharp edge: by default an Intercom user is created only when both an email address and a user ID (from a Stripe customer metadata field) are available, so Stripe customers lacking that metadata will not become Intercom users automatically unless you enable 'Allow user creation with email only'. Intercom's App Store labels Stripe a 'Paid app' with no price shown, so whether there is an app fee, or the label only means a paid Intercom plan is required, is unverified. Live-mode-only data, multi-account behaviour and the exact attribute list were also not re-verified in this pass.
 
 ## Integrations related to Intercom + Stripe
 
@@ -146,7 +153,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Intercom + Stripe is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

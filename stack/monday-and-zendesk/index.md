@@ -9,15 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Monday.com + Zendesk 
 
-Zendesk tickets become monday.com board items, but only the first comment is pulled and updates don't keep syncing; Zendesk Team or higher is required. Requires Monday.com on the 'Standard' plan and Zendesk on the 'Suite Team' plan.
+Zendesk tickets become monday.com board items, but only the first comment is pulled and later replies don't keep syncing; Zendesk Team or higher is required, and Standard caps integration actions at 250 a month. Requires Monday.com on the 'Standard' plan and Zendesk on the 'Suite Team' plan. The modelled total mixes monday's monthly rate with Zendesk's annual rate.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Monday.com + Zendesk integration works
+## How to connect Monday.com and Zendesk
 
-monday.com's Zendesk integration creates board items from Zendesk tickets, with filters on fields such as ticket type, status and priority, so other teams can track support work on a monday.com board.
+**Does Monday.com integrate with Zendesk?** Yes — monday.com's native Zendesk integration turns Zendesk tickets into board items so product, engineering and sales can track support work, with filters on ticket type, status, priority and more, so escalations and feature requests can be triaged on the same board as the roadmap work they create. You must be a Zendesk admin on a Zendesk Team plan or higher (integrations are not supported on the Essential plan), and monday.com integrations start on the Standard plan.
 
-[Setup guide: monday.com: Zendesk integration ↗](https://support.monday.com/hc/en-us/articles/360001938339-Zendesk-Integration)
+[Setup guide: monday.com support: Zendesk Integration ↗](https://support.monday.com/hc/en-us/articles/360001938339-Zendesk-Integration)
 
 Diagram of how Monday.com and Zendesk connect. Zendesk: Suite Team plan · $550/mo for 10 seats. Monday.com: Standard plan · $140/mo for 10 seats. Zendesk to Monday.com: tickets become board items. Native app, 1-way, no connector fee.
 
@@ -25,9 +25,25 @@ Diagram: how Monday.com and Zendesk connect, a native app. Drawn from the facts 
 
  
 
-**Limitations:** Only the ticket's initial comment is pulled into the item's updates, and that section doesn't keep syncing. You need to be a Zendesk admin on a Zendesk plan of Team or higher.
+### How do you set up Monday.com + Zendesk?
 
-Sources (checked Nov 3, 2026): [monday.com: Zendesk integration ↗](https://support.monday.com/hc/en-us/articles/360001938339-Zendesk-Integration)
+1. Open the monday.com board that should receive tickets and click Integrate in the upper right to open the Automation center.
+2. Click the Zendesk integration banner and choose the template you want, for example creating an item when a ticket is created.
+3. Enter your Zendesk subdomain account name when prompted, and agree to give monday.com access to your Zendesk account to finish connecting.
+4. Map Zendesk fields to board columns and set filters on ticket type, subject, description, assignee ID, group ID, status and priority.
+5. To pull in existing tickets, use your profile picture, then Import data, then the Zendesk banner, pick tags and click Done; an automation template then keeps future changes syncing.
+
+Steps follow [monday.com support's setup guide ↗](https://support.monday.com/hc/en-us/articles/360001938339-Zendesk-Integration), read Dec 21, 2026.
+
+### What syncs between Monday.com and Zendesk, and its limits
+
+Supported Zendesk fields include created, updated and due dates, subject, description, status (static statuses only — custom statuses are unsupported), ticket type, priority, assignee and group IDs, tags, and text, dropdown, checkbox, integer and tagger fields. An integration column is added automatically to maintain the link between the ticket and the item, and existing tickets can be imported onto a 'Zendesk Tickets' board, with an automation template keeping future changes syncing.
+
+### What it costs to connect Monday.com and Zendesk
+
+This page models monday.com Standard at $140/mo for 10 seats plus Zendesk Suite Team at $550/mo: $690/mo in total, $0 incremental. That total mixes billing bases — monday at its monthly rate ($14 a seat; $12 billed annually) and Zendesk at its annual rate ($55 an agent; $69 billed monthly) — so like-for-like it is $830/mo billed monthly or $670/mo billed annually. Budget on the basis you will actually pay, and watch the 250-action Standard cap. Model your own team size in the [Monday.com + Zendesk integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=monday&b=zendesk&seats=10).
+
+Sources (checked Dec 21, 2026): [monday.com support: Zendesk Integration ↗](https://support.monday.com/hc/en-us/articles/360001938339-Zendesk-Integration) · [monday.com support: Import tickets from Zendesk ↗](https://support.monday.com/hc/en-us/articles/360018869500-How-to-import-tickets-from-Zendesk) · [Zendesk: Pricing ↗](https://www.zendesk.com/pricing/)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -69,7 +85,7 @@ Image: [Monday.com + Zendesk integration cost summary: $690 a month for 10 seats
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Plan requirements
 
@@ -122,7 +138,7 @@ The Monday.com + Zendesk connection is native — no third-party middleware subs
 
 ### What are the limitations of the Monday.com + Zendesk integration?
 
-Only the ticket's initial comment is pulled into the item's updates, and that section doesn't keep syncing. You need to be a Zendesk admin on a Zendesk plan of Team or higher.
+Only the ticket's initial comment is pulled into the item's updates, and that section does not keep syncing — later Zendesk replies do not appear in monday.com. Standard includes 250 integration actions a month, which a busy support queue can exhaust; Pro raises this to 25,000, so 'no hidden cost' holds only below that volume. Monday's own integrations guide labels this integration 'Sync type: 2-way' and says teams update users directly from monday.com, but which templates write back to Zendesk is unverified from the support article, so this page keeps the verified Zendesk-to-monday direction and flags the rest.
 
 ## Integrations related to Monday.com + Zendesk
 
@@ -137,7 +153,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Monday.com + Zendesk is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

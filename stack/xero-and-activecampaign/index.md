@@ -1,6 +1,6 @@
 # Xero + ActiveCampaign Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Xero + ActiveCampaign runs via middleware (+$10.59/mo) on Xero Early and ActiveCampaign Starter: $52.59/mo for 10 seats.
+> How the Xero + ActiveCampaign integration works, how to set it up, and the plans it needs: Xero Early + ActiveCampaign Starter, $52.59/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/xero-and-activecampaign/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,15 +9,17 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Xero + ActiveCampaign 
 
-ActiveCampaign's Xero connection runs through Zapier or Make, not natively; an invoice paid in Xero can start an ActiveCampaign email sequence, and Make needs only a Xero account. Requires Xero on the 'Early' plan and ActiveCampaign on the 'Starter' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+ActiveCampaign's Xero connection runs through a connector — its listing names Zapier — not natively; this page models Make as the cheaper route, watching Xero contacts or invoices into ActiveCampaign. Requires Xero on the 'Early' plan and ActiveCampaign on the 'Starter' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually). ActiveCampaign prices by contacts, not seats.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Xero + ActiveCampaign integration works
+## How to connect Xero and ActiveCampaign
 
-ActiveCampaign lists Xero as a middleware integration enabled by Zapier, not a native connector. Make or Zapier watches Xero, for example for a new contact or a paid invoice, and adds the contact to ActiveCampaign or starts an automation.
+**Does Xero integrate with ActiveCampaign?** No — Xero and ActiveCampaign do not connect natively. ActiveCampaign's own listing says the pairing is 'enabled by the power of Zapier', so a connector sits in the middle either way; this page models Make Core as the cheaper route, which ActiveCampaign does not itself endorse. The useful flow is one-way, from accounting into marketing: when a contact or invoice appears in Xero, add or update that contact in ActiveCampaign. Nothing you do in ActiveCampaign writes back into Xero in that scenario.
 
-Diagram of how Xero and ActiveCampaign connect. Xero: Early plan · $27/mo for 10 seats. ActiveCampaign: Starter plan · $15/mo for 10 seats. Xero sends a trigger (new contact or paid invoice) to Make Core ($10.59/mo), which performs an action in ActiveCampaign (add the contact, start an automation). Each automation runs one way.
+[Setup guide: ActiveCampaign: Xero integration ↗](https://www.activecampaign.com/apps/xero-integration)
+
+Diagram of how Xero and ActiveCampaign connect. Xero: Early plan · $27/mo for 10 seats. ActiveCampaign: Starter plan · $15/mo for 10 seats. Xero sends a trigger (new contact or invoice) to Make Core ($10.59/mo), which performs an action in ActiveCampaign (add or update the contact). Each automation runs one way.
 
 Diagram: how Xero and ActiveCampaign connect, through Make Core, shown with the example automation described above. Drawn from the facts on this page.
 
@@ -25,20 +27,24 @@ Diagram: how Xero and ActiveCampaign connect, through Make Core, shown with the 
 
 ### How do you set up Xero + ActiveCampaign?
 
-1. In ActiveCampaign, go to Settings > Developer and copy the API URL and the API key shown under API Access.
-2. Log in to Make, create a scenario and add the Xero module Watch Contacts or Watch Invoices as the trigger. Watch Contacts needs the accounting.contacts and accounting.settings permissions. You can choose the connection's scopes under Show advanced settings.
-3. Connect Xero: click Create a connection, click Save and sign in to Xero if prompted. If the module has an instant tag, click Create a webhook first.
-4. Add an ActiveCampaign module that creates or updates a contact. Connect ActiveCampaign: click Create a connection and enter the API key, then the account name and domain from the API URL.
-5. Fill in the contact's fields with values from Xero.
-6. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. In Make, create a scenario and add a Xero trigger module: Watch Contacts for new Xero contacts, or Watch Invoices if invoices are your trigger.
+2. Click Create a connection. If the module carries an instant tag, click Create a webhook first, then Create a connection — that order is Make's documented one.
+3. Optionally click Show advanced settings and choose the connection's Scopes if Make asks for permissions the module needs.
+4. Click Save, then authenticate and confirm access in Xero if prompted. You need a Xero account; Xero HQ is not supported.
+5. Add an ActiveCampaign action that creates or updates a contact, connect ActiveCampaign, and map the contact fields from the Xero trigger.
+6. Test with one new Xero contact or invoice, confirm the ActiveCampaign contact appears correctly, then switch the scenario on.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/xero), read Nov 11, 2026.
+Steps follow [Make's Xero documentation's setup guide ↗](https://apps.make.com/xero), read Dec 21, 2026.
 
-**Limitations:** Xero's Early plan allows 20 invoices and 5 bills a month; if you send more invoices than that you'll need Growing ($59/mo) regardless of the integration. Each Make or Zapier scenario runs one way. ActiveCampaign lists the integration for all of its plans, from Starter up.
+### What syncs between Xero and ActiveCampaign, and its limits
 
-[Setup guide: Make: Xero app ↗](https://apps.make.com/xero)
+Make's Xero documentation lists Watch Contacts and Watch Invoices trigger modules, with required permissions accounting.contacts + accounting.settings for contacts and accounting.transactions + accounting.settings for invoices. Only the records your trigger watches move, in one direction, into the ActiveCampaign fields you map.
 
-Sources (checked Nov 3, 2026; setup guide read again for the steps on Nov 11, 2026): [ActiveCampaign: Xero integration ↗](https://www.activecampaign.com/apps/xero) · [Make: Xero app ↗](https://apps.make.com/xero) · [Xero: US pricing plans ↗](https://www.xero.com/us/pricing-plans/) · [Make: ActiveCampaign app ↗](https://apps.make.com/activecampaign) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+### What it costs to connect Xero and ActiveCampaign
+
+This page models Xero Early at $27/mo, ActiveCampaign Starter at $15/mo and Make Core at $10.59/mo ($9 billed annually): $52.59/mo in total, a $10.59 incremental cost. If Early's invoice cap pushes you to Growing, the same stack is $84.59/mo. ActiveCampaign prices by contacts, not seats: $15 is annual billing at 1,000 contacts with one user ($19 billed monthly), so the 10-seat framing does not apply to that line. Model your own team size in the [Xero + ActiveCampaign integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=xero&b=activecampaign&seats=10).
+
+Sources (checked Dec 21, 2026): [ActiveCampaign: Xero integration ↗](https://www.activecampaign.com/apps/xero-integration) · [Make: Xero app documentation ↗](https://apps.make.com/xero)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -78,7 +84,7 @@ Image: [Xero + ActiveCampaign integration cost summary: $52.59 a month for 10 se
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -135,7 +141,7 @@ The Xero + ActiveCampaign connection runs through middleware: neither vendor off
 
 ### What are the limitations of the Xero + ActiveCampaign integration?
 
-Xero's Early plan allows 20 invoices and 5 bills a month; if you send more invoices than that you'll need Growing ($59/mo) regardless of the integration. Each Make or Zapier scenario runs one way. ActiveCampaign lists the integration for all of its plans, from Starter up.
+A paid-invoice email sequence needs you to filter Watch Invoices output to paid invoices and start an ActiveCampaign automation from the contact update — that filtering step is unverified on vendor pages, so treat 'invoice paid starts a sequence' as a build-it-yourself flow, not a built-in feature. The bigger limit is Xero Early itself: 20 invoices and 5 bills a month. Send more than that and you need Growing at $59/mo whether or not you integrate anything. Make states no minimum Xero plan, and Xero HQ is not supported.
 
 ## Integrations related to Xero + ActiveCampaign
 
@@ -150,7 +156,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Xero + ActiveCampaign is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

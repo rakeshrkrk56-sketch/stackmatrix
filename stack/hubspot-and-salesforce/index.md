@@ -1,6 +1,6 @@
 # HubSpot + Salesforce Sales Cloud Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> HubSpot + Salesforce needs HubSpot Professional and Salesforce Professional: $1,750/mo for 10 seats, including a +$500/mo forced upgrade.
+> How the HubSpot + Salesforce Sales Cloud integration works and how to set it up, plus the plans it needs and the 10-seat cost ($1,750/mo).
 
 Source page: https://stackcostmatrix.com/stack/hubspot-and-salesforce/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,13 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / HubSpot + Salesforce Sales Cloud 
 
-Big trap: HubSpot's native Salesforce connector needs a HubSpot Professional or Enterprise subscription — the free CRM can't use it. The cheapest route is Smart CRM Professional at $50 per seat a month ($45 on annual billing). Requires HubSpot on the 'Professional' plan and Salesforce Sales Cloud on the 'Professional' plan for full 2-way sync.
+Big trap: HubSpot's native Salesforce connector needs a HubSpot Professional or Enterprise subscription — the free CRM can't use it — and custom object sync is Enterprise only. The cheapest route is Smart CRM Professional at $50 per seat a month ($45 on annual billing). Requires HubSpot on the 'Professional' plan and Salesforce Sales Cloud on the 'Professional' plan for full 2-way sync. Whether Salesforce's current $100 Pro Suite tier satisfies HubSpot is unverified.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the HubSpot + Salesforce Sales Cloud integration works
+## How to connect HubSpot and Salesforce Sales Cloud
 
-HubSpot's own Salesforce connector syncs leads, contacts, accounts, opportunities and custom objects between the two CRMs, and can embed HubSpot contact, company and deal insights inside Salesforce. It suits teams that run marketing in HubSpot and sales in Salesforce.
+**Does HubSpot integrate with Salesforce Sales Cloud?** Yes — HubSpot builds its own Salesforce connector, and it is a genuine two-way sync: contacts, companies, deals, activities and other supported data move between both CRMs based on your settings. The trap is the plan gate. Salesforce integration appears on HubSpot's Smart CRM Professional and Enterprise tiers — not Starter, and not the free CRM — with limits of 500 field mappings per object, 10,000 Salesforce owners and one Salesforce account at a time. On the Salesforce side you need an edition with API access, or Salesforce Professional; Group Edition is not supported.
+
+[Setup guide: HubSpot Knowledge Base: Install the HubSpot-Salesforce integration ↗](https://knowledge.hubspot.com/salesforce/install-the-hubspot-salesforce-integration)
 
 Diagram of how HubSpot and Salesforce Sales Cloud connect. HubSpot: Professional plan · $500/mo for 10 seats. Salesforce Sales Cloud: Professional + API add-on · $1,250/mo for 10 seats. Both ways: leads, contacts, accounts, opportunities. Native app, 2-way, no connector fee.
 
@@ -25,22 +27,23 @@ Diagram: how HubSpot and Salesforce Sales Cloud connect, a native app. Drawn fro
 
 ### How do you set up HubSpot + Salesforce Sales Cloud?
 
-1. Check the Salesforce user who will connect it: HubSpot asks for a Salesforce system administrator with the API Enabled, View Setup and Configuration and Download AppExchange Packages permissions, and Modify All on the objects you want to sync.
-2. In HubSpot, click the Marketplace icon in the top navigation bar and select HubSpot Marketplace.
-3. Search for and select the Salesforce app, then click Install.
-4. If you're connecting a Salesforce sandbox, tick Yes, this will connect to a sandbox. Click Install.
-5. In the pop-up window, enter your Salesforce credentials and click Log In. You're sent back to HubSpot.
-6. Records don't sync on their own after installation: import your Salesforce records into HubSpot, or let them sync gradually as records change.
+1. In HubSpot, click the Marketplace icon in the top navigation bar, then select HubSpot Marketplace.
+2. In the search bar, search for and select the Salesforce app, then click Install.
+3. If you are connecting a Salesforce sandbox, select the 'Yes, this will connect to a sandbox' checkbox, then click Install again.
+4. In the pop-up window, enter your Salesforce credentials and click Log In. You are redirected back to HubSpot.
+5. Import your Salesforce records into HubSpot, or let them sync gradually as automatic sync triggers fire; installing alone does not sync existing records.
 
-Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/salesforce/install-the-hubspot-salesforce-integration), read Nov 10, 2026.
+Steps follow [HubSpot Knowledge Base's setup guide ↗](https://knowledge.hubspot.com/salesforce/install-the-hubspot-salesforce-integration), read Dec 21, 2026.
 
-**Limitations:** The connector is only available on HubSpot Professional or Enterprise subscriptions, every sync uses part of your Salesforce API call allowance, and the Salesforce user who connects it needs the API Enabled permission.
+### What syncs between HubSpot and Salesforce Sales Cloud, and its limits
 
-**Before you budget:** HubSpot charges a required one-time Professional Onboarding fee on some Hubs ($1,500 for Sales Hub or Service Hub, $3,000 for Marketing Hub; its pricing page shows none for Smart CRM Professional). It isn't in the monthly totals here, so add it under one-time setup cost in the calculator. On the Salesforce side, HubSpot's requirements read "a Salesforce edition with API access, or Salesforce Professional" (Group Edition isn't supported), and Salesforce says security-reviewed AppExchange apps can reach Professional orgs even if the customer doesn't have API access. So ask Salesforce whether your org needs the API add-on for HubSpot's connector before paying for it; the totals here include it.
+Leads and contacts sync to HubSpot contacts, accounts to companies, opportunities to deals, plus tasks and cases-to-tickets. Records do not sync automatically just because you installed the app — import your Salesforce records into HubSpot, or let them sync gradually as automatic sync triggers fire. The Salesforce user who connects the integration matters, because their permissions decide what HubSpot can do in Salesforce: HubSpot requires a system administrator with API Enabled, View Setup and Configuration, Modify All on the objects you sync, Download AppExchange Packages and Customize Application, plus Modify Metadata for the Embed window and deal sync, and the Task Type field set to Visible. You also need Account Access permissions in HubSpot.
 
-[Setup guide: HubSpot: Connect HubSpot and Salesforce ↗](https://knowledge.hubspot.com/salesforce/install-the-hubspot-salesforce-integration)
+### What it costs to connect HubSpot and Salesforce Sales Cloud
 
-Sources (checked Nov 3, 2026; setup guide read again for the steps on Nov 10, 2026): [HubSpot: Connect HubSpot and Salesforce ↗](https://knowledge.hubspot.com/salesforce/install-the-hubspot-salesforce-integration) · [HubSpot Marketplace: Salesforce ↗](https://ecosystem.hubspot.com/marketplace/listing/salesforce) · [Salesforce developers: API access in Group and Professional Editions ↗](https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/dev_packages_api_access.htm) · [HubSpot pricing ↗](https://www.hubspot.com/pricing)
+This page models HubSpot Professional at $500/mo for 10 seats (Smart CRM Professional at $50 a seat, $45 on annual billing) plus Salesforce at $1,250/mo including the $25-per-user Web Services API add-on on the $100 tier: $1,750/mo in total, a $500 incremental cost. Treat the Salesforce line as modelled, not verified: Salesforce now names its $100 tier Pro Suite (Core at $195 is the Professional Edition successor), while HubSpot still says Salesforce Professional/Enterprise is required, so whether Pro Suite plus the API add-on satisfies HubSpot is unverified — if Core is required, the total becomes $2,450/mo. Ask Salesforce before paying the add-on. Model your own team size in the [HubSpot + Salesforce Sales Cloud integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=salesforce&seats=10).
+
+Sources (checked Dec 21, 2026): [HubSpot Knowledge Base: Install the HubSpot-Salesforce integration ↗](https://knowledge.hubspot.com/salesforce/install-the-hubspot-salesforce-integration) · [HubSpot Marketplace: Salesforce ↗](https://ecosystem.hubspot.com/marketplace/apps/salesforce)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -82,7 +85,7 @@ Image: [HubSpot + Salesforce Sales Cloud integration cost summary: $1,750 a mont
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -139,7 +142,7 @@ The HubSpot + Salesforce Sales Cloud connection is native — no third-party mid
 
 ### What are the limitations of the HubSpot + Salesforce Sales Cloud integration?
 
-The connector is only available on HubSpot Professional or Enterprise subscriptions, every sync uses part of your Salesforce API call allowance, and the Salesforce user who connects it needs the API Enabled permission.
+Custom object sync is an Enterprise-level capability in HubSpot's product catalog, so do not budget Professional expecting it. Every sync consumes Salesforce API calls, and a single contact sync can take up to four calls per record, so large imports need API headroom. You can connect only one Salesforce instance per HubSpot account, and login IP restrictions in Salesforce can block HubSpot from connecting unless you relax IP restrictions for the HubSpot app.
 
 ## Integrations related to HubSpot + Salesforce Sales Cloud
 
@@ -154,7 +157,7 @@ More integrations for the same two tools, each with its connection type and what
 
 HubSpot + Salesforce Sales Cloud is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

@@ -9,17 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Monday.com + ActiveCampaign 
 
-There's no native monday.com–ActiveCampaign link: ActiveCampaign's app directory lists monday.com as a middleware app, available on every ActiveCampaign plan. Requires Monday.com on the 'Standard' plan and ActiveCampaign on the 'Starter' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+There's no native monday.com–ActiveCampaign link: ActiveCampaign's listing describes moving monday.com items to a group when a new contact is created, run through a connector. Requires Monday.com on the 'Standard' plan and ActiveCampaign on the 'Starter' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually). ActiveCampaign prices by contacts, not seats: the modelled $15 is annual billing at 1,000 contacts with one user.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Monday.com + ActiveCampaign integration works
+## How to connect Monday.com and ActiveCampaign
 
-**Does Monday.com integrate with ActiveCampaign?** Not natively. ActiveCampaign's app directory lists monday.com as a "Middleware App" that it doesn't build, included with every ActiveCampaign plan: it moves items to a group in monday.com when a new contact is created in ActiveCampaign. A connector such as Make or Zapier provides the link.
+**Does Monday.com integrate with ActiveCampaign?** No — there is no native monday.com–ActiveCampaign sync to switch on. ActiveCampaign's own app listing describes one action: move items to a group in monday.com when a new contact is created in ActiveCampaign. That is a one-way automation, not a two-way sync of boards and contacts, so a connector such as Make (modelled here) or Zapier runs it. Budget for monday.com Standard, because monday's automations and integrations start on Standard, not Basic, plus a paid ActiveCampaign plan and the connector fee.
 
-With Make, a scenario watches ActiveCampaign for new contacts and moves an item to a group on a monday.com board, or creates the item. Each scenario runs one way.
-
-[Setup guide: Make: ActiveCampaign app ↗](https://apps.make.com/activecampaign)
+[Setup guide: ActiveCampaign: monday.com integration ↗](https://www.activecampaign.com/apps/monday-integration)
 
 Diagram of how Monday.com and ActiveCampaign connect. ActiveCampaign: Starter plan · $15/mo for 10 seats. Monday.com: Standard plan · $140/mo for 10 seats. ActiveCampaign sends a trigger (new contact) to Make Core ($10.59/mo), which performs an action in Monday.com (move an item to a group). Each automation runs one way.
 
@@ -29,16 +27,23 @@ Diagram: how Monday.com and ActiveCampaign connect, through Make Core, shown wit
 
 ### How do you set up Monday.com + ActiveCampaign?
 
-1. Log in to Make, create a scenario and add an ActiveCampaign module that watches new contacts as the trigger. Connect ActiveCampaign: click Create a connection, enter the API key copied from your ActiveCampaign account, then the account name from its API URL, and click Save.
-2. Add the monday.com module Move an Item Between Groups (or Create an Item). Connect monday.com: click Create a connection, choose monday.com as the connection type, paste your Personal API Token from monday.com into the API key field and click Save.
-3. Pick the board, the item and the group to move it to, using values from the new contact.
-4. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. In Make, create a new scenario and add an ActiveCampaign module that watches for new contacts as the trigger.
+2. Connect ActiveCampaign when Make prompts for a connection, using the API credentials from your ActiveCampaign account (Settings, then Developer).
+3. Add a monday.com action module that moves an item between groups, matching the action ActiveCampaign's listing describes; creating a new item instead is the alternative.
+4. Connect monday.com when prompted and choose the board, the item and the destination group, mapping values from the new ActiveCampaign contact.
+5. Run the scenario once to test it with a real new contact, check the item landed in the right group, then switch the scenario on and set how often it checks.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/activecampaign), read Nov 12, 2026.
+Steps follow [ActiveCampaign's monday.com listing's setup guide ↗](https://www.activecampaign.com/apps/monday-integration), read Dec 21, 2026.
 
-**Limitations:** Each Make scenario runs one way. Make's ActiveCampaign guide says the app needs a paid ActiveCampaign account, so Starter is the minimum, and monday.com's integrations and API start on its Standard plan, which this page uses. ActiveCampaign's listing doesn't say which connector it uses; this page models Make Core, the cheaper one.
+### What syncs between Monday.com and ActiveCampaign, and its limits
 
-Sources (checked Nov 12, 2026): [ActiveCampaign: monday.com integration ↗](https://www.activecampaign.com/apps/monday) · [Make: monday.com app ↗](https://apps.make.com/monday) · [monday.com: Pricing ↗](https://monday.com/pricing) · [Make: ActiveCampaign app ↗](https://apps.make.com/activecampaign) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+Only what your scenario moves: a new ActiveCampaign contact triggers a monday.com item move (or creation, if you build that action instead). Nothing flows back from monday.com to ActiveCampaign in that scenario, and edits to existing contacts, deals or board items do not sync unless you build separate scenarios for them. Each scenario runs one way.
+
+### What it costs to connect Monday.com and ActiveCampaign
+
+This page models monday.com Standard at $140/mo for 10 seats, ActiveCampaign Starter at $15/mo and Make Core at $10.59/mo ($9 billed annually): $165.59/mo in total, a $10.59 incremental cost. Treat the ActiveCampaign line as modelled, not per-seat: ActiveCampaign prices by contacts, and $15 is the annual-billing price at 1,000 contacts with one user ($19 billed monthly), so a bigger list or more users raises that line regardless of team size. Model your own team size in the [Monday.com + ActiveCampaign integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=monday&b=activecampaign&seats=10).
+
+Sources (checked Dec 21, 2026): [ActiveCampaign: monday.com integration ↗](https://www.activecampaign.com/apps/monday-integration) · [Make: ActiveCampaign integrations ↗](https://www.make.com/integrations/activecampaign/monday)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -78,7 +83,7 @@ Image: [Monday.com + ActiveCampaign integration cost summary: $165.59 a month fo
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -135,7 +140,7 @@ The Monday.com + ActiveCampaign connection runs through middleware: neither vend
 
 ### What are the limitations of the Monday.com + ActiveCampaign integration?
 
-Each Make scenario runs one way. Make's ActiveCampaign guide says the app needs a paid ActiveCampaign account, so Starter is the minimum, and monday.com's integrations and API start on its Standard plan, which this page uses. ActiveCampaign's listing doesn't say which connector it uses; this page models Make Core, the cheaper one.
+On monday.com Standard the integration allowance is capped — 250 integration actions a month is the figure reported from monday's pricing, unverified on monday's own page in this check — so a high-volume contact flow can outgrow Standard even if the seats fit. ActiveCampaign's listing no longer states the 'middleware app, included with every plan' wording this page previously quoted, so plan availability beyond a paid account is unverified. Make's exact module names for this pair were also not re-verified in this pass.
 
 ## Integrations related to Monday.com + ActiveCampaign
 
@@ -150,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Monday.com + ActiveCampaign is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

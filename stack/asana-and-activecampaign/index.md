@@ -9,19 +9,17 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Asana + ActiveCampaign 
 
-There's no native Asana–ActiveCampaign link: ActiveCampaign's app directory lists Asana as a middleware app, available on every ActiveCampaign plan. Requires Asana on the 'Starter' plan and ActiveCampaign on the 'Starter' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+There's no native Asana–ActiveCampaign background sync: a Make scenario watches for a deal being created in ActiveCampaign and creates an Asana task, while ActiveCampaign's newer Active Intelligence connector only acts when prompted. Requires Asana on the 'Starter' plan and ActiveCampaign on the 'Starter' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually). ActiveCampaign prices by contacts, not seats.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Asana + ActiveCampaign integration works
+## How to connect Asana and ActiveCampaign
 
-**Does Asana integrate with ActiveCampaign?** Not natively. ActiveCampaign's app directory lists Asana as a "Middleware App" that it doesn't build, included with every ActiveCampaign plan: ActiveCampaign says it keeps your team's contacts and deal activity in step with Asana. A connector such as Make or Zapier provides the link.
+**Does Asana integrate with ActiveCampaign?** For background automation — a deal event in ActiveCampaign creating work in Asana — there is no first-party sync; use middleware such as Make. ActiveCampaign's app listing says the pairing aligns contacts and deal activity with Asana. Separately, ActiveCampaign now offers an Asana connector inside Active Intelligence on all plans: you prompt it to review, create and update Asana tasks from ActiveCampaign. ActiveCampaign itself distinguishes connectors (prompt-driven) from integrations (background sync), so the connector does not replace a Make scenario.
 
-With Make, a scenario watches ActiveCampaign deals and creates an Asana task, for example when a deal moves to a new stage. Each scenario runs one way, so keeping both sides in step needs one scenario per direction.
+[Setup guide: ActiveCampaign: Asana integration ↗](https://www.activecampaign.com/apps/asana)
 
-[Setup guide: Make: ActiveCampaign app ↗](https://apps.make.com/activecampaign)
-
-Diagram of how Asana and ActiveCampaign connect. ActiveCampaign: Starter plan · $15/mo for 10 seats. Asana: Starter plan · $134.90/mo for 10 seats. ActiveCampaign sends a trigger (a deal moves to a new stage) to Make Core ($10.59/mo), which performs an action in Asana (create a task). Each automation runs one way.
+Diagram of how Asana and ActiveCampaign connect. ActiveCampaign: Starter plan · $15/mo for 10 seats. Asana: Starter plan · $134.90/mo for 10 seats. ActiveCampaign sends a trigger (a deal is created) to Make Core ($10.59/mo), which performs an action in Asana (create a task). Each automation runs one way.
 
 Diagram: how Asana and ActiveCampaign connect, through Make Core, shown with the example automation described above. Drawn from the facts on this page.
 
@@ -29,16 +27,23 @@ Diagram: how Asana and ActiveCampaign connect, through Make Core, shown with the
 
 ### How do you set up Asana + ActiveCampaign?
 
-1. Log in to Make, create a scenario and add an ActiveCampaign module that watches deals as the trigger. Connect ActiveCampaign: click Create a connection, enter the API key copied from your ActiveCampaign account, then the account name from its API URL, and click Save.
-2. Add the Asana module Create a Task. Connect Asana: click Create a connection and continue to Asana; if you're already logged in to Asana, the connection is made straight away.
-3. Pick the Asana project and fill in the task's name and notes with values from the ActiveCampaign deal.
-4. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. In ActiveCampaign, click Settings, then Developer in the left sidebar; under API Access copy the API URL and API key.
+2. In Make, create a scenario and add an ActiveCampaign trigger, for example Watch Deals, which triggers when a deal is created. Click Create a connection (for an instant-tagged module, Create a webhook first), enter the API key and the account name from the API URL, select the domain, and click Save.
+3. Add the Asana Create a Task module and connect your Asana account.
+4. Map deal fields into the task name and notes, pick the Asana project, and click Run once to test.
+5. Switch the scenario on. New scenarios check every 15 minutes by default.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/activecampaign), read Nov 12, 2026.
+Steps follow [Make's ActiveCampaign documentation's setup guide ↗](https://apps.make.com/activecampaign), read Dec 21, 2026.
 
-**Limitations:** Each Make scenario runs one way. Make's ActiveCampaign guide says the app needs a paid ActiveCampaign account, so Starter is the minimum, and Asana is modeled at Starter, the cheapest Asana plan this site prices. ActiveCampaign's listing doesn't say which connector it uses; this page models Make Core, the cheaper one.
+### What syncs between Asana and ActiveCampaign, and its limits
 
-Sources (checked Nov 12, 2026): [ActiveCampaign: Asana integration ↗](https://www.activecampaign.com/apps/asana) · [Make: Asana app ↗](https://apps.make.com/asana) · [Make: ActiveCampaign app ↗](https://apps.make.com/activecampaign) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+Only what you map, one way per scenario: deal or contact data into an Asana task. Make's Watch Deals trigger fires when a deal is created; no Make stage-change trigger was verified, so a 'deal moves stage, create task' flow is not the documented example. Nothing flows back to ActiveCampaign — task completion and comments included — unless you build the reverse scenario. The Active Intelligence connector can read Asana tasks and take actions when prompted, but runs nothing in the background.
+
+### What it costs to connect Asana and ActiveCampaign
+
+This page models Asana Starter at $134.90/mo for 10 seats ($13.49 a seat billed monthly), ActiveCampaign Starter at $15/mo and Make Core at $10.59/mo ($9 billed annually): $160.49/mo in total, a $10.59 incremental cost. The ActiveCampaign line is not a 10-seat price: Starter includes one user seat (one extra purchasable) and is priced by contacts — $15 is the 1,000-contact annual-billing price, $19 billed monthly — so a larger ActiveCampaign team or list costs more than modelled. Model your own team size in the [Asana + ActiveCampaign integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=activecampaign&seats=10).
+
+Sources (checked Dec 21, 2026): [ActiveCampaign: Asana integration ↗](https://www.activecampaign.com/apps/asana) · [ActiveCampaign help: Active Intelligence Connectors ↗](https://help.activecampaign.com/hc/en-us/articles/25856462262428-Active-Intelligence-Connectors) · [Make: ActiveCampaign app documentation ↗](https://apps.make.com/activecampaign)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -78,7 +83,7 @@ Image: [Asana + ActiveCampaign integration cost summary: $160.49 a month for 10 
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -135,7 +140,7 @@ The Asana + ActiveCampaign connection runs through middleware: neither vendor of
 
 ### What are the limitations of the Asana + ActiveCampaign integration?
 
-Each Make scenario runs one way. Make's ActiveCampaign guide says the app needs a paid ActiveCampaign account, so Starter is the minimum, and Asana is modeled at Starter, the cheapest Asana plan this site prices. ActiveCampaign's listing doesn't say which connector it uses; this page models Make Core, the cheaper one.
+Make requires a paid ActiveCampaign account, so Starter is the floor on that side. Asana Starter as an API requirement, rather than simply the cheapest plan for a 10-seat team, is unverified; Asana pricing lists 100+ free integrations on Personal, which is free for up to two users. ActiveCampaign's 'middleware app on every plan' listing metadata did not render in this check, so that claim is unverified today.
 
 ## Integrations related to Asana + ActiveCampaign
 
@@ -150,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Asana + ActiveCampaign is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

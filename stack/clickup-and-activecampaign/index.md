@@ -9,17 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / ClickUp + ActiveCampaign 
 
-There's no native ClickUp–ActiveCampaign link: ActiveCampaign's app directory lists ClickUp as a middleware app, available on every ActiveCampaign plan. Requires ClickUp on the 'Free' plan and ActiveCampaign on the 'Starter' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+There's no native ClickUp–ActiveCampaign link: ActiveCampaign's app directory lists ClickUp as a middleware app, for task comments on new contacts and deal-stage changes from new tasks. Requires ClickUp on the 'Free' plan and ActiveCampaign on the 'Starter' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually). ActiveCampaign prices by contacts, not seats.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the ClickUp + ActiveCampaign integration works
+## How to connect ClickUp and ActiveCampaign
 
-**Does ClickUp integrate with ActiveCampaign?** Not natively. ActiveCampaign's app directory lists ClickUp as a "Middleware App" that it doesn't build, included with every ActiveCampaign plan: ActiveCampaign describes adding task comments for new contacts and changing deal stages when new tasks are created. A connector such as Make or Zapier provides the link.
+**Does ClickUp integrate with ActiveCampaign?** No — there is no native ClickUp–ActiveCampaign connector. ActiveCampaign's app directory lists ClickUp as a middleware app: 'Sync ActiveCampaign and ClickUp to add task comments to new contacts and change deal stages with new tasks.' A connector such as Make or Zapier provides the link. With Make, one scenario watches ClickUp for new tasks and moves the matching ActiveCampaign deal to a new stage; another adds a ClickUp task comment when a contact is created. Each scenario runs one way, so 'bi-directional' means building both.
 
-With Make, a scenario watches ClickUp for new tasks and moves the matching ActiveCampaign deal to a new stage; another scenario can add a task comment when a contact is created. Each scenario runs one way.
-
-[Setup guide: Make: ClickUp app ↗](https://apps.make.com/clickup)
+[Setup guide: ActiveCampaign: ClickUp integration ↗](https://www.activecampaign.com/apps/clickup)
 
 Diagram of how ClickUp and ActiveCampaign connect. ClickUp: Free plan · $0/mo for 10 seats. ActiveCampaign: Starter plan · $15/mo for 10 seats. ClickUp sends a trigger (new task) to Make Core ($10.59/mo), which performs an action in ActiveCampaign (change a deal's stage). Each automation runs one way.
 
@@ -29,17 +27,23 @@ Diagram: how ClickUp and ActiveCampaign connect, through Make Core, shown with t
 
 ### How do you set up ClickUp + ActiveCampaign?
 
-1. Log in to Make, create a scenario and add a ClickUp module that watches for new tasks as the trigger.
-2. Connect ClickUp: click Create a connection, enter a connection name, click Save and sign in to ClickUp if prompted. If the module has an instant tag, click Create a webhook first.
-3. Add an ActiveCampaign module that updates a deal. Connect ActiveCampaign: click Create a connection, enter the API key copied from your ActiveCampaign account, then the account name from its API URL, and click Save.
+1. In ActiveCampaign, go to Settings, then Developer, and copy your API URL and API key.
+2. In Make, create a scenario and add a ClickUp module that watches for new tasks as the trigger. Click Create a connection, name it, click Save, and sign in to ClickUp if prompted. If the module has an instant tag, click Create a webhook first.
+3. Add an ActiveCampaign module that updates a deal. Click Create a connection, enter the API key, then the account name from the API URL (the part before the domain), pick the domain, and click Save.
 4. Map the ClickUp task to the deal and choose the stage to move it to.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+5. Click Run once to test, then activate the scenario. Polling runs every 15 minutes by default.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/clickup), read Nov 12, 2026.
+Steps follow [ActiveCampaign's ClickUp listing's setup guide ↗](https://www.activecampaign.com/apps/clickup), read Dec 21, 2026.
 
-**Limitations:** Each Make scenario runs one way. Make's ActiveCampaign guide says the app needs a paid ActiveCampaign account, so Starter is the minimum, and Make only asks for a ClickUp account, so this page uses ClickUp Free. ActiveCampaign's listing doesn't say which connector it uses; this page models Make Core, the cheaper one.
+### What syncs between ClickUp and ActiveCampaign, and its limits
 
-Sources (checked Nov 12, 2026): [ActiveCampaign: ClickUp integration ↗](https://www.activecampaign.com/apps/clickup) · [Make: ClickUp app ↗](https://apps.make.com/clickup) · [Make: ActiveCampaign app ↗](https://apps.make.com/activecampaign) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+Only the fields you map: task comments for new contacts, deal-stage changes from new tasks, or whatever trigger and action pair you build. Matching, deduplication and error handling are yours — you design how a ClickUp task finds its ActiveCampaign deal, for example with a shared ID or email field.
+
+### What it costs to connect ClickUp and ActiveCampaign
+
+This page models ClickUp Free at $0, ActiveCampaign Starter at $15/mo and Make Core at $10.59/mo ($9 billed annually): $25.59/mo in total, a $10.59 incremental cost. ActiveCampaign prices by contacts, not seats: Starter at 1,000 contacts is $15/mo billed yearly or $19 month-to-month and includes one user, so '$15/mo for 10 seats' is a calculator convention, not how ActiveCampaign bills. Model your own team size in the [ClickUp + ActiveCampaign integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=clickup&b=activecampaign&seats=10).
+
+Sources (checked Dec 21, 2026): [ActiveCampaign: ClickUp integration ↗](https://www.activecampaign.com/apps/clickup) · [ActiveCampaign help: Getting started with the API ↗](https://help.activecampaign.com/hc/en-us/articles/207317590-Getting-started-with-the-API) · [Make: ClickUp + ActiveCampaign integrations ↗](https://www.make.com/integrations/clickup/activecampaign)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -79,7 +83,7 @@ Image: [ClickUp + ActiveCampaign integration cost summary: $25.59 a month for 10
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -136,7 +140,7 @@ The ClickUp + ActiveCampaign connection runs through middleware: neither vendor 
 
 ### What are the limitations of the ClickUp + ActiveCampaign integration?
 
-Each Make scenario runs one way. Make's ActiveCampaign guide says the app needs a paid ActiveCampaign account, so Starter is the minimum, and Make only asks for a ClickUp account, so this page uses ClickUp Free. ActiveCampaign's listing doesn't say which connector it uses; this page models Make Core, the cheaper one.
+Make's ActiveCampaign app needs a paid ActiveCampaign account, so Starter is the floor; Make asks only for a ClickUp account, so ClickUp Free suffices on that side. Whether Starter includes the CRM deal pipelines the listing's example needs, or that requires a CRM add-on or higher plan, is unverified. ActiveCampaign also documents connecting ClickUp's MCP server to Active Intelligence; its plan availability and what it can do versus Make are unverified, so Make remains the modelled route. Each ActiveCampaign user has their own API key, and deleting that user breaks integrations built on their key.
 
 ## Integrations related to ClickUp + ActiveCampaign
 
@@ -151,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 ClickUp + ActiveCampaign is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

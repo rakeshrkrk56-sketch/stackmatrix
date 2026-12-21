@@ -42,14 +42,14 @@ All CRM integration cost guides
 | [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/) | Native | $390.00 | Dec 19, 2026 |
 | [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/) | Middleware | $193.00 | Dec 19, 2026 |
 | [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/) | Native | $260.00 | Dec 19, 2026 |
-| [Salesforce Sales Cloud + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | $2,037.50 | Nov 3, 2026 |
+| [Salesforce Sales Cloud + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | $2,037.50 | Dec 21, 2026 |
 | [Salesforce Sales Cloud + Stripe](https://stackcostmatrix.com/stack/salesforce-and-stripe/) | Native | $1,250.00 | Dec 20, 2026 |
 | [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/) | Middleware | $1,295.00 | Dec 19, 2026 |
 | [Salesforce Sales Cloud + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/) | Native | $1,800.00 | Dec 19, 2026 |
 | [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/) | Native | $405.00 | Dec 20, 2026 |
 | [Freshdesk + HubSpot](https://stackcostmatrix.com/stack/freshdesk-and-hubspot/) | Native | $230.00 | Nov 3, 2026 |
 | [Intercom + HubSpot](https://stackcostmatrix.com/stack/intercom-and-hubspot/) | Native | $290.00 | Dec 19, 2026 |
-| [HubSpot + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/hubspot-and-salesforce/) | Native | $1,750.00 | Nov 3, 2026 |
+| [HubSpot + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/hubspot-and-salesforce/) | Native | $1,750.00 | Dec 21, 2026 |
 | [HubSpot + Pipedrive](https://stackcostmatrix.com/stack/hubspot-and-pipedrive/) | Middleware | $150.59 | Dec 20, 2026 |
 | [HubSpot + Monday.com](https://stackcostmatrix.com/stack/hubspot-and-monday/) | Native | $140.00 | Dec 19, 2026 |
 | [HubSpot + ClickUp](https://stackcostmatrix.com/stack/hubspot-and-clickup/) | Native | $120.00 | Dec 20, 2026 |

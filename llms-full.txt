@@ -11,18 +11,18 @@ Source: https://stackcostmatrix.com · Editor: Rakesh Kumar · Licence: CC BY 4.
 | ActiveCampaign + Slack | native | ActiveCampaign: Plus; Slack: Free | 0 | 49 | 2-way via two apps (CXA alerts ActiveCampaign → Slack; Bot writes Slack → ActiveCampaign) | 2026-12-20 | https://stackcostmatrix.com/stack/activecampaign-and-slack/ |
 | ActiveCampaign + Stripe | native | ActiveCampaign: Plus; Stripe: Standard | 0 | 49 | 1-way (Stripe → ActiveCampaign) | 2026-12-20 | https://stackcostmatrix.com/stack/activecampaign-and-stripe/ |
 | Airtable + QuickBooks Online | middleware | Airtable: Team; QuickBooks Online: Simple Start | 10.59 | 288.59 | 1-way (trigger → action) | 2026-12-19 | https://stackcostmatrix.com/stack/airtable-and-quickbooks/ |
-| Airtable + Stripe | middleware | Airtable: Team; Stripe: Standard | 10.59 | 250.59 | 1-way (trigger → action) | 2026-12-02 | https://stackcostmatrix.com/stack/airtable-and-stripe/ |
-| Asana + ActiveCampaign | middleware | Asana: Starter; ActiveCampaign: Starter | 10.59 | 160.49 | 1-way (trigger → action) | 2026-12-02 | https://stackcostmatrix.com/stack/asana-and-activecampaign/ |
-| Asana + Mailchimp | middleware | Asana: Starter; Mailchimp: Essentials | 29.99 | 177.89 | 1-way (trigger → action) | 2026-12-02 | https://stackcostmatrix.com/stack/asana-and-mailchimp/ |
+| Airtable + Stripe | middleware | Airtable: Team; Stripe: Standard | 10.59 | 250.59 | 1-way (trigger → action) | 2026-12-21 | https://stackcostmatrix.com/stack/airtable-and-stripe/ |
+| Asana + ActiveCampaign | middleware | Asana: Starter; ActiveCampaign: Starter | 10.59 | 160.49 | 1-way (trigger → action) | 2026-12-21 | https://stackcostmatrix.com/stack/asana-and-activecampaign/ |
+| Asana + Mailchimp | middleware | Asana: Starter; Mailchimp: Essentials | 29.99 | 177.89 | 1-way (trigger → action) | 2026-12-21 | https://stackcostmatrix.com/stack/asana-and-mailchimp/ |
 | Asana + Notion | native | Asana: Starter; Notion: Business | 0 | 374.9 | 1-way (Asana → Notion) | 2026-12-19 | https://stackcostmatrix.com/stack/asana-and-notion/ |
-| Asana + QuickBooks Online | middleware | Asana: Starter; QuickBooks Online: Simple Start | 10.59 | 183.49 | 1-way (trigger → action) | 2026-12-02 | https://stackcostmatrix.com/stack/asana-and-quickbooks/ |
+| Asana + QuickBooks Online | middleware | Asana: Starter; QuickBooks Online: Simple Start | 10.59 | 183.49 | 1-way (trigger → action) | 2026-12-21 | https://stackcostmatrix.com/stack/asana-and-quickbooks/ |
 | Asana + Salesforce Sales Cloud | native | Asana: Advanced; Salesforce Sales Cloud: Professional | 0 | 1554.9 | 1-way (Salesforce → Asana) | 2026-12-19 | https://stackcostmatrix.com/stack/asana-and-salesforce/ |
 | Asana + Slack | native | Asana: Starter; Slack: Free | 0 | 134.9 | 2-way | 2026-12-19 | https://stackcostmatrix.com/stack/asana-and-slack/ |
-| ClickUp + ActiveCampaign | middleware | ClickUp: Free; ActiveCampaign: Starter | 10.59 | 25.59 | 1-way (trigger → action) | 2026-12-02 | https://stackcostmatrix.com/stack/clickup-and-activecampaign/ |
-| ClickUp + Notion | native | ClickUp: Free; Notion: Plus | 0 | 120 | 1-way (ClickUp → Notion) | 2026-12-02 | https://stackcostmatrix.com/stack/clickup-and-notion/ |
+| ClickUp + ActiveCampaign | middleware | ClickUp: Free; ActiveCampaign: Starter | 10.59 | 25.59 | 1-way (trigger → action) | 2026-12-21 | https://stackcostmatrix.com/stack/clickup-and-activecampaign/ |
+| ClickUp + Notion | native | ClickUp: Free; Notion: Plus | 0 | 120 | 2-way visibility (previews/search both ways; no record sync) | 2026-12-21 | https://stackcostmatrix.com/stack/clickup-and-notion/ |
 | ClickUp + Salesforce Sales Cloud | middleware | ClickUp: Free; Salesforce Sales Cloud: Professional | 10.59 | 1260.59 | 1-way (trigger → action) | 2026-12-19 | https://stackcostmatrix.com/stack/clickup-and-salesforce/ |
 | ClickUp + Slack | native | ClickUp: Free; Slack: Free | 0 | 0 | 2-way | 2026-12-19 | https://stackcostmatrix.com/stack/clickup-and-slack/ |
-| ClickUp + Stripe | middleware | ClickUp: Free; Stripe: Standard | 10.59 | 10.59 | 1-way (trigger → action) | 2026-12-02 | https://stackcostmatrix.com/stack/clickup-and-stripe/ |
+| ClickUp + Stripe | middleware | ClickUp: Free; Stripe: Standard | 10.59 | 10.59 | 1-way (trigger → action) | 2026-12-21 | https://stackcostmatrix.com/stack/clickup-and-stripe/ |
 | ClickUp + Zendesk | native | ClickUp: Free; Zendesk: Suite Team | 0 | 550 | Linked tasks (2-way sync needs ClickUp Business Plus) | 2026-12-02 | https://stackcostmatrix.com/stack/clickup-and-zendesk/ |
 | Freshdesk + ActiveCampaign | middleware | Freshdesk: Growth; ActiveCampaign: Starter | 10.59 | 255.59 | 1-way (trigger → action) | 2026-12-02 | https://stackcostmatrix.com/stack/freshdesk-and-activecampaign/ |
 | Freshdesk + HubSpot | native | Freshdesk: Growth; HubSpot: Free | 0 | 230 | 2-way | 2026-12-02 | https://stackcostmatrix.com/stack/freshdesk-and-hubspot/ |
@@ -36,26 +36,26 @@ Source: https://stackcostmatrix.com · Editor: Rakesh Kumar · Licence: CC BY 4.
 | HubSpot + Notion | native | HubSpot: Starter; Notion: Plus | 0 | 320 | 2-way | 2026-12-20 | https://stackcostmatrix.com/stack/hubspot-and-notion/ |
 | HubSpot + Pipedrive | middleware | HubSpot: Free; Pipedrive: Lite | 10.59 | 150.59 | 1-way per automation (both directions buildable) | 2026-12-20 | https://stackcostmatrix.com/stack/hubspot-and-pipedrive/ |
 | HubSpot + QuickBooks Online | native | HubSpot: Free; QuickBooks Online: Simple Start | 0 | 38 | 2-way | 2026-12-19 | https://stackcostmatrix.com/stack/hubspot-and-quickbooks/ |
-| HubSpot + Salesforce Sales Cloud | native | HubSpot: Professional; Salesforce Sales Cloud: Professional | 0 | 1750 | 2-way | 2026-12-02 | https://stackcostmatrix.com/stack/hubspot-and-salesforce/ |
+| HubSpot + Salesforce Sales Cloud | native | HubSpot: Professional; Salesforce Sales Cloud: Professional | 0 | 1750 | 2-way | 2026-12-21 | https://stackcostmatrix.com/stack/hubspot-and-salesforce/ |
 | HubSpot + Slack | native | HubSpot: Free; Slack: Free | 0 | 0 | 2-way | 2026-12-19 | https://stackcostmatrix.com/stack/hubspot-and-slack/ |
 | HubSpot + Stripe | native | HubSpot: Free; Stripe: Standard | 0 | 0 | 2-way (Customers ↔ Contacts only; other objects 1-way Stripe → HubSpot) | 2026-12-19 | https://stackcostmatrix.com/stack/hubspot-and-stripe/ |
 | HubSpot + Xero | native | HubSpot: Free; Xero: Early | 0 | 27 | 2-way | 2026-12-19 | https://stackcostmatrix.com/stack/hubspot-and-xero/ |
 | HubSpot + Zendesk | native | HubSpot: Free; Zendesk: Suite Team | 0 | 550 | 1-way (Zendesk → HubSpot) | 2026-12-19 | https://stackcostmatrix.com/stack/hubspot-and-zendesk/ |
 | Intercom + ActiveCampaign | middleware | Intercom: Essential; ActiveCampaign: Starter | 10.59 | 315.59 | 1-way (trigger → action) | 2026-12-20 | https://stackcostmatrix.com/stack/intercom-and-activecampaign/ |
-| Intercom + Calendly | native | Intercom: Essential; Calendly: Free | 0 | 290 | 1-way (Calendly → Intercom) | 2026-12-02 | https://stackcostmatrix.com/stack/intercom-and-calendly/ |
+| Intercom + Calendly | native | Intercom: Essential; Calendly: Free | 0 | 290 | 1-way (scheduling links shared into Intercom; no CRM sync) | 2026-12-21 | https://stackcostmatrix.com/stack/intercom-and-calendly/ |
 | Intercom + HubSpot | native | Intercom: Essential; HubSpot: Free | 0 | 290 | 1-way (Intercom → HubSpot) | 2026-12-19 | https://stackcostmatrix.com/stack/intercom-and-hubspot/ |
 | Intercom + Mailchimp | native | Intercom: Essential; Mailchimp: Free | 0 | 290 | 2-way unsubscribes only; sign-ups 1-way (Intercom → Mailchimp) | 2026-12-20 | https://stackcostmatrix.com/stack/intercom-and-mailchimp/ |
 | Intercom + Salesforce Sales Cloud | native | Intercom: Advanced; Salesforce Sales Cloud: Professional | 0 | 2240 | 2-way (direction chosen per attribute) | 2026-12-19 | https://stackcostmatrix.com/stack/intercom-and-salesforce/ |
-| Intercom + Stripe | native | Intercom: Essential; Stripe: Standard | 0 | 290 | 2-way | 2026-12-02 | https://stackcostmatrix.com/stack/intercom-and-stripe/ |
+| Intercom + Stripe | native | Intercom: Essential; Stripe: Standard | 0 | 290 | 1-way (Stripe → Intercom) + create/lookup from inbox | 2026-12-21 | https://stackcostmatrix.com/stack/intercom-and-stripe/ |
 | Mailchimp + Airtable | middleware | Mailchimp: Essentials; Airtable: Team | 10.59 | 263.59 | 1-way per automation | 2026-12-20 | https://stackcostmatrix.com/stack/mailchimp-and-airtable/ |
-| Mailchimp + Calendly | native | Mailchimp: Free; Calendly: Standard | 0 | 120 | 1-way (Calendly → Mailchimp) | 2026-12-02 | https://stackcostmatrix.com/stack/mailchimp-and-calendly/ |
+| Mailchimp + Calendly | native | Mailchimp: Free; Calendly: Standard | 0 | 120 | 1-way (Calendly → Mailchimp) | 2026-12-21 | https://stackcostmatrix.com/stack/mailchimp-and-calendly/ |
 | Mailchimp + Slack | native | Mailchimp: Free; Slack: Free | 0 | 0 | 1-way (Mailchimp → Slack) | 2026-12-02 | https://stackcostmatrix.com/stack/mailchimp-and-slack/ |
-| Monday.com + ActiveCampaign | middleware | Monday.com: Standard; ActiveCampaign: Starter | 10.59 | 165.59 | 1-way (trigger → action) | 2026-12-02 | https://stackcostmatrix.com/stack/monday-and-activecampaign/ |
+| Monday.com + ActiveCampaign | middleware | Monday.com: Standard; ActiveCampaign: Starter | 10.59 | 165.59 | 1-way (trigger → action) | 2026-12-21 | https://stackcostmatrix.com/stack/monday-and-activecampaign/ |
 | Monday.com + Mailchimp | native | Monday.com: Standard; Mailchimp: Free | 0 | 140 | 2-way | 2026-12-19 | https://stackcostmatrix.com/stack/monday-and-mailchimp/ |
 | Monday.com + QuickBooks Online | middleware | Monday.com: Standard; QuickBooks Online: Simple Start | 10.59 | 188.59 | 1-way (trigger → action) | 2026-12-19 | https://stackcostmatrix.com/stack/monday-and-quickbooks/ |
 | Monday.com + Slack | native | Monday.com: Standard; Slack: Free | 0 | 140 | 2-way | 2026-12-19 | https://stackcostmatrix.com/stack/monday-and-slack/ |
-| Monday.com + Zendesk | native | Monday.com: Standard; Zendesk: Suite Team | 0 | 690 | 1-way (Zendesk → monday.com) | 2026-12-02 | https://stackcostmatrix.com/stack/monday-and-zendesk/ |
-| Notion + Calendly | middleware | Notion: Plus; Calendly: Standard | 10.59 | 250.59 | 1-way (trigger → action) | 2026-12-02 | https://stackcostmatrix.com/stack/notion-and-calendly/ |
+| Monday.com + Zendesk | native | Monday.com: Standard; Zendesk: Suite Team | 0 | 690 | 1-way (Zendesk → monday.com) | 2026-12-21 | https://stackcostmatrix.com/stack/monday-and-zendesk/ |
+| Notion + Calendly | middleware | Notion: Plus; Calendly: Standard | 10.59 | 250.59 | 1-way (trigger → action) | 2026-12-21 | https://stackcostmatrix.com/stack/notion-and-calendly/ |
 | Notion + Stripe | middleware | Notion: Plus; Stripe: Standard | 10.59 | 130.59 | 1-way (trigger → action) | 2026-12-02 | https://stackcostmatrix.com/stack/notion-and-stripe/ |
 | Pipedrive + Asana | native | Pipedrive: Lite; Asana: Starter | 0 | 274.9 | 1-way (Pipedrive → Asana) | 2026-12-19 | https://stackcostmatrix.com/stack/pipedrive-and-asana/ |
 | Pipedrive + Calendly | middleware | Pipedrive: Lite; Calendly: Standard | 10.59 | 260 | 1-way (Calendly → Pipedrive) | 2026-12-19 | https://stackcostmatrix.com/stack/pipedrive-and-calendly/ |
@@ -67,26 +67,26 @@ Source: https://stackcostmatrix.com · Editor: Rakesh Kumar · Licence: CC BY 4.
 | Pipedrive + Xero | middleware | Pipedrive: Lite; Xero: Early | 10.59 | 193 | 1-way (Pipedrive → Xero) | 2026-12-19 | https://stackcostmatrix.com/stack/pipedrive-and-xero/ |
 | Pipedrive + Zendesk | native | Pipedrive: Lite; Zendesk: Suite Team | 0 | 690 | 2-way | 2026-12-19 | https://stackcostmatrix.com/stack/pipedrive-and-zendesk/ |
 | QuickBooks Online + Mailchimp | native | QuickBooks Online: Simple Start; Mailchimp: Free | 0 | 38 | 1-way (QuickBooks → Mailchimp) | 2026-12-02 | https://stackcostmatrix.com/stack/quickbooks-and-mailchimp/ |
-| QuickBooks Online + Slack | middleware | QuickBooks Online: Simple Start; Slack: Free | 29.99 | 67.99 | 1-way (trigger → action) | 2026-12-02 | https://stackcostmatrix.com/stack/quickbooks-and-slack/ |
+| QuickBooks Online + Slack | middleware | QuickBooks Online: Simple Start; Slack: Free | 29.99 | 67.99 | 1-way (trigger → action) | 2026-12-21 | https://stackcostmatrix.com/stack/quickbooks-and-slack/ |
 | Salesforce Sales Cloud + Airtable | native | Salesforce Sales Cloud: Professional; Airtable: Business | 0 | 1790 | 1-way (Salesforce → Airtable) | 2026-12-19 | https://stackcostmatrix.com/stack/salesforce-and-airtable/ |
 | Salesforce Sales Cloud + Calendly | native | Salesforce Sales Cloud: Enterprise; Calendly: Teams | 0 | 2150 | 1-way (Calendly → Salesforce) | 2026-12-20 | https://stackcostmatrix.com/stack/salesforce-and-calendly/ |
 | Salesforce Sales Cloud + Mailchimp | native | Salesforce Sales Cloud: Professional; Mailchimp: Standard | 0 | 1295 | 2-way | 2026-12-19 | https://stackcostmatrix.com/stack/salesforce-and-mailchimp/ |
 | Salesforce Sales Cloud + QuickBooks Online | middleware | Salesforce Sales Cloud: Professional; QuickBooks Online: Simple Start | 10.59 | 1298.59 | 1-way (trigger → action) | 2026-12-19 | https://stackcostmatrix.com/stack/salesforce-and-quickbooks/ |
-| Salesforce Sales Cloud + Slack | native | Salesforce Sales Cloud: Enterprise; Slack: Pro | 0 | 2037.5 | 2-way | 2026-12-02 | https://stackcostmatrix.com/stack/salesforce-and-slack/ |
+| Salesforce Sales Cloud + Slack | native | Salesforce Sales Cloud: Enterprise; Slack: Pro | 0 | 2037.5 | 2-way | 2026-12-21 | https://stackcostmatrix.com/stack/salesforce-and-slack/ |
 | Salesforce Sales Cloud + Stripe | native | Salesforce Sales Cloud: Professional; Stripe: Standard | 0 | 1250 | 2-way capable (billing sync 1-way Stripe → Salesforce) | 2026-12-20 | https://stackcostmatrix.com/stack/salesforce-and-stripe/ |
 | Salesforce Sales Cloud + Xero | middleware | Salesforce Sales Cloud: Professional; Xero: Early | 10.59 | 1287.59 | 1-way (trigger → action) | 2026-12-19 | https://stackcostmatrix.com/stack/salesforce-and-xero/ |
 | Salesforce Sales Cloud + Zendesk | native | Salesforce Sales Cloud: Professional; Zendesk: Suite Team | 0 | 1800 | 1-way per object (accounts → Zendesk, tickets → Salesforce) | 2026-12-19 | https://stackcostmatrix.com/stack/salesforce-and-zendesk/ |
 | Slack + Airtable | native | Slack: Free; Airtable: Free | 0 | 0 | 1-way (Airtable → Slack) | 2026-12-19 | https://stackcostmatrix.com/stack/slack-and-airtable/ |
-| Slack + Calendly | native | Slack: Free; Calendly: Free | 0 | 0 | 1-way (Calendly → Slack) | 2026-12-02 | https://stackcostmatrix.com/stack/slack-and-calendly/ |
+| Slack + Calendly | native | Slack: Free; Calendly: Free | 0 | 0 | 1-way (Calendly → Slack) | 2026-12-21 | https://stackcostmatrix.com/stack/slack-and-calendly/ |
 | Slack + Intercom | native | Slack: Free; Intercom: Essential | 0 | 290 | 2-way | 2026-12-19 | https://stackcostmatrix.com/stack/slack-and-intercom/ |
 | Slack + Notion | native | Slack: Free; Notion: Plus | 0 | 120 | 2-way | 2026-12-19 | https://stackcostmatrix.com/stack/slack-and-notion/ |
 | Slack + Zendesk | native | Slack: Free; Zendesk: Suite Team | 0 | 550 | 2-way | 2026-12-19 | https://stackcostmatrix.com/stack/slack-and-zendesk/ |
-| Stripe + Calendly | native | Stripe: Standard; Calendly: Standard | 0 | 120 | 1-way (Calendly → Stripe) | 2026-12-02 | https://stackcostmatrix.com/stack/stripe-and-calendly/ |
+| Stripe + Calendly | native | Stripe: Standard; Calendly: Standard | 0 | 120 | 1-way (Calendly → Stripe) | 2026-12-21 | https://stackcostmatrix.com/stack/stripe-and-calendly/ |
 | Stripe + Mailchimp | middleware | Stripe: Standard; Mailchimp: Free | 15 | 15 | 1-way (Stripe → Mailchimp) | 2026-12-20 | https://stackcostmatrix.com/stack/stripe-and-mailchimp/ |
-| Stripe + QuickBooks Online | middleware | Stripe: Standard; QuickBooks Online: Simple Start | 10.59 | 48.59 | 1-way (Stripe → QuickBooks) | 2026-12-02 | https://stackcostmatrix.com/stack/stripe-and-quickbooks/ |
+| Stripe + QuickBooks Online | middleware | Stripe: Standard; QuickBooks Online: Simple Start | 10.59 | 48.59 | 1-way (Stripe → QuickBooks) | 2026-12-21 | https://stackcostmatrix.com/stack/stripe-and-quickbooks/ |
 | Stripe + Slack | native | Stripe: Standard; Slack: Free | 0 | 0 | 1-way (Stripe → Slack) | 2026-12-20 | https://stackcostmatrix.com/stack/stripe-and-slack/ |
 | Stripe + Xero | native | Stripe: Standard; Xero: Early | 0 | 27 | 2-way | 2026-12-19 | https://stackcostmatrix.com/stack/stripe-and-xero/ |
-| Xero + ActiveCampaign | middleware | Xero: Early; ActiveCampaign: Starter | 10.59 | 52.59 | 1-way (trigger → action) | 2026-12-02 | https://stackcostmatrix.com/stack/xero-and-activecampaign/ |
+| Xero + ActiveCampaign | middleware | Xero: Early; ActiveCampaign: Starter | 10.59 | 52.59 | 1-way (trigger → action) | 2026-12-21 | https://stackcostmatrix.com/stack/xero-and-activecampaign/ |
 | Xero + Airtable | middleware | Xero: Early; Airtable: Free | 10.59 | 37.59 | 1-way (trigger → action) | 2026-12-20 | https://stackcostmatrix.com/stack/xero-and-airtable/ |
 | Xero + Asana | middleware | Xero: Early; Asana: Starter | 10.59 | 172.49 | 1-way (trigger → action) | 2026-12-02 | https://stackcostmatrix.com/stack/xero-and-asana/ |
 | Xero + Calendly | middleware | Xero: Early; Calendly: Standard | 29.99 | 176.99 | 1-way (trigger → action) | 2026-12-02 | https://stackcostmatrix.com/stack/xero-and-calendly/ |
@@ -220,7 +220,7 @@ Number of integrations in which each tool requires a plan above its cheapest pla
 
 [ActiveCampaign](https://stackcostmatrix.com/activecampaign-integrations-cost/)3 · median +$34/mo
 
-[Salesforce](https://stackcostmatrix.com/salesforce-integrations-cost/)2 · median +$700/mo · 1 unconfirmed
+[Salesforce](https://stackcostmatrix.com/salesforce-integrations-cost/)2 · median +$700/mo
 
 [Slack](https://stackcostmatrix.com/slack-integrations-cost/)1 · median +$87.50/mo
 
@@ -260,7 +260,7 @@ All 90 integrations
 | Integration | Type | Forced upgrade | Connector fee | Integration tax / mo | Per year | Requirements |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Salesforce + Calendly](https://stackcostmatrix.com/stack/salesforce-and-calendly/) | Native | $900.00 | $0.00 | **$900.00** | $10,800.00 | Confirmed |
-| [Salesforce + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | $787.50 | $0.00 | **$787.50** | $9,450.00 | Salesforce plan unconfirmed |
+| [Salesforce + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/) | Native | $787.50 | $0.00 | **$787.50** | $9,450.00 | Confirmed |
 | [Intercom + Salesforce](https://stackcostmatrix.com/stack/intercom-and-salesforce/) | Native | $700.00 | $0.00 | **$700.00** | $8,400.00 | Confirmed |
 | [Salesforce + Airtable](https://stackcostmatrix.com/stack/salesforce-and-airtable/) | Native | $540.00 | $0.00 | **$540.00** | $6,480.00 | Confirmed |
 | [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/) | Native | $540.00 | $0.00 | **$540.00** | $6,480.00 | Confirmed |
@@ -356,7 +356,7 @@ All 90 integrations
 
 **Baseline plans** (cheapest plan with API access, 10 seats): ActiveCampaign Starter ($15/mo); Airtable Free ($0/mo); Asana Starter ($134.90/mo); Calendly Free ($0/mo); ClickUp Free ($0/mo); Freshdesk Growth ($230/mo); HubSpot Free ($0/mo); Intercom Essential ($290/mo); Mailchimp Free ($0/mo); Monday.com Standard ($140/mo); Notion Plus ($120/mo); Pipedrive Lite ($140/mo); QuickBooks Simple Start ($38/mo); Salesforce Professional ($1,250/mo); Slack Free ($0/mo); Stripe Standard ($0/mo); Xero Early ($27/mo); Zendesk Suite Team ($550/mo).
 
-**Limitations.** HubSpot Professional is modeled as Smart CRM Professional ($50 per seat a month, $45 on annual billing), the cheapest subscription that unlocks the Salesforce connector and the Asana workflow action; other Professional Hubs cost more. Make Core's $10.59 monthly price comes from third-party pricing reviews, because make.com blocks automated checks. Salesforce's baseline includes the $25/user API add-on that Professional needs. Stripe has no plan fee, so its baseline is $0. 1 integrations include an upgrade that rests on a plan requirement we haven't confirmed yet (Salesforce + Slack), worth $700 a month in total; counting only confirmed requirements, 29 of 90 integrations force an upgrade instead of 29. Usage-based charges (Zapier tasks, Make credits, API overages) aren't included.
+**Limitations.** HubSpot Professional is modeled as Smart CRM Professional ($50 per seat a month, $45 on annual billing), the cheapest subscription that unlocks the Salesforce connector and the Asana workflow action; other Professional Hubs cost more. Make Core's $10.59 monthly price comes from third-party pricing reviews, because make.com blocks automated checks. Salesforce's baseline includes the $25/user API add-on that Professional needs. Stripe has no plan fee, so its baseline is $0. 0 integrations include an upgrade that rests on a plan requirement we haven't confirmed yet (), worth $0 a month in total; counting only confirmed requirements, 29 of 90 integrations force an upgrade instead of 29. Usage-based charges (Zapier tasks, Make credits, API overages) aren't included.
 
 **Why the headline is split.** Integrations that force a plan upgrade and those that only need a connector differ by an order of magnitude, so a single median across both swings between the two groups whenever one row changes. The figures are therefore reported per group: the range covers the middle half of the integrations in each group.
 
@@ -598,6 +598,7 @@ Official vendor documentation index
 Every change to our pricing data and cost models is logged here with a
 date.
 
+- **Dec 21, 2026 — How-to-connect guides reach 80 of 90 integrations.** Twenty more pair pages now open with the verified how-to-connect guide, taking the total to 80 of 90. Re-reading the vendor docs corrected several claims: Intercom + Stripe is mostly one-way with create/lookup write-backs, not full two-way sync; ClickUp + Notion has native previews and search in both directions but syncs no records; HubSpot custom-object sync with Salesforce is Enterprise only; Asana's native Mailchimp app was deprecated in April 2026; and Salesforce + Slack has two native layers with different edition gates. Where a plan gate, billing basis or price could not be confirmed from the vendor's own pages — ActiveCampaign contact pricing and Intercom seat prices among them — the page now says so instead of presenting the modelled plan as settled.
 - **Dec 21, 2026 — How-to-connect guides for 20 more integrations.** Twenty more pair pages now open with the verified how-to-connect guide, taking the total to 60 of 90. Re-reading the vendor docs corrected several sync claims: ActiveCampaign + Pipedrive is two separate one-way options, not continuous two-way sync; Pipedrive + Intercom and Intercom + Mailchimp are one-way with a display or unsubscribe return path; Salesforce + Stripe billing sync runs one way, with the reverse built in Flow; and HubSpot + Calendly setup steps were updated to Calendly's current flow. Where a plan gate or price could not be confirmed from the vendor's own pages, the page now says so instead of presenting the modelled plan as settled.
 - **Dec 20, 2026 — How-to-connect guides for the next 20 integrations.** The next 20 pair pages by readership now open with the same verified how-to-connect guide as the first 20. Re-reading the vendor docs corrected several routes: Pipedrive + Calendly syncs natively through Outfunnel by Pipedrive, so no Make fee is needed ($270.59 → $260 a month for 10 seats); Salesforce + Mailchimp's native app is legacy-only, so new setups are modelled through Beaufort 12 from $25 a month ($1,270 → $1,295); Pipedrive + Xero runs through the Cloudify Marketplace app ($177.59 → $193.59); Intercom Essential is $29 a seat, not $39, so Slack + Intercom and Intercom + HubSpot drop from $390 to $290; HubSpot + Airtable's $200 total does not include the paid Data Hub Starter subscription its sync needs to activate; and the Monday + QuickBooks and ClickUp + Salesforce pages now disclose their native routes alongside the cheaper Make model.
 - **Dec 19, 2026 — Versus-cost pages: choosing one tool instead of connecting both.** Four new pages price the choice itself at 5, 10 and 25 seats: HubSpot vs Salesforce, Asana vs Monday.com, QuickBooks vs Xero and ClickUp vs Monday.com, with the hidden costs (API add-ons, seat buckets, automation caps, user-count cliffs) that decide each one. Verifying their prices on the vendors' own pages corrected two stale price lists: QuickBooks Essentials is $85 a month, not $75, and Plus is $140, not $115 (Advanced $340 added); Salesforce Enterprise (now sold as Core) is $195/user/month, not $165, and Unlimited (now Advanced) is $395, not $330, which moves Salesforce + Slack to $2,037.50 a month for 10 seats.
