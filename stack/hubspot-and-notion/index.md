@@ -9,17 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / HubSpot + Notion 
 
-HubSpot's own Notion data sync shares records between Notion and HubSpot both ways, but its Marketplace listing says activating a sync with Notion requires a paid Data Hub Starter subscription. Requires HubSpot on the 'Starter' plan and Notion on the 'Plus' plan.
+HubSpot's own Notion data-sync app links a Notion database to a HubSpot object and can sync two-way or one-way, but activating a sync requires a paid Data Hub Starter subscription specifically, not just any Starter plan, and the $20/seat modelled here is unverified against that SKU. The listing requires a Notion subscription without naming a tier, so Notion Plus is modelled rather than vendor-confirmed. Requires HubSpot on the 'Starter' plan and Notion on the 'Plus' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 20, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the HubSpot + Notion integration works
+## How to connect HubSpot and Notion
 
-**Does HubSpot integrate with Notion?** Yes. HubSpot builds a Notion data sync app, but its Marketplace listing says activating a sync with Notion requires Data Hub Starter, and the app needs a Notion subscription.
+**Does HubSpot integrate with Notion?** Yes — HubSpot builds a Notion data-sync app. It links a Notion database to a HubSpot object and can sync two-way (HubSpot ↔ Notion) or one-way in either direction. The catch is the plan gate: HubSpot's Marketplace listing states that activating a sync with Notion requires Data Hub Starter, and that the app requires a paid Data Hub Starter subscription. So this is not a free-tier connection, even though HubSpot data sync generally exists on free tools for other apps. The listing also requires a Notion subscription, without naming a tier.
 
-When records are created or updated in either app, the change is shared with the other, and existing records sync as soon as you turn it on. On the HubSpot side the listing names contacts, companies, deals, tickets and other objects; on the Notion side it syncs the records in a workspace, and HubSpot recommends a HubSpot object for each Notion database you pick.
-
-[Setup guide: HubSpot Marketplace: Notion (Data Sync) ↗](https://ecosystem.hubspot.com/marketplace/listing/notion-data-sync)
+[Setup guide: HubSpot Marketplace: Notion data sync ↗](https://ecosystem.hubspot.com/marketplace/listing/notion-data-sync)
 
 Diagram of how HubSpot and Notion connect. HubSpot: Starter plan · $200/mo for 10 seats. Notion: Plus plan · $120/mo for 10 seats. Both ways: contacts, companies, deals and database records. Native app, 2-way, no connector fee.
 
@@ -29,16 +27,24 @@ Diagram: how HubSpot and Notion connect, a native app. Drawn from the facts on t
 
 ### How do you set up HubSpot + Notion?
 
-1. Make sure you're a Super Admin or have App Marketplace permissions in HubSpot, and that the account has Data Hub Starter, which Notion's listing says activating the sync needs.
-2. In HubSpot, click the Marketplace icon in the top navigation bar, select HubSpot Marketplace, search for Notion and click Install.
-3. In the dialog box, click Next, log in to your Notion account, review the requested access permissions and click Allow.
-4. Pick the Notion database to sync; HubSpot recommends a HubSpot object for it. Review the field mappings and the sync direction, then turn the sync on.
+1. Confirm you are a Super Admin or have App Marketplace permissions in HubSpot, and that the account has Data Hub Starter.
+2. In HubSpot, click the Marketplace icon in the top navigation, select HubSpot Marketplace, search for Notion, and click Install.
+3. In the dialog, click Next, log in to Notion, review the requested access permissions, and click Allow.
+4. Go to Settings → Integrations → Connected Apps, open the app, and click Set up your sync.
+5. Select the Notion database; HubSpot automatically recommends a HubSpot object for spreadsheet-style apps including Notion. Review or change the recommended object.
+6. Choose the sync direction (bi-directional, only to HubSpot, or only to Notion), review field mappings, set filters and conflict rules, and turn the sync on.
 
-Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync), read Nov 12, 2026.
+Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync), read Dec 20, 2026.
 
-**Limitations:** Activating the sync needs Data Hub Starter; this page models it at HubSpot's Starter price of $20 per seat a month for 10 seats. HubSpot's listing asks for a Notion subscription without naming a plan, so this page uses Notion Plus, the cheapest Notion plan this site prices. Custom field mappings also need Data Hub Starter or above.
+### What syncs between HubSpot and Notion, and its limits
 
-Sources (checked Nov 12, 2026): [HubSpot Marketplace: Notion (Data Sync) ↗](https://ecosystem.hubspot.com/marketplace/listing/notion-data-sync) · [HubSpot: Connect and use HubSpot data sync ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync)
+The listing names HubSpot contacts, companies, deals, tickets, calls, orders, tasks, invoices, notes, products and custom objects against records in a Notion database. Existing records sync when the sync is turned on, then updates sync as they happen; HubSpot checks for changes every five minutes on its side. Matching uses identifiers such as email for contacts and name or domain for companies. This syncs database rows and properties; whether Notion page body content syncs was not verified from the listing, so do not count on page notes moving across.
+
+### What it costs to connect HubSpot and Notion
+
+This page models HubSpot Starter with Notion Plus: $320/mo for 10 seats ($200 + $120), with no connector fee. Treat the HubSpot line as unverified: the required product is Data Hub Starter specifically, and HubSpot's own pricing pages have shown that SKU at figures other than the $20/seat modelled here, so the $200 HubSpot line and the $200 incremental cost need re-verification against Data Hub Starter before relying on them. Notion Plus at $12/seat monthly checks out. Model your own team size in the [HubSpot + Notion integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=notion&seats=10).
+
+Sources (checked Dec 20, 2026): [HubSpot Marketplace: Notion data sync ↗](https://ecosystem.hubspot.com/marketplace/listing/notion-data-sync) · [HubSpot: Connect and use HubSpot data sync ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync) · [HubSpot: Data Hub pricing ↗](https://www.hubspot.com/pricing/data)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -80,7 +86,7 @@ Image: [HubSpot + Notion integration cost summary: $320 a month for 10 seats, $2
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -137,7 +143,7 @@ The HubSpot + Notion connection is native — no third-party middleware subscrip
 
 ### What are the limitations of the HubSpot + Notion integration?
 
-Activating the sync needs Data Hub Starter; this page models it at HubSpot's Starter price of $20 per seat a month for 10 seats. HubSpot's listing asks for a Notion subscription without naming a plan, so this page uses Notion Plus, the cheapest Notion plan this site prices. Custom field mappings also need Data Hub Starter or above.
+Custom field mappings need Data Hub Starter or above — without it you cannot change the mappings. Duplicates and non-unique names can mis-match records, because matching leans on identifiers like email, name and domain. Filters only limit the initial sync; once a record has synced, it keeps syncing. The Notion-side gate is also unclear: the listing requires a Notion subscription but does not say whether Notion Free works, so the Plus plan modelled here is a modelling choice, not a vendor-confirmed minimum.
 
 ## Integrations related to HubSpot + Notion
 
@@ -152,7 +158,7 @@ More integrations for the same two tools, each with its connection type and what
 
 HubSpot + Notion is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

@@ -9,17 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Pipedrive + Salesforce Sales Cloud 
 
-Pipedrive and Salesforce don't build an integration with each other; Make Core connects them through both APIs, and Salesforce Professional needs its paid API add-on for that. Requires Pipedrive on the 'Lite' plan and Salesforce Sales Cloud on the 'Professional' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+Neither vendor builds a connector for the other, so Make bridges both APIs one scenario at a time. Salesforce now headlines the modelled tier as Pro Suite, its $100/user price and Pipedrive Lite at $14/seat are annual-billing rates, and the tier needs the paid $25/user/mo Web Services API add-on, which is the real hidden cost inside the total. Requires Pipedrive on the 'Lite' plan and Salesforce Sales Cloud on the 'Professional' plan. Route it through Make ($10.59/mo).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 4, 2026 · Prices checked · Nov 3, 2026 (Pipedrive prices: from an indexed copy of its pricing page; Salesforce prices: Oct 17, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Nov 3, 2026 (Pipedrive prices: from an indexed copy of its pricing page; Salesforce prices: Oct 17, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 20, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Pipedrive + Salesforce Sales Cloud integration works
+## How to connect Pipedrive and Salesforce Sales Cloud
 
-**Does Pipedrive integrate with Salesforce Sales Cloud?** Not natively. Pipedrive and Salesforce don't build an integration with each other, but Make or Zapier connects them through both tools' APIs; Salesforce Professional needs its paid API add-on for that.
+**Does Pipedrive integrate with Salesforce Sales Cloud?** No native integration: neither Pipedrive nor Salesforce builds a connector for the other. Make, or a similar middleware tool, bridges both APIs — for example, a new Pipedrive deal or person creates a Salesforce lead, contact or opportunity. Each scenario runs one way, so keeping both CRMs in step needs one scenario per direction, plus your own deduplication and stage mapping. The expensive part is not Make; it is Salesforce API access, which the modelled Salesforce tier only gets through a paid add-on that is easy to miss when comparing the two CRMs.
 
-A Make scenario watches one CRM and acts in the other, for example creating a Salesforce lead or contact when a deal or person is added in Pipedrive. Each scenario runs one way, so keeping both sides in step needs one scenario per direction.
-
-[Setup guide: Make: Salesforce app ↗](https://apps.make.com/salesforce)
+[Setup guide: Make: Salesforce and Pipedrive integration ↗](https://www.make.com/integrations/salesforce/pipedrive)
 
 Diagram of how Pipedrive and Salesforce Sales Cloud connect. Pipedrive: Lite plan · $140/mo for 10 seats. Salesforce Sales Cloud: Professional + API add-on · $1,250/mo for 10 seats. Pipedrive sends a trigger (deal or person added) to Make Core ($10.59/mo), which performs an action in Salesforce Sales Cloud (create a lead or contact). Each automation runs one way.
 
@@ -29,15 +27,23 @@ Diagram: how Pipedrive and Salesforce Sales Cloud connect, through Make Core, sh
 
 ### How do you set up Pipedrive + Salesforce Sales Cloud?
 
-1. Make sure your Salesforce org has API access: Enterprise or Unlimited include it, Professional needs the API add-on.
-2. In Make, create a scenario, add a Salesforce module and click Create a connection. Choose the connection type, say whether it's a Salesforce sandbox and click Save. Connect your Pipedrive account the same way.
-3. Pick a trigger in one tool and an action in the other, map the fields and turn the scenario on.
+1. Confirm Salesforce API access first: higher editions include it, while the Professional tier needs the paid Web Services API add-on. Without API access the Make connection cannot work.
+2. In Make, create a scenario and add a Salesforce module; click Create a connection, choose the connection type, indicate production or sandbox, save, and authorize. This Make click-path is modelled from the integration listing rather than verified step by step.
+3. Add a Pipedrive CRM module and connect Pipedrive the same way, by OAuth or API token.
+4. Pick the trigger in the source CRM, for example a new or updated Pipedrive deal, and the action in the other CRM, then map fields and add a search step so existing records update instead of duplicating.
+5. Test with Run once, check the record in the destination CRM, then activate. Repeat mirrored for the reverse direction if you need both ways.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/salesforce), read Nov 10, 2026.
+Steps follow [Make's setup guide ↗](https://www.make.com/integrations/salesforce/pipedrive), read Dec 20, 2026.
 
-**Limitations:** This calculator models Salesforce Professional with the $25/user API add-on; Enterprise includes API access without it. Pipedrive's API is available on every plan, with rate limits that rise with the plan. Real usage can push Make onto a bigger plan.
+### What syncs between Pipedrive and Salesforce Sales Cloud, and its limits
 
-Sources (checked Nov 4, 2026; setup guide read again for the steps on Nov 10, 2026): [Make: Salesforce app ↗](https://apps.make.com/salesforce) · [Salesforce developers: Supported editions ↗](https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-compatible-editions.html) · [Pipedrive developers: Rate limiting ↗](https://pipedrive.readme.io/docs/core-api-concepts-rate-limiting)
+Whatever you map moves: persons and contacts, organizations and accounts, deals and opportunities, leads and activities can all be carried across by a scenario. There is no automatic two-way sync, conflict resolution or stage mapping — you design the trigger, the action, the field mapping and the search step that updates an existing record instead of duplicating it. Pipedrive API rate limits rise with plan, and Make usage billing grows with volume, so a busy two-CRM setup costs more than the base Make plan.
+
+### What it costs to connect Pipedrive and Salesforce Sales Cloud
+
+This page models Pipedrive Lite with Salesforce Professional through Make Core: $1,400.59/mo for 10 seats. The real hidden cost is the Salesforce API add-on, $25/user/mo or $250/mo at 10 users, buried inside the $1,250 Salesforce line — the $10.59 incremental figure is only Make. Billing bases are mixed: Pipedrive Lite at $14/seat and Salesforce at $100/user are annual-billing prices, not monthly, and Salesforce now calls the tier Pro Suite. Model your own team size in the [Pipedrive + Salesforce Sales Cloud integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=salesforce&seats=10).
+
+Sources (checked Dec 20, 2026): [Make: Salesforce and Pipedrive integration ↗](https://www.make.com/integrations/salesforce/pipedrive) · [Salesforce: Sales Cloud pricing ↗](https://www.salesforce.com/sales/cloud/?bc=SOC&d=cta-body-promo-8)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -78,7 +84,7 @@ Image: [Pipedrive + Salesforce Sales Cloud integration cost summary: $1,400.59 a
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Last checked: Nov 4, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 20, 2026; prices: Nov 3, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -135,7 +141,7 @@ The Pipedrive + Salesforce Sales Cloud connection runs through middleware: neith
 
 ### What are the limitations of the Pipedrive + Salesforce Sales Cloud integration?
 
-This calculator models Salesforce Professional with the $25/user API add-on; Enterprise includes API access without it. Pipedrive's API is available on every plan, with rate limits that rise with the plan. Real usage can push Make onto a bigger plan.
+Salesforce API access is the hard gate: the modelled Professional tier needs the paid Web Services API add-on, and without API access the Make connection cannot work at all. Salesforce Change Data Capture is not on Professional, so change detection runs through the REST API and polling. Plan naming has also moved: Salesforce now headlines this tier as Pro Suite, and which of the renamed tiers include API access by default is unverified, so check your edition before building scenarios around it.
 
 ## Integrations related to Pipedrive + Salesforce Sales Cloud
 
@@ -150,7 +156,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Pipedrive + Salesforce Sales Cloud is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Last checked: Nov 4, 2026 (exceptions listed at the top)
+Requirements checked: Dec 20, 2026; prices: Nov 3, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

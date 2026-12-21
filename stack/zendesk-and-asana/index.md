@@ -9,19 +9,17 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Zendesk + Asana 
 
-Asana's own Zendesk integration lets agents create or link Asana tasks from a ticket and see the task's status and owner in Zendesk, while Asana shows the ticket's details; Asana says it's available to customers of both tools. Requires Zendesk on the 'Suite Team' plan and Asana on the 'Starter' plan.
+Asana's integration lets agents create or link Asana tasks from a Zendesk ticket, with task status and owner visible in Zendesk and ticket title, number and assignee visible in Asana — two-way visibility, not a full record sync. Asana only requires a Zendesk Support account, so Suite Team as the minimum is unverified, and its $55/agent price is annual billing. Requires Zendesk on the 'Suite Team' plan and Asana on the 'Starter' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Dec 20, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Zendesk + Asana integration works
+## How to connect Zendesk and Asana
 
-**Does Zendesk integrate with Asana?** Yes. Asana builds a Zendesk integration: agents create Asana tasks, with attachments, or link existing ones from a Zendesk ticket, and the task's status and owner show in Zendesk while the ticket's title, number and assignee show in Asana.
+**Does Zendesk integrate with Asana?** Yes — Asana builds the integration. Agents create Asana tasks, with attachments, or link existing tasks from a Zendesk ticket; the task's status and owner then show in Zendesk, and the ticket's title, number and assignee show in Asana. That makes it a visibility and escalation link between a ticket and a task, not a full record sync. It must be installed on both sides, and in Asana it is enabled per project, so each project that should receive tickets needs its own setup before agents in that project can use it from a ticket.
 
-From a ticket, an agent creates a task or links an existing one. In Asana, a widget on the task shows who owns the ticket, its status and when it was last updated; when the task's assignee, due date or completion status changes in Asana, Zendesk is updated too. Asana rules can also add a comment to the Zendesk ticket automatically.
+[Setup guide: Asana help: Zendesk integration ↗](https://help.asana.com/s/article/zendesk-integration)
 
-[Setup guide: Asana: Zendesk + Asana ↗](https://asana.com/apps/zendesk)
-
-Diagram of how Zendesk and Asana connect. Zendesk: Suite Team plan · $550/mo for 10 seats. Asana: Starter plan · $134.90/mo for 10 seats. Zendesk to Asana: tickets create or link tasks. Asana to Zendesk: task status, assignee and due date. Native app, 2-way, no connector fee.
+Diagram of how Zendesk and Asana connect. Zendesk: Suite Team plan · $550/mo for 10 seats. Asana: Starter plan · $134.90/mo for 10 seats. Zendesk to Asana: tickets create or link tasks. Asana to Zendesk: task status, assignee and due date. Native app, 2-way visibility, no connector fee.
 
 Diagram: how Zendesk and Asana connect, a native app. Drawn from the facts on this page.
 
@@ -29,16 +27,24 @@ Diagram: how Zendesk and Asana connect, a native app. Drawn from the facts on th
 
 ### How do you set up Zendesk + Asana?
 
-1. In Zendesk, open the Asana listing in the Zendesk Marketplace, add it and sign in to Asana.
-2. In Asana, open the project where tickets should go, click Customize in the upper right, scroll to Apps and select + Add app.
-3. Select Zendesk and follow the on-screen instructions to sign in to Zendesk.
-4. Open a ticket in Zendesk and create a new Asana task or link an existing one.
+1. In Asana, open the project where tickets should land, click Customize in the upper right, scroll to Apps, and select + Add app.
+2. Select Zendesk and follow the on-screen instructions to sign in to Zendesk and authorize your Zendesk account in the installation wizard.
+3. In Zendesk, open the Asana listing in the Zendesk Marketplace and click Install, then select your Zendesk account and install.
+4. Open a ticket, open the Apps drawer, find Asana, and click Connect to Asana to authorize and complete installation.
+5. From a ticket, click Create task and fill in the details, picking attachments to carry over, or use Add existing to link a task by name.
+6. Repeat the Asana-side install for each project that should receive Zendesk tickets.
 
-Steps follow [Asana's setup guide ↗](https://asana.com/apps/zendesk), read Nov 12, 2026.
+Steps follow [Asana help's setup guide ↗](https://help.asana.com/s/article/zendesk-integration), read Dec 20, 2026.
 
-**Limitations:** Only the fields Asana lists sync: the task's assignee, due date and completion status go to Zendesk, and the ticket's title, number, owner and status show in Asana. Asana says the integration is available to customers of both tools and names no plan, so this page models each tool's cheapest plan with API access (Asana Starter, Zendesk Suite Team). Zendesk's Marketplace listing couldn't be read for this page.
+### What syncs between Zendesk and Asana, and its limits
 
-Sources (checked Nov 12, 2026): [Asana: Zendesk + Asana ↗](https://asana.com/apps/zendesk) · [Asana: Asana for Zendesk ↗](https://asana.com/inside-asana/asana-for-zendesk)
+From a ticket you create an Asana task, carrying chosen attachments over, or link an existing task by name. After that the visibility runs both ways: task status and owner are visible in Zendesk, and ticket title, number and assignee are visible in Asana. Asana rules can also post an internal comment on the linked ticket, for example when the task completes. Only these listed fields cross over — there is no custom-field sync and no bulk ticket import. It works only with Zendesk Support.
+
+### What it costs to connect Zendesk and Asana
+
+This page models Zendesk Suite Team with Asana Starter: $684.90/mo for 10 seats ($550 + $134.90), with no connector fee, since the Marketplace app itself is free. Asana Starter at $13.49/seat on monthly billing checks out. The Zendesk line needs caution: $55/agent is the annual-billing rate, not monthly billing, and Suite Team as the minimum is unverified because Asana only requires a Zendesk Support account. A cheaper Support plan may cut this total sharply. Model your own team size in the [Zendesk + Asana integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=zendesk&b=asana&seats=10).
+
+Sources (checked Dec 20, 2026): [Asana help: Zendesk integration ↗](https://help.asana.com/s/article/zendesk-integration) · [Zendesk Marketplace: Asana ↗](https://www.zendesk.com/marketplace/apps/support/353312/asana/) · [Asana: Zendesk app ↗](https://asana.com/apps/zendesk)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -53,7 +59,7 @@ Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capab
 
 ## Native vs middleware for Zendesk + Asana
 
-The native connector is the cheapest route here and the only one with 2-way sync. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
+The native connector is the cheapest route here. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
 
 Chart: Zendesk + Asana: monthly cost for 10 seats by route: Native connector $684.90; Make Core route $695.49; Zapier Professional route $714.89
 
@@ -65,7 +71,7 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native Zendesk + Asana connector | Zendesk 'Suite Team' + Asana 'Starter' | $684.90 | 2-way |
+| Native Zendesk + Asana connector | Zendesk 'Suite Team' + Asana 'Starter' | $684.90 | 2-way visibility (create/link tasks; status visible both ways) |
 | Make Core on the cheapest API plans | Zendesk 'Suite Team' + Asana 'Starter' + Make | $695.49 | 1-way per scenario |
 | Zapier Professional on the cheapest API plans | Zendesk 'Suite Team' + Asana 'Starter' + Zapier | $714.89 | 1-way per Zap |
 
@@ -80,7 +86,7 @@ Image: [Zendesk + Asana integration cost summary: $684.90 a month for 10 seats, 
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Plan requirements
 
@@ -104,7 +110,7 @@ Side-by-side spec matrix
 | Spec | Zendesk | Asana |
 | --- | --- | --- |
 | Connection type | Native   Source: [Zendesk docs ↗](https://developer.zendesk.com/) · [Asana docs ↗](https://developers.asana.com/docs) · Verified Nov 12, 2026 | |
-| Data sync direction | 2-way | |
+| Data sync direction | 2-way visibility (create/link tasks; status visible both ways) | |
 | Setup time | Under 1 hour (difficulty 1/5) | |
 | Native integration supported | Yes — official native app/connector | |
 | API available (distinct from native app) | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Zendesk API docs ↗](https://developer.zendesk.com/) · Verified Oct 17, 2026 | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Asana API docs ↗](https://developers.asana.com/docs) · Verified Oct 17, 2026 |
@@ -133,7 +139,7 @@ The Zendesk + Asana connection is native — no third-party middleware subscript
 
 ### What are the limitations of the Zendesk + Asana integration?
 
-Only the fields Asana lists sync: the task's assignee, due date and completion status go to Zendesk, and the ticket's title, number, owner and status show in Asana. Asana says the integration is available to customers of both tools and names no plan, so this page models each tool's cheapest plan with API access (Asana Starter, Zendesk Suite Team). Zendesk's Marketplace listing couldn't be read for this page.
+Call this two-way visibility, not two-way sync: records do not mirror each other, and only the fields Asana lists are shown across the link. The Zendesk plan gate is unverified — Asana requires a Zendesk Support account and names no Suite tier, and the Marketplace listing says it works with Support, so whether the modelled Suite Team plan is really required, or standalone Support Team installs fine, is unconfirmed. Asana's minimum is clearer: the integration is available on Starter and above, so a paid Asana plan is needed.
 
 ## Integrations related to Zendesk + Asana
 
@@ -148,7 +154,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Zendesk + Asana is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

@@ -11,15 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 There's no native Xero–Slack app: Xero's App Store shows third-party apps for Slack, such as Approveit, and Make Core can post a Slack message when a Xero invoice is created or updated. Requires Xero on the 'Early' plan and Slack on the 'Free' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 20, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Xero + Slack integration works
+## How to connect Xero and Slack
 
-**Does Xero integrate with Slack?** Not natively. Searching Xero's App Store for Slack shows third-party apps such as Approveit, which handles approvals from Slack. Make or Zapier can connect the two, for example to post a Slack message for each new Xero invoice.
+**Does Xero integrate with Slack?** There is no native Xero–Slack app from either vendor. Xero's App Store lists third-party Slack apps such as Approveit, which handles approvals from Slack, but the general-purpose route modelled here is middleware: a Make scenario watches Xero — for example, for new or updated invoices — and posts a message to a Slack channel with the contact, amount due, due date and status. Each scenario runs one way, so sending anything back from Slack into Xero needs a second scenario. Slack's Free plan is enough for the modelled route, subject to its app and history limits below.
 
-A Make scenario watches Xero, for example for new or updated invoices, and sends a message to a Slack channel with the invoice details. Each scenario runs one way; a scenario in the other direction could create a Xero record from a Slack message.
-
-[Setup guide: Make: Xero app ↗](https://apps.make.com/xero)
+[Setup guide: Xero App Store: Approveit ↗](https://apps.xero.com/id/collection/purchase-order-management-software/app/approveit)
 
 Diagram of how Xero and Slack connect. Xero: Early plan · $27/mo for 10 seats. Slack: Free plan · $0/mo for 10 seats. Xero sends a trigger (new or updated invoice) to Make Core ($10.59/mo), which performs an action in Slack (post a message). Each automation runs one way.
 
@@ -29,17 +27,23 @@ Diagram: how Xero and Slack connect, through Make Core, shown with the example a
 
 ### How do you set up Xero + Slack?
 
-1. Log in to Make, create a scenario and add the Xero module Watch Invoices as the trigger.
-2. Connect Xero: click Create a connection, click Save and sign in to Xero if prompted. If the module has an instant tag, click Create a webhook first.
-3. Add a Slack module that sends a message to a channel. Connect Slack: click Create a connection and, if asked, choose the Slack (user) or Slack (bot) connection type, then sign in.
-4. Write the message with values from the Xero invoice.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. In Make, create a scenario and add the Xero Watch Invoices module as the trigger.
+2. Connect Xero: click Create a connection, save, and sign in to Xero, choosing the organisation whose invoices you want to watch. If the module is tagged instant, create the webhook first.
+3. Add a Slack module that sends a message to a channel. Connect Slack via Create a connection, choosing the Slack (user) or Slack (bot) connection type if asked, then sign in.
+4. Write the message template, mapping values from the Xero invoice: contact, amount due, due date and status.
+5. Click Run once to test with a real invoice, then switch the scenario ON. Scheduled scenarios check every 15 minutes by default; change the interval on the scenario toolbar if needed.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/xero), read Nov 12, 2026.
+Steps follow [Make's setup guide ↗](https://apps.make.com/xero), read Dec 20, 2026.
 
-**Limitations:** Each Make scenario runs one way. Make's Slack guide notes that Slack Watch modules only work with user connections, and that workspace owners can stop members from connecting apps that aren't in the Slack Marketplace, which Make isn't; ask an owner to allow it if the connection is blocked.
+### What syncs between Xero and Slack, and its limits
 
-Sources (checked Nov 12, 2026): [Xero App Store: apps for Slack ↗](https://apps.xero.com/us/search?q=slack) · [Make: Xero app ↗](https://apps.make.com/xero) · [Make: Slack app ↗](https://apps.make.com/slack) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+Only what you build moves: one Xero trigger event, such as an invoice being created or updated, runs one Slack action, typically posting a templated message to a channel you choose. You map the invoice fields into the message yourself, and nothing syncs back into Xero automatically. Make's Slack guide notes, per this site's earlier reading, that Slack Watch modules only work with user connections, and a workspace owner can block apps that are not in the Slack Marketplace — Make is not listed there, so an owner may need to allow the connection first.
+
+### What it costs to connect Xero and Slack
+
+This page models Xero Early at $27/mo plus Slack Free at $0 plus Make Core at $10.59/mo, a total of $37.59/mo, with the $10.59 Make fee as the incremental cost. Xero's pages confirm Early is usually $27/mo in USD, with a promotional price currently shown; the list price is the basis used here. Third-party Xero App Store apps such as Approveit are priced separately and are not in this total. Model your own team size in the [Xero + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=xero&b=slack&seats=10).
+
+Sources (checked Dec 20, 2026): [Xero App Store: Approveit ↗](https://apps.xero.com/id/collection/purchase-order-management-software/app/approveit) · [Xero: Accounting software features ↗](https://www.xero.com/us/accounting-software/all-features/) · [Slack: Pricing ↗](https://slack.com/intl/en-in/pricing) · [Make: Xero app ↗](https://apps.make.com/xero)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -79,7 +83,7 @@ Image: [Xero + Slack integration cost summary: $37.59 a month for 10 seats, $10.
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -136,7 +140,7 @@ The Xero + Slack connection runs through middleware: neither vendor offers a nat
 
 ### What are the limitations of the Xero + Slack integration?
 
-Each Make scenario runs one way. Make's Slack guide notes that Slack Watch modules only work with user connections, and that workspace owners can stop members from connecting apps that aren't in the Slack Marketplace, which Make isn't; ask an owner to allow it if the connection is blocked.
+Slack's Free plan allows up to 10 app integrations and 90 days of message history, so older invoice alerts stop being searchable. A scenario checking every 15 minutes makes about 2,880 trigger checks a month, which exceeds Make's free 1,000 credits and is why this page models paid Make Core; whether an instant webhook trigger could fit Make Free is unverified. Make's own app documentation could not be read afresh on Dec 20, 2026, so the module names and click-paths in the setup steps rest on this site's Nov 12, 2026 reading.
 
 ## Integrations related to Xero + Slack
 
@@ -151,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Xero + Slack is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

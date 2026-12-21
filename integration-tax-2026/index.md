@@ -19,7 +19,7 @@ Integrations with a hidden cost
 
 54 of 90
 
-29 force a plan upgrade (27 on confirmed requirements); 25 only need a connector
+29 force a plan upgrade (29 on confirmed requirements); 25 only need a connector
 
 When a plan upgrade is forced
 
@@ -113,9 +113,9 @@ Number of integrations in which each tool requires a plan above its cheapest pla
 
 [HubSpot](https://stackcostmatrix.com/hubspot-integrations-cost/)4 · median +$350/mo
 
-[Mailchimp](https://stackcostmatrix.com/mailchimp-integrations-cost/)3 · median +$13/mo · 1 unconfirmed
+[Mailchimp](https://stackcostmatrix.com/mailchimp-integrations-cost/)3 · median +$13/mo
 
-[Pipedrive](https://stackcostmatrix.com/pipedrive-integrations-cost/)3 · median +$250/mo · 1 unconfirmed
+[Pipedrive](https://stackcostmatrix.com/pipedrive-integrations-cost/)3 · median +$250/mo
 
 [ActiveCampaign](https://stackcostmatrix.com/activecampaign-integrations-cost/)3 · median +$34/mo
 
@@ -129,7 +129,7 @@ Number of integrations in which each tool requires a plan above its cheapest pla
 
 [Notion](https://stackcostmatrix.com/notion-integrations-cost/)1 · median +$120/mo
 
-[ClickUp](https://stackcostmatrix.com/clickup-integrations-cost/)1 · median +$120/mo · 1 unconfirmed
+[ClickUp](https://stackcostmatrix.com/clickup-integrations-cost/)1 · median +$120/mo
 
 ## When middleware beats native
 
@@ -165,10 +165,10 @@ All 90 integrations
 | [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/) | Native | $540.00 | $0.00 | **$540.00** | $6,480.00 | Confirmed |
 | [HubSpot + Asana](https://stackcostmatrix.com/stack/hubspot-and-asana/) | Native | $500.00 | $0.00 | **$500.00** | $6,000.00 | Confirmed |
 | [HubSpot + Salesforce](https://stackcostmatrix.com/stack/hubspot-and-salesforce/) | Native | $500.00 | $0.00 | **$500.00** | $6,000.00 | Confirmed |
-| [Mailchimp + Airtable](https://stackcostmatrix.com/stack/mailchimp-and-airtable/) | Middleware | $253.00 | $10.59 | **$263.59** | $3,163.08 | Mailchimp plan unconfirmed |
+| [Mailchimp + Airtable](https://stackcostmatrix.com/stack/mailchimp-and-airtable/) | Middleware | $253.00 | $10.59 | **$263.59** | $3,163.08 | Confirmed |
 | [Airtable + QuickBooks](https://stackcostmatrix.com/stack/airtable-and-quickbooks/) | Middleware | $240.00 | $10.59 | **$250.59** | $3,007.08 | Confirmed |
 | [Airtable + Stripe](https://stackcostmatrix.com/stack/airtable-and-stripe/) | Middleware | $240.00 | $10.59 | **$250.59** | $3,007.08 | Confirmed |
-| [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/) | Native | $250.00 | $0.00 | **$250.00** | $3,000.00 | Pipedrive plan unconfirmed |
+| [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/) | Native | $250.00 | $0.00 | **$250.00** | $3,000.00 | Confirmed |
 | [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/) | Native | $250.00 | $0.00 | **$250.00** | $3,000.00 | Confirmed |
 | [Pipedrive + Slack](https://stackcostmatrix.com/stack/pipedrive-and-slack/) | Native | $250.00 | $0.00 | **$250.00** | $3,000.00 | Confirmed |
 | [HubSpot + Airtable](https://stackcostmatrix.com/stack/hubspot-and-airtable/) | Native | $200.00 | $0.00 | **$200.00** | $2,400.00 | Confirmed |
@@ -179,7 +179,7 @@ All 90 integrations
 | [Notion + Calendly](https://stackcostmatrix.com/stack/notion-and-calendly/) | Middleware | $120.00 | $10.59 | **$130.59** | $1,567.08 | Confirmed |
 | [Asana + Notion](https://stackcostmatrix.com/stack/asana-and-notion/) | Native | $120.00 | $0.00 | **$120.00** | $1,440.00 | Confirmed |
 | [HubSpot + Calendly](https://stackcostmatrix.com/stack/hubspot-and-calendly/) | Native | $120.00 | $0.00 | **$120.00** | $1,440.00 | Confirmed |
-| [HubSpot + ClickUp](https://stackcostmatrix.com/stack/hubspot-and-clickup/) | Native | $120.00 | $0.00 | **$120.00** | $1,440.00 | ClickUp plan unconfirmed |
+| [HubSpot + ClickUp](https://stackcostmatrix.com/stack/hubspot-and-clickup/) | Native | $120.00 | $0.00 | **$120.00** | $1,440.00 | Confirmed |
 | [Mailchimp + Calendly](https://stackcostmatrix.com/stack/mailchimp-and-calendly/) | Native | $120.00 | $0.00 | **$120.00** | $1,440.00 | Confirmed |
 | [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/) | Native | $120.00 | $0.00 | **$120.00** | $1,440.00 | Confirmed |
 | [Stripe + Calendly](https://stackcostmatrix.com/stack/stripe-and-calendly/) | Native | $120.00 | $0.00 | **$120.00** | $1,440.00 | Confirmed |
@@ -238,7 +238,7 @@ All 90 integrations
 | [Pipedrive + QuickBooks](https://stackcostmatrix.com/stack/pipedrive-and-quickbooks/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [QuickBooks + Mailchimp](https://stackcostmatrix.com/stack/quickbooks-and-mailchimp/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
-| [Salesforce + Stripe](https://stackcostmatrix.com/stack/salesforce-and-stripe/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Salesforce edition unconfirmed |
+| [Salesforce + Stripe](https://stackcostmatrix.com/stack/salesforce-and-stripe/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [Salesforce + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [Slack + Airtable](https://stackcostmatrix.com/stack/slack-and-airtable/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
 | [Slack + Calendly](https://stackcostmatrix.com/stack/slack-and-calendly/) | Native | $0.00 | $0.00 | **$0.00** | $0.00 | Confirmed |
@@ -255,7 +255,7 @@ All 90 integrations
 
 **Baseline plans** (cheapest plan with API access, 10 seats): ActiveCampaign Starter ($15/mo); Airtable Free ($0/mo); Asana Starter ($134.90/mo); Calendly Free ($0/mo); ClickUp Free ($0/mo); Freshdesk Growth ($230/mo); HubSpot Free ($0/mo); Intercom Essential ($290/mo); Mailchimp Free ($0/mo); Monday.com Standard ($140/mo); Notion Plus ($120/mo); Pipedrive Lite ($140/mo); QuickBooks Simple Start ($38/mo); Salesforce Professional ($1,250/mo); Slack Free ($0/mo); Stripe Standard ($0/mo); Xero Early ($27/mo); Zendesk Suite Team ($550/mo).
 
-**Limitations.** HubSpot Professional is modeled as Smart CRM Professional ($50 per seat a month, $45 on annual billing), the cheapest subscription that unlocks the Salesforce connector and the Asana workflow action; other Professional Hubs cost more. Make Core's $10.59 monthly price comes from third-party pricing reviews, because make.com blocks automated checks. Salesforce's baseline includes the $25/user API add-on that Professional needs. Stripe has no plan fee, so its baseline is $0. 4 integrations include an upgrade that rests on a plan requirement we haven't confirmed yet (Salesforce + Slack, Mailchimp + Airtable, ActiveCampaign + Pipedrive, HubSpot + ClickUp), worth $1,083 a month in total; counting only confirmed requirements, 27 of 90 integrations force an upgrade instead of 29. Usage-based charges (Zapier tasks, Make credits, API overages) aren't included.
+**Limitations.** HubSpot Professional is modeled as Smart CRM Professional ($50 per seat a month, $45 on annual billing), the cheapest subscription that unlocks the Salesforce connector and the Asana workflow action; other Professional Hubs cost more. Make Core's $10.59 monthly price comes from third-party pricing reviews, because make.com blocks automated checks. Salesforce's baseline includes the $25/user API add-on that Professional needs. Stripe has no plan fee, so its baseline is $0. 1 integrations include an upgrade that rests on a plan requirement we haven't confirmed yet (Salesforce + Slack), worth $700 a month in total; counting only confirmed requirements, 29 of 90 integrations force an upgrade instead of 29. Usage-based charges (Zapier tasks, Make credits, API overages) aren't included.
 
 **Why the headline is split.** Integrations that force a plan upgrade and those that only need a connector differ by an order of magnitude, so a single median across both swings between the two groups whenever one row changes. The figures are therefore reported per group: the range covers the middle half of the integrations in each group.
 

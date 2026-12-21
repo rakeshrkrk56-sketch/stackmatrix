@@ -9,19 +9,17 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Pipedrive + Intercom 
 
-Intercom's own Pipedrive app creates Pipedrive deals from a lead's profile, syncs later conversations to the matching Pipedrive person and shows deal details in the inbox. Requires Pipedrive on the 'Lite' plan and Intercom on the 'Essential' plan.
+Intercom's own Pipedrive app (free on Pipedrive's Marketplace) creates Pipedrive deals from a lead's profile and syncs later conversations to the matching Pipedrive person; deal details shown back in the Intercom inbox are display-only, so this is not a true two-way sync. No vendor plan gate is named, so the cheapest plans are modelled. Requires Pipedrive on the 'Lite' plan and Intercom on the 'Essential' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Dec 20, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Pipedrive + Intercom integration works
+## How to connect Pipedrive and Intercom
 
-**Does Pipedrive integrate with Intercom?** Yes. Intercom makes a Pipedrive app: install it from Intercom's App Store and connect Pipedrive, and you can create deals while you chat and sync conversations into Pipedrive.
+**Does Pipedrive integrate with Intercom?** Yes. Intercom's own Pipedrive app lets you create a Pipedrive deal from a lead's or user's profile while you chat, view deal details in the Intercom inbox, and sync later conversations into Pipedrive. It is free on Pipedrive's Marketplace (price $0) and can be installed from either the Intercom App Store or the Pipedrive Marketplace. It is not a true two-way sync, though: writes go from Intercom to Pipedrive, and what comes back is display-only deal information in the inbox, not Pipedrive edits updating Intercom records or keeping the two tools' fields continuously matched in both directions.
 
-Clicking Create Deal in a lead's or user's profile creates a deal in the first stage of your default pipeline, with the lead's name and email. From then on, conversations sync to the matching Pipedrive person, and to the deal when it was created from the inbox, as done activities whose transcript updates when someone replies and when the conversation closes.
+[Setup guide: Intercom help: Pipedrive app ↗](https://www.intercom.com/help/en/articles/2535853-pipedrive-app)
 
-[Setup guide: Intercom: Pipedrive app ↗](https://www.intercom.com/help/en/articles/2535853-pipedrive-app)
-
-Diagram of how Pipedrive and Intercom connect. Pipedrive: Lite plan · $140/mo for 10 seats. Intercom: Essential plan · $290/mo for 10 seats. Intercom to Pipedrive: deals and conversations. Pipedrive to Intercom: deal details in the inbox. Native app, 2-way, no connector fee.
+Diagram of how Pipedrive and Intercom connect. Pipedrive: Lite plan · $140/mo for 10 seats. Intercom: Essential plan · $290/mo for 10 seats. Intercom to Pipedrive: deals and conversations. Pipedrive to Intercom: deal details in the inbox. Native app, 1-way, no connector fee.
 
 Diagram: how Pipedrive and Intercom connect, a native app. Drawn from the facts on this page.
 
@@ -29,15 +27,23 @@ Diagram: how Pipedrive and Intercom connect, a native app. Drawn from the facts 
 
 ### How do you set up Pipedrive + Intercom?
 
-1. In Intercom, go to the App Store, click the Pipedrive app and click Install now.
-2. Connect your Pipedrive account to Intercom when asked.
-3. Add the External profiles app to the Inbox, then click Create Deal in a lead's or user's profile.
+1. In Intercom, go to the App Store, click the Pipedrive app, then Install now. Alternatively install from Pipedrive's Marketplace: click install now and authorise access.
+2. Connect and authorise your Pipedrive account when asked.
+3. Add the External profiles add-on to the Inbox — this is required before the Create Deal button appears.
+4. Open a lead or user profile and click Create Deal. The deal lands in the first stage of your default pipeline; if the lead is not yet a Pipedrive person, one is created.
+5. Hover the lead's Pipedrive profile in the inbox to see deal name, stage and status, and check the Deal or Person activity feed in Pipedrive for synced conversation transcripts.
 
-Steps follow [Intercom's setup guide ↗](https://www.intercom.com/help/en/articles/2535853-pipedrive-app), read Nov 12, 2026.
+Steps follow [Intercom help's setup guide ↗](https://www.intercom.com/help/en/articles/2535853-pipedrive-app), read Dec 20, 2026.
 
-**Limitations:** Deals always land in the first stage of your default pipeline, and only the lead's name and email are sent. Conversations sync only if the person exists in Pipedrive with a matching email, and only conversations after you connect; later conversations with people on a deal aren't added to that deal. Intercom's article names no plan requirement, so this page models each tool's cheapest plan.
+### What syncs between Pipedrive and Intercom, and its limits
 
-Sources (checked Nov 12, 2026): [Intercom: Pipedrive app ↗](https://www.intercom.com/help/en/articles/2535853-pipedrive-app)
+Deal creation sends the lead's name and email only, always into the first stage of your default pipeline — there is no pipeline or stage picker and no deal value — and if the lead is not yet a Pipedrive person, one is created. Conversations sync only if the Intercom user exists in Pipedrive with a matching email, and only conversations after connection, with no backfill; a deal is not required for conversation sync. Hovering the lead's Pipedrive profile in the inbox shows the deal name, stage and status.
+
+### What it costs to connect Pipedrive and Intercom
+
+This page models Pipedrive Lite ($140 for 10 seats) plus Intercom Essential ($290 for 10 seats): $430/mo, incremental $0, no middleware, and the app itself is $0. Billing basis conflicts with the page label: Lite $14/seat is an annual-billing rate (monthly billing $24/seat, which alone would add $100/mo), and Dec 2026 readings conflict on whether Intercom's $29/seat is monthly or annual-billing list, so $430 is an annual-billing-style modelled total, not a confirmed month-to-month price. Model your own team size in the [Pipedrive + Intercom integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=intercom&seats=10).
+
+Sources (checked Dec 20, 2026): [Intercom help: Pipedrive app ↗](https://www.intercom.com/help/en/articles/2535853-pipedrive-app) · [Pipedrive Marketplace: Intercom ↗](https://www.pipedrive.com/marketplace/app/intercom/dc268663d92c527d) · [Pipedrive pricing ↗](https://www.pipedrive.com/pricing)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -52,7 +58,7 @@ Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capab
 
 ## Native vs middleware for Pipedrive + Intercom
 
-The native connector is the cheapest route here and the only one with 2-way sync. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
+The native connector is the cheapest route here. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
 
 Chart: Pipedrive + Intercom: monthly cost for 10 seats by route: Native connector $430.00; Make Core route $440.59; Zapier Professional route $459.99
 
@@ -64,7 +70,7 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native Pipedrive + Intercom connector | Pipedrive 'Lite' + Intercom 'Essential' | $430.00 | 2-way |
+| Native Pipedrive + Intercom connector | Pipedrive 'Lite' + Intercom 'Essential' | $430.00 | 1-way (Intercom → Pipedrive) + inbox deal view |
 | Make Core on the cheapest API plans | Pipedrive 'Lite' + Intercom 'Essential' + Make | $440.59 | 1-way per scenario |
 | Zapier Professional on the cheapest API plans | Pipedrive 'Lite' + Intercom 'Essential' + Zapier | $459.99 | 1-way per Zap |
 
@@ -79,7 +85,7 @@ Image: [Pipedrive + Intercom integration cost summary: $430 a month for 10 seats
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Plan requirements
 
@@ -103,7 +109,7 @@ Side-by-side spec matrix
 | Spec | Pipedrive | Intercom |
 | --- | --- | --- |
 | Connection type | Native   Source: [Pipedrive docs ↗](https://developers.pipedrive.com/docs/api/v1) · [Intercom docs ↗](https://developers.intercom.com/) · Verified Nov 12, 2026 | |
-| Data sync direction | 2-way | |
+| Data sync direction | 1-way (Intercom → Pipedrive) + inbox deal view | |
 | Setup time | Under 1 hour (difficulty 1/5) | |
 | Native integration supported | Yes — official native app/connector | |
 | API available (distinct from native app) | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Pipedrive API docs ↗](https://developers.pipedrive.com/docs/api/v1) · Verified Oct 17, 2026 | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Intercom API docs ↗](https://developers.intercom.com/) · Verified Oct 17, 2026 |
@@ -132,7 +138,7 @@ The Pipedrive + Intercom connection is native — no third-party middleware subs
 
 ### What are the limitations of the Pipedrive + Intercom integration?
 
-Deals always land in the first stage of your default pipeline, and only the lead's name and email are sent. Conversations sync only if the person exists in Pipedrive with a matching email, and only conversations after you connect; later conversations with people on a deal aren't added to that deal. Intercom's article names no plan requirement, so this page models each tool's cheapest plan.
+The External profiles add-on must be added to the Inbox before the Create Deal button appears. Neither Intercom's article nor the Marketplace listing names a plan gate, so Pipedrive Lite and Intercom Essential here are cheapest-plan assumptions, not vendor-stated requirements. One point is unverified: whether conversations after a deal is created attach to that deal or only to the person — Intercom's help points to the Deal or Person activity feed, but its detailed sync table was not readable, so this page does not promise deal-level attachment.
 
 ## Integrations related to Pipedrive + Intercom
 
@@ -147,7 +153,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Pipedrive + Intercom is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

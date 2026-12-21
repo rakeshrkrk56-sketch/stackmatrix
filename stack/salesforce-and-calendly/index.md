@@ -11,15 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Calendly's own Salesforce package creates and updates Salesforce records, leads and events by default, as invitees book, cancel or reschedule; it needs Calendly Teams or higher and Salesforce Enterprise edition or higher. Requires Salesforce Sales Cloud on the 'Enterprise' plan and Calendly on the 'Teams' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Dec 20, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Salesforce Sales Cloud + Calendly integration works
+## How to connect Salesforce Sales Cloud and Calendly
 
-**Does Salesforce Sales Cloud integrate with Calendly?** Yes. Calendly builds a Salesforce integration, a package you install in your Salesforce org, but it needs Calendly's Teams plan or higher and Salesforce Enterprise edition or higher. Calendly says an error during installation may mean the org is on Salesforce Group or Professional edition.
+**Does Salesforce Sales Cloud integrate with Calendly?** Yes. Calendly builds a native Salesforce package. As invitees book, cancel or reschedule, it creates and updates Salesforce records, leads and events by default, or any object if you customize it. It also stores routing-form responses and sends each user's Calendly links to their Salesforce user for email merge fields. The gates are the catch: it needs Calendly Teams or higher and Salesforce Enterprise edition or higher, so both tools force an upgrade before the native route works at all, which is why this pair carries one of the larger hidden costs on the site.
 
-As invitees schedule, cancel or reschedule, the package creates and updates Salesforce records: leads and events by default, and any Salesforce object if you customize it. It can also store routing form responses in Salesforce and send each user's Calendly links to their Salesforce user, for merge fields in email templates. Upcoming Calendly events show in the record's open activities, and canceled or rescheduled ones are tracked per invitee.
-
-[Setup guide: Calendly: How to integrate Calendly with Salesforce ↗](https://calendly.com/help/how-to-integrate-calendly-with-salesforce)
+[Setup guide: Calendly Help: How to integrate Calendly with Salesforce ↗](https://calendly.com/help/how-to-integrate-calendly-with-salesforce)
 
 Diagram of how Salesforce Sales Cloud and Calendly connect. Calendly: Teams plan · $200/mo for 10 seats. Salesforce Sales Cloud: Enterprise plan · $1,950/mo for 10 seats. Calendly to Salesforce Sales Cloud: bookings create or update leads and events. Native app, 1-way, no connector fee.
 
@@ -29,17 +27,24 @@ Diagram: how Salesforce Sales Cloud and Calendly connect, a native app. Drawn fr
 
 ### How do you set up Salesforce Sales Cloud + Calendly?
 
-1. Make sure you're a Calendly owner or admin and a Salesforce admin, on Salesforce Enterprise edition or higher.
-2. In Calendly, go to Automations → Integrations & apps, select Salesforce under Sales and CRM, select Connect Salesforce and log in with your Salesforce credentials.
-3. On the Salesforce Integrations page in Calendly, select Install the Calendly package, choose Install for All Users and select Install.
-4. Grant third-party access (select Yes, then Continue), and select Done when the installation finishes.
+1. Confirm the prerequisites: Salesforce Enterprise edition or higher, Salesforce Admin access, and Calendly Teams or Enterprise with owner or admin permissions. A dedicated Salesforce integration user is recommended, and a sandbox test install is supported first.
+2. In Calendly, go to Automations, then Integrations & apps, and under Sales and CRM select Salesforce, then Connect Salesforce, and log in with your Salesforce credentials.
+3. On the Salesforce Integrations page in Calendly, select Install the Calendly package, choose Install for All Users, and click Install.
+4. Grant third-party access by choosing Yes, then Continue, and click Done when the installation completes.
 5. Return to Calendly and select Refresh to complete the connection.
+6. Complete Calendly's package v2 post-install steps, then customize the default behavior as needed, for example which Salesforce objects bookings create or update.
 
-Steps follow [Calendly's setup guide ↗](https://calendly.com/help/how-to-integrate-calendly-with-salesforce), read Nov 12, 2026.
+Steps follow [Calendly Help's setup guide ↗](https://calendly.com/help/how-to-integrate-calendly-with-salesforce), read Dec 20, 2026.
 
-**Limitations:** It needs Calendly Teams or higher and Salesforce Enterprise or higher, so Calendly Standard and Salesforce Group or Professional orgs can't use it. Routing by Salesforce lookup, such as routing to the record owner, is only on Calendly's Enterprise plan. If events stop syncing, Calendly's troubleshooting guide says to check the integration status, the Push New Events to Salesforce switch and the package's Salesforce flows.
+### What syncs between Salesforce Sales Cloud and Calendly, and its limits
 
-Sources (checked Nov 12, 2026): [Calendly: How to integrate Calendly with Salesforce ↗](https://calendly.com/help/how-to-integrate-calendly-with-salesforce) · [Calendly: Troubleshooting Salesforce integration ↗](https://calendly.com/help/troubleshooting-salesforce-integration)
+Data flows one way, Calendly to Salesforce. Upcoming events appear in the record's open activities, canceled and rescheduled events are tracked per invitee, and the activity is reportable inside Salesforce. Routing-form responses are stored with the record, and each user's Calendly links are sent to their Salesforce user so they can be used as email merge fields. Nothing flows back from Salesforce to Calendly through this package; Salesforce-side edits do not change bookings, event types or availability in Calendly at all.
+
+### What it costs to connect Salesforce Sales Cloud and Calendly
+
+This page models Salesforce Enterprise with Calendly Teams: $2,150/mo for 10 seats, with no connector fee, and a $900/mo hidden cost from the forced double upgrade. The cheaper Make alternative on this page assumes Calendly Standard, because the free plan was treated as having no webhooks. Calendly's developer docs now say webhooks and the Scheduling API are on all plans including Free, but whether Make's Calendly triggers work on Free is unverified, so that alternative is not repriced here. Model your own team size in the [Salesforce Sales Cloud + Calendly integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=calendly&seats=10).
+
+Sources (checked Dec 20, 2026): [Calendly Help: How to integrate Calendly with Salesforce ↗](https://calendly.com/help/how-to-integrate-calendly-with-salesforce) · [Calendly Help: How to install and test the Calendly package in your Salesforce sandbox ↗](https://calendly.com/help/how-to-install-and-test-the-calendly-package-in-your-salesforce-sandbox)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -81,7 +86,7 @@ Image: [Salesforce Sales Cloud + Calendly integration cost summary: $2,150 a mon
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -138,7 +143,7 @@ The Salesforce Sales Cloud + Calendly connection is native — no third-party mi
 
 ### What are the limitations of the Salesforce Sales Cloud + Calendly integration?
 
-It needs Calendly Teams or higher and Salesforce Enterprise or higher, so Calendly Standard and Salesforce Group or Professional orgs can't use it. Routing by Salesforce lookup, such as routing to the record owner, is only on Calendly's Enterprise plan. If events stop syncing, Calendly's troubleshooting guide says to check the integration status, the Push New Events to Salesforce switch and the package's Salesforce flows.
+Routing by Salesforce lookup or assignment, for example routing a booking to the record owner, is Calendly Enterprise only, so Teams buyers expecting owner routing will not get it. Install errors typically mean a Group or Professional Salesforce edition, because the web service API the package needs requires Enterprise or higher. Calendly cannot connect a sandbox and production at the same time, although a sandbox test install is supported first. A dedicated Salesforce integration user is recommended for the connection.
 
 ## Integrations related to Salesforce Sales Cloud + Calendly
 
@@ -153,7 +158,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Salesforce Sales Cloud + Calendly is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

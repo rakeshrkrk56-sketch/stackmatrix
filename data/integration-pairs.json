@@ -953,15 +953,23 @@
     "Pipedrive": "Growth"
    },
    "middleware_monthly_usd": 0,
-   "sync_direction": "2-way",
+   "sync_direction": "1-way each way (two separate options; not continuous 2-way)",
    "ten_seat_monthly_cost_usd": 405,
-   "verification": "Integration requirements checked · Nov 3, 2026 (Pipedrive plan unconfirmed) · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page)",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "ActiveCampaign: Use the Pipedrive integration",
+     "title": "ActiveCampaign help: Use the ActiveCampaign Pipedrive integration",
      "url": "https://help.activecampaign.com/hc/en-us/articles/360013357320-Use-the-ActiveCampaign-Pipedrive-integration"
+    },
+    {
+     "title": "ActiveCampaign: Pipedrive integration",
+     "url": "https://www.activecampaign.com/apps/pipedrive-integration"
+    },
+    {
+     "title": "Pipedrive support: Outfunnel sync for ActiveCampaign",
+     "url": "https://support.pipedrive.com/en/article/outfunnel-sync-pipedrive-activecampaign"
     }
    ]
   },
@@ -978,14 +986,22 @@
     "Slack": "Free"
    },
    "middleware_monthly_usd": 0,
-   "sync_direction": "1-way (ActiveCampaign → Slack)",
+   "sync_direction": "2-way via two apps (CXA alerts ActiveCampaign → Slack; Bot writes Slack → ActiveCampaign)",
    "ten_seat_monthly_cost_usd": 49,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "ActiveCampaign: Slack integration",
+     "title": "ActiveCampaign help: Post messages to a Slack channel",
+     "url": "https://help.activecampaign.com/hc/en-us/articles/360013171739-How-to-post-messages-to-a-Slack-channel-with-ActiveCampaign"
+    },
+    {
+     "title": "Slack Marketplace: ActiveCampaign Bot",
+     "url": "https://slack.com/marketplace/A03AZSSSNM6-activecampaign-bot"
+    },
+    {
+     "title": "ActiveCampaign: Slack integration (app directory)",
      "url": "https://www.activecampaign.com/apps/slack"
     }
    ]
@@ -1005,17 +1021,21 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "1-way (Stripe → ActiveCampaign)",
    "ten_seat_monthly_cost_usd": 49,
-   "verification": "Integration requirements checked against official vendor docs · Nov 8, 2026 · Prices checked · Dec 2, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
+    {
+     "title": "ActiveCampaign help: Integrate your Stripe account into ActiveCampaign",
+     "url": "https://help.activecampaign.com/hc/en-us/articles/360016037040-Integrate-your-Stripe-account-into-ActiveCampaign"
+    },
     {
      "title": "ActiveCampaign: Stripe integration (app directory)",
      "url": "https://www.activecampaign.com/apps/stripe"
     },
     {
-     "title": "ActiveCampaign help: Connect your Stripe account",
-     "url": "https://help.activecampaign.com/hc/en-us/articles/360016037040"
+     "title": "ActiveCampaign pricing",
+     "url": "https://www.activecampaign.com/pricing"
     }
    ]
   },
@@ -1662,17 +1682,21 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "1-way (Calendly → HubSpot)",
    "ten_seat_monthly_cost_usd": 120,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "Calendly: Calendly + HubSpot",
-     "url": "https://calendly.com/help/calendly-hubspot"
+     "title": "Calendly Help: Calendly and HubSpot",
+     "url": "https://marketing-dev.calendly.com/help/calendly-hubspot"
     },
     {
-     "title": "HubSpot Marketplace: Calendly",
-     "url": "https://ecosystem.hubspot.com/marketplace/listing/calendly-199720"
+     "title": "Calendly: HubSpot integration",
+     "url": "https://calendly.com/blog/integration-hubspot"
+    },
+    {
+     "title": "Calendly Help: Choose the right Calendly plan for your team",
+     "url": "https://calendly.com/help/choose-the-right-calendly-plan-for-your-team.html"
     }
    ]
   },
@@ -1689,15 +1713,19 @@
     "ClickUp": "Core"
    },
    "middleware_monthly_usd": 0,
-   "sync_direction": "1-way (automation triggers)",
+   "sync_direction": "1-way per automation (both directions buildable)",
    "ten_seat_monthly_cost_usd": 120,
-   "verification": "Integration requirements checked · Nov 3, 2026 (ClickUp plan unconfirmed) · Prices checked · Dec 2, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "HubSpot Marketplace: ClickUp",
-     "url": "https://ecosystem.hubspot.com/marketplace/listing/clickup"
+     "title": "ClickUp help: HubSpot integration",
+     "url": "https://help.clickup.com/hc/en-us/articles/7925934313111-HubSpot-integration"
+    },
+    {
+     "title": "ClickUp help: Automations feature availability and limits",
+     "url": "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits"
     }
    ]
   },
@@ -1782,17 +1810,21 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "2-way",
    "ten_seat_monthly_cost_usd": 320,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "HubSpot Marketplace: Notion (Data Sync)",
+     "title": "HubSpot Marketplace: Notion data sync",
      "url": "https://ecosystem.hubspot.com/marketplace/listing/notion-data-sync"
     },
     {
      "title": "HubSpot: Connect and use HubSpot data sync",
      "url": "https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync"
+    },
+    {
+     "title": "HubSpot: Data Hub pricing",
+     "url": "https://www.hubspot.com/pricing/data"
     }
    ]
   },
@@ -1810,15 +1842,23 @@
    },
    "middleware_monthly_usd": 10.59,
    "middleware_annual_billing_usd_per_month": 9,
-   "sync_direction": "1-way (trigger → action)",
+   "sync_direction": "1-way per automation (both directions buildable)",
    "ten_seat_monthly_cost_usd": 150.59,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "HubSpot: Supported apps for Smart Transfer",
+     "title": "HubSpot Knowledge Base: Transfer data from other apps using HubSpot Smart Transfer",
+     "url": "https://knowledge.hubspot.com/integrations/transfer-data-from-other-apps-using-hubspot-smart-transfer"
+    },
+    {
+     "title": "HubSpot Knowledge Base: Supported apps for HubSpot Smart Transfer",
      "url": "https://knowledge.hubspot.com/integrations/supported-apps-for-hubspot-smart-transfer"
+    },
+    {
+     "title": "Make: Pipedrive",
+     "url": "https://apps.make.com/pipedrive"
     }
    ]
   },
@@ -2016,29 +2056,25 @@
    "middleware_annual_billing_usd_per_month": 9,
    "sync_direction": "1-way (trigger → action)",
    "ten_seat_monthly_cost_usd": 315.59,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
      "title": "ActiveCampaign: Intercom integration",
-     "url": "https://www.activecampaign.com/apps/intercom"
+     "url": "https://www.activecampaign.com/apps/intercom-integration"
     },
     {
-     "title": "Make: Intercom app",
-     "url": "https://apps.make.com/intercom"
+     "title": "ActiveCampaign: best customer service software (Zapier route)",
+     "url": "https://www.activecampaign.com/blog/best-customer-service-software"
+    },
+    {
+     "title": "Make: Intercom integration",
+     "url": "https://www.make.com/integrations/intercom"
     },
     {
      "title": "Make: ActiveCampaign app",
      "url": "https://apps.make.com/activecampaign"
-    },
-    {
-     "title": "Make Help: Active and inactive scenarios",
-     "url": "https://help.make.com/active-and-inactive-scenarios"
-    },
-    {
-     "title": "Make Help: Schedule a scenario",
-     "url": "https://help.make.com/schedule-a-scenario"
     }
    ]
   },
@@ -2113,19 +2149,23 @@
     "Mailchimp": "Free"
    },
    "middleware_monthly_usd": 0,
-   "sync_direction": "2-way",
+   "sync_direction": "2-way unsubscribes only; sign-ups 1-way (Intercom → Mailchimp)",
    "ten_seat_monthly_cost_usd": 290,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "Intercom: Mailchimp Subscribe app",
+     "title": "Intercom help: Mailchimp Subscribe app",
      "url": "https://www.intercom.com/help/en/articles/1829462-mailchimp-subscribe-app-capture-new-subscribers"
     },
     {
-     "title": "Intercom: Sync unsubscribed users with the Mailchimp app",
+     "title": "Intercom help: Sync unsubscribed users with the Mailchimp app",
      "url": "https://www.intercom.com/help/en/articles/255-sync-unsubscribed-users-with-the-mailchimp-app"
+    },
+    {
+     "title": "Mailchimp pricing",
+     "url": "https://mailchimp.com/pricing/"
     }
    ]
   },
@@ -2197,31 +2237,19 @@
    },
    "middleware_monthly_usd": 10.59,
    "middleware_annual_billing_usd_per_month": 9,
-   "sync_direction": "1-way (trigger → action)",
+   "sync_direction": "1-way per automation",
    "ten_seat_monthly_cost_usd": 263.59,
-   "verification": "Integration requirements checked · Nov 3, 2026 (Mailchimp plan unconfirmed) · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "Mailchimp: Syncgrip integration",
-     "url": "https://mailchimp.com/integrations/syncgrip/"
-    },
-    {
-     "title": "Mailchimp: Unito integration",
-     "url": "https://mailchimp.com/integrations/unito/"
-    },
-    {
-     "title": "Airtable: Create a webhook",
-     "url": "https://airtable.com/developers/web/api/create-a-webhook"
+     "title": "Make: Airtable and Mailchimp integration",
+     "url": "https://www.make.com/integrations/airtable/mailchimp"
     },
     {
      "title": "Airtable: Managing API call limits",
      "url": "https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable"
-    },
-    {
-     "title": "Mailchimp: About pricing plans",
-     "url": "https://mailchimp.com/help/about-mailchimp-pricing-plans/"
     }
    ]
   },
@@ -2590,15 +2618,23 @@
     "Intercom": "Essential"
    },
    "middleware_monthly_usd": 0,
-   "sync_direction": "2-way",
+   "sync_direction": "1-way (Intercom → Pipedrive) + inbox deal view",
    "ten_seat_monthly_cost_usd": 430,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "Intercom: Pipedrive app",
+     "title": "Intercom help: Pipedrive app",
      "url": "https://www.intercom.com/help/en/articles/2535853-pipedrive-app"
+    },
+    {
+     "title": "Pipedrive Marketplace: Intercom",
+     "url": "https://www.pipedrive.com/marketplace/app/intercom/dc268663d92c527d"
+    },
+    {
+     "title": "Pipedrive pricing",
+     "url": "https://www.pipedrive.com/pricing"
     }
    ]
   },
@@ -2672,21 +2708,17 @@
    "middleware_annual_billing_usd_per_month": 9,
    "sync_direction": "1-way (trigger → action)",
    "ten_seat_monthly_cost_usd": 1400.59,
-   "verification": "Integration requirements checked against official vendor docs · Nov 4, 2026 · Prices checked · Nov 3, 2026 (Pipedrive prices: from an indexed copy of its pricing page; Salesforce prices: Oct 17, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-11-04",
-   "date_modified": "2026-11-08",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Nov 3, 2026 (Pipedrive prices: from an indexed copy of its pricing page; Salesforce prices: Oct 17, 2026; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "Make: Salesforce app",
-     "url": "https://apps.make.com/salesforce"
+     "title": "Make: Salesforce and Pipedrive integration",
+     "url": "https://www.make.com/integrations/salesforce/pipedrive"
     },
     {
-     "title": "Salesforce developers: Supported editions",
-     "url": "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-compatible-editions.html"
-    },
-    {
-     "title": "Pipedrive developers: Rate limiting",
-     "url": "https://pipedrive.readme.io/docs/core-api-concepts-rate-limiting"
+     "title": "Salesforce: Sales Cloud pricing",
+     "url": "https://www.salesforce.com/sales/cloud/?bc=SOC&d=cta-body-promo-8"
     }
    ]
   },
@@ -2873,17 +2905,17 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "1-way (Calendly → Salesforce)",
    "ten_seat_monthly_cost_usd": 2150,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "Calendly: How to integrate Calendly with Salesforce",
+     "title": "Calendly Help: How to integrate Calendly with Salesforce",
      "url": "https://calendly.com/help/how-to-integrate-calendly-with-salesforce"
     },
     {
-     "title": "Calendly: Troubleshooting Salesforce integration",
-     "url": "https://calendly.com/help/troubleshooting-salesforce-integration"
+     "title": "Calendly Help: How to install and test the Calendly package in your Salesforce sandbox",
+     "url": "https://calendly.com/help/how-to-install-and-test-the-calendly-package-in-your-salesforce-sandbox"
     }
    ]
   },
@@ -2992,19 +3024,23 @@
     "Stripe": "Standard"
    },
    "middleware_monthly_usd": 0,
-   "sync_direction": "2-way",
+   "sync_direction": "2-way capable (billing sync 1-way Stripe → Salesforce)",
    "ten_seat_monthly_cost_usd": 1250,
-   "verification": "Integration requirements checked · Nov 3, 2026 (Salesforce edition unconfirmed) · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "Stripe: Stripe app for Salesforce Platform",
-     "url": "https://docs.stripe.com/connectors/stripe-connector-for-salesforce/overview"
+     "title": "Stripe docs: Stripe app for Salesforce installation guide",
+     "url": "https://docs.stripe.com/use-stripe-apps/stripe-app-for-salesforce/installation-guide?locale=en-GB"
     },
     {
-     "title": "Stripe: Installation guide",
-     "url": "https://docs.stripe.com/plugins/stripe-connector-for-salesforce/installation-guide"
+     "title": "Stripe docs: Stripe app for Salesforce configuration",
+     "url": "https://docs.stripe.com/use-stripe-apps/stripe-app-for-salesforce/configuration?locale=en-GB"
+    },
+    {
+     "title": "Stripe docs: Stripe app for Salesforce overview",
+     "url": "https://docs.stripe.com/use-stripe-apps/stripe-app-for-salesforce/overview?locale=en-GB"
     }
    ]
   },
@@ -3265,29 +3301,21 @@
    "middleware_annual_billing_usd_per_month": 12.75,
    "sync_direction": "1-way (Stripe → Mailchimp)",
    "ten_seat_monthly_cost_usd": 15,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 11, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "Mailchimp: Connect Mailchimp for Stripe",
-     "url": "https://mailchimp.com/help/connect-disconnect-mailchimp-stripe/"
-    },
-    {
-     "title": "Mailchimp: Stripe integration",
-     "url": "https://mailchimp.com/integrations/stripe/"
+     "title": "Mailchimp help: Connect or disconnect Mailchimp for Stripe",
+     "url": "https://mailchimp.com/help/connect-disconnect-mailchimp-stripe"
     },
     {
      "title": "Data Mapper for Mailchimp: Pricing",
      "url": "https://data-mapper-for-mailchimp.thisdot.co/pricing"
     },
     {
-     "title": "Data Mapper: Sync your customer purchases",
-     "url": "https://thisdot.gitbook.io/data-mapper-for-mailchimp/e-commerce/sync-your-customer-purchases"
-    },
-    {
-     "title": "Data Mapper: Choosing a plan",
-     "url": "https://thisdot.gitbook.io/data-mapper-for-mailchimp/getting-started/choosing-a-plan"
+     "title": "Stripe App Marketplace: Mailchimp",
+     "url": "https://marketplace.stripe.com/apps/mailchimp"
     }
    ]
   },
@@ -3340,17 +3368,25 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "1-way (Stripe → Slack)",
    "ten_seat_monthly_cost_usd": 0,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "Stripe: Stripe Workflows for Slack",
+     "title": "Stripe docs: Stripe Workflows for Slack",
      "url": "https://docs.stripe.com/use-stripe-apps/stripe-workflows-slack"
     },
     {
-     "title": "Slack: Free plan limits",
-     "url": "https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack"
+     "title": "Stripe App Marketplace: Slack Workflows",
+     "url": "https://marketplace.stripe.com/apps/slack-workflows"
+    },
+    {
+     "title": "Stripe: Pricing",
+     "url": "https://stripe.com:80/pricing"
+    },
+    {
+     "title": "Slack: Pricing",
+     "url": "https://slack.com/intl/en-in/pricing"
     }
    ]
   },
@@ -3437,33 +3473,21 @@
    "middleware_annual_billing_usd_per_month": 9,
    "sync_direction": "1-way (trigger → action)",
    "ten_seat_monthly_cost_usd": 37.59,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "Xero App Store: search for Airtable",
-     "url": "https://apps.xero.com/us/search?q=airtable"
+     "title": "Airtable support: Airtable sync integrations overview",
+     "url": "https://support.airtable.com/articles/8169929594-Airtable-sync-integrations-overview"
     },
     {
-     "title": "Airtable: Sync integrations overview",
-     "url": "https://support.airtable.com/docs/airtable-sync-integrations-overview"
+     "title": "Airtable support: Airtable plans overview",
+     "url": "https://support.airtable.com/articles/2277136852-airtable-plans-overview"
     },
     {
-     "title": "Make: Xero app",
-     "url": "https://apps.make.com/xero"
-    },
-    {
-     "title": "Make: Airtable app",
+     "title": "Make: Airtable",
      "url": "https://apps.make.com/airtable"
-    },
-    {
-     "title": "Make Help: Active and inactive scenarios",
-     "url": "https://help.make.com/active-and-inactive-scenarios"
-    },
-    {
-     "title": "Make Help: Schedule a scenario",
-     "url": "https://help.make.com/schedule-a-scenario"
     }
    ]
   },
@@ -3559,29 +3583,25 @@
    "middleware_annual_billing_usd_per_month": 9,
    "sync_direction": "1-way (trigger → action)",
    "ten_seat_monthly_cost_usd": 37.59,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "Xero App Store: apps for Slack",
-     "url": "https://apps.xero.com/us/search?q=slack"
+     "title": "Xero App Store: Approveit",
+     "url": "https://apps.xero.com/id/collection/purchase-order-management-software/app/approveit"
+    },
+    {
+     "title": "Xero: Accounting software features",
+     "url": "https://www.xero.com/us/accounting-software/all-features/"
+    },
+    {
+     "title": "Slack: Pricing",
+     "url": "https://slack.com/intl/en-in/pricing"
     },
     {
      "title": "Make: Xero app",
      "url": "https://apps.make.com/xero"
-    },
-    {
-     "title": "Make: Slack app",
-     "url": "https://apps.make.com/slack"
-    },
-    {
-     "title": "Make Help: Active and inactive scenarios",
-     "url": "https://help.make.com/active-and-inactive-scenarios"
-    },
-    {
-     "title": "Make Help: Schedule a scenario",
-     "url": "https://help.make.com/schedule-a-scenario"
     }
    ]
   },
@@ -3665,19 +3685,23 @@
     "Asana": "Starter"
    },
    "middleware_monthly_usd": 0,
-   "sync_direction": "2-way",
+   "sync_direction": "2-way visibility (create/link tasks; status visible both ways)",
    "ten_seat_monthly_cost_usd": 684.9,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "Asana: Zendesk + Asana",
-     "url": "https://asana.com/apps/zendesk"
+     "title": "Asana help: Zendesk integration",
+     "url": "https://help.asana.com/s/article/zendesk-integration"
     },
     {
-     "title": "Asana: Asana for Zendesk",
-     "url": "https://asana.com/inside-asana/asana-for-zendesk"
+     "title": "Zendesk Marketplace: Asana",
+     "url": "https://www.zendesk.com/marketplace/apps/support/353312/asana/"
+    },
+    {
+     "title": "Asana: Zendesk app",
+     "url": "https://asana.com/apps/zendesk"
     }
    ]
   },
@@ -3727,17 +3751,21 @@
    "middleware_annual_billing_usd_per_month": 9,
    "sync_direction": "1-way (trigger → action)",
    "ten_seat_monthly_cost_usd": 560.59,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 20, 2026",
+   "last_reviewed": "2026-12-20",
+   "date_modified": "2026-12-20",
    "sources": [
     {
-     "title": "Stripe docs: Webhooks",
-     "url": "https://docs.stripe.com/webhooks"
+     "title": "Zendesk Marketplace: Make",
+     "url": "https://www.zendesk.com/marketplace/apps/support/128684/make/"
     },
     {
-     "title": "Zendesk developers: Webhooks",
-     "url": "https://developer.zendesk.com/documentation/webhooks/"
+     "title": "Zendesk Support: webhooks on all Support plans",
+     "url": "https://support.zendesk.com/hc/en-us/articles/360002029747"
+    },
+    {
+     "title": "Zendesk Marketplace: Stripe by Canadesk",
+     "url": "https://www.zendesk.com/in/marketplace/apps/support/1294043/stripe-by-canadesk/"
     }
    ]
   }

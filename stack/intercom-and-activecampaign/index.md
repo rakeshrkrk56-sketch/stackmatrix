@@ -9,17 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Intercom + ActiveCampaign 
 
-There's no native Intercom–ActiveCampaign link: ActiveCampaign's app directory lists Intercom as a middleware app, available on every ActiveCampaign plan. Requires Intercom on the 'Essential' plan and ActiveCampaign on the 'Starter' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+There is no native Intercom–ActiveCampaign app: ActiveCampaign's listing describes creating or updating a contact when a new email address is added to an Intercom lead, and ActiveCampaign's own content says that runs through Zapier. This page models the cheaper Make route instead, one-way per automation, and no longer claims inclusion on every ActiveCampaign plan, which the listing does not state. Requires Intercom on the 'Essential' plan and ActiveCampaign on the 'Starter' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 20, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Intercom + ActiveCampaign integration works
+## How to connect Intercom and ActiveCampaign
 
-**Does Intercom integrate with ActiveCampaign?** Not natively. ActiveCampaign's app directory lists Intercom as a "Middleware App" that it doesn't build, included with every ActiveCampaign plan: it creates or updates a contact in ActiveCampaign when a new email address is added to a lead in Intercom. A connector such as Make or Zapier provides the link.
+**Does Intercom integrate with ActiveCampaign?** No, there is no native Intercom–ActiveCampaign app. ActiveCampaign's app listing describes one automation — create or update an ActiveCampaign contact when a new email address is added to a lead in Intercom — and ActiveCampaign's own comparison content says that runs through Zapier. This page models the same job in Make instead, because Make Core is cheaper than Zapier Professional: an Intercom Watch Events trigger feeding an ActiveCampaign Create or Update a Contact action. Either way it is one-way per automation, Intercom event in and ActiveCampaign contact out, with nothing flowing back unless you build a second automation.
 
-With Make, a scenario watches Intercom for events, such as a lead getting an email address, and creates or updates the contact in ActiveCampaign. Each scenario runs one way.
-
-[Setup guide: Make: Intercom app ↗](https://apps.make.com/intercom)
+[Setup guide: ActiveCampaign: Intercom integration ↗](https://www.activecampaign.com/apps/intercom-integration)
 
 Diagram of how Intercom and ActiveCampaign connect. Intercom: Essential plan · $290/mo for 10 seats. ActiveCampaign: Starter plan · $15/mo for 10 seats. Intercom sends a trigger (lead gets an email address) to Make Core ($10.59/mo), which performs an action in ActiveCampaign (create or update the contact). Each automation runs one way.
 
@@ -29,17 +27,23 @@ Diagram: how Intercom and ActiveCampaign connect, through Make Core, shown with 
 
 ### How do you set up Intercom + ActiveCampaign?
 
-1. Log in to Make, create a scenario and add the Intercom module Watch Events as the trigger.
-2. Connect Intercom: click Create a connection, enter a connection name, click Save, select your Make account to continue to intercom.com and follow the onscreen instructions. If the module has an instant tag, click Create a webhook first.
-3. Add an ActiveCampaign module that creates or updates a contact. Connect ActiveCampaign: click Create a connection, enter the API key copied from your ActiveCampaign account, then the account name from its API URL, and click Save.
-4. Map the lead's email address and name from Intercom into the contact's fields.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. In Make, create a scenario and add the Intercom Watch Events trigger, which Make lists as receiving notifications for all events.
+2. Create the Intercom connection, name it, save, and authorise on intercom.com when redirected; if the module shows an instant or webhook tag, create the webhook first. Exact button labels were unverified against Make's app guide in this pass.
+3. Add an ActiveCampaign Create or Update a Contact module and connect it with your ActiveCampaign API key and the account name from your API URL (Settings, then Developer, in ActiveCampaign).
+4. Map the Intercom lead's email (the required match key) and name into the contact fields, and add a filter so the scenario only runs when an email address is present.
+5. Run once to test with a real lead, check the contact in ActiveCampaign, then switch the scenario on. It fires from the Intercom webhook event; there is no 15-minute polling interval to set on this trigger.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/intercom), read Nov 12, 2026.
+Steps follow [Make's setup guide ↗](https://apps.make.com/intercom), read Dec 20, 2026.
 
-**Limitations:** Each Make scenario runs one way. Make's ActiveCampaign guide says the app needs a paid ActiveCampaign account, so Starter is the minimum, and Make only needs an active Intercom account, so this page uses Intercom Essential. ActiveCampaign's listing doesn't say which connector it uses; this page models Make Core, the cheaper one.
+### What syncs between Intercom and ActiveCampaign, and its limits
 
-Sources (checked Nov 12, 2026): [ActiveCampaign: Intercom integration ↗](https://www.activecampaign.com/apps/intercom) · [Make: Intercom app ↗](https://apps.make.com/intercom) · [Make: ActiveCampaign app ↗](https://apps.make.com/activecampaign) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+Only what you map moves, typically the lead's email and name, with email as the required match key for creating or updating the contact. No conversations, tags or company data move unless you add modules for them, and nothing flows back from ActiveCampaign to Intercom without a second scenario. Watch Events is a webhook trigger, so the scenario runs when Intercom sends the event rather than on a polling interval; add a filter so it only runs when an email address is present. Matching and duplicate handling are your scenario's responsibility, not a maintained sync's.
+
+### What it costs to connect Intercom and ActiveCampaign
+
+This page models Intercom Essential ($290 for 10 seats) plus ActiveCampaign Starter ($15) plus Make Core ($10.59): $315.59/mo, an incremental $10.59; the Zapier Professional route would be $334.99/mo. Billing basis conflicts with the page label: Starter $15 is an annual-billing rate (monthly billing $19), and Dec 2026 readings conflict on whether Intercom's $29/seat is the monthly or the annual-billing list price, so treat $315.59 as the modelled total, not a confirmed month-to-month price. Fin AI outcome fees are excluded. Model your own team size in the [Intercom + ActiveCampaign integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=intercom&b=activecampaign&seats=10).
+
+Sources (checked Dec 20, 2026): [ActiveCampaign: Intercom integration ↗](https://www.activecampaign.com/apps/intercom-integration) · [ActiveCampaign: best customer service software (Zapier route) ↗](https://www.activecampaign.com/blog/best-customer-service-software) · [Make: Intercom integration ↗](https://www.make.com/integrations/intercom) · [Make: ActiveCampaign app ↗](https://apps.make.com/activecampaign)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -79,7 +83,7 @@ Image: [Intercom + ActiveCampaign integration cost summary: $315.59 a month for 
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -136,7 +140,7 @@ The Intercom + ActiveCampaign connection runs through middleware: neither vendor
 
 ### What are the limitations of the Intercom + ActiveCampaign integration?
 
-Each Make scenario runs one way. Make's ActiveCampaign guide says the app needs a paid ActiveCampaign account, so Starter is the minimum, and Make only needs an active Intercom account, so this page uses Intercom Essential. ActiveCampaign's listing doesn't say which connector it uses; this page models Make Core, the cheaper one.
+ActiveCampaign's listing names no plan gate in the text readable on Dec 20, 2026, so the older claim that this is included on every ActiveCampaign plan is unverified and is no longer stated here; this page models ActiveCampaign Starter because Make's ActiveCampaign app needs a paid account, and Intercom Essential as the cheapest paid workspace. Exact Make connection button labels were also unverified in this pass. Connector usage bills by operations, so high lead volume can push you above the modelled Make Core tier.
 
 ## Integrations related to Intercom + ActiveCampaign
 
@@ -151,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Intercom + ActiveCampaign is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

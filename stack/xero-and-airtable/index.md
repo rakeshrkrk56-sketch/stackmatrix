@@ -9,17 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Xero + Airtable 
 
-There's no native Xero–Airtable link: Airtable's sync integrations don't include Xero, Xero's App Store lists only third-party apps such as Data Fetcher, and Make Core can add a record to Airtable for each new or updated Xero invoice. Requires Xero on the 'Early' plan and Airtable on the 'Free' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+There is no native Xero and Airtable link: Airtable's sync integrations do not include Xero, Xero's App Store lists only third-party apps such as Data Fetcher, and Make Core can add a record to Airtable for each new or updated Xero invoice. Whether Make's Airtable record modules work on Airtable Free, or need the Team plan, is unverified, so Free is the modelled plan rather than a confirmed minimum. Requires Xero on the 'Early' plan and Airtable on the 'Free' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 20, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Xero + Airtable integration works
+## How to connect Xero and Airtable
 
-**Does Xero integrate with Airtable?** Not natively. Airtable's sync integrations don't include Xero, and searching Xero's App Store for Airtable shows third-party apps such as Data Fetcher. Make or Zapier can connect the two, for example to add an Airtable record for each new or updated Xero invoice.
+**Does Xero integrate with Airtable?** No native link exists. Airtable's sync integrations do not include Xero: standard sync sources are Box, Google Drive and Calendar, GitHub and Miro, and premium sources need Business or Enterprise Scale. Xero's App Store shows only third-party apps such as Data Fetcher. The practical route is middleware, for example a Make scenario that watches Xero invoices and creates or updates an Airtable record with the contact, amount, status and dates. Each scenario runs one way, so the reverse flow needs a second scenario, built and maintained separately, with its own field mapping and its own handling for duplicates and errors.
 
-A Make scenario watches Xero invoices and adds or updates a record in an Airtable table with the invoice's contact, amount, status and dates. Each scenario runs one way.
-
-[Setup guide: Make: Xero app ↗](https://apps.make.com/xero)
+[Setup guide: Airtable support: Airtable sync integrations overview ↗](https://support.airtable.com/articles/8169929594-Airtable-sync-integrations-overview)
 
 Diagram of how Xero and Airtable connect. Xero: Early plan · $27/mo for 10 seats. Airtable: Free plan · $0/mo for 10 seats. Xero sends a trigger (new or updated invoice) to Make Core ($10.59/mo), which performs an action in Airtable (add a record). Each automation runs one way.
 
@@ -29,17 +27,23 @@ Diagram: how Xero and Airtable connect, through Make Core, shown with the exampl
 
 ### How do you set up Xero + Airtable?
 
-1. Log in to Make, create a scenario and add the Xero module Watch Invoices as the trigger.
-2. Connect Xero: click Create a connection, click Save and sign in to Xero if prompted. If the module has an instant tag, click Create a webhook first.
-3. Add an Airtable module that creates a record. Connect Airtable: click Add next to Connection type and choose Airtable OAuth, click Save, then click Add a base, pick the base and click Grant access.
-4. Pick the table and map the invoice's fields into its columns.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. Modelled Make click-path, not re-verified fresh on Dec 20, 2026: in Make, create a scenario and add the Xero module Watch Invoices as the trigger.
+2. Connect Xero by choosing Create a connection, then Save, and sign in to Xero if prompted. If the module has an instant tag, click Create a webhook first.
+3. Add an Airtable create-record module and connect it: choose Add next to Connection type, then Airtable OAuth, then Save, then Add a base, pick the base, and choose Grant access.
+4. Pick the table and map the invoice fields into its columns. Search for an existing record by Xero invoice ID first, and update it when one exists, so updated invoices do not create duplicates.
+5. Click Run once to test with a real invoice, check the Airtable record, then switch the scenario on. The default schedule is every 15 minutes.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/xero), read Nov 12, 2026.
+Steps follow [Make (modelled click-path)'s setup guide ↗](https://apps.make.com/airtable), read Dec 20, 2026.
 
-**Limitations:** Each Make scenario runs one way, and you build the field mapping yourself. Third-party Xero apps such as Data Fetcher are priced separately and aren't included.
+### What syncs between Xero and Airtable, and its limits
 
-Sources (checked Nov 12, 2026): [Xero App Store: search for Airtable ↗](https://apps.xero.com/us/search?q=airtable) · [Airtable: Sync integrations overview ↗](https://support.airtable.com/docs/airtable-sync-integrations-overview) · [Make: Xero app ↗](https://apps.make.com/xero) · [Make: Airtable app ↗](https://apps.make.com/airtable) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+Only what you map moves, one trigger event in one tool running one action in the other. A typical build watches Xero invoices and writes contact, amount, status and dates into an Airtable table. To avoid duplicates when an invoice updates, search for an existing record by Xero invoice ID and update it instead of always creating a new one. The reverse direction, creating Xero invoices from Airtable records, is a separate scenario with its own mapping, dedupe and error handling, all of which you build and maintain yourself.
+
+### What it costs to connect Xero and Airtable
+
+This page models Xero Early with Airtable Free plus Make Core: $37.59/mo, where Xero is priced per organization, not per seat, and the $10.59/mo Make line is the only hidden cost. That holds only if Airtable Free truly works with Make's record modules. Make's Airtable documentation has been quoted as gating those modules to the Team plan and above, which would add $24 per collaborator per month on monthly billing. That gate is unverified, so the modelled total is kept and flagged. Model your own team size in the [Xero + Airtable integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=xero&b=airtable&seats=10).
+
+Sources (checked Dec 20, 2026): [Airtable support: Airtable sync integrations overview ↗](https://support.airtable.com/articles/8169929594-Airtable-sync-integrations-overview) · [Airtable support: Airtable plans overview ↗](https://support.airtable.com/articles/2277136852-airtable-plans-overview) · [Make: Airtable ↗](https://apps.make.com/airtable)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -79,7 +83,7 @@ Image: [Xero + Airtable integration cost summary: $37.59 a month for 10 seats, $
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -136,7 +140,7 @@ The Xero + Airtable connection runs through middleware: neither vendor offers a 
 
 ### What are the limitations of the Xero + Airtable integration?
 
-Each Make scenario runs one way, and you build the field mapping yourself. Third-party Xero apps such as Data Fetcher are priced separately and aren't included.
+Airtable Free caps at 1,000 records per base and 1,000 API calls per workspace per month, so a polling scenario plus per-invoice writes can exhaust the allowance quickly, and invoice history will hit the base cap. Xero Early caps at 20 invoices and 5 bills per month, and app-initiated invoices may count, so volume above that forces Growing at $59/mo regardless of the integration. Third-party Xero apps such as Data Fetcher are priced separately and are excluded from the total on this page.
 
 ## Integrations related to Xero + Airtable
 
@@ -151,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Xero + Airtable is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

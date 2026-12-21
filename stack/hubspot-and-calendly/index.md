@@ -1,6 +1,6 @@
 # HubSpot + Calendly Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> HubSpot + Calendly needs HubSpot Free and Calendly Standard for the native integration: $120/mo for 10 seats, including a +$120/mo forced upgrade.
+> How the HubSpot + Calendly integration works, how to set it up, and the plans it needs: HubSpot Free + Calendly Standard, $120/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/hubspot-and-calendly/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -11,11 +11,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 Bookings create or update HubSpot contacts and log meetings on any HubSpot plan; routing from HubSpot forms needs Calendly Teams ($20/seat). Requires HubSpot on the 'Free' plan and Calendly on the 'Standard' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 20, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the HubSpot + Calendly integration works
+## How to connect HubSpot and Calendly
 
-When someone books through Calendly, the integration creates a HubSpot contact if one doesn't exist yet, or logs the meeting on the existing contact. Reschedules update the meeting, and cancellations are marked [Canceled].
+**Does HubSpot integrate with Calendly?** Yes — Calendly's HubSpot integration pushes bookings into HubSpot: a new invitee becomes a contact, meetings log as activities on the contact timeline, and reschedules and cancellations update the activity, with canceled meetings prefixed [Canceled]. It works on any HubSpot plan, including Free. The upgrade trigger is routing: sending HubSpot form submissions to the right rep's booking page needs Calendly Teams or Enterprise, so budget for Teams if form routing is the point of connecting the two, rather than simply logging booked meetings against contacts after they are scheduled.
+
+[Setup guide: Calendly Help: Calendly and HubSpot ↗](https://marketing-dev.calendly.com/help/calendly-hubspot)
 
 Diagram of how HubSpot and Calendly connect. Calendly: Standard plan · $120/mo for 10 seats. HubSpot: Free plan · $0/mo for 10 seats. Calendly to HubSpot: bookings become contacts and meetings. Native app, 1-way, no connector fee.
 
@@ -25,19 +27,24 @@ Diagram: how HubSpot and Calendly connect, a native app. Drawn from the facts on
 
 ### How do you set up HubSpot + Calendly?
 
-1. In Calendly, go to Automations → Integrations & apps. You need Calendly administrator privileges and HubSpot admin privileges.
-2. Find and select HubSpot, then select Connect HubSpot.
-3. Sign in to HubSpot if prompted. If you have more than one HubSpot account, pick the one to connect and select Choose Account.
-4. Review the requested permissions, tick the checkbox to confirm and select Connect app. You're taken back to Calendly.
-5. In the integration settings, turn on Push Calendly events and contacts to HubSpot, and choose whether to sync events from the entire organization or from specific groups.
+1. Make sure you have Calendly administrator privileges and HubSpot admin privileges, on a HubSpot free or paid account.
+2. In Calendly, go to the Integrations page, select HubSpot, then select Connect HubSpot.
+3. Sign in to HubSpot if prompted; if you have multiple HubSpot accounts, pick one and select Choose Account.
+4. Review the requested permissions, tick the confirmation checkbox, and select Connect app. You are returned to Calendly.
+5. Optionally enable Push meeting status to HubSpot meeting outcome field on the HubSpot page in Calendly, to sync scheduled, completed, no-show and canceled status.
+6. For form routing on Teams or above: in Calendly go to Routing, then + New Routing form, then Import an existing form, then Connect a HubSpot form, and build routes from radio or dropdown answers or email domain.
 
-Steps follow [Calendly's setup guide ↗](https://calendly.com/help/calendly-hubspot), read Nov 10, 2026.
+Steps follow [Calendly Help's setup guide ↗](https://marketing-dev.calendly.com/help/calendly-hubspot), read Dec 20, 2026.
 
-**Limitations:** Routing from HubSpot forms needs Calendly Teams or Enterprise. Changing a meeting's length in HubSpot doesn't update Calendly, and using Calendly's and HubSpot's calendar sync together can create duplicate meetings.
+### What syncs between HubSpot and Calendly, and its limits
 
-[Setup guide: Calendly: Calendly + HubSpot ↗](https://calendly.com/help/calendly-hubspot)
+The core flow is one-way, Calendly → HubSpot: contact creation with name and email for new invitees, a meeting activity with name, owner, duration and attendee count, and custom question responses under the contact's Activity tab. An optional setting pushes meeting status to the HubSpot meeting outcome field. Teams routing is a separate flow in the other direction, HubSpot form → Calendly, sending a form submission to the right rep's booking page based on answers or email domain, which is why it sits behind the higher Calendly tier.
 
-Sources (checked Nov 3, 2026; setup guide read again for the steps on Nov 10, 2026): [Calendly: Calendly + HubSpot ↗](https://calendly.com/help/calendly-hubspot) · [HubSpot Marketplace: Calendly ↗](https://ecosystem.hubspot.com/marketplace/listing/calendly-199720)
+### What it costs to connect HubSpot and Calendly
+
+This page models HubSpot Free with Calendly Standard: $120/mo for 10 seats, with no connector fee, and Calendly Standard at $12/seat on monthly billing checks out. That covers the core booking sync only. If you need HubSpot-form routing, Calendly Teams is $20/seat monthly, or $200/mo for 10 seats, so do not budget Standard for a routing use case. Calendly also sells Standard Plus and Teams Plus tiers now; the Standard and Teams minimums are unchanged. Model your own team size in the [HubSpot + Calendly integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=calendly&seats=10).
+
+Sources (checked Dec 20, 2026): [Calendly Help: Calendly and HubSpot ↗](https://marketing-dev.calendly.com/help/calendly-hubspot) · [Calendly: HubSpot integration ↗](https://calendly.com/blog/integration-hubspot) · [Calendly Help: Choose the right Calendly plan for your team ↗](https://calendly.com/help/choose-the-right-calendly-plan-for-your-team.html)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -79,7 +86,7 @@ Image: [HubSpot + Calendly integration cost summary: $120 a month for 10 seats, 
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -132,7 +139,7 @@ The HubSpot + Calendly connection is native — no third-party middleware subscr
 
 ### What are the limitations of the HubSpot + Calendly integration?
 
-Routing from HubSpot forms needs Calendly Teams or Enterprise. Changing a meeting's length in HubSpot doesn't update Calendly, and using Calendly's and HubSpot's calendar sync together can create duplicate meetings.
+Existing contacts' details and owner are not changed, and custom responses do not overwrite contact properties on repeat bookings — use HubSpot workflows to map them. An email mismatch between Calendly and HubSpot leaves the meeting owner unassigned. Editing meeting length in HubSpot does not update Calendly, meetings under 15 minutes round up to 15, and running both Calendly and HubSpot calendar sync can duplicate meetings. HubSpot Free allows only 10 custom properties, and exceeding that can fail syncs. By default, all organization members' meetings sync.
 
 ## Integrations related to HubSpot + Calendly
 
@@ -147,7 +154,7 @@ More integrations for the same two tools, each with its connection type and what
 
 HubSpot + Calendly is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

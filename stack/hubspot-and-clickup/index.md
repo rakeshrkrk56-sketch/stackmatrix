@@ -1,6 +1,6 @@
 # HubSpot + ClickUp Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> HubSpot + ClickUp needs HubSpot Free and ClickUp Core for the native integration: $120/mo for 10 seats, including a +$120/mo forced upgrade.
+> How the HubSpot + ClickUp integration works, how to set it up, and the plans it needs: HubSpot Free + ClickUp Core, $120/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/hubspot-and-clickup/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,25 +9,42 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / HubSpot + ClickUp 
 
-ClickUp's native HubSpot integration runs on automations, such as creating a ClickUp task when a HubSpot deal closes. Requires HubSpot on the 'Free' plan and ClickUp on the 'Core' plan.
+ClickUp's native HubSpot integration runs on automations, such as creating a ClickUp task when a HubSpot deal closes, and ClickUp Automations can write back to HubSpot, so both directions are buildable one automation at a time. The modelled plans are unverified: ClickUp's limits table gates Automations integrations to Business or above, and HubSpot's workflow route may need a Professional hub. Requires HubSpot on the 'Free' plan and ClickUp on the 'Core' plan.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked · Nov 3, 2026 (ClickUp plan unconfirmed) · Prices checked · Dec 2, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 20, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the HubSpot + ClickUp integration works
+## How to connect HubSpot and ClickUp
 
-ClickUp's native HubSpot integration works through automations, with over 20 ways to move work between the two, such as creating a ClickUp task or project when a HubSpot deal closes.
+**Does HubSpot integrate with ClickUp?** Yes. ClickUp builds a native HubSpot integration, but it runs on automations rather than a continuous field-level sync. A HubSpot deal can create a ClickUp Space, Folder, List or task, including from a template, and ClickUp Automations can create or update HubSpot contacts, companies, deals, tickets, line items and products when a task changes. Each direction is a rule you build, so both directions are buildable, one automation at a time. This page models HubSpot Free with ClickUp Core, but the plan gates behind that model are not fully verified, as explained below.
 
-Diagram of how HubSpot and ClickUp connect. HubSpot: Free plan · $0/mo for 10 seats. ClickUp: Core plan · $120/mo for 10 seats. HubSpot to ClickUp: deal events create tasks or projects. Native app, 1-way, no connector fee.
+[Setup guide: ClickUp help: HubSpot integration ↗](https://help.clickup.com/hc/en-us/articles/7925934313111-HubSpot-integration)
+
+Diagram of how HubSpot and ClickUp connect. HubSpot: Free plan · $0/mo for 10 seats. ClickUp: Core plan · $120/mo for 10 seats. HubSpot to ClickUp: deal events create tasks or projects. ClickUp to HubSpot: task changes create or update CRM objects. Native app, 1-way per automation, no connector fee.
 
 Diagram: how HubSpot and ClickUp connect, a native app. Drawn from the facts on this page.
 
  
 
-**Limitations:** It's automation-based rather than a continuous field-level sync. HubSpot's listing names ClickUp's Free Forever plan as compatible, but this calculator assumes Core (ClickUp's former Unlimited plan), which ClickUp's help center lists for the integration.
+### How do you set up HubSpot + ClickUp?
 
-[Setup guide: HubSpot Marketplace: ClickUp ↗](https://ecosystem.hubspot.com/marketplace/listing/clickup)
+1. As a ClickUp Workspace owner or admin, open the App Center, search for and select HubSpot, click Manage, then Add to HubSpot at the bottom, and select the HubSpot account in the authorization popup.
+2. For the HubSpot-to-ClickUp route, in HubSpot go to Workflows and choose Create workflow, then Deal-based, then Next, then Set up triggers; filter on Deal and save.
+3. Add an action, scroll to ClickUp and select Create a task, or create a Space, Folder or List instead. Choose the Workspace, Space, Folder and List, name the task, and optionally insert deal tokens such as name, type and amount.
+4. Click Review and publish, then Turn on, so new matching deals start creating ClickUp work.
+5. For the ClickUp-to-HubSpot route, activate the Automations ClickApp as a Workspace owner or admin, then from a List, Folder or Space click the robot icon and choose Add Automation.
+6. Select a HubSpot trigger or action, configure the trigger, conditions and actions, connect the HubSpot account, and click Create. Link records deliberately so later changes update the linked item instead of creating duplicates.
 
-Sources (checked Nov 3, 2026): [HubSpot Marketplace: ClickUp ↗](https://ecosystem.hubspot.com/marketplace/listing/clickup)
+Steps follow [ClickUp help's setup guide ↗](https://help.clickup.com/hc/en-us/articles/7925934313111-HubSpot-integration), read Dec 20, 2026.
+
+### What syncs between HubSpot and ClickUp, and its limits
+
+HubSpot triggers include a new deal creating a task or subtask, and deal, ticket, company, contact or product property changes updating a linked task, for example its status, assignee, due date, custom field or comments. In the other direction, ClickUp triggers such as status, priority, due date, assignee, task created, time tracked or custom field changes create or update HubSpot objects. Nothing mirrors automatically: link records deliberately, by pairing an object-created trigger with a create action, so later property changes have a linked item to update.
+
+### What it costs to connect HubSpot and ClickUp
+
+This page models HubSpot Free with ClickUp Core: $120/mo for 10 seats, with no connector fee. That model is unverified on both sides. ClickUp's Automations limits table says Automations integrations need Business or above, which would be $250/mo for 10 seats on monthly billing, and HubSpot's deal-based workflow route may need a Professional hub rather than Free. Neither gate was confirmed for this integration, so the total is kept as modelled, not presented as settled. Model your own team size in the [HubSpot + ClickUp integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=clickup&seats=10).
+
+Sources (checked Dec 20, 2026): [ClickUp help: HubSpot integration ↗](https://help.clickup.com/hc/en-us/articles/7925934313111-HubSpot-integration) · [ClickUp help: Automations feature availability and limits ↗](https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -54,7 +71,7 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native HubSpot + ClickUp connector | HubSpot 'Free' + ClickUp 'Core' | $120.00 | 1-way (automation triggers) |
+| Native HubSpot + ClickUp connector | HubSpot 'Free' + ClickUp 'Core' | $120.00 | 1-way per automation (both directions buildable) |
 | Make Core on the cheapest API plans | HubSpot 'Free' + ClickUp 'Free' + Make | $10.59 | 1-way per scenario |
 | Zapier Professional on the cheapest API plans | HubSpot 'Free' + ClickUp 'Free' + Zapier | $29.99 | 1-way per Zap |
 
@@ -69,7 +86,7 @@ Image: [HubSpot + ClickUp integration cost summary: $120 a month for 10 seats, $
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -97,7 +114,7 @@ Side-by-side spec matrix
 | Spec | HubSpot | ClickUp |
 | --- | --- | --- |
 | Connection type | Native   Source: [HubSpot docs ↗](https://developers.hubspot.com/docs/api/overview) · [ClickUp docs ↗](https://developer.clickup.com/) · Verified Nov 3, 2026 | |
-| Data sync direction | 1-way (automation triggers) | |
+| Data sync direction | 1-way per automation (both directions buildable) | |
 | Setup time | Half a day (difficulty 3/5) | |
 | Native integration supported | Yes — official native app/connector | |
 | API available (distinct from native app) | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [HubSpot API docs ↗](https://developers.hubspot.com/docs/api/overview) · Verified Oct 17, 2026 | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [ClickUp API docs ↗](https://developer.clickup.com/) · Verified Oct 17, 2026 |
@@ -126,7 +143,7 @@ The HubSpot + ClickUp connection is native — no third-party middleware subscri
 
 ### What are the limitations of the HubSpot + ClickUp integration?
 
-It's automation-based rather than a continuous field-level sync. HubSpot's listing names ClickUp's Free Forever plan as compatible, but this calculator assumes Core (ClickUp's former Unlimited plan), which ClickUp's help center lists for the integration.
+Custom-field mapping is not supported for HubSpot workflows. Inside ClickUp Automations, HubSpot fields map only to the equivalent ClickUp Custom Field type, such as email to Email, domain to Website and phone to Phone, and required fields need the matching Custom Field created first. Items created by one HubSpot Automation do not trigger other HubSpot Automations. Automation actions are capped per Workspace per month, at 100 on Free, 1,000 on Core and 10,000 on Business, and automations pause when the cap is exceeded, so volume matters as much as the plan name.
 
 ## Integrations related to HubSpot + ClickUp
 
@@ -141,7 +158,7 @@ More integrations for the same two tools, each with its connection type and what
 
 HubSpot + ClickUp is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

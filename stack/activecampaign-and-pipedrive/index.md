@@ -1,6 +1,6 @@
 # ActiveCampaign + Pipedrive Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> ActiveCampaign + Pipedrive needs ActiveCampaign Starter and Pipedrive Growth: $405/mo for 10 seats, including a +$250/mo forced upgrade.
+> How the ActiveCampaign + Pipedrive integration works and how to set it up, plus the plans it needs and the 10-seat cost ($405/mo).
 
 Source page: https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,25 +9,42 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / ActiveCampaign + Pipedrive 
 
-ActiveCampaign's native Pipedrive integration is included on every ActiveCampaign plan: it imports Pipedrive contacts and can push contacts to Pipedrive from an automation. Requires ActiveCampaign on the 'Starter' plan and Pipedrive on the 'Growth' plan.
+ActiveCampaign's native Pipedrive integration is two separate one-way options — importing Pipedrive contacts into ActiveCampaign and an automation action that creates or updates people in Pipedrive — not a continuous two-way sync, and later Pipedrive edits need a manual rescan. Requires ActiveCampaign on the 'Starter' plan and Pipedrive on the 'Growth' plan. The Growth requirement is this calculator's assumption: no vendor page states a Pipedrive minimum, so the modelled forced upgrade is unconfirmed, and both modelled prices are annual-billing rates.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked · Nov 3, 2026 (Pipedrive plan unconfirmed) · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Dec 20, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the ActiveCampaign + Pipedrive integration works
+## How to connect ActiveCampaign and Pipedrive
 
-ActiveCampaign's native Pipedrive integration has two sync options: an inbound sync that imports Pipedrive contacts into ActiveCampaign, and an automation action that creates or updates people in Pipedrive.
+**Does ActiveCampaign integrate with Pipedrive?** Yes — ActiveCampaign built a native Pipedrive integration, included on its Starter, Plus, Professional and Enterprise plans. But it is not a true two-way sync: it is two separate one-way options. One imports Pipedrive contacts into ActiveCampaign; the other is an automation action that creates or updates people in Pipedrive when a contact reaches it. Later Pipedrive edits do not flow back automatically. Pipedrive's own continuous two-way contact sync, Marketing sync by Outfunnel, is a different product and requires Pipedrive Premium or above, so do not budget this route as hands-off two-way sync.
 
-Diagram of how ActiveCampaign and Pipedrive connect. ActiveCampaign: Starter plan · $15/mo for 10 seats. Pipedrive: Growth plan · $390/mo for 10 seats. Pipedrive to ActiveCampaign: contacts (inbound sync). ActiveCampaign to Pipedrive: people (automation action). Native app, 2-way, no connector fee.
+[Setup guide: ActiveCampaign help: Use the ActiveCampaign Pipedrive integration ↗](https://help.activecampaign.com/hc/en-us/articles/360013357320-Use-the-ActiveCampaign-Pipedrive-integration)
+
+Diagram of how ActiveCampaign and Pipedrive connect. ActiveCampaign: Starter plan · $15/mo for 10 seats. Pipedrive: Growth plan · $390/mo for 10 seats. Pipedrive to ActiveCampaign: contacts (inbound sync). ActiveCampaign to Pipedrive: people (automation action). Native app, 1-way each way, no connector fee.
 
 Diagram: how ActiveCampaign and Pipedrive connect, a native app. Drawn from the facts on this page.
 
  
 
-**Limitations:** Both first and last names are required, so contacts missing either won't sync. Only contacts who reach the Pipedrive action in an automation are pushed to Pipedrive. The Pipedrive plan shown is this calculator's assumption; ActiveCampaign doesn't state one.
+### How do you set up ActiveCampaign + Pipedrive?
 
-[Setup guide: ActiveCampaign: Use the Pipedrive integration ↗](https://help.activecampaign.com/hc/en-us/articles/360013357320-Use-the-ActiveCampaign-Pipedrive-integration)
+1. For the inbound import, in ActiveCampaign click your profile, then Apps, search for Pipedrive, click it, then Import Contacts, then Connect.
+2. Log in to Pipedrive and click Continue to the App, then Continue back in ActiveCampaign.
+3. Choose the Pipedrive filter for the sync and map the Pipedrive email field to the ActiveCampaign email field, adding field mappings for anything else; custom fields must already exist in ActiveCampaign.
+4. Choose "Import contacts and auto import new contacts in the future" (checks every 30 minutes) or a one-time import, name the import, and click Finish.
+5. For the outbound direction, in an automation click the + node, choose Apps, search "Pipedrive", and add the Pipedrive – Create or update people action.
+6. Connect your Pipedrive account, map first name, last name and email (both names are required — contacts missing either fail to sync), add any extra field mappings, and click Finish.
 
-Sources (checked Nov 3, 2026): [ActiveCampaign: Use the Pipedrive integration ↗](https://help.activecampaign.com/hc/en-us/articles/360013357320-Use-the-ActiveCampaign-Pipedrive-integration)
+Steps follow [ActiveCampaign help's setup guide ↗](https://help.activecampaign.com/hc/en-us/articles/360013357320-Use-the-ActiveCampaign-Pipedrive-integration), read Dec 20, 2026.
+
+### What syncs between ActiveCampaign and Pipedrive, and its limits
+
+Inbound, Pipedrive contacts import into ActiveCampaign under a filter you choose, tagged pipedrive-integration plus a filter-name tag, but they are not added to a list, and later edits, deletions or filter changes need a manual Restart rescan. Auto-import checks for new contacts every 30 minutes. Outbound, the Pipedrive – Create or update people automation action runs in real time, but only for contacts who reach that step. Only contact fields sync, standard and custom, and custom fields must already exist in ActiveCampaign; the integration creates none.
+
+### What it costs to connect ActiveCampaign and Pipedrive
+
+This page models ActiveCampaign Starter at $15/mo plus Pipedrive Growth at $390/mo for 10 seats, a $405/mo total with a $250/mo incremental cost — but treat that as modelled, not verified. No vendor page states that Pipedrive Growth is required, so the $250 forced upgrade rests on this calculator's assumption. Both prices are also annual-billing rates, not monthly: month-to-month they are $19 and $49/seat, a $509/mo total. ActiveCampaign prices by contacts, not seats. Model your own team size in the [ActiveCampaign + Pipedrive integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=activecampaign&b=pipedrive&seats=10).
+
+Sources (checked Dec 20, 2026): [ActiveCampaign help: Use the ActiveCampaign Pipedrive integration ↗](https://help.activecampaign.com/hc/en-us/articles/360013357320-Use-the-ActiveCampaign-Pipedrive-integration) · [ActiveCampaign: Pipedrive integration ↗](https://www.activecampaign.com/apps/pipedrive-integration) · [Pipedrive support: Outfunnel sync for ActiveCampaign ↗](https://support.pipedrive.com/en/article/outfunnel-sync-pipedrive-activecampaign)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -42,7 +59,7 @@ Alternative: skip the native tier upgrade and run via Make/Zapier middleware for
 
 ## Native vs middleware for ActiveCampaign + Pipedrive
 
-The connector routes are cheaper on paper because they skip the forced plan upgrade. The trade-off: you swap the native connector for a third-party automation you build and maintain, sync drops from 2-way to 1-way per automation, and the connector bills by usage.
+The connector routes are cheaper on paper because they skip the forced plan upgrade. The trade-off: you swap the native connector for a third-party automation you build and maintain, sync stays 1-way per automation, and the connector bills by usage.
 
 Chart: ActiveCampaign + Pipedrive: monthly cost for 10 seats by route: Native connector $405.00; Make Core route $165.59; Zapier Professional route $184.99
 
@@ -54,7 +71,7 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native ActiveCampaign + Pipedrive connector | ActiveCampaign 'Starter' + Pipedrive 'Growth' | $405.00 | 2-way |
+| Native ActiveCampaign + Pipedrive connector | ActiveCampaign 'Starter' + Pipedrive 'Growth' | $405.00 | 1-way each way (two separate options; not continuous 2-way) |
 | Make Core on the cheapest API plans | ActiveCampaign 'Starter' + Pipedrive 'Lite' + Make | $165.59 | 1-way per scenario |
 | Zapier Professional on the cheapest API plans | ActiveCampaign 'Starter' + Pipedrive 'Lite' + Zapier | $184.99 | 1-way per Zap |
 
@@ -69,7 +86,7 @@ Image: [ActiveCampaign + Pipedrive integration cost summary: $405 a month for 10
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -97,7 +114,7 @@ Side-by-side spec matrix
 | Spec | ActiveCampaign | Pipedrive |
 | --- | --- | --- |
 | Connection type | Native   Source: [ActiveCampaign docs ↗](https://developers.activecampaign.com/) · [Pipedrive docs ↗](https://developers.pipedrive.com/docs/api/v1) · Verified Nov 3, 2026 | |
-| Data sync direction | 2-way | |
+| Data sync direction | 1-way each way (two separate options; not continuous 2-way) | |
 | Setup time | 1–3 hours (difficulty 2/5) | |
 | Native integration supported | Yes — official native app/connector | |
 | API available (distinct from native app) | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [ActiveCampaign API docs ↗](https://developers.activecampaign.com/) · Verified Oct 17, 2026 | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Pipedrive API docs ↗](https://developers.pipedrive.com/docs/api/v1) · Verified Oct 17, 2026 |
@@ -126,7 +143,7 @@ The ActiveCampaign + Pipedrive connection is native — no third-party middlewar
 
 ### What are the limitations of the ActiveCampaign + Pipedrive integration?
 
-Both first and last names are required, so contacts missing either won't sync. Only contacts who reach the Pipedrive action in an automation are pushed to Pipedrive. The Pipedrive plan shown is this calculator's assumption; ActiveCampaign doesn't state one.
+Both first and last names are required outbound, so contacts missing either fail to sync, and the email field must be mapped inbound. ActiveCampaign's apps listing also claims the integration can add new deals to Pipedrive, which its help article does not describe, so that capability is unverified here. Neither ActiveCampaign's help article nor its listing states any Pipedrive plan requirement. By contrast, Outfunnel's true two-way sync adds continuous updates, email-engagement recording, conflict rules and deduplication by email, but it is gated to Pipedrive Premium and above.
 
 ## Integrations related to ActiveCampaign + Pipedrive
 
@@ -141,7 +158,7 @@ More integrations for the same two tools, each with its connection type and what
 
 ActiveCampaign + Pipedrive is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 
