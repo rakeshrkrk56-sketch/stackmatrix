@@ -9,17 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Stripe + Slack 
 
-Stripe's own Stripe Workflows for Slack app posts Slack notifications when events happen in Stripe; Slack's free plan is enough. Requires Stripe on the 'Standard' plan and Slack on the 'Free' plan.
+Stripe's own Stripe Workflows for Slack app posts Slack notifications when events happen in Stripe, and Slack's free plan is enough. Requires Stripe on the 'Standard' plan and Slack on the 'Free' plan. The $0 total holds within Stripe Workflows' included 10,000 steps a month; additional steps are billed at $0.018 each.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 20, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Stripe + Slack integration works
+## How to connect Stripe and Slack
 
-**Does Stripe integrate with Slack?** Yes. Stripe builds its own Slack app, Stripe Workflows for Slack, which posts a Slack message when something happens in Stripe, such as a payment, a new subscription or a dispute. It works with Slack's free plan, so you don't need Zapier or Make for notifications.
+**Does Stripe integrate with Slack?** Yes — Stripe builds its own app, Stripe Workflows for Slack, which posts Slack notifications when events happen in Stripe, such as payments, new subscriptions and disputes. It is one way, from Stripe to Slack, needs no middleware, and works with Slack's Free plan. You connect the workspace once, invite the Stripe bot to each channel that should receive notifications, then add a Send Slack Notification action to a Stripe workflow, choosing the channel and writing the message template for each event type you care about. Different workflows can route to different channels.
 
-Stripe Workflows for Slack is built by Stripe: you connect your Slack workspace, invite the Stripe bot to a channel, then add a 'Send Slack notification' action to a Stripe workflow, for example when a customer subscribes.
-
-[Set up Stripe Workflows for Slack ↗](https://docs.stripe.com/use-stripe-apps/stripe-workflows-slack)
+[Setup guide: Stripe docs: Stripe Workflows for Slack ↗](https://docs.stripe.com/use-stripe-apps/stripe-workflows-slack)
 
 Diagram of how Stripe and Slack connect. Stripe: Standard plan · $0/mo for 10 seats. Slack: Free plan · $0/mo for 10 seats. Stripe to Slack: workflow events, as channel messages. Native app, 1-way, no connector fee.
 
@@ -29,17 +27,24 @@ Diagram: how Stripe and Slack connect, a native app. Drawn from the facts on thi
 
 ### How do you set up Stripe + Slack?
 
-1. In the Stripe App Marketplace, open the Slack app page, pick your account and click Install.
-2. Open the app from Stripe's right sidebar, go to its settings page and click Add to Slack. Choose your workspace and click Allow.
-3. In Slack, type /invite @Stripe in each channel that should get notifications. Back in the app settings, click Test next to the channel to send a test message.
-4. In Stripe, open Workflows and click Create workflow. Add your trigger, then click Add a step, choose Add action and pick Send Slack Notification.
-5. Choose the Slack channel, write the message template (the + button inserts details from the event) and decide whether to include a Dashboard link. Click Publish.
+1. In the Stripe App Marketplace, open the Slack app page, select the Stripe account from the dropdown, and click Install.
+2. Open the app from Stripe's right sidebar, go to its settings page (Go to Settings or View app settings), and click Add to Slack.
+3. Select your Slack workspace, review the permissions (read basic channel information, send messages), and click Allow.
+4. In Slack, type /invite @Stripe in each channel that should receive notifications. Back in the app settings, click Test next to a channel to confirm delivery.
+5. In Stripe, open Workflows (left menu, under Shortcuts or Products, then More) and click Create workflow. Add your trigger, such as Payment intent succeeded, and any conditions or data steps.
+6. Click Add a step, then Add action, choose Send Slack Notification, pick the channel, write the message template (the + button inserts event variables; mentions need Slack IDs, not display names), decide whether to include a Dashboard link, and click Publish. Test in a sandbox first.
 
-Steps follow [Stripe's setup guide ↗](https://docs.stripe.com/use-stripe-apps/stripe-workflows-slack), read Nov 10, 2026.
+Steps follow [Stripe docs's setup guide ↗](https://docs.stripe.com/use-stripe-apps/stripe-workflows-slack), read Dec 20, 2026.
 
-**Limitations:** Notifications only go to channels the Stripe bot has been invited to, and Slack's free plan allows up to 10 app installations.
+### What syncs between Stripe and Slack, and its limits
 
-Sources (checked Nov 10, 2026): [Stripe: Stripe Workflows for Slack ↗](https://docs.stripe.com/use-stripe-apps/stripe-workflows-slack) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
+Notifications only: a Stripe workflow trigger, such as a payment succeeding, runs the Send Slack Notification action and posts your templated message, with event variables inserted and an optional link back to the Stripe Dashboard, to the channel you picked. Nothing syncs back into Stripe, and the app can only post to channels the Stripe bot has been invited to, so a new channel needs its own invite. Mentions in templates need Slack member IDs, not display names, and Stripe recommends testing in a sandbox first.
+
+### What it costs to connect Stripe and Slack
+
+This page models Stripe Standard at $0/mo plus Slack Free at $0 with no middleware, a $0/mo total and no incremental cost. That holds only within Stripe Workflows' included allowance of 10,000 steps a month; Stripe's pricing lists $0.018 per additional step, so high-volume setups pay usage fees on top. Stripe's per-transaction processing fees are excluded from the subscription total, as is any paid Slack plan bought for longer message history. Model your own team size in the [Stripe + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=stripe&b=slack&seats=10).
+
+Sources (checked Dec 20, 2026): [Stripe docs: Stripe Workflows for Slack ↗](https://docs.stripe.com/use-stripe-apps/stripe-workflows-slack) · [Stripe App Marketplace: Slack Workflows ↗](https://marketplace.stripe.com/apps/slack-workflows) · [Stripe: Pricing ↗](https://stripe.com:80/pricing) · [Slack: Pricing ↗](https://slack.com/intl/en-in/pricing)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -81,7 +86,7 @@ Image: [Stripe + Slack integration cost summary: $0 a month for 10 seats, nothin
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -134,7 +139,7 @@ The Stripe + Slack connection is native — no third-party middleware subscripti
 
 ### What are the limitations of the Stripe + Slack integration?
 
-Notifications only go to channels the Stripe bot has been invited to, and Slack's free plan allows up to 10 app installations.
+Slack's Free plan allows up to 10 app integrations and 90 days of message history, so older payment alerts stop being searchable even though new ones keep posting. Stripe Workflows includes 10,000 steps a month across the account; beyond that, additional steps are billed per step, so a high-volume notification setup is not free. Each workflow is configured separately, so routing many event types to many channels means building and maintaining many workflows, and channel invites must be repeated as channels are created.
 
 ## Integrations related to Stripe + Slack
 
@@ -149,7 +154,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Stripe + Slack is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

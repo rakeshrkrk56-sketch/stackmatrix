@@ -1,6 +1,6 @@
 # Zendesk + Stripe Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Zendesk + Stripe runs via middleware (+$10.59/mo) on Zendesk Suite Team and Stripe Standard: $560.59/mo for 10 seats.
+> How the Zendesk + Stripe integration works, how to set it up, and the plans it needs: Zendesk Suite Team + Stripe Standard, $560.59/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/zendesk-and-stripe/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,13 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Zendesk + Stripe 
 
-Zendesk webhooks are available on every Suite plan from Team up, so Make Core can bridge Stripe payment events without Suite Professional. Requires Zendesk on the 'Suite Team' plan and Stripe on the 'Standard' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+No first-party Zendesk–Stripe connector exists, so the route costed here is a Make scenario that watches Stripe events and creates or updates Zendesk tickets; third-party Stripe apps in the Zendesk Marketplace show billing data inside a ticket instead. Suite Team as the Zendesk minimum is unverified, since webhooks exist on all Zendesk Support plans, and its $55/agent price is annual billing. Requires Zendesk on the 'Suite Team' plan and Stripe on the 'Standard' plan. Route it through Make ($10.59/mo).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 20, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Zendesk + Stripe integration works
+## How to connect Zendesk and Stripe
 
-There's no native link, so a Make scenario receives Stripe events, such as a failed payment or a dispute, and creates or updates a Zendesk ticket for the customer, so support sees billing problems as they happen.
+**Does Zendesk integrate with Stripe?** There is no first-party Zendesk–Stripe connector from either vendor, so the practical route modelled here is middleware: a Make scenario watches Stripe events such as a failed payment, dispute or new charge and creates or updates a Zendesk ticket, so support sees billing problems as they happen. Each scenario runs one way; Stripe → Zendesk is the useful direction for support. Third-party Stripe apps also exist in the Zendesk Marketplace, but those show billing data inside a ticket rather than automating ticket creation, which is a different job from the alerting flow costed on this page.
+
+[Setup guide: Zendesk Marketplace: Make ↗](https://www.zendesk.com/marketplace/apps/support/128684/make/)
 
 Diagram of how Zendesk and Stripe connect. Stripe: Standard plan · $0/mo for 10 seats. Zendesk: Suite Team plan · $550/mo for 10 seats. Stripe sends a trigger (failed payment or dispute) to Make Core ($10.59/mo), which performs an action in Zendesk (create or update a ticket). Each automation runs one way.
 
@@ -25,19 +27,23 @@ Diagram: how Zendesk and Stripe connect, through Make Core, shown with the examp
 
 ### How do you set up Zendesk + Stripe?
 
-1. Log in to Make, create a scenario and add the Stripe module Watch Events as the trigger.
-2. Connect Stripe: click Create a connection, choose Stripe API Key or Stripe OAuth as the connection type, click Save and confirm access if prompted. If the module has an instant tag, click Create a webhook first.
-3. Add a Zendesk module that creates or updates a ticket. Connect Zendesk: click Create a connection, choose Zendesk as the connection type, enter your Zendesk subdomain, click Save and sign in if prompted.
-4. Fill in the ticket's fields with values from the Stripe event.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. In Make, create a new scenario and add the Stripe Watch Events module as the trigger, then choose the event group and events to watch.
+2. Click Create a connection and connect Stripe, then save and confirm access if prompted; for an instant trigger, create the webhook when prompted. The exact connection-type click-path (API key or OAuth) is modelled here and was not verified from Make's own app docs.
+3. Add a Zendesk module that creates or updates a ticket. Create the Zendesk connection: choose the connection type, enter your Zendesk subdomain, save, and authenticate or allow access.
+4. Map ticket fields from the Stripe event, such as customer email, amount, event type and dashboard link. Add a search or filter step if you want to avoid duplicate tickets for repeat events.
+5. Run the scenario once to test it, check the ticket in Zendesk, then switch the scenario on.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/stripe), read Nov 11, 2026.
+Steps follow [Zendesk Marketplace's setup guide ↗](https://www.zendesk.com/marketplace/apps/support/128684/make/), read Dec 20, 2026.
 
-**Limitations:** It's one-way (Stripe → Zendesk). Zendesk's webhooks and triggers are on every Suite plan from Team up, but you build the ticket mapping and duplicate checks yourself.
+### What syncs between Zendesk and Stripe, and its limits
 
-[Setup guide: Make: Stripe app ↗](https://apps.make.com/stripe)
+Only what you map moves: Stripe event data such as customer email, amount, event type and a dashboard link goes into the Zendesk ticket subject, description and fields. Nothing syncs back to Stripe unless you build a second scenario for that direction. Customer matching, duplicate-ticket prevention and error handling are yours to design, for example with a search or filter step before creating a ticket. Make bills by operations or credits, so Stripe event volume drives cost beyond the base Make plan.
 
-Sources (checked Nov 8, 2026; Make's guides for the steps read on Nov 11, 2026): [Stripe docs: Webhooks ↗](https://docs.stripe.com/webhooks) · [Zendesk developers: Webhooks ↗](https://developer.zendesk.com/documentation/webhooks/) · [Make: Stripe app ↗](https://apps.make.com/stripe) · [Make: Zendesk app ↗](https://apps.make.com/zendesk) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+### What it costs to connect Zendesk and Stripe
+
+This page models Zendesk Suite Team with Stripe Standard through Make Core: $560.59/mo for 10 seats, of which the integration itself is just the $10.59 Make line. Two cautions: the $55/agent Zendesk price is the annual-billing rate, not monthly billing, so the total mixes billing bases; and Suite Team as the minimum is unverified, since webhooks exist on all Zendesk Support plans and a cheaper Support plan may suffice. Stripe Standard carries no monthly plan fee. Model your own team size in the [Zendesk + Stripe integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=zendesk&b=stripe&seats=10).
+
+Sources (checked Dec 20, 2026): [Zendesk Marketplace: Make ↗](https://www.zendesk.com/marketplace/apps/support/128684/make/) · [Zendesk Support: webhooks on all Support plans ↗](https://support.zendesk.com/hc/en-us/articles/360002029747) · [Zendesk Marketplace: Stripe by Canadesk ↗](https://www.zendesk.com/in/marketplace/apps/support/1294043/stripe-by-canadesk/)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -77,7 +83,7 @@ Image: [Zendesk + Stripe integration cost summary: $560.59 a month for 10 seats,
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -134,7 +140,7 @@ The Zendesk + Stripe connection runs through middleware: neither vendor offers a
 
 ### What are the limitations of the Zendesk + Stripe integration?
 
-It's one-way (Stripe → Zendesk). Zendesk's webhooks and triggers are on every Suite plan from Team up, but you build the ticket mapping and duplicate checks yourself.
+This is trigger-to-action automation, not a maintained sync: edits and deletions do not reconcile themselves, and repeat events create duplicate tickets unless your scenario checks first. The Zendesk plan gate is unverified — Zendesk says webhooks are available on all Zendesk Support plans, so whether the modelled Suite Team plan is really the minimum, or standalone Support Team would work with Make's connection, is unconfirmed. Marketplace Stripe apps are a different route again: sidebar billing data and actions, not automated ticket creation.
 
 ## Integrations related to Zendesk + Stripe
 
@@ -149,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Zendesk + Stripe is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 20, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 
