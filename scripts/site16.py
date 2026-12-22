@@ -160,7 +160,7 @@ def main():
         s = re.sub(r'<meta property="og:image:alt"[^>]*>', "", s)   # generated pages inherit their template's
         if t:
             fa = re.search(r'<img src="/og/' + re.escape(key) + r'\.jpg"[^>]*alt="([^"]*)"', s) if key else None
-            alt = fa.group(1) if fa else (f"StackCostMatrix: what connecting your SaaS tools really costs. {N_PAIRS} integrations, 20 tools, open data." if img.endswith("og-image.png") else t.group(1) + " — StackCostMatrix")
+            alt = fa.group(1) if fa else (f"StackCostMatrix: what connecting your SaaS tools really costs. {N_PAIRS} integrations, 18 tools plus Make and Zapier, open data." if img.endswith("og-image.png") else t.group(1) + " — StackCostMatrix")
             s = re.sub(r'(<meta property="og:image" content="[^"]*">(?:<meta property="og:image:width"[^>]*><meta property="og:image:height"[^>]*>)?)',
                        lambda m: m.group(1) + f'<meta property="og:image:alt" content="{alt}">', s, count=1)
         if s != s0: open(f, "w", encoding="utf-8").write(s); n += 1
