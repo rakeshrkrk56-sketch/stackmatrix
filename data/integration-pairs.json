@@ -1485,19 +1485,23 @@
     "Zendesk": "Suite Team"
    },
    "middleware_monthly_usd": 0,
-   "sync_direction": "Linked tasks (2-way sync needs ClickUp Business Plus)",
+   "sync_direction": "Linked tasks (2-way sync needs ClickUp Business Plus beta)",
    "ten_seat_monthly_cost_usd": 550,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan)",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Dec 22, 2026",
+   "last_reviewed": "2026-12-22",
+   "date_modified": "2026-12-22",
    "sources": [
     {
      "title": "ClickUp help: Zendesk integration",
      "url": "https://help.clickup.com/hc/en-us/articles/6304890522135-Zendesk-integration"
     },
     {
-     "title": "ClickUp: Zendesk integration",
-     "url": "https://clickup.com/integrations/zendesk"
+     "title": "ClickUp help: Zendesk Sync integration",
+     "url": "https://help.clickup.com/hc/en-us/articles/29232565939991-Zendesk-Sync-integration"
+    },
+    {
+     "title": "Zendesk Marketplace: ClickUp",
+     "url": "https://www.zendesk.com/marketplace/apps/support/232924/clickup/"
     }
    ]
   },
@@ -1517,29 +1521,17 @@
    "middleware_annual_billing_usd_per_month": 9,
    "sync_direction": "1-way (trigger → action)",
    "ten_seat_monthly_cost_usd": 255.59,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 22, 2026",
+   "last_reviewed": "2026-12-22",
+   "date_modified": "2026-12-22",
    "sources": [
     {
      "title": "ActiveCampaign: Freshdesk integration",
      "url": "https://www.activecampaign.com/apps/freshdesk"
     },
     {
-     "title": "Make: Freshdesk app",
-     "url": "https://apps.make.com/freshdesk"
-    },
-    {
-     "title": "Make: ActiveCampaign app",
-     "url": "https://apps.make.com/activecampaign"
-    },
-    {
-     "title": "Make Help: Active and inactive scenarios",
-     "url": "https://help.make.com/active-and-inactive-scenarios"
-    },
-    {
-     "title": "Make Help: Schedule a scenario",
-     "url": "https://help.make.com/schedule-a-scenario"
+     "title": "ActiveCampaign developer docs: contact automation",
+     "url": "https://developers.activecampaign.com/reference/create-new-contactautomation"
     }
    ]
   },
@@ -1556,15 +1548,19 @@
     "HubSpot": "Free"
    },
    "middleware_monthly_usd": 0,
-   "sync_direction": "2-way",
+   "sync_direction": "2-way (configurable per object)",
    "ten_seat_monthly_cost_usd": 230,
-   "verification": "Integration requirements checked · Nov 3, 2026 (Freshdesk plan unconfirmed) · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 22, 2026",
+   "last_reviewed": "2026-12-22",
+   "date_modified": "2026-12-22",
    "sources": [
     {
      "title": "HubSpot Marketplace: Freshdesk Data Sync",
      "url": "https://ecosystem.hubspot.com/marketplace/listing/freshdesk-data-sync"
+    },
+    {
+     "title": "HubSpot Knowledge Base: HubSpot data sync",
+     "url": "https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync"
     }
    ]
   },
@@ -2309,21 +2305,21 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "1-way (Mailchimp → Slack)",
    "ten_seat_monthly_cost_usd": 0,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 22, 2026",
+   "last_reviewed": "2026-12-22",
+   "date_modified": "2026-12-22",
    "sources": [
     {
      "title": "Mailchimp: Slack integration",
      "url": "https://mailchimp.com/integrations/slack/"
     },
     {
-     "title": "Slack developers: Mailchimp connector",
-     "url": "https://api.slack.com/automation/connectors/mailchimp"
+     "title": "Slack help: Build a workflow in Slack",
+     "url": "https://slack.com/help/articles/17542172840595-Build-a-workflow--Create-a-workflow-in-Slack"
     },
     {
-     "title": "Slack Help: Create a workflow in Slack",
-     "url": "https://slack.com/help/articles/17542172840595-Build-a-workflow--Create-a-workflow-in-Slack"
+     "title": "Slack API: Mailchimp connector",
+     "url": "https://api.slack.com/automation/connectors/mailchimp"
     }
    ]
   },
@@ -2540,17 +2536,17 @@
    "middleware_annual_billing_usd_per_month": 9,
    "sync_direction": "1-way (trigger → action)",
    "ten_seat_monthly_cost_usd": 130.59,
-   "verification": "Integration requirements checked · Nov 3, 2026 (Notion plan unconfirmed) · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 22, 2026",
+   "last_reviewed": "2026-12-22",
+   "date_modified": "2026-12-22",
    "sources": [
     {
-     "title": "Stripe docs: Webhooks",
-     "url": "https://docs.stripe.com/webhooks"
+     "title": "Make: Stripe app documentation",
+     "url": "https://apps.make.com/stripe"
     },
     {
-     "title": "Notion API: Create a page",
-     "url": "https://developers.notion.com/reference/post-page"
+     "title": "Make: Notion app documentation",
+     "url": "https://apps.make.com/notion"
     }
    ]
   },
@@ -2845,10 +2841,14 @@
    "middleware_monthly_usd": 0,
    "sync_direction": "1-way (QuickBooks → Mailchimp)",
    "ten_seat_monthly_cost_usd": 38,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026) · Setup steps: Nov 10, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026) · Setup steps: Dec 22, 2026",
+   "last_reviewed": "2026-12-22",
+   "date_modified": "2026-12-22",
    "sources": [
+    {
+     "title": "Mailchimp help: Connect QuickBooks Online",
+     "url": "https://mailchimp.com/help/connect-disconnect-quickbooks-online/"
+    },
     {
      "title": "Mailchimp: QuickBooks Online integration",
      "url": "https://mailchimp.com/integrations/quickbooksonline/"
@@ -3535,29 +3535,17 @@
    "middleware_annual_billing_usd_per_month": 9,
    "sync_direction": "1-way (trigger → action)",
    "ten_seat_monthly_cost_usd": 172.49,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 22, 2026",
+   "last_reviewed": "2026-12-22",
+   "date_modified": "2026-12-22",
    "sources": [
     {
-     "title": "Xero App Store: search for Asana",
-     "url": "https://apps.xero.com/us/search?q=asana"
-    },
-    {
-     "title": "Make: Xero app",
+     "title": "Make: Xero app documentation",
      "url": "https://apps.make.com/xero"
     },
     {
-     "title": "Make: Asana app",
+     "title": "Make: Asana app documentation",
      "url": "https://apps.make.com/asana"
-    },
-    {
-     "title": "Make Help: Active and inactive scenarios",
-     "url": "https://help.make.com/active-and-inactive-scenarios"
-    },
-    {
-     "title": "Make Help: Schedule a scenario",
-     "url": "https://help.make.com/schedule-a-scenario"
     }
    ]
   },
@@ -3577,21 +3565,17 @@
    "middleware_annual_billing_usd_per_month": 19.99,
    "sync_direction": "1-way (trigger → action)",
    "ten_seat_monthly_cost_usd": 176.99,
-   "verification": "Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 11, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 22, 2026",
+   "last_reviewed": "2026-12-22",
+   "date_modified": "2026-12-22",
    "sources": [
     {
-     "title": "Zapier: Get started with Xero",
-     "url": "https://help.zapier.com/hc/en-us/articles/38844152391821-How-to-get-started-with-Xero-on-Zapier"
+     "title": "Zapier: Calendly + Xero integrations",
+     "url": "https://zapier.com/apps/calendly/integrations/xero"
     },
     {
-     "title": "Calendly: API overview",
-     "url": "https://calendly.com/help/calendly-api-overview"
-    },
-    {
-     "title": "Xero: US pricing plans",
-     "url": "https://www.xero.com/us/pricing-plans/"
+     "title": "Calendly help: Calendly + Zapier",
+     "url": "https://marketing-dev.calendly.com/help/calendly-zapier"
     }
    ]
   },
@@ -3649,29 +3633,17 @@
    "middleware_annual_billing_usd_per_month": 9,
    "sync_direction": "1-way (trigger → action)",
    "ten_seat_monthly_cost_usd": 587.59,
-   "verification": "Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 22, 2026",
+   "last_reviewed": "2026-12-22",
+   "date_modified": "2026-12-22",
    "sources": [
     {
-     "title": "Xero App Store: search for Zendesk",
-     "url": "https://apps.xero.com/us/search?q=zendesk"
+     "title": "Make: Xero + Zendesk integrations",
+     "url": "https://www.make.com/integrations/xero/zendesk"
     },
     {
-     "title": "Make: Xero app",
+     "title": "Make: Xero app documentation",
      "url": "https://apps.make.com/xero"
-    },
-    {
-     "title": "Make: Zendesk app",
-     "url": "https://apps.make.com/zendesk"
-    },
-    {
-     "title": "Make Help: Active and inactive scenarios",
-     "url": "https://help.make.com/active-and-inactive-scenarios"
-    },
-    {
-     "title": "Make Help: Schedule a scenario",
-     "url": "https://help.make.com/schedule-a-scenario"
     }
    ]
   },
@@ -3749,17 +3721,17 @@
    "middleware_annual_billing_usd_per_month": 19.99,
    "sync_direction": "1-way (trigger → action)",
    "ten_seat_monthly_cost_usd": 699.99,
-   "verification": "Integration requirements checked · Nov 3, 2026 (Notion plan unconfirmed) · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Nov 11, 2026",
-   "last_reviewed": "2026-12-02",
-   "date_modified": "2026-12-02",
+   "verification": "Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Dec 22, 2026",
+   "last_reviewed": "2026-12-22",
+   "date_modified": "2026-12-22",
    "sources": [
     {
      "title": "Zapier: Notion + Zendesk integrations",
      "url": "https://zapier.com/apps/notion/integrations/zendesk"
     },
     {
-     "title": "Zendesk developers: Webhooks",
-     "url": "https://developer.zendesk.com/documentation/webhooks/"
+     "title": "Notion help: Link previews",
+     "url": "https://www.notion.com/en-GB/help/link-previews"
     }
    ]
   },

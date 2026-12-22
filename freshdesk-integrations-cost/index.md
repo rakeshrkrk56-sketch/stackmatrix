@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 3 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 19, 2026; 1 with a plan still unconfirmed (HubSpot). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 3 pair calculators below · integration requirements checked Dec 19, 2026 to Dec 22, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 3 Freshdesk integrations in the StackCostMatrix index: which Freshdesk plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 2 of the 3 connect natively and 1 needs a connector such as Make or Zapier. By minimum Freshdesk plan, the count is Growth (3). Ten-seat totals run from $230.00/mo (Freshdesk + HubSpot) to $255.59/mo (Freshdesk + ActiveCampaign).
 
@@ -15,9 +15,9 @@ Freshdesk Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
 | Integration | Type | Min. Freshdesk plan | Other tool's plan | 10-seat total | Checked |
 | --- | --- | --- | --- | --- | --- |
-| [Freshdesk + HubSpot](https://stackcostmatrix.com/stack/freshdesk-and-hubspot/) | Native | Growth | Free | $230.00 | Nov 3, 2026 (Freshdesk plan unconfirmed) |
+| [Freshdesk + HubSpot](https://stackcostmatrix.com/stack/freshdesk-and-hubspot/) | Native | Growth | Free | $230.00 | Dec 22, 2026 |
 | [Freshdesk + Slack](https://stackcostmatrix.com/stack/freshdesk-and-slack/) | Native | Growth | Free | $230.00 | Dec 19, 2026 |
-| [Freshdesk + ActiveCampaign](https://stackcostmatrix.com/stack/freshdesk-and-activecampaign/) | Middleware Make Core $10.59/mo | Growth | Starter | $255.59 | Nov 12, 2026 |
+| [Freshdesk + ActiveCampaign](https://stackcostmatrix.com/stack/freshdesk-and-activecampaign/) | Middleware Make Core $10.59/mo | Growth | Starter | $255.59 | Dec 22, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.
 

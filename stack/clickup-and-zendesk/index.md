@@ -9,13 +9,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / ClickUp + Zendesk 
 
-ClickUp's basic Zendesk integration (create and link tasks from tickets) is on every ClickUp plan; full two-way Zendesk Sync needs ClickUp Business Plus or Enterprise. Requires ClickUp on the 'Free' plan and Zendesk on the 'Suite Team' plan.
+ClickUp's basic Zendesk app (create and link tasks from tickets) is on every ClickUp plan; full two-way Zendesk Sync is a beta on Business Plus, Enterprise and Max, and only some fields sync both ways. Requires ClickUp on the 'Free' plan and Zendesk on the 'Suite Team' plan. The modelled Zendesk line is its annual-billing rate, and whether cheaper Support Team runs the app is unverified.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan) · Setup steps: Dec 22, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the ClickUp + Zendesk integration works
+## How to connect ClickUp and Zendesk
 
-Install the ClickUp app from the Zendesk Marketplace, open a ticket and launch ClickUp from the apps panel. From there you can create a ClickUp task from the ticket (with its details, assignees and due date) or link the ticket to an existing task; each task keeps a link back to the ticket, and the task's status shows inside Zendesk.
+**Does ClickUp integrate with Zendesk?** ClickUp offers two different Zendesk connections, and which one you need decides the price. The basic integration is a Zendesk Marketplace app available on every ClickUp plan, including Free: from inside a ticket you create a ClickUp task or link the ticket to an existing task, and the task's status and ID show on the ticket. It does not keep ticket updates in sync. For that there is a separate Zendesk Sync integration, still in beta, on ClickUp Business Plus, Enterprise and Max plans, which automatically generates a task for every ticket in a dedicated ClickUp Space. Budget accordingly: the basic app adds no connector fee, but full sync is a paid-ClickUp feature you have to apply for, not a switch you flip. Decide which behaviour your team actually needs before comparing prices, because the two routes solve different problems.
 
 [Setup guide: ClickUp help: Zendesk integration ↗](https://help.clickup.com/hc/en-us/articles/6304890522135-Zendesk-integration)
 
@@ -25,9 +25,26 @@ Diagram: how ClickUp and Zendesk connect, a native app. Drawn from the facts on 
 
  
 
-**Limitations:** Only Workspace owners and admins can install it. Keeping every ticket update in sync both ways needs ClickUp's separate Zendesk Sync, which is on Business Plus and Enterprise.
+### How do you set up ClickUp + Zendesk?
 
-Sources (checked Nov 8, 2026): [ClickUp help: Zendesk integration ↗](https://help.clickup.com/hc/en-us/articles/6304890522135-Zendesk-integration) · [ClickUp: Zendesk integration ↗](https://clickup.com/integrations/zendesk)
+1. Open the Zendesk Marketplace, search for and select ClickUp, and click Install.
+2. Use the dropdown to select your Zendesk account, then click Install again.
+3. Open an existing ticket in Zendesk and click Apps in the upper-right corner.
+4. Open the ClickUp Zendesk App and follow the login instructions to link your Workspaces. Only Workspace owners and admins can manage integrations, and guests and limited members cannot use this one.
+5. To escalate a ticket, open the New task tab, click Add Ticket to copy the ticket information into the task (or write it yourself), set assignees and a due date, and click Create New Task — the task is created and linked to the ticket automatically.
+6. To attach work that already exists, use the Link tab: click Attach to task, search and select the task, and click Link task. One ticket can link to multiple tasks, and each linked task carries a link back to the ticket.
+
+Steps follow [ClickUp help's setup guide ↗](https://help.clickup.com/hc/en-us/articles/6304890522135-Zendesk-integration), read Dec 22, 2026.
+
+### What syncs between ClickUp and Zendesk, and its limits
+
+With the basic app, almost nothing syncs on its own: an agent creates or links tasks by hand, and what you get back is reference — task status and ID visible on the ticket, and a ticket link on the task. Comments and status changes do not flow between the two. Zendesk Sync is the version that actually syncs: name, status, description, priority and internal notes (as ClickUp comments) move both ways, while tags, ticket type, channel and requester details move only from Zendesk into ClickUp. It is in beta — setup starts with a Contact Us beta form in ClickUp's App Center, then Sign In with Zendesk, your subdomain and Start Sync, and the first sync can take several hours on a large ticket history. ClickUp recommends a dedicated admin or service account to own the sync, because sync errors surface as task comments from that account.
+
+### What it costs to connect ClickUp and Zendesk
+
+The modelled 10-seat stack is $550/mo: ClickUp Free at $0 plus Zendesk Suite Team at $550, with no connector fee — but read the billing basis before you quote it. That $55 per agent is Zendesk's annual-billing price; billed monthly, Suite Team is $69 per agent, or $690/mo for ten. And if full two-way sync is the point, ClickUp stops being free: Zendesk Sync needs Business Plus or higher, a legacy tier ClickUp's current pricing page no longer lists for new workspaces, so confirm what your Workspace would actually pay before budgeting. Model your own team size in the [ClickUp + Zendesk integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=clickup&b=zendesk&seats=10).
+
+Sources (checked Dec 22, 2026): [ClickUp help: Zendesk integration ↗](https://help.clickup.com/hc/en-us/articles/6304890522135-Zendesk-integration) · [ClickUp help: Zendesk Sync integration ↗](https://help.clickup.com/hc/en-us/articles/29232565939991-Zendesk-Sync-integration) · [Zendesk Marketplace: ClickUp ↗](https://www.zendesk.com/marketplace/apps/support/232924/clickup/)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -54,7 +71,7 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native ClickUp + Zendesk connector | ClickUp 'Free' + Zendesk 'Suite Team' | $550.00 | Linked tasks (2-way sync needs ClickUp Business Plus) |
+| Native ClickUp + Zendesk connector | ClickUp 'Free' + Zendesk 'Suite Team' | $550.00 | Linked tasks (2-way sync needs ClickUp Business Plus beta) |
 | Make Core on the cheapest API plans | ClickUp 'Free' + Zendesk 'Suite Team' + Make | $560.59 | 1-way per scenario |
 | Zapier Professional on the cheapest API plans | ClickUp 'Free' + Zendesk 'Suite Team' + Zapier | $579.99 | 1-way per Zap |
 
@@ -69,7 +86,7 @@ Image: [ClickUp + Zendesk integration cost summary: $550 a month for 10 seats, n
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Plan requirements
 
@@ -93,7 +110,7 @@ Side-by-side spec matrix
 | Spec | ClickUp | Zendesk |
 | --- | --- | --- |
 | Connection type | Native   Source: [ClickUp docs ↗](https://developer.clickup.com/) · [Zendesk docs ↗](https://developer.zendesk.com/) · Verified Nov 3, 2026 | |
-| Data sync direction | Linked tasks (2-way sync needs ClickUp Business Plus) | |
+| Data sync direction | Linked tasks (2-way sync needs ClickUp Business Plus beta) | |
 | Setup time | 1–3 hours (difficulty 2/5) | |
 | Native integration supported | Yes — official native app/connector | |
 | API available (distinct from native app) | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [ClickUp API docs ↗](https://developer.clickup.com/) · Verified Oct 17, 2026 | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Zendesk API docs ↗](https://developer.zendesk.com/) · Verified Oct 17, 2026 |
@@ -122,7 +139,7 @@ The ClickUp + Zendesk connection is native — no third-party middleware subscri
 
 ### What are the limitations of the ClickUp + Zendesk integration?
 
-Only Workspace owners and admins can install it. Keeping every ticket update in sync both ways needs ClickUp's separate Zendesk Sync, which is on Business Plus and Enterprise.
+With the basic app, almost nothing syncs on its own: an agent creates or links tasks by hand, and what you get back is reference — task status and ID visible on the ticket, and a ticket link on the task. Comments and status changes do not flow between the two. Zendesk Sync is the version that actually syncs: name, status, description, priority and internal notes (as ClickUp comments) move both ways, while tags, ticket type, channel and requester details move only from Zendesk into ClickUp. It is in beta — setup starts with a Contact Us beta form in ClickUp's App Center, then Sign In with Zendesk, your subdomain and Start Sync, and the first sync can take several hours on a large ticket history. ClickUp recommends a dedicated admin or service account to own the sync, because sync errors surface as task comments from that account.
 
 ## Integrations related to ClickUp + Zendesk
 
@@ -137,7 +154,7 @@ More integrations for the same two tools, each with its connection type and what
 
 ClickUp + Zendesk is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

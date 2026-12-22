@@ -9,15 +9,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Mailchimp + Slack 
 
-The free Slack integration in Mailchimp's directory, made by Slack, posts subscribes, unsubscribes and campaign sending status to a Slack channel; on paid Slack plans, Workflow Builder adds Mailchimp steps such as adding a contact. Requires Mailchimp on the 'Free' plan and Slack on the 'Free' plan.
+Mailchimp's directory Slack integration posts subscribes, unsubscribes and campaign sending status to a Slack channel, and that notifications direction is modelled at $0. Acting on Mailchimp from Slack runs through Workflow Builder connector steps, which need a paid Slack plan (Pro $87.50/mo for 10 seats billed monthly). Requires Mailchimp on the 'Free' plan and Slack on the 'Free' plan for notifications.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 22, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Mailchimp + Slack integration works
+## How to connect Mailchimp and Slack
 
-**Does Mailchimp integrate with Slack?** Yes. Mailchimp's integrations directory lists a free Slack integration, developed by Slack, that posts list and campaign updates to a channel. On paid Slack plans, Slack's Workflow Builder also has Mailchimp steps.
-
-After you authenticate Mailchimp, you choose which lists to monitor and which notifications to post to your Slack channel: subscribes, unsubscribes and campaign sending status. In the other direction, Slack's Mailchimp connector steps can add a contact to an audience, create or send a campaign and get a campaign report from inside a workflow.
+**Does Mailchimp integrate with Slack?** There are two separate connections here, and only one of them is free. Mailchimp's integrations directory lists a Slack integration that posts list and campaign updates into a Slack channel: after you authenticate Mailchimp, you pick which lists to monitor and which notifications to post — subscribes, unsubscribes and campaign sending status. That direction needs no middleware and no connector fee. The reverse direction — acting on Mailchimp from inside Slack — runs through Slack's Workflow Builder connector steps (add a contact to an audience, create a campaign, send a campaign, get a campaign report), and Workflow Builder is available on paid Slack plans only. So "free" is true for notifications into Slack, and false the moment you want Slack to change anything in Mailchimp.
 
 [Setup guide: Mailchimp: Slack integration ↗](https://mailchimp.com/integrations/slack/)
 
@@ -30,14 +28,22 @@ Diagram: how Mailchimp and Slack connect, a native app. Drawn from the facts on 
 ### How do you set up Mailchimp + Slack?
 
 1. Open the Slack integration in Mailchimp's integrations directory and authenticate your Mailchimp account.
-2. Pick the lists to monitor and the types of notifications to post to your Slack channel.
-3. For actions in Mailchimp, on a paid Slack plan, add a Mailchimp step to a workflow in Workflow Builder.
+2. Choose which Mailchimp lists to monitor.
+3. Choose which notification types to post to your Slack channel: subscribes, unsubscribes and/or campaign sending status.
+4. Optional, paid Slack only: to act on Mailchimp from Slack, open Workflow Builder (Agents & tools → Workflows → New → Build Workflow), choose how the workflow starts, then add a Mailchimp connector step — add a contact, create a campaign, send a campaign or get a campaign report — and authenticate your Mailchimp account when prompted. Slack requires that authentication before the step can run, and app-approval settings may require an admin to approve the connector first.
+5. Finish with Finish Up → Publish. Test with a real subscribe or campaign send and confirm the message lands in the channel.
 
-Steps follow [Mailchimp's setup guide ↗](https://mailchimp.com/integrations/slack/), read Nov 12, 2026.
+Steps follow [Mailchimp's integrations directory's setup guide ↗](https://mailchimp.com/integrations/slack/), read Dec 22, 2026.
 
-**Limitations:** Mailchimp's directory listing was last updated on March 6, 2020, so check that it still installs as described. Workflow Builder, which the Mailchimp steps need, is available on paid Slack plans only; at Slack Free the integration only posts notifications.
+### What syncs between Mailchimp and Slack, and its limits
 
-Sources (checked Nov 12, 2026): [Mailchimp: Slack integration ↗](https://mailchimp.com/integrations/slack/) · [Slack developers: Mailchimp connector ↗](https://api.slack.com/automation/connectors/mailchimp) · [Slack Help: Create a workflow in Slack ↗](https://slack.com/help/articles/17542172840595-Build-a-workflow--Create-a-workflow-in-Slack)
+Nothing syncs as records. The directory integration posts three event types — subscribes, unsubscribes, campaign sending status — for the lists you selected; it does not copy contacts into Slack, and Slack messages do not flow back into Mailchimp through it. The Workflow Builder steps are actions, not a sync: each workflow run adds one contact or creates/sends one campaign, triggered however you configured the workflow (a link, a schedule, a message, a webhook and so on). There is no two-way audience sync in either piece; keeping a Slack-side list of subscribers or segmenting from Slack activity needs middleware such as Make or Zapier. Note also that Slack's Free plan keeps only 90 days of message history, so notification channels on Free are a live feed, not an archive.
+
+### What it costs to connect Mailchimp and Slack
+
+The modelled stack is $0/mo: Mailchimp Free plus Slack Free, no connector fee, for the notifications-into-Slack direction. If you need the Workflow Builder direction, Slack Pro is $8.75 per user per month billed monthly ($7.25 billed annually) — $87.50/mo for 10 seats monthly, or $72.50 on annual billing — and that becomes the real incremental cost. Mailchimp's own plan cost depends on contact count, not seats, so a large audience raises that line independently. Model your own team size in the [Mailchimp + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=mailchimp&b=slack&seats=10).
+
+Sources (checked Dec 22, 2026): [Mailchimp: Slack integration ↗](https://mailchimp.com/integrations/slack/) · [Slack help: Build a workflow in Slack ↗](https://slack.com/help/articles/17542172840595-Build-a-workflow--Create-a-workflow-in-Slack) · [Slack API: Mailchimp connector ↗](https://api.slack.com/automation/connectors/mailchimp)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -79,7 +85,7 @@ Image: [Mailchimp + Slack integration cost summary: $0 a month for 10 seats, not
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -132,7 +138,7 @@ The Mailchimp + Slack connection is native — no third-party middleware subscri
 
 ### What are the limitations of the Mailchimp + Slack integration?
 
-Mailchimp's directory listing was last updated on March 6, 2020, so check that it still installs as described. Workflow Builder, which the Mailchimp steps need, is available on paid Slack plans only; at Slack Free the integration only posts notifications.
+Nothing syncs as records. The directory integration posts three event types — subscribes, unsubscribes, campaign sending status — for the lists you selected; it does not copy contacts into Slack, and Slack messages do not flow back into Mailchimp through it. The Workflow Builder steps are actions, not a sync: each workflow run adds one contact or creates/sends one campaign, triggered however you configured the workflow (a link, a schedule, a message, a webhook and so on). There is no two-way audience sync in either piece; keeping a Slack-side list of subscribers or segmenting from Slack activity needs middleware such as Make or Zapier. Note also that Slack's Free plan keeps only 90 days of message history, so notification channels on Free are a live feed, not an archive.
 
 ## Integrations related to Mailchimp + Slack
 
@@ -147,7 +153,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Mailchimp + Slack is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

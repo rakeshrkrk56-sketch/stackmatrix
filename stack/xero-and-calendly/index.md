@@ -1,6 +1,6 @@
 # Xero + Calendly Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Xero + Calendly runs via middleware (+$29.99/mo) on Xero Early and Calendly Standard: $176.99/mo for 10 seats.
+> How the Xero + Calendly integration works, how to set it up, and the plans it needs: Xero Early + Calendly Standard, $176.99/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/xero-and-calendly/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,13 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Xero + Calendly 
 
-There's no native Calendly–Xero integration, so Zapier Professional bridges bookings into Xero; Calendly's webhooks need its Standard plan, and Zapier needs only a paid Xero account. Requires Xero on the 'Early' plan and Calendly on the 'Standard' plan. Route it through Zapier Professional ($29.99/mo, or $19.99/mo billed annually).
+There's no native Calendly–Xero integration, so Zapier Professional bridges bookings into Xero contacts or invoices. Calendly's webhooks now work on every plan including Free, but Calendly still requires Standard or higher for the Zapier partner integration modelled here. Requires Xero on the 'Early' plan and Calendly on the 'Standard' plan. Route it through Zapier Professional ($29.99/mo, or $19.99/mo billed annually).
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 22, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Xero + Calendly integration works
+## How to connect Xero and Calendly
 
-Calendly and Xero don't have a native integration. Zapier, Make and similar tools connect them, for example creating a Xero contact or a draft invoice when someone books a Calendly meeting.
+**Does Xero integrate with Calendly?** There is no native Calendly–Xero integration to switch on, so a connector sits in the middle: when someone books in Calendly, a Zap creates or updates the contact in Xero, or raises an invoice for the booking. Zapier's own Calendly–Xero page lists exactly those actions — Create Invoice, Create Bill and Create Contact — from an Invitee Created trigger. Two plan gates decide the price. On the Calendly side, Calendly's Zapier help requires a Standard plan or higher to use Zapier at all, even though Calendly's webhooks and API opened to every plan including Free in November 2026; Calendly notes some partner integrations, Zapier included, still require a paid plan. On the Xero side, Xero is a premium app on Zapier, so you need a paid Zapier plan, a paid Xero account, and Standard or Adviser permissions in Xero. The flow runs one way, from booking into accounting; nothing in Xero writes back to Calendly.
+
+[Setup guide: Zapier: Calendly + Xero integrations ↗](https://zapier.com/apps/calendly/integrations/xero)
 
 Diagram of how Xero and Calendly connect. Calendly: Standard plan · $120/mo for 10 seats. Xero: Early plan · $27/mo for 10 seats. Calendly sends a trigger (meeting booked) to Zapier Professional ($29.99/mo), which performs an action in Xero (create a contact or draft invoice). Each automation runs one way.
 
@@ -25,19 +27,25 @@ Diagram: how Xero and Calendly connect, through Zapier Professional, shown with 
 
 ### How do you set up Xero + Calendly?
 
-1. In Zapier, click + Create in the left sidebar and select Zap workflows to open the Zap editor.
-2. Select the Trigger step, search for Calendly and choose the trigger event Invitee Created or Rescheduled. In the Account field, pick your Calendly account or click Connect a new account.
-3. Click the Test tab, click Test trigger and continue with one of the test records.
-4. Add the action: choose Xero, pick the event that creates a contact or a draft invoice, connect the account and map fields from the trigger into it.
-5. Test the action, then publish the Zap to turn it on. It only processes data created after it's published.
+1. Check the prerequisites first: Calendly Standard or higher, a paid Xero account where you hold Standard or Adviser permissions, and a paid Zapier plan (Xero is a premium Zapier app).
+2. In Zapier, click + Create in the left sidebar and select Zap workflows to open the Zap editor.
+3. Select the Trigger step, search for Calendly, and choose Invitee Created — or Invitee Created or Rescheduled if reschedules should also reach Xero. Calendly's help also lists Invitee Canceled if you want cancellations handled.
+4. In the Account field, pick your Calendly account or click Connect a new account and sign in. Calendly's guide has you choose a trigger scope — user or organization — at this point.
+5. Open the Test tab, click Test trigger, and continue with one of the test records so Zapier has real booking fields to map.
+6. Add the action: choose Xero, then Create/Update Contact to keep client records current, or the create-invoice action if each booking should raise a draft invoice. Connect Xero and grant Zapier access when prompted, then map the invitee's name and email — and, for invoices, the line item, amount and account code — from the trigger.
+7. Test the action, check the contact or invoice that lands in Xero, then click Publish. The Zap only processes bookings created after it is published.
 
-Steps follow [Zapier's setup guide ↗](https://help.zapier.com/hc/en-us/articles/8496288188429), read Nov 11, 2026.
+Steps follow [Zapier's Calendly–Xero page's setup guide ↗](https://zapier.com/apps/calendly/integrations/xero), read Dec 22, 2026.
 
-**Limitations:** Calendly's webhooks need a paid plan from Standard up. Zapier needs a paid Xero account, Standard or Adviser permissions in Xero and a paid Zapier plan, because Xero is a premium app on Zapier. On Xero's Early plan you can enter up to 20 approved sales invoices and 5 bills a month through the API, so if each booking creates an invoice and you take more than 20 bookings a month, you'll need Growing ($59/mo).
+### What syncs between Xero and Calendly, and its limits
 
-[Setup guide: Zapier: Get started with Xero ↗](https://help.zapier.com/hc/en-us/articles/38844152391821-How-to-get-started-with-Xero-on-Zapier)
+Only what your Zap maps, in one direction: a new (or rescheduled) invitee becomes a Xero contact update or invoice. Cancellations, no-shows and event-type changes do nothing unless you build separate Zaps for them, and a reschedule firing the same Zap as a new booking can create a second invoice if you do not filter for it. The sharpest limit is Xero Early itself: 20 invoices and 5 bills a month, with approving an invoice counting toward the cap. If every booking creates an invoice and you take more than 20 bookings a month, Early runs out and Growing at $59/mo is the next step whether or not you integrate anything. Zapier also bills by tasks, so booking volume, not team size, drives the connector bill past the base plan, and Xero's API rate limits (60 calls a minute per tenant, per Zapier's Xero guide) cap how fast a burst of bookings can be written.
 
-Sources (checked Nov 3, 2026; Zapier's guides for the steps read on Nov 11, 2026): [Zapier: Get started with Xero ↗](https://help.zapier.com/hc/en-us/articles/38844152391821-How-to-get-started-with-Xero-on-Zapier) · [Calendly: API overview ↗](https://calendly.com/help/calendly-api-overview) · [Xero: US pricing plans ↗](https://www.xero.com/us/pricing-plans/) · [Zapier Help: Set up your Zap trigger ↗](https://help.zapier.com/hc/en-us/articles/8496288188429) · [Zapier Help: What is a Zap? ↗](https://help.zapier.com/hc/en-us/articles/8496309697421-Create-Zaps)
+### What it costs to connect Xero and Calendly
+
+For a 10-seat team the modelled stack is $176.99/mo: Xero Early $27 (per organisation, not per seat), Calendly Standard $120 ($12 a seat billed monthly, $10 billed annually) and Zapier Professional $29.99 ($19.99 billed annually). Because the Zapier route forces Calendly Standard, $149.99 of that is incremental over Calendly Free plus the connector. If Early's invoice cap pushes you to Growing, the same stack is $208.99/mo. Model your own team size in the [Xero + Calendly integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=xero&b=calendly&seats=10).
+
+Sources (checked Dec 22, 2026): [Zapier: Calendly + Xero integrations ↗](https://zapier.com/apps/calendly/integrations/xero) · [Calendly help: Calendly + Zapier ↗](https://marketing-dev.calendly.com/help/calendly-zapier)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -77,7 +85,7 @@ Image: [Xero + Calendly integration cost summary: $176.99 a month for 10 seats, 
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -134,7 +142,7 @@ The Xero + Calendly connection runs through middleware: neither vendor offers a 
 
 ### What are the limitations of the Xero + Calendly integration?
 
-Calendly's webhooks need a paid plan from Standard up. Zapier needs a paid Xero account, Standard or Adviser permissions in Xero and a paid Zapier plan, because Xero is a premium app on Zapier. On Xero's Early plan you can enter up to 20 approved sales invoices and 5 bills a month through the API, so if each booking creates an invoice and you take more than 20 bookings a month, you'll need Growing ($59/mo).
+Only what your Zap maps, in one direction: a new (or rescheduled) invitee becomes a Xero contact update or invoice. Cancellations, no-shows and event-type changes do nothing unless you build separate Zaps for them, and a reschedule firing the same Zap as a new booking can create a second invoice if you do not filter for it. The sharpest limit is Xero Early itself: 20 invoices and 5 bills a month, with approving an invoice counting toward the cap. If every booking creates an invoice and you take more than 20 bookings a month, Early runs out and Growing at $59/mo is the next step whether or not you integrate anything. Zapier also bills by tasks, so booking volume, not team size, drives the connector bill past the base plan, and Xero's API rate limits (60 calls a minute per tenant, per Zapier's Xero guide) cap how fast a burst of bookings can be written.
 
 ## Integrations related to Xero + Calendly
 
@@ -149,7 +157,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Xero + Calendly is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

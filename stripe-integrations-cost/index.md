@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 13 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 21, 2026; 1 with a plan still unconfirmed (Notion). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 13 pair calculators below · integration requirements checked Dec 19, 2026 to Dec 22, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 13 Stripe integrations in the StackCostMatrix index: which Stripe plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 7 of the 13 connect natively and 6 need a connector such as Make or Zapier. By minimum Stripe plan, the count is Standard (13). Ten-seat totals run from $0.00/mo (HubSpot + Stripe) to $1,250.00/mo (Salesforce + Stripe).
 
@@ -25,7 +25,7 @@ Stripe Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Stripe + QuickBooks](https://stackcostmatrix.com/stack/stripe-and-quickbooks/) | Middleware Make Core $10.59/mo | Standard | Simple Start | $48.59 | Dec 21, 2026 |
 | [ActiveCampaign + Stripe](https://stackcostmatrix.com/stack/activecampaign-and-stripe/) | Native | Standard | Plus | $49.00 | Dec 20, 2026 |
 | [Stripe + Calendly](https://stackcostmatrix.com/stack/stripe-and-calendly/) | Native | Standard | Standard | $120.00 | Dec 21, 2026 |
-| [Notion + Stripe](https://stackcostmatrix.com/stack/notion-and-stripe/) | Middleware Make Core $10.59/mo | Standard | Plus | $130.59 | Nov 3, 2026 (Notion plan unconfirmed) |
+| [Notion + Stripe](https://stackcostmatrix.com/stack/notion-and-stripe/) | Middleware Make Core $10.59/mo | Standard | Plus | $130.59 | Dec 22, 2026 |
 | [Airtable + Stripe](https://stackcostmatrix.com/stack/airtable-and-stripe/) | Middleware Make Core $10.59/mo | Standard | Team | $250.59 | Dec 21, 2026 |
 | [Intercom + Stripe](https://stackcostmatrix.com/stack/intercom-and-stripe/) | Native | Standard | Essential | $290.00 | Dec 21, 2026 |
 | [Zendesk + Stripe](https://stackcostmatrix.com/stack/zendesk-and-stripe/) | Middleware Make Core $10.59/mo | Standard | Suite Team | $560.59 | Dec 20, 2026 |

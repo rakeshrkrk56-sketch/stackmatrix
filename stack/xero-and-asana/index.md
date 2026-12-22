@@ -9,17 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Xero + Asana 
 
-There's no native Xero–Asana link: a search of Xero's App Store for Asana finds only Appy Pie Connect, a third-party workflow builder, and Make Core can create an Asana task when a Xero invoice is created or paid. Requires Xero on the 'Early' plan and Asana on the 'Starter' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+There's no native Xero–Asana link: Xero's App Store lists workflow builders such as Make and Zapier rather than an Asana app, and Make Core can create an Asana task when a Xero invoice appears. Requires Xero on the 'Early' plan and Asana on the 'Starter' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually). Whether Watch Invoices fires on payment, not just creation, is unverified.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 22, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Xero + Asana integration works
+## How to connect Xero and Asana
 
-**Does Xero integrate with Asana?** Not natively. Searching Xero's App Store for Asana finds one app, Appy Pie Connect, a third-party workflow builder. Make or Zapier can connect the two, for example to create an Asana task for each new or paid Xero invoice.
+**Does Xero integrate with Asana?** There is no native Xero–Asana integration. Xero's App Store lists workflow builders — Make, Zapier, Appy Pie Connect and others — rather than an Asana app, so a connector sits in the middle whichever route you pick; this page models Make Core. The useful flow is one-way, from accounting into project management: when an invoice appears in Xero, create an Asana task to follow it up, chase payment or start the work it pays for. Nothing in Asana writes back to Xero in that scenario — completing the task does not mark the invoice paid. Budget for Asana Starter if your team is bigger than two people, because Asana's free Personal plan covers only one or two users; that is a team-size cost, not an integration gate.
 
-A Make scenario watches Xero invoices and creates a task in an Asana project, for example to follow up on a new invoice or to start work once it's paid. Each scenario runs one way.
-
-[Setup guide: Make: Xero app ↗](https://apps.make.com/xero)
+[Setup guide: Make: Xero app documentation ↗](https://apps.make.com/xero)
 
 Diagram of how Xero and Asana connect. Xero: Early plan · $27/mo for 10 seats. Asana: Starter plan · $134.90/mo for 10 seats. Xero sends a trigger (new or paid invoice) to Make Core ($10.59/mo), which performs an action in Asana (create a task). Each automation runs one way.
 
@@ -29,17 +27,23 @@ Diagram: how Xero and Asana connect, through Make Core, shown with the example a
 
 ### How do you set up Xero + Asana?
 
-1. Log in to Make, create a scenario and add the Xero module Watch Invoices as the trigger.
-2. Connect Xero: click Create a connection, click Save and sign in to Xero if prompted. If the module has an instant tag, click Create a webhook first.
-3. Add the Asana module Create a Task. Connect Asana: click Create a connection and continue to Asana; if you're already logged in to Asana, the connection is made straight away.
-4. Pick the Asana project and fill in the task with values from the Xero invoice.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. In Make, create a scenario and add the Xero Watch Invoices module as the trigger. Make lists its required permissions as accounting.transactions and accounting.settings.
+2. Click Create a connection — if the module carries an instant tag, click Create a webhook first, then Create a connection. Optionally open Show advanced settings to choose the connection's Scopes, click Save, then authenticate and confirm access in Xero if prompted. Make notes you need a Xero account (Xero HQ is not supported); it does not state a minimum Xero plan. If you later add modules that need more permissions, Make prompts you to extend the connection (Continue → Allow access).
+3. Add the Asana Create a Task module and connect Asana.
+4. Pick the Asana project and map invoice values — customer, amount, due date, invoice number — into the task name, notes and due date.
+5. Run the scenario once with a real invoice, confirm the task lands correctly, then switch the scenario on.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/xero), read Nov 12, 2026.
+Steps follow [Make's Xero documentation's setup guide ↗](https://apps.make.com/xero), read Dec 22, 2026.
 
-**Limitations:** Each Make scenario runs one way, and you build the task mapping yourself. Appy Pie Connect is a separate product with its own pricing, not included here. Asana is modeled at Starter, the cheapest Asana plan this site prices.
+### What syncs between Xero and Asana, and its limits
 
-Sources (checked Nov 12, 2026): [Xero App Store: search for Asana ↗](https://apps.xero.com/us/search?q=asana) · [Make: Xero app ↗](https://apps.make.com/xero) · [Make: Asana app ↗](https://apps.make.com/asana) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+Only what your scenario creates: one task per invoice the trigger catches, with the fields you mapped. Whether Watch Invoices fires on invoice creation, on updates, or both — and therefore whether "task when an invoice is paid" works directly or needs a filter on invoice status — is unverified on Make's extracted page, which lists the module name and permissions only; test it before promising a paid-invoice trigger. The bigger limit is Xero Early itself: 20 invoices and 5 bills a month. Send more than that and you need Growing at $59/mo whether or not you integrate anything. Make bills by credits (roughly one per module run; Core includes 10,000 a month), so invoice volume drives connector cost past the base plan.
+
+### What it costs to connect Xero and Asana
+
+The modelled 10-seat stack is $172.49/mo: Xero Early $27, Asana Starter $134.90 ($13.49 a seat billed monthly; $10.99 billed annually, so $109.90) and Make Core $10.59 ($9 billed annually). If Early's invoice cap pushes you to Growing, the same stack is $204.49/mo. The integration itself adds the $10.59 connector fee if you already pay for both tools — and a low invoice volume might fit Make's free 1,000-credit tier, which the model does not assume. Model your own team size in the [Xero + Asana integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=xero&b=asana&seats=10).
+
+Sources (checked Dec 22, 2026): [Make: Xero app documentation ↗](https://apps.make.com/xero) · [Make: Asana app documentation ↗](https://apps.make.com/asana)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -79,7 +83,7 @@ Image: [Xero + Asana integration cost summary: $172.49 a month for 10 seats, $10
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -136,7 +140,7 @@ The Xero + Asana connection runs through middleware: neither vendor offers a nat
 
 ### What are the limitations of the Xero + Asana integration?
 
-Each Make scenario runs one way, and you build the task mapping yourself. Appy Pie Connect is a separate product with its own pricing, not included here. Asana is modeled at Starter, the cheapest Asana plan this site prices.
+Only what your scenario creates: one task per invoice the trigger catches, with the fields you mapped. Whether Watch Invoices fires on invoice creation, on updates, or both — and therefore whether "task when an invoice is paid" works directly or needs a filter on invoice status — is unverified on Make's extracted page, which lists the module name and permissions only; test it before promising a paid-invoice trigger. The bigger limit is Xero Early itself: 20 invoices and 5 bills a month. Send more than that and you need Growing at $59/mo whether or not you integrate anything. Make bills by credits (roughly one per module run; Core includes 10,000 a month), so invoice volume drives connector cost past the base plan.
 
 ## Integrations related to Xero + Asana
 
@@ -151,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Xero + Asana is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

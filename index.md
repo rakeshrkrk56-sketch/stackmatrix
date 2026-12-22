@@ -344,7 +344,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/clickup-and-s
 
  Native
 
-ClickUp's basic Zendesk integration (create and link tasks from tickets) is on every…
+ClickUp's basic Zendesk app (create and link tasks from tickets) is on every ClickUp…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/clickup-and-zendesk/)[### ClickUp + Stripe
 
@@ -506,13 +506,13 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/mailchimp-and
 
  Native
 
-The free Slack integration in Mailchimp's directory, made by Slack, posts subscribes,…
+Mailchimp's directory Slack integration posts subscribes, unsubscribes and campaign…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/mailchimp-and-slack/)[### Zendesk + Notion
 
  Middleware
 
-No native docs link - Zapier Professional pushes resolved tickets to a Notion knowledge…
+Referencing a Zendesk ticket in Notion is native link previews, but logging tickets into…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/zendesk-and-notion/)[### Zendesk + Stripe
 
@@ -542,13 +542,13 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/freshdesk-and
 
  Native
 
-HubSpot's Data Sync app syncs Freshdesk companies, contacts and tickets two ways on any…
+HubSpot's Data Sync app syncs Freshdesk companies, contacts and tickets in both…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/freshdesk-and-hubspot/)[### Freshdesk + ActiveCampaign
 
  Middleware
 
-There's no native Freshdesk–ActiveCampaign link: ActiveCampaign's app directory lists…
+There's no native Freshdesk–ActiveCampaign link: ActiveCampaign's listing builds the…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/freshdesk-and-activecampaign/)[### Intercom + HubSpot
 
@@ -596,7 +596,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/notion-and-ca
 
  Middleware
 
-No native link - Make Core watches Stripe and logs payments to a Notion database through…
+There's no native Notion–Stripe payment sync, so a Make scenario watches Stripe events…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/notion-and-stripe/)[### Airtable + Stripe
 
@@ -620,7 +620,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/quickbooks-an
 
  Native
 
-Mailchimp's own QuickBooks Online integration syncs QuickBooks customers into a Mailchimp…
+Mailchimp's own QuickBooks Online integration syncs QuickBooks customers, invoices and…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/quickbooks-and-mailchimp/)[### Xero + ActiveCampaign
 
@@ -644,13 +644,13 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/xero-and-slac
 
  Middleware
 
-There's no native Xero–Zendesk link: a search of Xero's App Store for Zendesk finds no…
+There's no native Xero–Zendesk link found in Xero's App Store, so Make Core can open or…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/xero-and-zendesk/)[### Xero + Asana
 
  Middleware
 
-There's no native Xero–Asana link: a search of Xero's App Store for Asana finds only Appy…
+There's no native Xero–Asana link: Xero's App Store lists workflow builders such as Make…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/xero-and-asana/)[### Xero + Airtable
 

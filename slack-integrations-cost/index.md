@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 17 pair calculators below · integration requirements checked Nov 12, 2026 to Dec 21, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 17 pair calculators below · integration requirements checked Dec 19, 2026 to Dec 22, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 17 Slack integrations in the StackCostMatrix index: which Slack plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 15 of the 17 connect natively and 2 need a connector such as Make or Zapier. By minimum Slack plan, the count is Free (16) and Pro (1). Ten-seat totals run from $0.00/mo (Slack + Airtable) to $2,037.50/mo (Salesforce + Slack).
 
@@ -21,7 +21,7 @@ Slack Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Slack + Calendly](https://stackcostmatrix.com/stack/slack-and-calendly/) | Native | Free | Free | $0.00 | Dec 21, 2026 |
 | [ClickUp + Slack](https://stackcostmatrix.com/stack/clickup-and-slack/) | Native | Free | Free | $0.00 | Dec 19, 2026 |
 | [HubSpot + Slack](https://stackcostmatrix.com/stack/hubspot-and-slack/) | Native | Free | Free | $0.00 | Dec 19, 2026 |
-| [Mailchimp + Slack](https://stackcostmatrix.com/stack/mailchimp-and-slack/) | Native | Free | Free | $0.00 | Nov 12, 2026 |
+| [Mailchimp + Slack](https://stackcostmatrix.com/stack/mailchimp-and-slack/) | Native | Free | Free | $0.00 | Dec 22, 2026 |
 | [Stripe + Slack](https://stackcostmatrix.com/stack/stripe-and-slack/) | Native | Free | Standard | $0.00 | Dec 20, 2026 |
 | [Xero + Slack](https://stackcostmatrix.com/stack/xero-and-slack/) | Middleware Make Core $10.59/mo | Free | Early | $37.59 | Dec 20, 2026 |
 | [ActiveCampaign + Slack](https://stackcostmatrix.com/stack/activecampaign-and-slack/) | Native | Free | Plus | $49.00 | Dec 20, 2026 |

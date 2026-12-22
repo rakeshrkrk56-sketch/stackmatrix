@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 11 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 21, 2026; 1 with a plan still unconfirmed (Notion). · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 11 pair calculators below · integration requirements checked Dec 19, 2026 to Dec 22, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 11 Zendesk integrations in the StackCostMatrix index: which Zendesk plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 8 of the 11 connect natively and 3 need a connector such as Make or Zapier. By minimum Zendesk plan, the count is Suite Team (11). Ten-seat totals run from $550.00/mo (ClickUp + Zendesk) to $1,800.00/mo (Salesforce + Zendesk).
 
@@ -15,15 +15,15 @@ Zendesk Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 
 | Integration | Type | Min. Zendesk plan | Other tool's plan | 10-seat total | Checked |
 | --- | --- | --- | --- | --- | --- |
-| [ClickUp + Zendesk](https://stackcostmatrix.com/stack/clickup-and-zendesk/) | Native | Suite Team | Free | $550.00 | Nov 3, 2026 |
+| [ClickUp + Zendesk](https://stackcostmatrix.com/stack/clickup-and-zendesk/) | Native | Suite Team | Free | $550.00 | Dec 22, 2026 |
 | [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/) | Native | Suite Team | Free | $550.00 | Dec 19, 2026 |
 | [Slack + Zendesk](https://stackcostmatrix.com/stack/slack-and-zendesk/) | Native | Suite Team | Free | $550.00 | Dec 19, 2026 |
 | [Zendesk + Stripe](https://stackcostmatrix.com/stack/zendesk-and-stripe/) | Middleware Make Core $10.59/mo | Suite Team | Standard | $560.59 | Dec 20, 2026 |
-| [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/) | Middleware Make Core $10.59/mo | Suite Team | Early | $587.59 | Nov 12, 2026 |
+| [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/) | Middleware Make Core $10.59/mo | Suite Team | Early | $587.59 | Dec 22, 2026 |
 | [Zendesk + Asana](https://stackcostmatrix.com/stack/zendesk-and-asana/) | Native | Suite Team | Starter | $684.90 | Dec 20, 2026 |
 | [Monday.com + Zendesk](https://stackcostmatrix.com/stack/monday-and-zendesk/) | Native | Suite Team | Standard | $690.00 | Dec 21, 2026 |
 | [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/) | Native | Suite Team | Lite | $690.00 | Dec 19, 2026 |
-| [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/) | Middleware Zapier Professional $29.99/mo | Suite Team | Plus | $699.99 | Nov 3, 2026 (Notion plan unconfirmed) |
+| [Zendesk + Notion](https://stackcostmatrix.com/stack/zendesk-and-notion/) | Middleware Zapier Professional $29.99/mo | Suite Team | Plus | $699.99 | Dec 22, 2026 |
 | [Zendesk + Airtable](https://stackcostmatrix.com/stack/zendesk-and-airtable/) | Native | Suite Team | Business | $1,090.00 | Dec 19, 2026 |
 | [Salesforce + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/) | Native | Suite Team | Professional | $1,800.00 | Dec 19, 2026 |
 
