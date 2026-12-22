@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 9 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 21, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 9 pair calculators below · integration requirements checked Dec 19, 2026 to Dec 22, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 9 QuickBooks Online integrations in the StackCostMatrix index: which QuickBooks plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 3 of the 9 connect natively and 6 need a connector such as Make or Zapier. By minimum QuickBooks plan, the count is Simple Start (9). Ten-seat totals run from $38.00/mo (HubSpot + QuickBooks) to $1,298.59/mo (Salesforce + QuickBooks).
 
@@ -16,7 +16,7 @@ QuickBooks Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | Integration | Type | Min. QuickBooks plan | Other tool's plan | 10-seat total | Checked |
 | --- | --- | --- | --- | --- | --- |
 | [HubSpot + QuickBooks](https://stackcostmatrix.com/stack/hubspot-and-quickbooks/) | Native | Simple Start | Free | $38.00 | Dec 19, 2026 |
-| [QuickBooks + Mailchimp](https://stackcostmatrix.com/stack/quickbooks-and-mailchimp/) | Native | Simple Start | Free | $38.00 | Nov 3, 2026 |
+| [QuickBooks + Mailchimp](https://stackcostmatrix.com/stack/quickbooks-and-mailchimp/) | Native | Simple Start | Free | $38.00 | Dec 22, 2026 |
 | [Stripe + QuickBooks](https://stackcostmatrix.com/stack/stripe-and-quickbooks/) | Middleware Make Core $10.59/mo | Simple Start | Standard | $48.59 | Dec 21, 2026 |
 | [QuickBooks + Slack](https://stackcostmatrix.com/stack/quickbooks-and-slack/) | Middleware Zapier Professional $29.99/mo | Simple Start | Free | $67.99 | Dec 21, 2026 |
 | [Pipedrive + QuickBooks](https://stackcostmatrix.com/stack/pipedrive-and-quickbooks/) | Native | Simple Start | Lite | $178.00 | Dec 19, 2026 |

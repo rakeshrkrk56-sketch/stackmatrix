@@ -9,13 +9,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Freshdesk + HubSpot 
 
-HubSpot's Data Sync app syncs Freshdesk companies, contacts and tickets two ways on any HubSpot plan; custom field mappings need Data Hub Starter. Requires Freshdesk on the 'Growth' plan and HubSpot on the 'Free' plan.
+HubSpot's Data Sync app syncs Freshdesk companies, contacts and tickets in both directions, with default field mappings and a historical sync; direction is configurable per object, and custom mappings need Data Hub Starter, whose price HubSpot's own pages currently disagree on. Requires Freshdesk on the 'Growth' plan and HubSpot on the 'Free' plan. Neither plan gate is named by HubSpot — Growth is the cheapest paid Freshdesk plan, modelled as a floor.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked · Nov 3, 2026 (Freshdesk plan unconfirmed) · Prices checked · Dec 2, 2026 · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 22, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Freshdesk + HubSpot integration works
+## How to connect Freshdesk and HubSpot
 
-HubSpot's Data Sync app for Freshdesk syncs companies, contacts and tickets between the two tools in both directions, with default field mappings and a historical sync of your existing records.
+**Does Freshdesk integrate with HubSpot?** HubSpot builds its own Freshdesk app, and it is a genuine two-way sync: companies, contacts and tickets move between Freshdesk and HubSpot in both directions, with default field mappings out of the box and a historical sync of your existing records when you switch it on. There is no connector fee and no middleware to babysit. The catch is customisation: the default mappings are free, but changing them or creating your own needs a paid Data Hub subscription (Starter or Professional). If the default fields cover what your team needs — usually, seeing a customer's open tickets next to their CRM record — the integration itself costs nothing on top of the two subscriptions. That makes this one of the cheaper genuine two-way syncs to run, provided the default field set matches how your team works.
 
 [Setup guide: HubSpot Marketplace: Freshdesk Data Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/freshdesk-data-sync)
 
@@ -27,18 +27,26 @@ Diagram: how Freshdesk and HubSpot connect, a native app. Drawn from the facts o
 
 ### How do you set up Freshdesk + HubSpot?
 
-1. In HubSpot, click the Marketplace icon in the top navigation bar and select HubSpot Marketplace. You need to be a Super Admin or have App Marketplace permissions.
-2. Search for Freshdesk, open the app and click Install.
-3. In the dialog box, click Next and log in to Freshdesk. Review the requested access permissions and click Allow.
-4. Go to Settings > Integrations > Connected Apps, click the app, then click Set up your sync.
-5. Select the Freshdesk object and the HubSpot object it should sync with, choose the sync direction (both ways, only to HubSpot or only to Freshdesk) and map the fields.
-6. On the Review page, check your rules and click Save and sync. The first sync starts straight away.
+1. You need to be a HubSpot Super Admin or have App Marketplace permissions to connect an app.
+2. In HubSpot, click the Marketplace icon in the top navigation bar and select HubSpot Marketplace.
+3. Search for Freshdesk, open HubSpot's Data Sync app, and click Install.
+4. In the dialog box, click Next, log in to your Freshdesk account, review the requested access permissions, and click Allow. You are redirected back to HubSpot.
+5. Go to Settings → Integrations → Connected Apps, click the Freshdesk app, then click Set up your sync.
+6. Select the Freshdesk object and the HubSpot object it should sync with (companies, contacts or tickets), and choose the direction: both ways, only to HubSpot, or only to Freshdesk. Repeat per object.
+7. Review the mapped fields and set which app wins under Data conflict resolution when the same field holds different values. Add filters if only some records should sync.
+8. On the Review page, check your rules and click Save and sync. The initial sync starts straight away and indexes existing records in both systems; large databases can take a while, and HubSpot emails you when it completes.
 
-Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync), read Nov 10, 2026.
+Steps follow [HubSpot Knowledge Base's setup guide ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync), read Dec 22, 2026.
 
-**Limitations:** Custom field mappings need Data Hub Starter or Professional. HubSpot doesn't name a minimum Freshdesk plan, so check Freshdesk's pricing page; this calculator assumes Growth.
+### What syncs between Freshdesk and HubSpot, and its limits
 
-Sources (checked Nov 3, 2026; setup guide read again for the steps on Nov 10, 2026): [HubSpot Marketplace: Freshdesk Data Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/freshdesk-data-sync) · [HubSpot Knowledge Base: Connect and use HubSpot data sync ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync)
+Companies, contacts and tickets, matched on identifiers such as email for contacts and name or domain for companies, then kept current: HubSpot checks its side for changes every five minutes and the connected app signals changes by webhook, so "real time" in the listing means minutes, not seconds. Filters only limit which records sync initially — once a record has synced, it keeps syncing through its mapped fields even if you later narrow the filter. Saving changes to a sync restarts the initial sync. The real limit is the mapping gate: on a free HubSpot account you get HubSpot's default field mappings only, so any Freshdesk custom field your team relies on will not appear in HubSpot until you pay for Data Hub. HubSpot also does not name a minimum Freshdesk plan for the app, so confirm your Freshdesk tier supports it before you build reporting on top.
+
+### What it costs to connect Freshdesk and HubSpot
+
+The modelled 10-seat stack is $230/mo, all of it Freshdesk Growth at $23 per agent billed monthly ($19 billed annually, or $190/mo for ten), with HubSpot Free at $0 and no connector fee. If you need custom field mappings, add Data Hub Starter — and check the price at checkout, because HubSpot's own pages currently disagree about it, quoting everything from $9 to $20 per seat. Model your own team size in the [Freshdesk + HubSpot integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=freshdesk&b=hubspot&seats=10).
+
+Sources (checked Dec 22, 2026): [HubSpot Marketplace: Freshdesk Data Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/freshdesk-data-sync) · [HubSpot Knowledge Base: HubSpot data sync ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -53,7 +61,7 @@ Middleware via Make/Zapier would add ~$10.59/mo on top of the cheapest API-capab
 
 ## Native vs middleware for Freshdesk + HubSpot
 
-The native connector is the cheapest route here and the only one with 2-way sync. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
+The native connector is the cheapest route here. Make or Zapier only makes sense if you already run other automations through it, or need a step the native app doesn't offer.
 
 Chart: Freshdesk + HubSpot: monthly cost for 10 seats by route: Native connector $230.00; Make Core route $240.59; Zapier Professional route $259.99
 
@@ -65,7 +73,7 @@ Integration routes compared for a 10-seat team
 
 | Route | Plans | 10 seats / month | Sync |
 | --- | --- | --- | --- |
-| Native Freshdesk + HubSpot connector | Freshdesk 'Growth' + HubSpot 'Free' | $230.00 | 2-way |
+| Native Freshdesk + HubSpot connector | Freshdesk 'Growth' + HubSpot 'Free' | $230.00 | 2-way (configurable per object) |
 | Make Core on the cheapest API plans | Freshdesk 'Growth' + HubSpot 'Free' + Make | $240.59 | 1-way per scenario |
 | Zapier Professional on the cheapest API plans | Freshdesk 'Growth' + HubSpot 'Free' + Zapier | $259.99 | 1-way per Zap |
 
@@ -80,7 +88,7 @@ Image: [Freshdesk + HubSpot integration cost summary: $230 a month for 10 seats,
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 · Sources linked below.
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Plan requirements
 
@@ -104,7 +112,7 @@ Side-by-side spec matrix
 | Spec | Freshdesk | HubSpot |
 | --- | --- | --- |
 | Connection type | Native   Source: [Freshdesk docs ↗](https://developers.freshdesk.com/) · [HubSpot docs ↗](https://developers.hubspot.com/docs/api/overview) · Verified Nov 3, 2026 | |
-| Data sync direction | 2-way | |
+| Data sync direction | 2-way (configurable per object) | |
 | Setup time | 1–3 hours (difficulty 2/5) | |
 | Native integration supported | Yes — official native app/connector | |
 | API available (distinct from native app) | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [Freshdesk API docs ↗](https://developers.freshdesk.com/) · Verified Oct 17, 2026 | Yes  — API ≠ native UI; API enables custom/middleware builds Source: [HubSpot API docs ↗](https://developers.hubspot.com/docs/api/overview) · Verified Oct 17, 2026 |
@@ -133,7 +141,7 @@ The Freshdesk + HubSpot connection is native — no third-party middleware subsc
 
 ### What are the limitations of the Freshdesk + HubSpot integration?
 
-Custom field mappings need Data Hub Starter or Professional. HubSpot doesn't name a minimum Freshdesk plan, so check Freshdesk's pricing page; this calculator assumes Growth.
+Companies, contacts and tickets, matched on identifiers such as email for contacts and name or domain for companies, then kept current: HubSpot checks its side for changes every five minutes and the connected app signals changes by webhook, so "real time" in the listing means minutes, not seconds. Filters only limit which records sync initially — once a record has synced, it keeps syncing through its mapped fields even if you later narrow the filter. Saving changes to a sync restarts the initial sync. The real limit is the mapping gate: on a free HubSpot account you get HubSpot's default field mappings only, so any Freshdesk custom field your team relies on will not appear in HubSpot until you pay for Data Hub. HubSpot also does not name a minimum Freshdesk plan for the app, so confirm your Freshdesk tier supports it before you build reporting on top.
 
 ## Integrations related to Freshdesk + HubSpot
 
@@ -148,7 +156,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Freshdesk + HubSpot is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026
 
 ## Verified sources
 

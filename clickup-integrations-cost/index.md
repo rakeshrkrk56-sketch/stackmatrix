@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 7 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 21, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 7 pair calculators below · integration requirements checked Dec 19, 2026 to Dec 22, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 7 ClickUp integrations in the StackCostMatrix index: which ClickUp plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 4 of the 7 connect natively and 3 need a connector such as Make or Zapier. By minimum ClickUp plan, the count is Free (6) and Core (1). Ten-seat totals run from $0.00/mo (ClickUp + Slack) to $1,260.59/mo (ClickUp + Salesforce).
 
@@ -20,7 +20,7 @@ ClickUp Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [ClickUp + ActiveCampaign](https://stackcostmatrix.com/stack/clickup-and-activecampaign/) | Middleware Make Core $10.59/mo | Free | Starter | $25.59 | Dec 21, 2026 |
 | [HubSpot + ClickUp](https://stackcostmatrix.com/stack/hubspot-and-clickup/) | Native | Core | Free | $120.00 | Dec 20, 2026 |
 | [ClickUp + Notion](https://stackcostmatrix.com/stack/clickup-and-notion/) | Native | Free | Plus | $120.00 | Dec 21, 2026 |
-| [ClickUp + Zendesk](https://stackcostmatrix.com/stack/clickup-and-zendesk/) | Native | Free | Suite Team | $550.00 | Nov 3, 2026 |
+| [ClickUp + Zendesk](https://stackcostmatrix.com/stack/clickup-and-zendesk/) | Native | Free | Suite Team | $550.00 | Dec 22, 2026 |
 | [ClickUp + Salesforce](https://stackcostmatrix.com/stack/clickup-and-salesforce/) | Middleware Make Core $10.59/mo | Free | Professional | $1,260.59 | Dec 19, 2026 |
 
 Totals are monthly-billing prices for 10 seats on the minimum plans, including any connector fee. Each integration's name opens its page, where a calculator lets you change team size, switch to annual billing or add usage costs.

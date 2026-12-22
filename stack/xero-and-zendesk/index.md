@@ -9,17 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Xero + Zendesk 
 
-There's no native Xero–Zendesk link: a search of Xero's App Store for Zendesk finds no app at all, and Make Core can open or update a Zendesk ticket when, for example, a Xero invoice changes. Requires Xero on the 'Early' plan and Zendesk on the 'Suite Team' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+There's no native Xero–Zendesk link found in Xero's App Store, so Make Core can open or update a Zendesk ticket when a Xero invoice changes. Requires Xero on the 'Early' plan and Zendesk on the 'Suite Team' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually). The modelled Zendesk line is its annual-billing rate, and whether cheaper Support Team qualifies is unverified.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 (Zendesk Suite Growth price: Nov 3, 2026, as its pricing page does not list that plan; Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 22, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Xero + Zendesk integration works
+## How to connect Xero and Zendesk
 
-**Does Xero integrate with Zendesk?** Not natively. Searching Xero's App Store for Zendesk finds no app. Make or Zapier can connect the two, for example to open a Zendesk ticket for a customer whose Xero invoice is overdue.
+**Does Xero integrate with Zendesk?** Xero and Zendesk do not connect natively: searching Xero's App Store for Zendesk finds no app, so a connector such as Make (modelled here) or Zapier does the work. The useful flow runs from accounting into support — when a Xero invoice is created, updated or goes overdue, open or update a Zendesk ticket so the support team sees the billing problem next to the customer. Each Make scenario runs one way, and you build the filter (which invoices count) and the ticket mapping yourself; there is no ready-made sync keeping tickets and invoices aligned in both directions. Budget for the connector fee on top of both tools, and check which Zendesk plan you actually need before accepting the headline total — see the cost section.
 
-A Make scenario watches Xero invoices and, for the ones you filter for, such as overdue invoices, creates or updates a ticket in Zendesk with the invoice details. Each scenario runs one way.
-
-[Setup guide: Make: Xero app ↗](https://apps.make.com/xero)
+[Setup guide: Make: Xero + Zendesk integrations ↗](https://www.make.com/integrations/xero/zendesk)
 
 Diagram of how Xero and Zendesk connect. Xero: Early plan · $27/mo for 10 seats. Zendesk: Suite Team plan · $550/mo for 10 seats. Xero sends a trigger (invoice overdue or paid) to Make Core ($10.59/mo), which performs an action in Zendesk (create or update a ticket). Each automation runs one way.
 
@@ -29,17 +27,24 @@ Diagram: how Xero and Zendesk connect, through Make Core, shown with the example
 
 ### How do you set up Xero + Zendesk?
 
-1. Log in to Make, create a scenario and add the Xero module Watch Invoices as the trigger.
-2. Connect Xero: click Create a connection, click Save and sign in to Xero if prompted. If the module has an instant tag, click Create a webhook first.
-3. Add a Zendesk module that creates or updates a ticket. Connect Zendesk: click Create a connection, choose Zendesk as the connection type, enter your Zendesk subdomain, click Save and sign in if prompted.
-4. Add a filter for the invoices you care about and map the invoice details into the ticket.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. In Make, create a new scenario and add the Xero Watch Invoices module as the trigger. Make's Xero documentation lists Watch Invoices among its trigger modules, requiring the accounting.transactions and accounting.settings permissions.
+2. Click Create a connection; if the module carries an instant tag, click Create a webhook first, then Create a connection — that order is Make's documented one. Optionally open Show advanced settings to choose the connection's Scopes.
+3. Click Save, then sign in to Xero and confirm access if prompted. Make notes you need a Xero account (Xero HQ is not supported); it does not state a minimum Xero plan.
+4. Add a Zendesk action module that creates a ticket — or updates one if you can match an existing ticket.
+5. Add a filter so only the invoices you care about create tickets — for example, invoices past their due date with an amount still owing — and map the invoice number, customer, amount and due date into the ticket subject and description.
+6. Click Run once to test with a real invoice, confirm the ticket lands in Zendesk correctly, then switch the scenario on. Scenarios check every 15 minutes by default; adjust the schedule on the scenario toolbar if you need it faster or slower.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/xero), read Nov 12, 2026.
+Steps follow [Make's Xero–Zendesk page's setup guide ↗](https://www.make.com/integrations/xero/zendesk), read Dec 22, 2026.
 
-**Limitations:** Each Make scenario runs one way, and you build the filter and the ticket mapping yourself. Zendesk's Marketplace can't be read from here, so this page only checked Xero's side for a ready-made app.
+### What syncs between Xero and Zendesk, and its limits
 
-Sources (checked Nov 12, 2026): [Xero App Store: search for Zendesk ↗](https://apps.xero.com/us/search?q=zendesk) · [Make: Xero app ↗](https://apps.make.com/xero) · [Make: Zendesk app ↗](https://apps.make.com/zendesk) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+Only the invoices your filter passes, in one direction. A ticket created from an overdue invoice does not close itself when the invoice is paid unless you build a second scenario for that, and matching an invoice to an existing ticket (so updates do not spawn duplicates) is your design problem, not a built-in feature. Zendesk's API allows 200 requests a minute on Team-level plans, which is ample for invoice volumes but shared across every integration on the account. On the Xero side, Early caps you at 20 invoices and 5 bills a month; a business invoicing more than that is on Growing at $59/mo regardless of this integration. Make bills by operations, so every invoice watched and ticket written counts toward your plan allowance.
+
+### What it costs to connect Xero and Zendesk
+
+The modelled 10-agent stack is $587.59/mo: Xero Early $27 (per organisation), Zendesk Suite Team $550 and Make Core $10.59 ($9 billed annually). Read that Zendesk line carefully: $55 an agent is Zendesk's annual-billing rate — billed monthly, Suite Team is $69 an agent, making the same stack $727.59/mo. It is also worth checking whether you need Suite Team at all for this flow: Zendesk's API is included on every current plan, and Zapier's Zendesk guide asks only for "a Zendesk Team plan or higher" with admin permissions, which may include the cheaper Support Team plan. Model your own team size in the [Xero + Zendesk integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=xero&b=zendesk&seats=10).
+
+Sources (checked Dec 22, 2026): [Make: Xero + Zendesk integrations ↗](https://www.make.com/integrations/xero/zendesk) · [Make: Xero app documentation ↗](https://apps.make.com/xero)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -79,7 +84,7 @@ Image: [Xero + Zendesk integration cost summary: $587.59 a month for 10 seats, $
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -136,7 +141,7 @@ The Xero + Zendesk connection runs through middleware: neither vendor offers a n
 
 ### What are the limitations of the Xero + Zendesk integration?
 
-Each Make scenario runs one way, and you build the filter and the ticket mapping yourself. Zendesk's Marketplace can't be read from here, so this page only checked Xero's side for a ready-made app.
+Only the invoices your filter passes, in one direction. A ticket created from an overdue invoice does not close itself when the invoice is paid unless you build a second scenario for that, and matching an invoice to an existing ticket (so updates do not spawn duplicates) is your design problem, not a built-in feature. Zendesk's API allows 200 requests a minute on Team-level plans, which is ample for invoice volumes but shared across every integration on the account. On the Xero side, Early caps you at 20 invoices and 5 bills a month; a business invoicing more than that is on Growing at $59/mo regardless of this integration. Make bills by operations, so every invoice watched and ticket written counts toward your plan allowance.
 
 ## Integrations related to Xero + Zendesk
 
@@ -151,7 +156,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Xero + Zendesk is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

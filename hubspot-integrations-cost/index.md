@@ -22,7 +22,7 @@ Complete 2026 HubSpot Integration Cost & API Tier Matrix
 | [HubSpot + Mailchimp](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/) | Native | Free | $0.00 | Dec 19, 2026 |
 | [HubSpot + Zendesk](https://stackcostmatrix.com/stack/hubspot-and-zendesk/) | Native | Free | $550.00 | Dec 19, 2026 |
 | [HubSpot + Calendly](https://stackcostmatrix.com/stack/hubspot-and-calendly/) | Native | Free | $120.00 | Dec 20, 2026 |
-| [HubSpot + Freshdesk](https://stackcostmatrix.com/stack/freshdesk-and-hubspot/) | Native | Free | $230.00 | Nov 3, 2026 |
+| [HubSpot + Freshdesk](https://stackcostmatrix.com/stack/freshdesk-and-hubspot/) | Native | Free | $230.00 | Dec 22, 2026 |
 | [HubSpot + Intercom](https://stackcostmatrix.com/stack/intercom-and-hubspot/) | Native | Free | $290.00 | Dec 19, 2026 |
 | [HubSpot + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/hubspot-and-salesforce/) | Native | Professional | $1,750.00 | Dec 21, 2026 |
 | [HubSpot + Pipedrive](https://stackcostmatrix.com/stack/hubspot-and-pipedrive/) | Middleware | Free | $150.59 | Dec 20, 2026 |

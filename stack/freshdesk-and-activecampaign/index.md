@@ -9,17 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Freshdesk + ActiveCampaign 
 
-There's no native Freshdesk–ActiveCampaign link: ActiveCampaign's app directory lists Freshdesk as a middleware app, available on every ActiveCampaign plan. Requires Freshdesk on the 'Growth' plan and ActiveCampaign on the 'Starter' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+There's no native Freshdesk–ActiveCampaign link: ActiveCampaign's listing builds the pairing on Zapier, and this page models Make Core as the cheaper connector, watching Freshdesk tickets into ActiveCampaign automations. Requires Freshdesk on the 'Growth' plan and ActiveCampaign on the 'Starter' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually). ActiveCampaign prices by contacts, not seats, and recent reads put Make Core higher, at $16 monthly.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 12, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 12, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 22, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Freshdesk + ActiveCampaign integration works
+## How to connect Freshdesk and ActiveCampaign
 
-**Does Freshdesk integrate with ActiveCampaign?** Not natively. ActiveCampaign's app directory lists Freshdesk as a "Middleware App" that it doesn't build, included with every ActiveCampaign plan: its listing describes Zapier zaps that start campaigns, automations or deal actions in ActiveCampaign. A connector such as Make or Zapier provides the link.
+**Does Freshdesk integrate with ActiveCampaign?** There is no native Freshdesk–ActiveCampaign integration to switch on. ActiveCampaign's own app listing describes the pairing as "multifunctional zaps powered by Zapier" that trigger campaigns, automations or deal actions — in other words, a connector sits in the middle whichever way you build it. This page models Make Core as the cheaper connector. The useful flow runs from support into marketing: when a Freshdesk ticket is created or updated, add the requester to an ActiveCampaign automation (a post-resolution follow-up, a review request) or update their deal. Each scenario runs one way, and nothing in ActiveCampaign writes back to Freshdesk unless you build the reverse scenario yourself. That one-way design is usually enough for follow-up marketing, but it is not a shared record of the customer.
 
-With Make, a scenario watches Freshdesk tickets and, for example, adds the requester to an ActiveCampaign automation or updates their deal. Each scenario runs one way.
-
-[Setup guide: Make: Freshdesk app ↗](https://apps.make.com/freshdesk)
+[Setup guide: ActiveCampaign: Freshdesk integration ↗](https://www.activecampaign.com/apps/freshdesk)
 
 Diagram of how Freshdesk and ActiveCampaign connect. Freshdesk: Growth plan · $230/mo for 10 seats. ActiveCampaign: Starter plan · $15/mo for 10 seats. Freshdesk sends a trigger (new or updated ticket) to Make Core ($10.59/mo), which performs an action in ActiveCampaign (start an automation or update a deal). Each automation runs one way.
 
@@ -29,17 +27,24 @@ Diagram: how Freshdesk and ActiveCampaign connect, through Make Core, shown with
 
 ### How do you set up Freshdesk + ActiveCampaign?
 
-1. In Freshdesk, click your profile picture, select Profile Settings, click View API key and copy it.
-2. Log in to Make, create a scenario and add a Freshdesk module that watches tickets as the trigger, then click Create a connection and enter your Freshdesk details and the API key.
-3. Add an ActiveCampaign module that adds the contact to an automation or updates a deal. Connect ActiveCampaign: click Create a connection, enter the API key copied from your ActiveCampaign account, then the account name from its API URL, and click Save.
-4. Map the ticket's requester and details into the ActiveCampaign fields.
-5. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. In Freshdesk, click your profile picture, select Profile Settings, and in the right sidebar click View API key. Copy the key.
+2. In Make, create a scenario and add the Freshdesk Watch Tickets trigger, which fires when a ticket is created or updated. Click Create a connection, paste the API key, and in Company name enter only the first part of your helpdesk address — abc for abc.freshdesk.com — then click Save.
+3. In ActiveCampaign, click Settings, then Developer in the left sidebar. Under API Access, copy the API URL and API key. Make requires a paid ActiveCampaign account, so Starter is the floor.
+4. Add an ActiveCampaign action module — Add a Contact to an Automation for the follow-up flow — and click Create a connection. Paste the API key, enter the account name from the start of the API URL (the part before .api-us1.com), select the matching Domain, and click Save.
+5. Map the ticket requester's email and details into the ActiveCampaign fields and choose the automation they should enter. The automation must be active to accept contacts.
+6. Click Run once to test with a real ticket, confirm the contact entered the automation, then switch the scenario on. Watch Tickets is a scheduled trigger — Make checks Freshdesk on the scenario's schedule, every 15 minutes by default — so this is near-time, not instant.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/freshdesk), read Nov 12, 2026.
+Steps follow [ActiveCampaign's Freshdesk listing's setup guide ↗](https://www.activecampaign.com/apps/freshdesk), read Dec 22, 2026.
 
-**Limitations:** Each Make scenario runs one way. Make's ActiveCampaign guide says the app needs a paid ActiveCampaign account, so Starter is the minimum, and Freshdesk is modeled at Growth, the cheapest Freshdesk plan this site prices. ActiveCampaign's listing doesn't say which connector it uses; this page models Make Core, the cheaper one. ActiveCampaign's own listing builds it on Zapier, which would cost more.
+### What syncs between Freshdesk and ActiveCampaign, and its limits
 
-Sources (checked Nov 12, 2026): [ActiveCampaign: Freshdesk integration ↗](https://www.activecampaign.com/apps/freshdesk) · [Make: Freshdesk app ↗](https://apps.make.com/freshdesk) · [Make: ActiveCampaign app ↗](https://apps.make.com/activecampaign) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+Only what your scenario moves, in one direction: ticket events in, automation entries or deal updates out. Ticket replies, status changes and satisfaction scores do not sync anywhere unless you map them, and a contact who emails support twice can be added to the same automation twice unless your automation's entry settings prevent re-entry. Make bills by credits, so ticket volume drives the connector cost past the base plan. The sharper limit is ActiveCampaign's pricing basis: it charges by contacts, not seats. Starter's $15 is the annual-billing price at 1,000 contacts with one user seat (two at most); a bigger list or more users raises that line no matter how small your support team is, and Starter automations are capped at five actions each.
+
+### What it costs to connect Freshdesk and ActiveCampaign
+
+The modelled stack is $255.59/mo: Freshdesk Growth $230 (ten agents at the $23 monthly rate; $19 billed annually), ActiveCampaign Starter $15 and Make Core $10.59 ($9 billed annually). Treat the Make line with care — recent reads of Make's pricing page put Core at $16 monthly / $12 annual, which would make the stack $261/mo on monthly billing. Model your own team size in the [Freshdesk + ActiveCampaign integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=freshdesk&b=activecampaign&seats=10).
+
+Sources (checked Dec 22, 2026): [ActiveCampaign: Freshdesk integration ↗](https://www.activecampaign.com/apps/freshdesk) · [ActiveCampaign developer docs: contact automation ↗](https://developers.activecampaign.com/reference/create-new-contactautomation)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -79,7 +84,7 @@ Image: [Freshdesk + ActiveCampaign integration cost summary: $255.59 a month for
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -136,7 +141,7 @@ The Freshdesk + ActiveCampaign connection runs through middleware: neither vendo
 
 ### What are the limitations of the Freshdesk + ActiveCampaign integration?
 
-Each Make scenario runs one way. Make's ActiveCampaign guide says the app needs a paid ActiveCampaign account, so Starter is the minimum, and Freshdesk is modeled at Growth, the cheapest Freshdesk plan this site prices. ActiveCampaign's listing doesn't say which connector it uses; this page models Make Core, the cheaper one. ActiveCampaign's own listing builds it on Zapier, which would cost more.
+Only what your scenario moves, in one direction: ticket events in, automation entries or deal updates out. Ticket replies, status changes and satisfaction scores do not sync anywhere unless you map them, and a contact who emails support twice can be added to the same automation twice unless your automation's entry settings prevent re-entry. Make bills by credits, so ticket volume drives the connector cost past the base plan. The sharper limit is ActiveCampaign's pricing basis: it charges by contacts, not seats. Starter's $15 is the annual-billing price at 1,000 contacts with one user seat (two at most); a bigger list or more users raises that line no matter how small your support team is, and Starter automations are capped at five actions each.
 
 ## Integrations related to Freshdesk + ActiveCampaign
 
@@ -151,7 +156,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Freshdesk + ActiveCampaign is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 12, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

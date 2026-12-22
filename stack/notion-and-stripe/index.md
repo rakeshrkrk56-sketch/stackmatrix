@@ -1,6 +1,6 @@
 # Notion + Stripe Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
 
-> Notion + Stripe runs via middleware (+$10.59/mo) on Notion Plus and Stripe Standard: $130.59/mo for 10 seats.
+> How the Notion + Stripe integration works, how to set it up, and the plans it needs: Notion Plus + Stripe Standard, $130.59/mo for 10 seats.
 
 Source page: https://stackcostmatrix.com/stack/notion-and-stripe/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,13 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Notion + Stripe 
 
-No native link - Make Core watches Stripe and logs payments to a Notion database through Notion's API, which isn't limited to a higher Notion plan; this models Plus, Notion's first paid team plan. Requires Notion on the 'Plus' plan and Stripe on the 'Standard' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually).
+There's no native Notion–Stripe payment sync, so a Make scenario watches Stripe events and creates a Notion database page for each one; newer Notion Workers and MCP routes are developer/agent setups, not a switch-on sync. Requires Notion on the 'Plus' plan and Stripe on the 'Standard' plan. Route it through Make Core ($10.59/mo, or $9/mo billed annually). Plus is a team-size modelling choice, not an integration requirement.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked · Nov 3, 2026 (Notion plan unconfirmed) · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Nov 11, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 22, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the Notion + Stripe integration works
+## How to connect Notion and Stripe
 
-There's no native link, so a Make scenario receives Stripe events, such as a successful payment, and creates a page in a Notion database for each one through Notion's API, giving you a payments log or customer list inside Notion.
+**Does Notion integrate with Stripe?** There is no native Notion–Stripe sync that logs payments into a Notion database. The practical route is middleware: a Make scenario watches Stripe events — a successful payment is the usual trigger — and creates a page in a Notion database for each one through Notion's API, giving you a payments log or customer list inside Notion. It runs one way, Stripe into Notion; editing the Notion row changes nothing in Stripe. Notion's API is not gated to a higher Notion plan, so Plus in the cost model below is there because a 10-person team workspace needs a paid plan, not because the integration demands it. Newer code-based routes exist (Notion Workers can sync Stripe data into a database on a schedule, and Stripe is listed among Notion's MCP partner integrations for Custom Agents), but those are developer/agent setups, not a switch-on sync.
+
+[Setup guide: Make: Stripe app documentation ↗](https://apps.make.com/stripe)
 
 Diagram of how Notion and Stripe connect. Stripe: Standard plan · $0/mo for 10 seats. Notion: Plus plan · $120/mo for 10 seats. Stripe sends a trigger (payment succeeds) to Make Core ($10.59/mo), which performs an action in Notion (create a database page). Each automation runs one way.
 
@@ -25,20 +27,23 @@ Diagram: how Notion and Stripe connect, through Make Core, shown with the exampl
 
 ### How do you set up Notion + Stripe?
 
-1. In Notion, create an internal integration: go to Settings & Members > Connections > Develop or manage integrations, click New Integration, then copy its token under Secrets. Add the databases Make should see to that integration.
-2. Log in to Make, create a scenario and add the Stripe module Watch Events as the trigger.
-3. Connect Stripe: click Create a connection, choose Stripe API Key or Stripe OAuth as the connection type, click Save and confirm access if prompted. If the module has an instant tag, click Create a webhook first.
-4. Add a Notion module that creates a database item. Connect Notion: click Create a connection, choose Notion Internal as the connection type, paste the internal integration token and click Save.
-5. Fill in the database item's properties with values from the Stripe event.
-6. Click Run once in the toolbar to test it, then activate the scenario with the ON/OFF button on its details page. It runs every 15 minutes by default; click Every 15 minutes on the toolbar to change that.
+1. In Notion, create an internal integration: Settings & Members → Connections → Develop or manage integrations → New Integration, then copy its token under Secrets. Share the database Make should write to with that integration, or Make will not see it.
+2. In Make, create a scenario and add the Stripe trigger module (the site models Watch Events).
+3. Click Create a connection — for an instant-tagged module, click Create a webhook first, then Create a connection; Make adds the Stripe webhook automatically. Choose Stripe API Key or Stripe OAuth, click Save, and authenticate/confirm access if prompted. For an API key, Make's docs walk through creating a restricted key in Stripe (Developers → API keys → Create restricted key).
+4. Add a Notion module that creates a database item, click Create a connection, choose Notion Internal, paste the integration token and click Save.
+5. Map Stripe event values (amount, customer, status, date) into the database properties, run the scenario once with a test payment, then switch it on.
 
-Steps follow [Make's setup guide ↗](https://apps.make.com/stripe), read Nov 11, 2026.
+Steps follow [Make's Stripe documentation's setup guide ↗](https://apps.make.com/stripe), read Dec 22, 2026.
 
-**Limitations:** It's one-way (Stripe → Notion). The Notion integration must be shared with the database it writes to, and you maintain the property mapping yourself.
+### What syncs between Notion and Stripe, and its limits
 
-[Setup guide: Make: Stripe app ↗](https://apps.make.com/stripe)
+Only the events your trigger watches, only the fields you map, one way. A refund, a failed payment or a subscription change reaches Notion only if your trigger/filter catches that event type — and a later refund does not update the original Notion row unless you build a second scenario that finds and edits it. You maintain the property mapping yourself: rename a database property and the scenario breaks until you fix it. Make bills by credits (roughly one per module run), so payment volume drives cost; Core includes 10,000 credits a month. Stripe's own transaction fees sit outside this model entirely.
 
-Sources (checked Nov 8, 2026; Make's guides for the steps read on Nov 11, 2026): [Stripe docs: Webhooks ↗](https://docs.stripe.com/webhooks) · [Notion API: Create a page ↗](https://developers.notion.com/reference/post-page) · [Make: Stripe app ↗](https://apps.make.com/stripe) · [Make: Notion app ↗](https://apps.make.com/notion) · [Make Help: Active and inactive scenarios ↗](https://help.make.com/active-and-inactive-scenarios) · [Make Help: Schedule a scenario ↗](https://help.make.com/schedule-a-scenario)
+### What it costs to connect Notion and Stripe
+
+The modelled 10-seat stack is $130.59/mo: Notion Plus $120 (that is $12 a seat billed monthly; annual billing is $10 a seat, so $100), Stripe $0 in subscription terms, and Make Core $10.59 ($9 billed annually). The integration itself adds the $10.59 connector fee if you already pay for Notion — and a low-volume scenario might fit Make's free 1,000-credit tier, which the model does not assume. Model your own team size in the [Notion + Stripe integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=notion&b=stripe&seats=10).
+
+Sources (checked Dec 22, 2026): [Make: Stripe app documentation ↗](https://apps.make.com/stripe) · [Make: Notion app documentation ↗](https://apps.make.com/notion)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -78,7 +83,7 @@ Image: [Notion + Stripe integration cost summary: $130.59 a month for 10 seats, 
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Hidden Cost Trap
 
@@ -135,7 +140,7 @@ The Notion + Stripe connection runs through middleware: neither vendor offers a 
 
 ### What are the limitations of the Notion + Stripe integration?
 
-It's one-way (Stripe → Notion). The Notion integration must be shared with the database it writes to, and you maintain the property mapping yourself.
+Only the events your trigger watches, only the fields you map, one way. A refund, a failed payment or a subscription change reaches Notion only if your trigger/filter catches that event type — and a later refund does not update the original Notion row unless you build a second scenario that finds and edits it. You maintain the property mapping yourself: rename a database property and the scenario breaks until you fix it. Make bills by credits (roughly one per module run), so payment volume drives cost; Core includes 10,000 credits a month. Stripe's own transaction fees sit outside this model entirely.
 
 ## Integrations related to Notion + Stripe
 
@@ -150,7 +155,7 @@ More integrations for the same two tools, each with its connection type and what
 
 Notion + Stripe is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 10 pair calculators below · integration requirements checked Nov 12, 2026 to Dec 21, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 10 pair calculators below · integration requirements checked Dec 19, 2026 to Dec 22, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 10 ActiveCampaign integrations in the StackCostMatrix index: which ActiveCampaign plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 4 of the 10 connect natively and 6 need a connector such as Make or Zapier. By minimum ActiveCampaign plan, the count is Starter (7) and Plus (3). Ten-seat totals run from $25.59/mo (ClickUp + ActiveCampaign) to $405.00/mo (ActiveCampaign + Pipedrive).
 
@@ -22,7 +22,7 @@ ActiveCampaign Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Asana + ActiveCampaign](https://stackcostmatrix.com/stack/asana-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Starter | $160.49 | Dec 21, 2026 |
 | [Monday.com + ActiveCampaign](https://stackcostmatrix.com/stack/monday-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Standard | $165.59 | Dec 21, 2026 |
 | [ActiveCampaign + Calendly](https://stackcostmatrix.com/stack/activecampaign-and-calendly/) | Native | Plus | Standard | $169.00 | Dec 19, 2026 |
-| [Freshdesk + ActiveCampaign](https://stackcostmatrix.com/stack/freshdesk-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Growth | $255.59 | Nov 12, 2026 |
+| [Freshdesk + ActiveCampaign](https://stackcostmatrix.com/stack/freshdesk-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Growth | $255.59 | Dec 22, 2026 |
 | [Intercom + ActiveCampaign](https://stackcostmatrix.com/stack/intercom-and-activecampaign/) | Middleware Make Core $10.59/mo | Starter | Essential | $315.59 | Dec 20, 2026 |
 | [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/) | Native | Starter | Growth | $405.00 | Dec 20, 2026 |
 

@@ -9,15 +9,15 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / QuickBooks Online + Mailchimp 
 
-Mailchimp's own QuickBooks Online integration syncs QuickBooks customers into a Mailchimp audience, one way and with no middleware; it needs only a QuickBooks Online account and works on Mailchimp's free plan. Requires QuickBooks Online on the 'Simple Start' plan and Mailchimp on the 'Free' plan.
+Mailchimp's own QuickBooks Online integration syncs QuickBooks customers, invoices and purchase data into a Mailchimp audience, one way, on a free Mailchimp plan. Requires QuickBooks Online on the 'Simple Start' plan and Mailchimp on the 'Free' plan. Simple Start includes one billable user, so the modelled $38 is a one-user QuickBooks stack; 10 QuickBooks users need Advanced at $340/mo.
 
-Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Nov 3, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026) · Setup steps: Nov 10, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
+Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 22, 2026 · Prices checked · Dec 2, 2026 (QuickBooks prices: Nov 4, 2026) · Setup steps: Dec 22, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
-## How the QuickBooks Online + Mailchimp integration works
+## How to connect QuickBooks Online and Mailchimp
 
-Mailchimp's QuickBooks Online integration, listed in Mailchimp's integrations directory, syncs data from QuickBooks Online into Mailchimp, including contacts and purchase data, so you can segment and email your QuickBooks customers. Data flows one way, from QuickBooks to Mailchimp.
+**Does QuickBooks Online integrate with Mailchimp?** Mailchimp's own QuickBooks Online integration syncs your QuickBooks customers into a Mailchimp audience — names, addresses, invoices, sales receipts and the items they purchased — so you can segment and email people based on what they actually bought. It is native, one-way and free to switch on: Mailchimp states there is no cost to integrate and it can be used on a free Mailchimp plan, while a paid QuickBooks subscription is required. Data does not flow from Mailchimp back into QuickBooks. The catch is not the integration, it is QuickBooks' user caps: the cheapest plan, Simple Start at $38/mo, includes exactly one billable user, so a team that needs several people inside QuickBooks pays for a higher tier whether or not it integrates anything.
 
-[Setup guide: Mailchimp: QuickBooks Online integration ↗](https://mailchimp.com/integrations/quickbooksonline/)
+[Setup guide: Mailchimp help: Connect QuickBooks Online ↗](https://mailchimp.com/help/connect-disconnect-quickbooks-online/)
 
 Diagram of how QuickBooks Online and Mailchimp connect. QuickBooks Online: Simple Start plan · $38/mo for 10 seats. Mailchimp: Free plan · $0/mo for 10 seats. QuickBooks Online to Mailchimp: customers and purchase data. Native app, 1-way, no connector fee.
 
@@ -29,15 +29,22 @@ Diagram: how QuickBooks Online and Mailchimp connect, a native app. Drawn from t
 
 1. In Mailchimp, open the integrations directory.
 2. Choose Mailchimp for QuickBooks Online.
-3. Select the Mailchimp audience you want to sync your QuickBooks Online customers to.
-4. Click Connect to QuickBooks, enter your QuickBooks ID and password and click Sign In.
-5. A success message on the integration page confirms the connection. To see the imported contacts, click the Analytics icon and choose Audience.
+3. Select the Mailchimp audience you want your QuickBooks customers synced to.
+4. Click Connect to QuickBooks, enter your QuickBooks ID and password, and click Sign In. A success message on the integration page confirms the connection. (Mailchimp's help article lists the audience step twice — steps 3 and 4 in its numbering — apparently an editorial duplicate; follow the on-screen flow.)
+5. Review the imported contacts: click the Analytics icon, then choose Audience. Synced customers appear as contacts with QuickBooks Online as the signup source.
+6. If you created the Mailchimp account through the QuickBooks flow instead, you will also review the fields being synced, select a marketing status for the synced customers, and click Connect accounts.
 
-Steps follow [Mailchimp's setup guide ↗](https://mailchimp.com/help/connect-disconnect-quickbooks-online/), read Nov 10, 2026.
+Steps follow [Mailchimp help's setup guide ↗](https://mailchimp.com/help/connect-disconnect-quickbooks-online/), read Dec 22, 2026.
 
-**Limitations:** Mailchimp's stated requirement is a QuickBooks Online account, with no particular QuickBooks plan, so this calculator models Simple Start, QuickBooks' cheapest plan. Mailchimp notes that features vary by Mailchimp plan.
+### What syncs between QuickBooks Online and Mailchimp, and its limits
 
-Sources (checked Nov 3, 2026; setup guide read again for the steps on Nov 10, 2026): [Mailchimp: QuickBooks Online integration ↗](https://mailchimp.com/integrations/quickbooksonline/) · [Mailchimp help: Connect or disconnect Mailchimp for QuickBooks Online ↗](https://mailchimp.com/help/connect-disconnect-quickbooks-online/)
+Customer data syncs into the one audience you chose — full name, physical address, invoices, sales receipts and purchased items; Mailchimp's landing page adds email addresses, amounts, products and purchase dates, and describes the sync as real-time. One Mailchimp account connects to one QuickBooks Online account; if your Mailchimp login spans several companies you must pick which one connects. Nothing flows back: unsubscribes, tags and campaign activity in Mailchimp do not update QuickBooks. Watch the Mailchimp side's contact limits — Mailchimp warns that importing more contacts than your plan allows can pause sending on a free plan or trigger overage charges on paid plans. Disconnecting pauses updates and deletes previously synced order and invoice data from Mailchimp, though the customers remain as contacts; QuickBooks data is unaffected. In practice the value is segmentation: because purchase data lands on the contact profile, you can build audiences around what people bought, how much they spent or when they last paid, and Mailchimp offers suggested segments and automations from the QuickBooks dashboard (top customers, repeat-customer journeys) once the accounts are connected. Which of those features sit on which Mailchimp plan is not spelled out in the listing — it only warns that features vary by plan — so check your plan before designing a flow around a specific automation. Also decide the marketing status question deliberately during setup: synced customers are accounting records first, and the status you assign decides whether Mailchimp treats them as marketable contacts.
+
+### What it costs to connect QuickBooks Online and Mailchimp
+
+The modelled stack is $38/mo — QuickBooks Simple Start plus Mailchimp Free, no connector fee, so the integration's incremental cost is $0. But Simple Start is one user: Essentials ($85/mo) covers three users, Plus ($140/mo) five, and Advanced ($340/mo) up to 25, so a 10-person team that all needs QuickBooks access is really looking at Advanced pricing. Mailchimp is priced by contacts, not seats, so a large customer list pushes you off the free plan independently. Model your own team size in the [QuickBooks Online + Mailchimp integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=quickbooks&b=mailchimp&seats=10).
+
+Sources (checked Dec 22, 2026): [Mailchimp help: Connect QuickBooks Online ↗](https://mailchimp.com/help/connect-disconnect-quickbooks-online/) · [Mailchimp: QuickBooks Online integration ↗](https://mailchimp.com/integrations/quickbooksonline/)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -79,7 +86,7 @@ Image: [QuickBooks Online + Mailchimp integration cost summary: $38 a month for 
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** Native app available in vendor marketplace.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026 (exceptions listed at the top) · Sources linked below.
 
 ## ! Plan requirements
 
@@ -132,7 +139,7 @@ The QuickBooks Online + Mailchimp connection is native — no third-party middle
 
 ### What are the limitations of the QuickBooks Online + Mailchimp integration?
 
-Mailchimp's stated requirement is a QuickBooks Online account, with no particular QuickBooks plan, so this calculator models Simple Start, QuickBooks' cheapest plan. Mailchimp notes that features vary by Mailchimp plan.
+Customer data syncs into the one audience you chose — full name, physical address, invoices, sales receipts and purchased items; Mailchimp's landing page adds email addresses, amounts, products and purchase dates, and describes the sync as real-time. One Mailchimp account connects to one QuickBooks Online account; if your Mailchimp login spans several companies you must pick which one connects. Nothing flows back: unsubscribes, tags and campaign activity in Mailchimp do not update QuickBooks. Watch the Mailchimp side's contact limits — Mailchimp warns that importing more contacts than your plan allows can pause sending on a free plan or trigger overage charges on paid plans. Disconnecting pauses updates and deletes previously synced order and invoice data from Mailchimp, though the customers remain as contacts; QuickBooks data is unaffected. In practice the value is segmentation: because purchase data lands on the contact profile, you can build audiences around what people bought, how much they spent or when they last paid, and Mailchimp offers suggested segments and automations from the QuickBooks dashboard (top customers, repeat-customer journeys) once the accounts are connected. Which of those features sit on which Mailchimp plan is not spelled out in the listing — it only warns that features vary by plan — so check your plan before designing a flow around a specific automation. Also decide the marketing status question deliberately during setup: synced customers are accounting records first, and the status you assign decides whether Mailchimp treats them as marketable contacts.
 
 ## Integrations related to QuickBooks Online + Mailchimp
 
@@ -147,7 +154,7 @@ More integrations for the same two tools, each with its connection type and what
 
 QuickBooks Online + Mailchimp is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 
-Requirements checked: Nov 3, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
+Requirements checked: Dec 22, 2026; prices: Dec 2, 2026 (exceptions listed at the top)
 
 ## Verified sources
 

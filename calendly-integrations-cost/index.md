@@ -7,7 +7,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 ---
 
-Built from the 10 pair calculators below · integration requirements checked Nov 3, 2026 to Dec 21, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
+Built from the 10 pair calculators below · integration requirements checked Dec 19, 2026 to Dec 22, 2026. · Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor)
 
 This page collects the 10 Calendly integrations in the StackCostMatrix index: which Calendly plan each one needs, whether it's native or runs through middleware, and what the whole stack costs for a 10-person team. 8 of the 10 connect natively and 2 need a connector such as Make or Zapier. By minimum Calendly plan, the count is Standard (7), Free (2) and Teams (1). Ten-seat totals run from $0.00/mo (Slack + Calendly) to $2,150.00/mo (Salesforce + Calendly).
 
@@ -20,7 +20,7 @@ Calendly Integration Costs (2026): Minimum Plans, API Access & Hidden Fees
 | [Mailchimp + Calendly](https://stackcostmatrix.com/stack/mailchimp-and-calendly/) | Native | Standard | Free | $120.00 | Dec 21, 2026 |
 | [Stripe + Calendly](https://stackcostmatrix.com/stack/stripe-and-calendly/) | Native | Standard | Standard | $120.00 | Dec 21, 2026 |
 | [ActiveCampaign + Calendly](https://stackcostmatrix.com/stack/activecampaign-and-calendly/) | Native | Standard | Plus | $169.00 | Dec 19, 2026 |
-| [Xero + Calendly](https://stackcostmatrix.com/stack/xero-and-calendly/) | Middleware Zapier Professional $29.99/mo | Standard | Early | $176.99 | Nov 3, 2026 |
+| [Xero + Calendly](https://stackcostmatrix.com/stack/xero-and-calendly/) | Middleware Zapier Professional $29.99/mo | Standard | Early | $176.99 | Dec 22, 2026 |
 | [Notion + Calendly](https://stackcostmatrix.com/stack/notion-and-calendly/) | Middleware Make Core $10.59/mo | Standard | Plus | $250.59 | Dec 21, 2026 |
 | [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/) | Native | Standard | Lite | $260.00 | Dec 19, 2026 |
 | [Intercom + Calendly](https://stackcostmatrix.com/stack/intercom-and-calendly/) | Native | Free | Essential | $290.00 | Dec 21, 2026 |
