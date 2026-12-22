@@ -119,7 +119,7 @@ def build():
     n_possible = n_tools * (n_tools - 1) // 2
     title = "Integration Cost Calculator: True Cost of Connecting SaaS Tools"
     desc = (f"Free calculator: pick two of {n_tools} B2B tools and a team size to see the plans their integration "
-            f"really needs, any Make or Zapier fee, and the hidden monthly cost across {n_pairs} verified pairs.")
+            f"needs, any connector fee, and the hidden monthly cost.")
     faqs = [
         ("What does this calculator measure?",
          "It adds the cheapest plans that actually run each integration in the StackCostMatrix index, plus any Make or Zapier connector fee, "
