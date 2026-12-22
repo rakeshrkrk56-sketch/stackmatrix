@@ -1,6 +1,6 @@
 # True Cost of Integration Calculator
 
-> Free calculator: pick two of 18 B2B tools and a team size to see the plans their integration really needs, any Make or Zapier fee, and the hidden monthly cost across 90 verified pairs.
+> Free calculator: pick two of 18 B2B tools and a team size to see the plans their integration needs, any connector fee, and the hidden monthly cost.
 
 Source page: https://stackcostmatrix.com/integration-cost-calculator/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)

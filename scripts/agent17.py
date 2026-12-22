@@ -105,7 +105,7 @@ def main():
     pairs = sorted(D["pairs"], key=lambda p: p["pair"])
     L = ["# StackCostMatrix", "",
          "> Independent index of what B2B software integrations really cost: the plan each integration needs on both tools, any connector fee (Make, Zapier), and API and webhook access by plan, "
-         f"for {len(pairs)} integration pairs across 20 tools. Every figure links to the vendor's own pricing page or documentation, with the date it was checked. Edited by Rakesh Kumar. Data is free to reuse under CC BY 4.0.",
+         f"for {len(pairs)} integration pairs across 18 tools, plus Make and Zapier as connectors. Every figure links to the vendor's own pricing page or documentation, with the date it was checked. Edited by Rakesh Kumar. Data is free to reuse under CC BY 4.0.",
          "", "Costs are for a 10-person team at monthly-billing list prices unless a page says otherwise. Exceptions (prices that come from somewhere other than the vendor's page, or annual-only rates) are flagged on each page and on the About page. Every page also has a Markdown copy at <page>/index.md.",
          "", "## Research and data", "",
          f"- [The Integration Tax 2026]({SITE}/integration-tax-2026/): original research on the extra monthly cost of connecting {len(pairs)} SaaS integrations, with method, figures and a suggested citation",
