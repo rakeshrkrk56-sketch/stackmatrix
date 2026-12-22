@@ -277,7 +277,7 @@ def update_home_card():
     D, rows = dataset(); S = stats(rows)
     rng = f"${round(S['forced_q1']):,}–${round(S['forced_q3']):,}"
     new = (f"Original research: {S['taxed']} of {S['n']} popular integrations add a hidden monthly cost, usually {rng} a month when a plan upgrade is forced. "
-           f"Updated Nov 14, 2026 to cover all {S['n']} pairs in the index.")
+           f"Updated Dec 19, 2026 with the integration cost calculator; covers all {S['n']} pairs in the index.")
     h = read("index.html")
     h, n = re.subn(r"Original research: \d+ of \d+ popular integrations add a hidden monthly cost[^<]*", new, h)
     assert n == 1

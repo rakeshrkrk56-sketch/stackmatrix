@@ -110,7 +110,7 @@ Deep-dive cost matrices for the most-searched B2B ecosystems.
 
 [### The Integration Tax 2026
 
-Original research: 54 of 90 popular integrations add a hidden monthly cost, usually $120–$264 a month when a plan upgrade is forced. Updated Nov 14, 2026 to cover all 90 pairs in the index.
+Original research: 54 of 90 popular integrations add a hidden monthly cost, usually $120–$264 a month when a plan upgrade is forced. Updated Dec 19, 2026 with the integration cost calculator; covers all 90 pairs in the index.
 
 Read the research →](https://stackcostmatrix.com/integration-tax-2026/) [### HubSpot integration costs
 
