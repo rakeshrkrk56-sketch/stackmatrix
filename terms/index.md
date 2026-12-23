@@ -1,6 +1,6 @@
 # Terms of Service
 
-> StackCostMatrix terms of service and pricing accuracy disclaimer.
+> StackCostMatrix terms of service: how the integration cost data may be used, pricing accuracy limits, affiliate disclosure, and liability terms.
 
 Source page: https://stackcostmatrix.com/terms/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
