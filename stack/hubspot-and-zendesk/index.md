@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect HubSpot and Zendesk
 
-**Does HubSpot integrate with Zendesk?** Yes, HubSpot integrates with Zendesk natively through Zendesk Support for HubSpot, built by Zendesk, with no connector fee. Zendesk ticket events and chat transcripts appear on the HubSpot contact timeline, so sales and marketing can see support history without a Zendesk seat. Data flows one way, from Zendesk into HubSpot.
+Yes, HubSpot integrates with Zendesk natively through Zendesk Support for HubSpot, built by Zendesk, with no connector fee. Zendesk ticket events and chat transcripts appear on the HubSpot contact timeline, so sales and marketing can see support history without a Zendesk seat. Data flows one way, from Zendesk into HubSpot.
 
 [Setup guide: Zendesk: Zendesk Support for HubSpot ↗](https://support.zendesk.com/hc/en-us/articles/4408884090650-Setting-up-the-Zendesk-Support-for-HubSpot-integration)
 
@@ -39,15 +39,15 @@ Diagram: how HubSpot and Zendesk connect, a native app. Drawn from the facts on 
 
 Steps follow [Zendesk's setup guide ↗](https://support.zendesk.com/hc/en-us/articles/4408884090650-Setting-up-the-Zendesk-Support-for-HubSpot-integration), read Dec 19, 2026.
 
-### What syncs between HubSpot and Zendesk, and its limits
+### What syncs and where the limits apply
 
 Three ticket types can be displayed: new tickets created, solved tickets, and solved tickets with a CSAT rating. Each event can show the title and status, the whole ticket conversation, a link back to the ticket in Zendesk, the CSAT rating where applicable, the group and assignee that responded, and the ticket's tags. If a ticket requester does not match an existing HubSpot contact, they are automatically added as a new contact; only the email address syncs from Zendesk, not first or last name. Tickets can only be displayed on the contact timeline, not on company or deal records, and the ticket information shown cannot be customized. Nothing flows back: creating Zendesk users from HubSpot contacts requires the Zendesk Support API, which is outside this integration.
 
 ### What it costs to connect HubSpot and Zendesk
 
-The integration is available on all HubSpot subscriptions, including Free. On the Zendesk side, the HubSpot Marketplace listing requires a Suite plan starting at Suite Team. For a 10-seat team that is $550/mo in total, with no connector fee. Model your own team size in the [HubSpot + Zendesk integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=zendesk&seats=10).
+The integration is available on all HubSpot subscriptions, including Free. On the Zendesk side, the HubSpot Marketplace listing requires a Suite plan starting at Suite Team. For a 10-seat team that is $550/mo in total, with no connector fee. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=zendesk&seats=10)
 
-Sources (checked Dec 19, 2026): [Zendesk: Zendesk Support for HubSpot ↗](https://support.zendesk.com/hc/en-us/articles/4408884090650-Setting-up-the-Zendesk-Support-for-HubSpot-integration) · [HubSpot Marketplace: Zendesk ↗](https://ecosystem.hubspot.com/marketplace/listing/zendesk)
+Sources and terms verified Dec 19, 2026: [Zendesk: Zendesk Support for HubSpot ↗](https://support.zendesk.com/hc/en-us/articles/4408884090650-Setting-up-the-Zendesk-Support-for-HubSpot-integration) · [HubSpot Marketplace: Zendesk ↗](https://ecosystem.hubspot.com/marketplace/listing/zendesk)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

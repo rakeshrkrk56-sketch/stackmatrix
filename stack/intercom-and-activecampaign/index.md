@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Intercom and ActiveCampaign
 
-**Does Intercom integrate with ActiveCampaign?** No, there is no native Intercom–ActiveCampaign app. ActiveCampaign's app listing describes one automation — create or update an ActiveCampaign contact when a new email address is added to a lead in Intercom — and ActiveCampaign's own comparison content says that runs through Zapier. This page models the same job in Make instead, because Make Core is cheaper than Zapier Professional: an Intercom Watch Events trigger feeding an ActiveCampaign Create or Update a Contact action. Either way it is one-way per automation, Intercom event in and ActiveCampaign contact out, with nothing flowing back unless you build a second automation.
+No, there is no native Intercom–ActiveCampaign app. ActiveCampaign's app listing describes one automation — create or update an ActiveCampaign contact when a new email address is added to a lead in Intercom — and ActiveCampaign's own comparison content says that runs through Zapier. This page models the same job in Make instead, because Make Core is cheaper than Zapier Professional: an Intercom Watch Events trigger feeding an ActiveCampaign Create or Update a Contact action. Either way it is one-way per automation, Intercom event in and ActiveCampaign contact out, with nothing flowing back unless you build a second automation.
 
 [Setup guide: ActiveCampaign: Intercom integration ↗](https://www.activecampaign.com/apps/intercom-integration)
 
@@ -35,15 +35,15 @@ Diagram: how Intercom and ActiveCampaign connect, through Make Core, shown with 
 
 Steps follow [Make's setup guide ↗](https://apps.make.com/intercom), read Dec 20, 2026.
 
-### What syncs between Intercom and ActiveCampaign, and its limits
+### What syncs and where the limits apply
 
 Only what you map moves, typically the lead's email and name, with email as the required match key for creating or updating the contact. No conversations, tags or company data move unless you add modules for them, and nothing flows back from ActiveCampaign to Intercom without a second scenario. Watch Events is a webhook trigger, so the scenario runs when Intercom sends the event rather than on a polling interval; add a filter so it only runs when an email address is present. Matching and duplicate handling are your scenario's responsibility, not a maintained sync's.
 
 ### What it costs to connect Intercom and ActiveCampaign
 
-This page models Intercom Essential ($290 for 10 seats) plus ActiveCampaign Starter ($15) plus Make Core ($10.59): $315.59/mo, an incremental $10.59; the Zapier Professional route would be $334.99/mo. Billing basis conflicts with the page label: Starter $15 is an annual-billing rate (monthly billing $19), and Dec 2026 readings conflict on whether Intercom's $29/seat is the monthly or the annual-billing list price, so treat $315.59 as the modelled total, not a confirmed month-to-month price. Fin AI outcome fees are excluded. Model your own team size in the [Intercom + ActiveCampaign integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=intercom&b=activecampaign&seats=10).
+Ten Essential seats ($290), ActiveCampaign Starter at its annual rate ($15) and Make Core ($10.59) total $315.59 per month. Allow for a larger contact list or more operations. Intercom Essential: new customers see $29 per seat monthly or $19 with annual billing. The comparison rates are $39 and $29 respectively. Check your renewal quote; Fin usage is extra. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=intercom&b=activecampaign&seats=10)
 
-Sources (checked Dec 20, 2026): [ActiveCampaign: Intercom integration ↗](https://www.activecampaign.com/apps/intercom-integration) · [ActiveCampaign: best customer service software (Zapier route) ↗](https://www.activecampaign.com/blog/best-customer-service-software) · [Make: Intercom integration ↗](https://www.make.com/integrations/intercom) · [Make: ActiveCampaign app ↗](https://apps.make.com/activecampaign)
+Sources and terms verified Dec 24, 2026; setup guide read again for the steps on Dec 20, 2026: [ActiveCampaign: Intercom integration ↗](https://www.activecampaign.com/apps/intercom-integration) · [ActiveCampaign: best customer service software (Zapier route) ↗](https://www.activecampaign.com/blog/best-customer-service-software) · [Make: Intercom integration ↗](https://www.make.com/integrations/intercom) · [Make: ActiveCampaign app ↗](https://apps.make.com/activecampaign) · [Intercom: new customer pricing ↗](https://www.intercom.com/pricing)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

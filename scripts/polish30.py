@@ -43,11 +43,11 @@ edit(REPORT,
 
 edit(REPORT,
      "A clear case is Salesforce",
-     "typically $120 to $264 a month for 10 seats when an upgrade is forced.</li>",
-     "typically $120 to $264 a month for 10 seats when an upgrade is forced. "
+     "A separate paid example adds $42.99; Pipedrive + Calendly prices a conditional $120 Calendly upgrade.",
+     "A separate paid example adds $42.99; Pipedrive + Calendly prices a conditional $120 Calendly upgrade. "
      f'A clear case is <a href="/stack/salesforce-and-slack/" {LINK}>Salesforce Sales Cloud + Slack</a>: '
      "Salesforce&#39;s Slack apps need the Enterprise edition, so with Slack Pro the stack is about "
-     "$2,038 a month for 10 seats.</li>")
+     "$2,038 a month for 10 seats.")
 
 edit(REPORT,
      "runs through Data Mapper for Mailchimp at $15 a month",

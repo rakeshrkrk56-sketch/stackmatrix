@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Pipedrive and Slack
 
-**Does Pipedrive integrate with Slack?** Yes, Pipedrive connects to Slack, but not as a two-way sync. Pipedrive's Automations feature can post a message to a Slack channel, or send a direct message, when something happens in Pipedrive — for example a new or won deal. That Automations feature is the gate: it is not on the cheapest Lite plan.
+Yes, Pipedrive connects to Slack, but not as a two-way sync. Pipedrive's Automations feature can post a message to a Slack channel, or send a direct message, when something happens in Pipedrive — for example a new or won deal. That Automations feature is the gate: it is not on the cheapest Lite plan.
 
 [Setup guide: Pipedrive: Automations Slack notifications ↗](https://support.pipedrive.com/en/article/workflow-automation-slack-notifications)
 
@@ -36,15 +36,15 @@ Diagram: how Pipedrive and Slack connect, a native app. Drawn from the facts on 
 
 Steps follow [Pipedrive's setup guide ↗](https://support.pipedrive.com/en/article/workflow-automation-slack-notifications), read Dec 19, 2026.
 
-### What syncs between Pipedrive and Slack, and its limits
+### What syncs and where the limits apply
 
 Data flows one way only, Pipedrive → Slack, and it is notifications, not records: nothing is written back into Pipedrive from Slack, and Slack conversations are not mirrored into Pipedrive. Direct messages go to the Slack user selected when the integration was set up, not to each deal's owner, so a direct-message automation cannot route alerts to different owners. The plan gate is the main limit. Pipedrive's Slack notifications article still uses the old plan name and says "Automations feature is only available on Advanced and higher plans." Pipedrive renamed its plans in 2025 — Advanced became Growth, and Essential became Lite — so in current plan names the Slack notification route needs Growth or higher, and Lite cannot send Slack messages this way.
 
 ### What it costs to connect Pipedrive and Slack
 
-Minimum plans on this page: Pipedrive Growth ($39/seat/mo in the site data) and Slack Free ($0). For 10 seats that is $390/mo in total, with no connector fee. The cost trap is the forced upgrade: a team on Pipedrive Lite has to move every seat to Growth just to unlock Automations and its Slack action. Model your own team size in the [Pipedrive + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=slack&seats=10).
+Minimum plans on this page: Pipedrive Growth ($39/seat/mo in the site data) and Slack Free ($0). For 10 seats that is $390/mo in total, with no connector fee. The cost trap is the forced upgrade: a team on Pipedrive Lite has to move every seat to Growth just to unlock Automations and its Slack action. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=slack&seats=10)
 
-Sources (checked Dec 19, 2026): [Pipedrive: Automations Slack notifications ↗](https://support.pipedrive.com/en/article/workflow-automation-slack-notifications) · [Pipedrive: New Pipedrive plans ↗](https://support.pipedrive.com/en/article/new-pipedrive-plans)
+Sources and terms verified Dec 19, 2026: [Pipedrive: Automations Slack notifications ↗](https://support.pipedrive.com/en/article/workflow-automation-slack-notifications) · [Pipedrive: New Pipedrive plans ↗](https://support.pipedrive.com/en/article/new-pipedrive-plans)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

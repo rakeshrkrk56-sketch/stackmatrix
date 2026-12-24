@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Slack and Calendly
 
-**Does Slack integrate with Calendly?** Yes — Calendly builds an app for Slack, available on all Calendly plans including Free. Once connected, the app messages you in Slack whenever a meeting is scheduled, rescheduled or cancelled, shows a daily breakdown of your meetings in its Home tab, and lets you share scheduling links in channels and DMs with rich meeting previews via the /Calendly shortcut. It is a notifications-and-sharing app, not a data sync: bookings still live in Calendly.
+Yes — Calendly builds an app for Slack, available on all Calendly plans including Free. Once connected, the app messages you in Slack whenever a meeting is scheduled, rescheduled or cancelled, shows a daily breakdown of your meetings in its Home tab, and lets you share scheduling links in channels and DMs with rich meeting previews via the /Calendly shortcut. It is a notifications-and-sharing app, not a data sync: bookings still live in Calendly.
 
 [Setup guide: Calendly help: Calendly + Slack ↗](https://calendly.com/help/calendly-slack)
 
@@ -35,15 +35,15 @@ Diagram: how Slack and Calendly connect, a native app. Drawn from the facts on t
 
 Steps follow [Calendly help's setup guide ↗](https://calendly.com/help/calendly-slack), read Dec 21, 2026.
 
-### What syncs between Slack and Calendly, and its limits
+### What syncs and where the limits apply
 
 Meeting scheduled, rescheduled and cancelled notifications land in the Calendly app's Messages tab in Slack — not in a channel — and the Home tab shows a daily summary of upcoming meetings. Shared links generate rich previews whether posted via /Calendly or pasted. Invitees book in their web browser via Calendly; nothing is written back from Slack into Calendly beyond the share action.
 
 ### What it costs to connect Slack and Calendly
 
-This page models Slack Free at $0 plus Calendly Free at $0: $0/mo in total for 10 seats, $0 incremental, no connector fee — the cheapest route, with the Slack Free caveat above. Middleware only makes sense if you need channel posting or extra automation steps. Model your own team size in the [Slack + Calendly integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=slack&b=calendly&seats=10).
+This page models Slack Free at $0 plus Calendly Free at $0: $0/mo in total for 10 seats, $0 incremental, no connector fee — the cheapest route, with the Slack Free caveat above. Middleware only makes sense if you need channel posting or extra automation steps. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=slack&b=calendly&seats=10)
 
-Sources (checked Dec 21, 2026): [Calendly help: Calendly + Slack ↗](https://calendly.com/help/calendly-slack) · [Calendly: Slack integration ↗](https://calendly.com/integration/slack) · [Slack Marketplace: Calendly ↗](https://slack.com/marketplace/A01L99LFRD1)
+Sources and terms verified Dec 21, 2026: [Calendly help: Calendly + Slack ↗](https://calendly.com/help/calendly-slack) · [Calendly: Slack integration ↗](https://calendly.com/integration/slack) · [Slack Marketplace: Calendly ↗](https://slack.com/marketplace/A01L99LFRD1)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

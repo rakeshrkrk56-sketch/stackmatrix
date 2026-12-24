@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect ActiveCampaign and Calendly
 
-**Does ActiveCampaign integrate with Calendly?** Yes. ActiveCampaign builds and manages a Calendly integration: when someone books a Calendly meeting, the invitee is created or updated as an ActiveCampaign contact with the event details, tags, and any mapped booking answers. Data flows one way, Calendly → ActiveCampaign, and it needs a paid Calendly plan.
+Yes. ActiveCampaign builds and manages a Calendly integration: when someone books a Calendly meeting, the invitee is created or updated as an ActiveCampaign contact with the event details, tags, and any mapped booking answers. Data flows one way, Calendly → ActiveCampaign, and it needs a paid Calendly plan.
 
 [Setup guide: Calendly: ActiveCampaign integration ↗](https://calendly.com/help/calendly-activecampaign)
 
@@ -36,15 +36,15 @@ Diagram: how ActiveCampaign and Calendly connect, a native app. Drawn from the f
 
 Steps follow [Calendly's setup guide ↗](https://calendly.com/help/calendly-activecampaign), read Dec 19, 2026.
 
-### What syncs between ActiveCampaign and Calendly, and its limits
+### What syncs and where the limits apply
 
 Each booking creates or updates the contact and stores a Calendly Event object on the record (event type, date and time, location or join URL, details link, status), and contacts are tagged calendly-integration and calendly-integration-[event name]. Two automation triggers come with it — Calendly Meeting Created and Calendly Meeting Updated (rescheduled or canceled) — and mapped answers can create or update deals. Limits: it is one-way, past or historical bookings are not synced, shared event types do not sync (team event types sync only if you are on the event or a Calendly owner/admin), tags stay on the contact even if the meeting is canceled, and per ActiveCampaign's help article the integration does not add contacts to a list.
 
 ### What it costs to connect ActiveCampaign and Calendly
 
-ActiveCampaign's own Calendly listing names the Professional, Plus and Enterprise plans, so this page models ActiveCampaign Plus ($49/mo) with Calendly Standard ($12/seat/mo): $169/mo for 10 seats, with no connector fee. Calendly's help page says any ActiveCampaign subscription works; where the vendors disagree, this page prices the stricter ActiveCampaign listing. Model your own team size in the [ActiveCampaign + Calendly integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=activecampaign&b=calendly&seats=10).
+ActiveCampaign's own Calendly listing names the Professional, Plus and Enterprise plans, so this page models ActiveCampaign Plus ($49/mo) with Calendly Standard ($12/seat/mo): $169/mo for 10 seats, with no connector fee. Calendly's help page says any ActiveCampaign subscription works; where the vendors disagree, this page prices the stricter ActiveCampaign listing. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=activecampaign&b=calendly&seats=10)
 
-Sources (checked Dec 19, 2026): [Calendly: ActiveCampaign integration ↗](https://calendly.com/help/calendly-activecampaign) · [ActiveCampaign: Integrate Calendly ↗](https://help.activecampaign.com/hc/en-us/articles/360010946759) · [ActiveCampaign: Calendly integration ↗](https://www.activecampaign.com/apps/calendly-integration)
+Sources and terms verified Dec 19, 2026: [Calendly: ActiveCampaign integration ↗](https://calendly.com/help/calendly-activecampaign) · [ActiveCampaign: Integrate Calendly ↗](https://help.activecampaign.com/hc/en-us/articles/360010946759) · [ActiveCampaign: Calendly integration ↗](https://www.activecampaign.com/apps/calendly-integration)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

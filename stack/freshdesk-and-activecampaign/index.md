@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Freshdesk and ActiveCampaign
 
-**Does Freshdesk integrate with ActiveCampaign?** There is no native Freshdesk–ActiveCampaign integration to switch on. ActiveCampaign's own app listing describes the pairing as "multifunctional zaps powered by Zapier" that trigger campaigns, automations or deal actions — in other words, a connector sits in the middle whichever way you build it. This page models Make Core as the cheaper connector. The useful flow runs from support into marketing: when a Freshdesk ticket is created or updated, add the requester to an ActiveCampaign automation (a post-resolution follow-up, a review request) or update their deal. Each scenario runs one way, and nothing in ActiveCampaign writes back to Freshdesk unless you build the reverse scenario yourself. That one-way design is usually enough for follow-up marketing, but it is not a shared record of the customer.
+There is no native Freshdesk–ActiveCampaign integration to switch on. ActiveCampaign's own app listing describes the pairing as "multifunctional zaps powered by Zapier" that trigger campaigns, automations or deal actions — in other words, a connector sits in the middle whichever way you build it. This page models Make Core as the cheaper connector. The useful flow runs from support into marketing: when a Freshdesk ticket is created or updated, add the requester to an ActiveCampaign automation (a post-resolution follow-up, a review request) or update their deal. Each scenario runs one way, and nothing in ActiveCampaign writes back to Freshdesk unless you build the reverse scenario yourself. That one-way design is usually enough for follow-up marketing, but it is not a shared record of the customer.
 
 [Setup guide: ActiveCampaign: Freshdesk integration ↗](https://www.activecampaign.com/apps/freshdesk)
 
@@ -36,15 +36,15 @@ Diagram: how Freshdesk and ActiveCampaign connect, through Make Core, shown with
 
 Steps follow [ActiveCampaign's Freshdesk listing's setup guide ↗](https://www.activecampaign.com/apps/freshdesk), read Dec 22, 2026.
 
-### What syncs between Freshdesk and ActiveCampaign, and its limits
+### What syncs and where the limits apply
 
 Only what your scenario moves, in one direction: ticket events in, automation entries or deal updates out. Ticket replies, status changes and satisfaction scores do not sync anywhere unless you map them, and a contact who emails support twice can be added to the same automation twice unless your automation's entry settings prevent re-entry. Make bills by credits, so ticket volume drives the connector cost past the base plan. The sharper limit is ActiveCampaign's pricing basis: it charges by contacts, not seats. Starter's $15 is the annual-billing price at 1,000 contacts with one user seat (two at most); a bigger list or more users raises that line no matter how small your support team is, and Starter automations are capped at five actions each.
 
 ### What it costs to connect Freshdesk and ActiveCampaign
 
-The modelled stack is $255.59/mo: Freshdesk Growth $230 (ten agents at the $23 monthly rate; $19 billed annually), ActiveCampaign Starter $15 and Make Core $10.59 ($9 billed annually). Treat the Make line with care — recent reads of Make's pricing page put Core at $16 monthly / $12 annual, which would make the stack $261/mo on monthly billing. Model your own team size in the [Freshdesk + ActiveCampaign integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=freshdesk&b=activecampaign&seats=10).
+The modelled stack is $255.59/mo: Freshdesk Growth $230 (ten agents at the $23 monthly rate; $19 billed annually), ActiveCampaign Starter $15 and Make Core $10.59 ($9 billed annually). Treat the Make line with care — recent reads of Make's pricing page put Core at $16 monthly / $12 annual, which would make the stack $261/mo on monthly billing. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=freshdesk&b=activecampaign&seats=10)
 
-Sources (checked Dec 22, 2026): [ActiveCampaign: Freshdesk integration ↗](https://www.activecampaign.com/apps/freshdesk) · [ActiveCampaign developer docs: contact automation ↗](https://developers.activecampaign.com/reference/create-new-contactautomation)
+Sources and terms verified Dec 22, 2026: [ActiveCampaign: Freshdesk integration ↗](https://www.activecampaign.com/apps/freshdesk) · [ActiveCampaign developer docs: contact automation ↗](https://developers.activecampaign.com/reference/create-new-contactautomation)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
