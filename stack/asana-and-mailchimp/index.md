@@ -1,6 +1,6 @@
-# Asana + Mailchimp Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
+# Asana and Mailchimp: free vs paid Zapier workflows
 
-> How the Asana + Mailchimp integration works, how to set it up, and the plans it needs: Asana Starter + Mailchimp Essentials, $177.89/mo for 10 seats.
+> Asana and Mailchimp: free vs paid Zapier workflows. Ten-seat example: $177.89/month. See the plan limits, setup steps and connector fee before you buy.
 
 Source page: https://stackcostmatrix.com/stack/asana-and-mailchimp/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -9,13 +9,13 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 
 [Home](https://stackcostmatrix.com/) / Asana + Mailchimp 
 
-Asana's native Mailchimp integration was deprecated on April 15, 2026, so Zapier Professional ($29.99/mo, or $19.99/mo billed annually) now bridges task events and subscribers. Requires Asana on the 'Starter' plan and Mailchimp on the 'Essentials' plan. Route it through Zapier Professional ($29.99/mo, or $19.99/mo billed annually). Those minimums are modelled: Zapier's prerequisites allow free Asana and Mailchimp plans.
+You can connect free Asana and Mailchimp accounts through Zapier. The $177.89 monthly example is for ten Asana users on a paid setup. It is not the price of switching the integration on.
 
 Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of StackCostMatrix | Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 21, 2026 | [Spot an outdated price? Report a correction →](mailto:admin@stackcostmatrix.com?subject=Price%20Correction)
 
 ## How to connect Asana and Mailchimp
 
-**Does Asana integrate with Mailchimp?** There is no longer a native Asana–Mailchimp integration. Asana once shipped one — a Mailchimp campaign widget in tasks plus rules that posted campaign metrics as comments — but Asana's Help Center documents its deprecation: the Mailchimp rule-based integration was deprecated on April 15, 2026, existing Mailchimp rules stopped functioning, and Asana revoked the app authorisations. Historical campaign snapshots already posted to tasks remain, but nothing new syncs natively. The working route today is middleware such as Zapier, which Asana itself recommends for workflow automation after the deprecation, and that is what this page models.
+Yes. For example, create a follow-up task in Asana when someone joins a Mailchimp audience. Start with that single action before paying for a multi-step workflow.
 
 [Setup guide: Asana Help Center: Deprecation of integrations ↗](https://help.asana.com/s/article/deprecation-of-integrations)
 
@@ -35,15 +35,15 @@ Diagram: how Asana and Mailchimp connect, through Zapier Professional, shown wit
 
 Steps follow [Asana Help Center's setup guide ↗](https://help.asana.com/s/article/deprecation-of-integrations), read Dec 21, 2026.
 
-### What syncs between Asana and Mailchimp, and its limits
+### What syncs and where the limits apply
 
-Only the trigger-to-action pair you build: subscriber joins and unsubscribes can become Asana tasks, or task events can add or update a Mailchimp subscriber, tag them, or create a campaign draft. Campaign metrics such as open and click rates no longer flow into Asana natively — that was the deprecated widget.
+A new subscriber can create a task. The reverse direction needs its own Zap. If both automations write to the same list, filter out records they created themselves. Test with an address you control and keep unsubscribed contacts out of marketing sends.
 
 ### What it costs to connect Asana and Mailchimp
 
-This page models Asana Starter at $134.90/mo for 10 seats, Mailchimp Essentials at $13/mo and Zapier Professional at $29.99/mo ($19.99 billed annually): $177.89/mo in total, a $42.99 incremental cost. Treat those minimums as modelled, not verified: Zapier's own prerequisites allow an Asana free Personal account and any Mailchimp plan including Free, and whether this pair needs Zapier Professional rather than a lower tier is unverified, so the forced-upgrade reading may overstate the cost. Mailchimp's own webhook step needs Standard or Premium, but that gates Mailchimp-built webhook steps, not Zapier's app connection. Model your own team size in the [Asana + Mailchimp integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=mailchimp&seats=10).
+Ten Asana Starter users at $13.49 cost $134.90. Add the example Mailchimp Essentials budget ($13) and Zapier Professional ($29.99) to reach $177.89 per month. The extra $42.99 is a budget choice, not a mandatory upgrade. Count completed actions, not just signups, when comparing Zapier plans. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=mailchimp&seats=10)
 
-Sources (checked Dec 21, 2026): [Asana Help Center: Deprecation of integrations ↗](https://help.asana.com/s/article/deprecation-of-integrations) · [Zapier help: Asana on Zapier ↗](https://help.zapier.com/hc/en-us/articles/8495914652045-How-to-get-started-with-Asana-on-Zapier) · [Zapier help: Mailchimp on Zapier ↗](https://help.zapier.com/hc/en-us/articles/8495967673485-How-to-get-started-with-Mailchimp-on-Zapier)
+Sources and terms verified Dec 24, 2026; setup guide read again for the steps on Dec 21, 2026: [Asana Help Center: Deprecation of integrations ↗](https://help.asana.com/s/article/deprecation-of-integrations) · [Zapier help: Asana on Zapier ↗](https://help.zapier.com/hc/en-us/articles/8495914652045-How-to-get-started-with-Asana-on-Zapier) · [Zapier help: Mailchimp on Zapier ↗](https://help.zapier.com/hc/en-us/articles/8495967673485-How-to-get-started-with-Mailchimp-on-Zapier) · [Asana: team sizes ↗](https://asana.com/pricing) · [Mailchimp: free limits ↗](https://mailchimp.com/help/about-mailchimp-pricing-plans/) · [Zapier: tasks and billing ↗](https://zapier.com/pricing)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -79,7 +79,7 @@ Image: [Asana + Mailchimp integration cost summary: $177.89 a month for 10 seats
 ## ✓ Verified Vendor Facts
 
 - **Plan prices:** from each vendor's pricing page; any exception is flagged next to the date at the top.
-- **Required tiers:** 'Starter' / 'Essentials' — the minimum plans this integration needs.
+- **Example tiers:** 'Starter' / 'Essentials' — a paid example, not a minimum.
 - **API & webhook gates:** audited in official developer docs (see spec matrix).
 - **Native app availability:** No native app — connected via middleware.
 
@@ -87,18 +87,18 @@ Requirements checked: Dec 21, 2026; prices: Dec 2, 2026 · Sources linked below.
 
 ## ! Hidden Cost Trap
 
-Requires Asana on the 'Starter' plan or higher — Requires Mailchimp on the 'Essentials' plan or higher — Plus $29.99/month middleware on top of both tools.
+Example only: Asana Starter, Mailchimp Essentials and Zapier Professional.
 
-Asana minimum tier
+Asana example tier
 :   'Starter'
 
-Mailchimp minimum tier
+Mailchimp example tier
 :   'Essentials'
 
 Middleware fee
 :   $29.99/mo
 
-The hidden cost here is the connector: there's no native Asana + Mailchimp app, so you pay for Zapier Professional ($29.99/mo) on top of both tools. On top of that, Mailchimp needs 'Essentials', $13/mo more than 'Free', its cheapest plan with API access.
+The extra $42.99 covers Mailchimp Essentials and Zapier Professional in this example. Neither is a universal requirement. Check subscriber count, action count and whether your Zap needs more than two steps.
 
  [Connect Asana + Mailchimp via Make.com — the middleware this integration runs on](https://stackcostmatrix.com/go/make) 
 
@@ -128,19 +128,19 @@ Some outbound links may earn us a referral commission at no extra cost to you. [
 
 ### What are the minimum plan tiers required for the Asana + Mailchimp integration?
 
-To unlock the integration, Asana must be on the 'Starter' plan or higher and Mailchimp must be on the 'Essentials' plan or higher. Mailchimp's cheapest plan with API access is 'Free', so 'Essentials' is a $13/mo upgrade at 10 seats.
+The example uses Asana 'Starter' and Mailchimp 'Essentials'. Zapier also accepts free accounts. Asana Personal supports two people; Mailchimp Free supports one user and 250 contacts.
 
 ### How much does the Asana + Mailchimp stack cost per month for a 10-person team?
 
-At 10 seats with the required tiers (Asana 'Starter' + Mailchimp 'Essentials' + $29.99/month middleware), the stack costs $177.89 per month.
+For ten Asana users the paid example costs $177.89 a month. A smaller workflow can cost less.
 
-### Why does Asana + Mailchimp need middleware, and what does it cost?
+### Do I have to pay for Zapier?
 
-The Asana + Mailchimp connection runs through middleware: neither vendor offers a native app for this pair, so this page models Zapier Professional at $29.99 per month on top of both tools. Sync is one-way (a trigger in one tool runs an action in the other).
+A two-step Zap on the Free plan can handle up to 100 tasks per month, subject to app and action eligibility. Professional starts at $29.99 billed monthly.
 
 ### What are the limitations of the Asana + Mailchimp integration?
 
-Zapier documents real limits: Mailchimp's Marketing API allows 10 simultaneous app connections per user; with double opt-in, Zapier-added subscribers do not appear until they confirm; duplicate emails will not proceed; and a subscribe, unsubscribe, re-add cycle will not re-trigger. Every successful action counts toward your Zapier task allowance, and a Zap only processes data created after publishing.
+Paid example, not a minimum. Asana Personal supports two people; Mailchimp Free allows 250 contacts. Check whether a two-step Zap under 100 tasks a month fits the free plan.
 
 ## Integrations related to Asana + Mailchimp
 

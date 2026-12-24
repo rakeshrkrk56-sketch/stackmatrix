@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Salesforce Sales Cloud and Xero
 
-**Does Salesforce Sales Cloud integrate with Xero?** There is no native Salesforce–Xero connector built by either vendor. The route this page prices is Make: a scenario watches Salesforce records and creates the contact or invoice in Xero, one way per scenario. That needs Salesforce API access, which Professional Edition only gets as a paid add-on. If you want a true two-way sync instead, Xero's App Store lists paid partner apps that install inside Salesforce — priced separately from everything below.
+There is no native Salesforce–Xero connector built by either vendor. The route this page prices is Make: a scenario watches Salesforce records and creates the contact or invoice in Xero, one way per scenario. That needs Salesforce API access, which Professional Edition only gets as a paid add-on. If you want a true two-way sync instead, Xero's App Store lists paid partner apps that install inside Salesforce — priced separately from everything below.
 
 [Setup guide: Make: Salesforce app ↗](https://apps.make.com/salesforce)
 
@@ -35,15 +35,15 @@ Diagram: how Salesforce Sales Cloud and Xero connect, through Make Core, shown w
 
 Steps follow [Make Help's setup guide ↗](https://www.make.com/en/help/apps/crm-and-sales-tools/salesforce.html), read Dec 19, 2026.
 
-### What syncs between Salesforce Sales Cloud and Xero, and its limits
+### What syncs and where the limits apply
 
 Only what you build: each scenario runs one way, trigger to action, so there is no automatic two-way reconciliation of contacts, invoices and payments, and duplicates are your mapping's problem, not the connector's. Make's Salesforce modules cover watching, searching, creating and updating records, so the Salesforce side is flexible; the ceiling is your Make plan's usage and Salesforce's API access, not a fixed sync scope. The paid alternative is real: Xero's App Store "Integrate Xero with Salesforce" collection lists partner apps including TwoCanConnect — a native Salesforce app (no middleware) syncing contacts, invoices, repeating invoices, items and payments both ways, from A$149/month billed annually for one Xero organisation, requiring Salesforce Professional Edition or above — and SFX Connect, which syncs invoices, bills and credit notes. Xero reviews App Store apps but gives no guarantees.
 
 ### What it costs to connect Salesforce Sales Cloud and Xero
 
-This page models Salesforce Professional (including the API add-on) plus Xero Early plus Make at $10.59/mo, for a 10-seat total of $1,287.59/mo. The Make fee is the connector cost; a partner app such as TwoCanConnect would replace it at its own price (in AUD, not included above), and heavier automation can push Make onto a bigger plan. Model your own team size in the [Salesforce Sales Cloud + Xero integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=xero&seats=10).
+This page models Salesforce Professional (including the API add-on) plus Xero Early plus Make at $10.59/mo, for a 10-seat total of $1,287.59/mo. The Make fee is the connector cost; a partner app such as TwoCanConnect would replace it at its own price (in AUD, not included above), and heavier automation can push Make onto a bigger plan. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=xero&seats=10)
 
-Sources (checked Dec 19, 2026): [Make Help: Salesforce app ↗](https://www.make.com/en/help/apps/crm-and-sales-tools/salesforce.html) · [Xero App Store: Integrate Xero with Salesforce ↗](https://apps.xero.com/us/collection/integrate-xero-with-salesforce) · [Xero App Store: TwoCanConnect ↗](https://apps.xero.com/us/app/twocanconnect)
+Sources and terms verified Dec 19, 2026: [Make Help: Salesforce app ↗](https://www.make.com/en/help/apps/crm-and-sales-tools/salesforce.html) · [Xero App Store: Integrate Xero with Salesforce ↗](https://apps.xero.com/us/collection/integrate-xero-with-salesforce) · [Xero App Store: TwoCanConnect ↗](https://apps.xero.com/us/app/twocanconnect)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -150,7 +150,7 @@ More integrations for the same two tools, each with its connection type and what
 - [Salesforce Sales Cloud + QuickBooks Online](https://stackcostmatrix.com/stack/salesforce-and-quickbooks/): Middleware, $1,298.59 a month for 10 seats
 - [Salesforce Sales Cloud + Stripe](https://stackcostmatrix.com/stack/salesforce-and-stripe/): Native, $1,250.00 a month for 10 seats
 - [HubSpot + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/hubspot-and-salesforce/): Native, $1,750.00 a month for 10 seats
-- [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/): Middleware, $193.00 a month for 10 seats
+- [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/): Middleware, $197.00 a month for 10 seats
 - [Xero + ActiveCampaign](https://stackcostmatrix.com/stack/xero-and-activecampaign/): Middleware, $52.59 a month for 10 seats
 - [Xero + Zendesk](https://stackcostmatrix.com/stack/xero-and-zendesk/): Middleware, $587.59 a month for 10 seats
 

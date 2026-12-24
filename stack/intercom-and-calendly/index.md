@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Intercom and Calendly
 
-**Does Intercom integrate with Calendly?** Yes — Calendly makes an app for Intercom. Install it from the Intercom App Store and agents can drop a scheduling invitation into a chat, add it to a bot's path, or pin it to the Messenger home, so visitors see your availability and book without leaving the chat window; the invitation then updates to show the meeting details. Calendly lists it on all its plans including Free; Intercom needs a trial or paid subscription. It shares links and shows bookings in the conversation — booking data does not flow into Intercom's CRM, for which Calendly suggests Zapier.
+Yes — Calendly makes an app for Intercom. Install it from the Intercom App Store and agents can drop a scheduling invitation into a chat, add it to a bot's path, or pin it to the Messenger home, so visitors see your availability and book without leaving the chat window; the invitation then updates to show the meeting details. Calendly lists it on all its plans including Free; Intercom needs a trial or paid subscription. It shares links and shows bookings in the conversation — booking data does not flow into Intercom's CRM, for which Calendly suggests Zapier.
 
 [Setup guide: Calendly help: Calendly + Intercom ↗](https://calendly.com/help/calendly-intercom)
 
@@ -35,15 +35,15 @@ Diagram: how Intercom and Calendly connect, a native app. Drawn from the facts o
 
 Steps follow [Calendly help's setup guide ↗](https://calendly.com/help/calendly-intercom), read Dec 21, 2026.
 
-### What syncs between Intercom and Calendly, and its limits
+### What syncs and where the limits apply
 
 The visitor books inside the chat; both sides get email confirmations, and the invitation snippet updates with meeting details. No contact or booking records are created in Intercom's CRM by this app, and there is no field sync in either direction — this is scheduling links shared into Intercom, not a Calendly-to-Intercom data flow.
 
 ### What it costs to connect Intercom and Calendly
 
-This page models Intercom Essential at $290/mo for 10 seats plus Calendly Free at $0: $290/mo in total, $0 incremental. That $29 a seat is the annual-billing price; Intercom's monthly-billing list is $39 a seat, or $390/mo for 10, and new-customer offers below both have been seen — budget on the basis you will actually pay. Model your own team size in the [Intercom + Calendly integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=intercom&b=calendly&seats=10).
+Ten Essential seats account for the entire $290 example. Calendly Free is a planning assumption for a single event type, not a guarantee for team scheduling. Intercom Essential: new customers see $29 per seat monthly or $19 with annual billing. The comparison rates are $39 and $29 respectively. Check your renewal quote; Fin usage is extra. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=intercom&b=calendly&seats=10)
 
-Sources (checked Dec 21, 2026): [Calendly help: Calendly + Intercom ↗](https://calendly.com/help/calendly-intercom) · [Calendly: Intercom integration ↗](https://calendly.com/integration/intercom)
+Sources and terms verified Dec 24, 2026; setup guide read again for the steps on Dec 21, 2026: [Calendly help: Calendly + Intercom ↗](https://calendly.com/help/calendly-intercom) · [Calendly: Intercom integration ↗](https://calendly.com/integration/intercom) · [Intercom: new customer pricing ↗](https://www.intercom.com/pricing)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

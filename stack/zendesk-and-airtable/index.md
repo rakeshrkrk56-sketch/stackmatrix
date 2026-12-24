@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Zendesk and Airtable
 
-**Does Zendesk integrate with Airtable?** Yes. Use Airtable's built-in Zendesk sync integration. It copies tickets from a Zendesk view you choose into a synced table in an Airtable base, one-way Zendesk → Airtable; changes in Airtable never flow back. It requires Airtable Business or Enterprise Scale and Owner/Creator permission in the destination base. Sync manually or automatically about every hour.
+Yes. Use Airtable's built-in Zendesk sync integration. It copies tickets from a Zendesk view you choose into a synced table in an Airtable base, one-way Zendesk → Airtable; changes in Airtable never flow back. It requires Airtable Business or Enterprise Scale and Owner/Creator permission in the destination base. Sync manually or automatically about every hour.
 
 [Setup guide: Airtable: Zendesk sync integration ↗](https://support.airtable.com/docs/airtable-sync-integration-zendesk)
 
@@ -36,15 +36,15 @@ Diagram: how Zendesk and Airtable connect, a native app. Drawn from the facts on
 
 Steps follow [Airtable's setup guide ↗](https://support.airtable.com/docs/airtable-sync-integration-zendesk), read Dec 19, 2026.
 
-### What syncs between Zendesk and Airtable, and its limits
+### What syncs and where the limits apply
 
 Ticket fields from the chosen Zendesk view sync into Airtable, up to 10,000 records per synced table. A view with more than 10,000 tickets syncs incompletely with no batching, so split it into multiple views of 10,000 tickets or fewer, each synced as its own table, and watch your Airtable plan's per-base record limit too. The default Zendesk Organization field does not sync even with All fields selected, because it stores a reference to a separate organization record rather than a text value, so do not expect company name on every ticket row.
 
 ### What it costs to connect Zendesk and Airtable
 
-This page models Zendesk Suite Team with Airtable Business: $1,090/mo for 10 seats, with no connector fee. The Airtable Business requirement is the forced upgrade, since the sync is unavailable on Airtable Free and Team. Airtable confirms the Business minimum; the Zendesk Suite Team assumption is modelled, not confirmed by Airtable's documentation. Model your own team size in the [Zendesk + Airtable integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=zendesk&b=airtable&seats=10).
+This page models Zendesk Suite Team with Airtable Business: $1,090/mo for 10 seats, with no connector fee. The Airtable Business requirement is the forced upgrade, since the sync is unavailable on Airtable Free and Team. Airtable confirms the Business minimum; the Zendesk Suite Team assumption is modelled, not confirmed by Airtable's documentation. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=zendesk&b=airtable&seats=10)
 
-Sources (checked Dec 19, 2026): [Airtable: Zendesk sync integration ↗](https://support.airtable.com/docs/airtable-sync-integration-zendesk)
+Sources and terms verified Dec 19, 2026: [Airtable: Zendesk sync integration ↗](https://support.airtable.com/docs/airtable-sync-integration-zendesk)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

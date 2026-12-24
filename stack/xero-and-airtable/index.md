@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Xero and Airtable
 
-**Does Xero integrate with Airtable?** No native link exists. Airtable's sync integrations do not include Xero: standard sync sources are Box, Google Drive and Calendar, GitHub and Miro, and premium sources need Business or Enterprise Scale. Xero's App Store shows only third-party apps such as Data Fetcher. The practical route is middleware, for example a Make scenario that watches Xero invoices and creates or updates an Airtable record with the contact, amount, status and dates. Each scenario runs one way, so the reverse flow needs a second scenario, built and maintained separately, with its own field mapping and its own handling for duplicates and errors.
+No native link exists. Airtable's sync integrations do not include Xero: standard sync sources are Box, Google Drive and Calendar, GitHub and Miro, and premium sources need Business or Enterprise Scale. Xero's App Store shows only third-party apps such as Data Fetcher. The practical route is middleware, for example a Make scenario that watches Xero invoices and creates or updates an Airtable record with the contact, amount, status and dates. Each scenario runs one way, so the reverse flow needs a second scenario, built and maintained separately, with its own field mapping and its own handling for duplicates and errors.
 
 [Setup guide: Airtable support: Airtable sync integrations overview ↗](https://support.airtable.com/articles/8169929594-Airtable-sync-integrations-overview)
 
@@ -35,15 +35,15 @@ Diagram: how Xero and Airtable connect, through Make Core, shown with the exampl
 
 Steps follow [Make (modelled click-path)'s setup guide ↗](https://apps.make.com/airtable), read Dec 20, 2026.
 
-### What syncs between Xero and Airtable, and its limits
+### What syncs and where the limits apply
 
 Only what you map moves, one trigger event in one tool running one action in the other. A typical build watches Xero invoices and writes contact, amount, status and dates into an Airtable table. To avoid duplicates when an invoice updates, search for an existing record by Xero invoice ID and update it instead of always creating a new one. The reverse direction, creating Xero invoices from Airtable records, is a separate scenario with its own mapping, dedupe and error handling, all of which you build and maintain yourself.
 
 ### What it costs to connect Xero and Airtable
 
-This page models Xero Early with Airtable Free plus Make Core: $37.59/mo, where Xero is priced per organization, not per seat, and the $10.59/mo Make line is the only hidden cost. That holds only if Airtable Free truly works with Make's record modules. Make's Airtable documentation has been quoted as gating those modules to the Team plan and above, which would add $24 per collaborator per month on monthly billing. That gate is unverified, so the modelled total is kept and flagged. Model your own team size in the [Xero + Airtable integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=xero&b=airtable&seats=10).
+This page models Xero Early with Airtable Free plus Make Core: $37.59/mo, where Xero is priced per organization, not per seat, and the $10.59/mo Make line is the only hidden cost. That holds only if Airtable Free truly works with Make's record modules. Make's Airtable documentation has been quoted as gating those modules to the Team plan and above, which would add $24 per collaborator per month on monthly billing. That gate is unverified, so the modelled total is kept and flagged. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=xero&b=airtable&seats=10)
 
-Sources (checked Dec 20, 2026): [Airtable support: Airtable sync integrations overview ↗](https://support.airtable.com/articles/8169929594-Airtable-sync-integrations-overview) · [Airtable support: Airtable plans overview ↗](https://support.airtable.com/articles/2277136852-airtable-plans-overview) · [Make: Airtable ↗](https://apps.make.com/airtable)
+Sources and terms verified Dec 20, 2026: [Airtable support: Airtable sync integrations overview ↗](https://support.airtable.com/articles/8169929594-Airtable-sync-integrations-overview) · [Airtable support: Airtable plans overview ↗](https://support.airtable.com/articles/2277136852-airtable-plans-overview) · [Make: Airtable ↗](https://apps.make.com/airtable)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

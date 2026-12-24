@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Pipedrive and QuickBooks Online
 
-**Does Pipedrive integrate with QuickBooks Online?** Yes, through Pipedrive's QuickBooks integration app in the Pipedrive Marketplace. It is an invoicing bridge, not a general record sync: you create invoices from a Pipedrive deal and send them to QuickBooks Online (Desktop is not supported), and invoice statuses (Open, Paid, Voided, Overdue, Partially paid) flow back into Pipedrive so you can see payment state without leaving the deal. QuickBooks is no longer supported in Pipedrive Marketplace for France, as QuickBooks exited France on December 31, 2023.
+Yes, through Pipedrive's QuickBooks integration app in the Pipedrive Marketplace. It is an invoicing bridge, not a general record sync: you create invoices from a Pipedrive deal and send them to QuickBooks Online (Desktop is not supported), and invoice statuses (Open, Paid, Voided, Overdue, Partially paid) flow back into Pipedrive so you can see payment state without leaving the deal. QuickBooks is no longer supported in Pipedrive Marketplace for France, as QuickBooks exited France on December 31, 2023.
 
 [Setup guide: Pipedrive: QuickBooks integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-quickbooks)
 
@@ -36,15 +36,15 @@ Diagram: how Pipedrive and QuickBooks Online connect, a native app. Drawn from t
 
 Steps follow [Pipedrive's setup guide ↗](https://support.pipedrive.com/en/article/pipedrive-integration-quickbooks), read Dec 19, 2026.
 
-### What syncs between Pipedrive and QuickBooks Online, and its limits
+### What syncs and where the limits apply
 
 Invoices go Pipedrive → QuickBooks and their statuses come back. From the deal you can download the PDF, send the invoice by email (sent from QuickBooks), copy a payment link (only if QuickBooks online payments are enabled and the invoice has an email), void, delete (which deletes in both systems), unlink, or open it in QuickBooks. Customer address, email and tax ID can optionally be pushed into QuickBooks. There is no general contact or deal sync.
 
 ### What it costs to connect Pipedrive and QuickBooks Online
 
-This page models Pipedrive Lite with QuickBooks Simple Start: $178/mo for 10 seats, with no middleware fee. Pipedrive's documentation names no plan minimums, so those plan assumptions are modelled rather than confirmed. The connection is an invoicing bridge (invoices out, payment status back), not a general two-way record sync. Model your own team size in the [Pipedrive + QuickBooks Online integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=quickbooks&seats=10).
+This page models Pipedrive Lite with QuickBooks Simple Start: $178/mo for 10 seats, with no middleware fee. Pipedrive's documentation names no plan minimums, so those plan assumptions are modelled rather than confirmed. The connection is an invoicing bridge (invoices out, payment status back), not a general two-way record sync. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=quickbooks&seats=10)
 
-Sources (checked Dec 19, 2026): [Pipedrive: QuickBooks integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-quickbooks)
+Sources and terms verified Dec 19, 2026: [Pipedrive: QuickBooks integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-quickbooks)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -145,7 +145,7 @@ Product changes do not sync: editing an existing product in Pipedrive is not ref
 
 More integrations for the same two tools, each with its connection type and what it costs a 10-person team. The full lists: [all 11 Pipedrive integrations](https://stackcostmatrix.com/pipedrive-integrations-cost/) and [all 9 QuickBooks integrations](https://stackcostmatrix.com/quickbooks-integrations-cost/).
 
-- [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/): Middleware, $193.00 a month for 10 seats
+- [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/): Middleware, $197.00 a month for 10 seats
 - [Pipedrive + Asana](https://stackcostmatrix.com/stack/pipedrive-and-asana/): Native, $274.90 a month for 10 seats
 - [HubSpot + Pipedrive](https://stackcostmatrix.com/stack/hubspot-and-pipedrive/): Middleware, $150.59 a month for 10 seats
 - [Salesforce Sales Cloud + QuickBooks Online](https://stackcostmatrix.com/stack/salesforce-and-quickbooks/): Middleware, $1,298.59 a month for 10 seats

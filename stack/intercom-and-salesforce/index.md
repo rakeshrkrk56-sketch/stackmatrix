@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Intercom and Salesforce Sales Cloud
 
-**Does Intercom integrate with Salesforce Sales Cloud?** Yes. Intercom's own Salesforce app syncs leads, users and contacts and their attributes between the two, in a direction you choose per attribute, and can log conversations as Salesforce tasks and create cases. It requires Intercom Advanced or Expert. On the Salesforce side it needs an edition with API access: Enterprise or Unlimited, or Professional only with the paid Web Services API add-on.
+Yes. Intercom's own Salesforce app syncs leads, users and contacts and their attributes between the two, in a direction you choose per attribute, and can log conversations as Salesforce tasks and create cases. It requires Intercom Advanced or Expert. On the Salesforce side it needs an edition with API access: Enterprise or Unlimited, or Professional only with the paid Web Services API add-on.
 
 [Setup guide: Intercom: Install the Salesforce integration ↗](https://www.intercom.com/help/en/articles/4497943-install-salesforce-integration)
 
@@ -36,15 +36,15 @@ Diagram: how Intercom and Salesforce Sales Cloud connect, a native app. Drawn fr
 
 Steps follow [Intercom's setup guide ↗](https://www.intercom.com/help/en/articles/4497943-install-salesforce-integration), read Dec 19, 2026.
 
-### What syncs between Intercom and Salesforce Sales Cloud, and its limits
+### What syncs and where the limits apply
 
 Mapped attributes stay in sync automatically as they change in either system, subject to data-type compatibility: for example Salesforce string, picklist and email fields map to Intercom Text, boolean to true/false, numeric and currency to Number or Decimal, and datetime and date to Date. Reference-type fields sync as the raw Reference ID, not the referenced value. Duplicates resolve by priority: Intercom Users over Leads, Salesforce Contacts over Leads, then most recently updated. Salesforce lead owners are auto-mapped to Intercom teammate profiles. Attribute sync is per-attribute one-way, because you pick the direction for each attribute, so two-way means both directions are available across attributes, not bidirectional sync of the same field.
 
 ### What it costs to connect Intercom and Salesforce Sales Cloud
 
-This page models Intercom Advanced ($99/seat/mo on monthly billing) with Salesforce Professional: $2,240/mo for 10 seats, with no connector fee. The Salesforce line already includes the paid Web Services API add-on Professional needs for API access, modelled at $25/user/mo on top of the $100/user plan. Enterprise or Unlimited include API access but cost more per seat, so Professional plus the add-on is the cheapest working route modelled here. Model your own team size in the [Intercom + Salesforce Sales Cloud integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=intercom&b=salesforce&seats=10).
+This page models Intercom Advanced ($99/seat/mo on monthly billing) with Salesforce Professional: $2,240/mo for 10 seats, with no connector fee. The Salesforce line already includes the paid Web Services API add-on Professional needs for API access, modelled at $25/user/mo on top of the $100/user plan. Enterprise or Unlimited include API access but cost more per seat, so Professional plus the add-on is the cheapest working route modelled here. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=intercom&b=salesforce&seats=10)
 
-Sources (checked Dec 19, 2026): [Intercom: Install the Salesforce integration ↗](https://www.intercom.com/help/en/articles/4497943-install-salesforce-integration) · [Intercom: Fin and Intercom plans explained ↗](https://www.intercom.com/help/en/articles/18348339-fin-and-intercom-plans-explained)
+Sources and terms verified Dec 19, 2026: [Intercom: Install the Salesforce integration ↗](https://www.intercom.com/help/en/articles/4497943-install-salesforce-integration) · [Intercom: Fin and Intercom plans explained ↗](https://www.intercom.com/help/en/articles/18348339-fin-and-intercom-plans-explained)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -153,7 +153,7 @@ More integrations for the same two tools, each with its connection type and what
 - [Intercom + ActiveCampaign](https://stackcostmatrix.com/stack/intercom-and-activecampaign/): Middleware, $315.59 a month for 10 seats
 - [Intercom + Mailchimp](https://stackcostmatrix.com/stack/intercom-and-mailchimp/): Native, $290.00 a month for 10 seats
 - [Salesforce Sales Cloud + Zendesk](https://stackcostmatrix.com/stack/salesforce-and-zendesk/): Native, $1,800.00 a month for 10 seats
-- [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/): Middleware, $1,295.00 a month for 10 seats
+- [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/): Middleware, $1,275.00 a month for 10 seats
 - [Salesforce Sales Cloud + Slack](https://stackcostmatrix.com/stack/salesforce-and-slack/): Native, $2,037.50 a month for 10 seats
 
 Intercom + Salesforce Sales Cloud is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
