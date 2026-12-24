@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect ClickUp and Salesforce Sales Cloud
 
-**Does ClickUp integrate with Salesforce Sales Cloud?** Two routes exist. The cheapest verified route is middleware: a Make scenario watches Salesforce and creates ClickUp tasks, and it runs on ClickUp Free. ClickUp also offers a native Salesforce Sync integration, but it is in beta and only on Business Plus, Enterprise and Max plans; it two-way syncs accounts and opportunities with ClickUp tasks. ClickUp's public integration page still pitches setting up "in minutes with Zapier", which suggests the native sync is not its mainstream route yet.
+Two routes exist. The cheapest verified route is middleware: a Make scenario watches Salesforce and creates ClickUp tasks, and it runs on ClickUp Free. ClickUp also offers a native Salesforce Sync integration, but it is in beta and only on Business Plus, Enterprise and Max plans; it two-way syncs accounts and opportunities with ClickUp tasks. ClickUp's public integration page still pitches setting up "in minutes with Zapier", which suggests the native sync is not its mainstream route yet.
 
 [Setup guide: ClickUp: Salesforce integration ↗](https://clickup.com/integrations/salesforce)
 
@@ -35,15 +35,15 @@ Diagram: how ClickUp and Salesforce Sales Cloud connect, through Make Core, show
 
 Steps follow [Make's setup guide ↗](https://www.make.com/integrations/clickup/salesforce), read Dec 19, 2026.
 
-### What syncs between ClickUp and Salesforce Sales Cloud, and its limits
+### What syncs and where the limits apply
 
 On the Make route, whatever you map syncs — typically new or updated Salesforce opportunities becoming ClickUp tasks. Each scenario run is one-way, trigger to action; reverse updates need a second scenario, and there is no continuous two-way sync. On the native beta route, Salesforce accounts (only if related to an opportunity) and opportunities become tasks in a new Salesforce Space; account and opportunity names and opportunity statuses sync both ways, other fields land in the task description, creating a task in those Lists creates the Salesforce record and vice versa, the initial sync can take hours, and deleting a synced task stops sync without deleting the Salesforce record.
 
 ### What it costs to connect ClickUp and Salesforce Sales Cloud
 
-This page models the Make route: ClickUp Free with Salesforce Professional (modelled with the $25/user/mo API add-on) plus Make at $10.59/mo, a 10-seat total of $1,260.59/mo. That remains cheaper than the native beta sync, which would replace Make's fee with a ClickUp Business Plus or higher upgrade for every seat; the native route is disclosed here but not modelled in the total. Model your own team size in the [ClickUp + Salesforce Sales Cloud integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=clickup&b=salesforce&seats=10).
+This page models the Make route: ClickUp Free with Salesforce Professional (modelled with the $25/user/mo API add-on) plus Make at $10.59/mo, a 10-seat total of $1,260.59/mo. That remains cheaper than the native beta sync, which would replace Make's fee with a ClickUp Business Plus or higher upgrade for every seat; the native route is disclosed here but not modelled in the total. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=clickup&b=salesforce&seats=10)
 
-Sources (checked Dec 19, 2026): [ClickUp: Salesforce integration ↗](https://clickup.com/integrations/salesforce) · [ClickUp help: Salesforce Sync integration ↗](https://help.clickup.com/hc/en-us/articles/29231790107031-Salesforce-Sync-integration) · [Make: ClickUp and Salesforce ↗](https://www.make.com/integrations/clickup/salesforce)
+Sources and terms verified Dec 19, 2026: [ClickUp: Salesforce integration ↗](https://clickup.com/integrations/salesforce) · [ClickUp help: Salesforce Sync integration ↗](https://help.clickup.com/hc/en-us/articles/29231790107031-Salesforce-Sync-integration) · [Make: ClickUp and Salesforce ↗](https://www.make.com/integrations/clickup/salesforce)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

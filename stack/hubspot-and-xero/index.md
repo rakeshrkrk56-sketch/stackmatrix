@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect HubSpot and Xero
 
-**Does HubSpot integrate with Xero?** Yes. HubSpot builds a native Xero integration, Xero by HubSpot (Data Sync), that syncs contacts, products, invoices and payments between the two platforms. Depending on the object you can configure a one-way or two-way sync, so customer and financial data stay consistent across your CRM and accounting software. You must be a HubSpot Super Admin or have App Marketplace permissions to connect it.
+Yes. HubSpot builds a native Xero integration, Xero by HubSpot (Data Sync), that syncs contacts, products, invoices and payments between the two platforms. Depending on the object you can configure a one-way or two-way sync, so customer and financial data stay consistent across your CRM and accounting software. You must be a HubSpot Super Admin or have App Marketplace permissions to connect it.
 
 [Setup guide: HubSpot: Connect HubSpot and Xero (Data Sync) ↗](https://knowledge.hubspot.com/integrations/connect-hubspot-and-xero-data-sync)
 
@@ -37,15 +37,15 @@ Diagram: how HubSpot and Xero connect, a native app. Drawn from the facts on thi
 
 Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/integrations/connect-hubspot-and-xero-data-sync), read Dec 19, 2026.
 
-### What syncs between HubSpot and Xero, and its limits
+### What syncs and where the limits apply
 
 Contacts, Xero items/HubSpot products, invoices and payments applied to invoices can each sync one-way or both ways; tax rates flow from Xero into HubSpot only, and later Xero tax-rate changes do not sync automatically. HubSpot-to-Xero changes are detected within a few minutes, Xero-to-HubSpot every 30 minutes. Invoices created in HubSpot must be edited in HubSpot or they fail to sync; draft invoices do not sync to Xero (they must be Open), only HubSpot-source invoices sync outbound, and only invoices created or modified after the sync started sync to Xero. Invoices using HubSpot's automated sales tax, or with tracked inventory items that have insufficient stock in Xero, do not sync; changing a product's SKU after it is on a synced invoice breaks that invoice's sync until the line item is removed and re-added. Six currencies are supported: USD, CAD, EUR, GBP, AUD and NZD, and sync can fail if your HubSpot company currency does not match your Xero base currency. Only payments created after connecting sync, payment sync settings cannot be edited, and custom field mappings require Data Hub Starter or above.
 
 ### What it costs to connect HubSpot and Xero
 
-This connection runs on HubSpot Free plus Xero Early, $27/mo for 10 seats, with no connector fee; the cost is the Xero subscription, since Xero has no free tier. The one upgrade trigger to watch is custom field mappings, which need Data Hub Starter or above. Model your own team size in the [HubSpot + Xero integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=xero&seats=10).
+This connection runs on HubSpot Free plus Xero Early, $27/mo for 10 seats, with no connector fee; the cost is the Xero subscription, since Xero has no free tier. The one upgrade trigger to watch is custom field mappings, which need Data Hub Starter or above. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=xero&seats=10)
 
-Sources (checked Dec 19, 2026): [HubSpot: Connect HubSpot and Xero (Data Sync) ↗](https://knowledge.hubspot.com/integrations/connect-hubspot-and-xero-data-sync) · [https://apps.xero.com/function/crm/app/data-sync-by-hubspot ↗](https://apps.xero.com/function/crm/app/data-sync-by-hubspot)
+Sources and terms verified Dec 19, 2026: [HubSpot: Connect HubSpot and Xero (Data Sync) ↗](https://knowledge.hubspot.com/integrations/connect-hubspot-and-xero-data-sync) · [https://apps.xero.com/function/crm/app/data-sync-by-hubspot ↗](https://apps.xero.com/function/crm/app/data-sync-by-hubspot)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -149,7 +149,7 @@ More integrations for the same two tools, each with its connection type and what
 - [HubSpot + QuickBooks Online](https://stackcostmatrix.com/stack/hubspot-and-quickbooks/): Native, $38.00 a month for 10 seats
 - [HubSpot + Stripe](https://stackcostmatrix.com/stack/hubspot-and-stripe/): Native, $0.00 a month for 10 seats
 - [HubSpot + Pipedrive](https://stackcostmatrix.com/stack/hubspot-and-pipedrive/): Middleware, $150.59 a month for 10 seats
-- [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/): Middleware, $193.00 a month for 10 seats
+- [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/): Middleware, $197.00 a month for 10 seats
 - [Salesforce Sales Cloud + Xero](https://stackcostmatrix.com/stack/salesforce-and-xero/): Middleware, $1,287.59 a month for 10 seats
 - [Stripe + Xero](https://stackcostmatrix.com/stack/stripe-and-xero/): Native, $27.00 a month for 10 seats
 

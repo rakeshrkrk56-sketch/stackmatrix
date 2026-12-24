@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Zendesk and Asana
 
-**Does Zendesk integrate with Asana?** Yes — Asana builds the integration. Agents create Asana tasks, with attachments, or link existing tasks from a Zendesk ticket; the task's status and owner then show in Zendesk, and the ticket's title, number and assignee show in Asana. That makes it a visibility and escalation link between a ticket and a task, not a full record sync. It must be installed on both sides, and in Asana it is enabled per project, so each project that should receive tickets needs its own setup before agents in that project can use it from a ticket.
+Yes — Asana builds the integration. Agents create Asana tasks, with attachments, or link existing tasks from a Zendesk ticket; the task's status and owner then show in Zendesk, and the ticket's title, number and assignee show in Asana. That makes it a visibility and escalation link between a ticket and a task, not a full record sync. It must be installed on both sides, and in Asana it is enabled per project, so each project that should receive tickets needs its own setup before agents in that project can use it from a ticket.
 
 [Setup guide: Asana help: Zendesk integration ↗](https://help.asana.com/s/article/zendesk-integration)
 
@@ -36,15 +36,15 @@ Diagram: how Zendesk and Asana connect, a native app. Drawn from the facts on th
 
 Steps follow [Asana help's setup guide ↗](https://help.asana.com/s/article/zendesk-integration), read Dec 20, 2026.
 
-### What syncs between Zendesk and Asana, and its limits
+### What syncs and where the limits apply
 
 From a ticket you create an Asana task, carrying chosen attachments over, or link an existing task by name. After that the visibility runs both ways: task status and owner are visible in Zendesk, and ticket title, number and assignee are visible in Asana. Asana rules can also post an internal comment on the linked ticket, for example when the task completes. Only these listed fields cross over — there is no custom-field sync and no bulk ticket import. It works only with Zendesk Support.
 
 ### What it costs to connect Zendesk and Asana
 
-This page models Zendesk Suite Team with Asana Starter: $684.90/mo for 10 seats ($550 + $134.90), with no connector fee, since the Marketplace app itself is free. Asana Starter at $13.49/seat on monthly billing checks out. The Zendesk line needs caution: $55/agent is the annual-billing rate, not monthly billing, and Suite Team as the minimum is unverified because Asana only requires a Zendesk Support account. A cheaper Support plan may cut this total sharply. Model your own team size in the [Zendesk + Asana integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=zendesk&b=asana&seats=10).
+This page models Zendesk Suite Team with Asana Starter: $684.90/mo for 10 seats ($550 + $134.90), with no connector fee, since the Marketplace app itself is free. Asana Starter at $13.49/seat on monthly billing checks out. The Zendesk line needs caution: $55/agent is the annual-billing rate, not monthly billing, and Suite Team as the minimum is unverified because Asana only requires a Zendesk Support account. A cheaper Support plan may cut this total sharply. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=zendesk&b=asana&seats=10)
 
-Sources (checked Dec 20, 2026): [Asana help: Zendesk integration ↗](https://help.asana.com/s/article/zendesk-integration) · [Zendesk Marketplace: Asana ↗](https://www.zendesk.com/marketplace/apps/support/353312/asana/) · [Asana: Zendesk app ↗](https://asana.com/apps/zendesk)
+Sources and terms verified Dec 20, 2026: [Asana help: Zendesk integration ↗](https://help.asana.com/s/article/zendesk-integration) · [Zendesk Marketplace: Asana ↗](https://www.zendesk.com/marketplace/apps/support/353312/asana/) · [Asana: Zendesk app ↗](https://asana.com/apps/zendesk)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

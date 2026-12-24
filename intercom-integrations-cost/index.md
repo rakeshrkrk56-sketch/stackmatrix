@@ -50,7 +50,7 @@ Which Intercom plans include API access and webhooks?
 
 | Plan | Price | API access | Webhooks | Integrations that need it |
 | --- | --- | --- | --- | --- |
-| Essential | $29/seat/mo ($29 billed annually) | Yes Verified Nov 3, 2026 | Yes Verified Nov 3, 2026 | 7 |
+| Essential | $29/seat/mo ($19 billed annually) | Yes Verified Nov 3, 2026 | Yes Verified Nov 3, 2026 | 7 |
 | Advanced | $99/seat/mo ($85 billed annually) | Yes Verified Nov 3, 2026 | Yes Verified Nov 3, 2026 | 1 |
 
 ## Vendor sources

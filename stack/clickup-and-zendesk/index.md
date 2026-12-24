@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect ClickUp and Zendesk
 
-**Does ClickUp integrate with Zendesk?** ClickUp offers two different Zendesk connections, and which one you need decides the price. The basic integration is a Zendesk Marketplace app available on every ClickUp plan, including Free: from inside a ticket you create a ClickUp task or link the ticket to an existing task, and the task's status and ID show on the ticket. It does not keep ticket updates in sync. For that there is a separate Zendesk Sync integration, still in beta, on ClickUp Business Plus, Enterprise and Max plans, which automatically generates a task for every ticket in a dedicated ClickUp Space. Budget accordingly: the basic app adds no connector fee, but full sync is a paid-ClickUp feature you have to apply for, not a switch you flip. Decide which behaviour your team actually needs before comparing prices, because the two routes solve different problems.
+ClickUp offers two different Zendesk connections, and which one you need decides the price. The basic integration is a Zendesk Marketplace app available on every ClickUp plan, including Free: from inside a ticket you create a ClickUp task or link the ticket to an existing task, and the task's status and ID show on the ticket. It does not keep ticket updates in sync. For that there is a separate Zendesk Sync integration, still in beta, on ClickUp Business Plus, Enterprise and Max plans, which automatically generates a task for every ticket in a dedicated ClickUp Space. Budget accordingly: the basic app adds no connector fee, but full sync is a paid-ClickUp feature you have to apply for, not a switch you flip. Decide which behaviour your team actually needs before comparing prices, because the two routes solve different problems.
 
 [Setup guide: ClickUp help: Zendesk integration ↗](https://help.clickup.com/hc/en-us/articles/6304890522135-Zendesk-integration)
 
@@ -36,15 +36,15 @@ Diagram: how ClickUp and Zendesk connect, a native app. Drawn from the facts on 
 
 Steps follow [ClickUp help's setup guide ↗](https://help.clickup.com/hc/en-us/articles/6304890522135-Zendesk-integration), read Dec 22, 2026.
 
-### What syncs between ClickUp and Zendesk, and its limits
+### What syncs and where the limits apply
 
 With the basic app, almost nothing syncs on its own: an agent creates or links tasks by hand, and what you get back is reference — task status and ID visible on the ticket, and a ticket link on the task. Comments and status changes do not flow between the two. Zendesk Sync is the version that actually syncs: name, status, description, priority and internal notes (as ClickUp comments) move both ways, while tags, ticket type, channel and requester details move only from Zendesk into ClickUp. It is in beta — setup starts with a Contact Us beta form in ClickUp's App Center, then Sign In with Zendesk, your subdomain and Start Sync, and the first sync can take several hours on a large ticket history. ClickUp recommends a dedicated admin or service account to own the sync, because sync errors surface as task comments from that account.
 
 ### What it costs to connect ClickUp and Zendesk
 
-The modelled 10-seat stack is $550/mo: ClickUp Free at $0 plus Zendesk Suite Team at $550, with no connector fee — but read the billing basis before you quote it. That $55 per agent is Zendesk's annual-billing price; billed monthly, Suite Team is $69 per agent, or $690/mo for ten. And if full two-way sync is the point, ClickUp stops being free: Zendesk Sync needs Business Plus or higher, a legacy tier ClickUp's current pricing page no longer lists for new workspaces, so confirm what your Workspace would actually pay before budgeting. Model your own team size in the [ClickUp + Zendesk integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=clickup&b=zendesk&seats=10).
+The modelled 10-seat stack is $550/mo: ClickUp Free at $0 plus Zendesk Suite Team at $550, with no connector fee — but read the billing basis before you quote it. That $55 per agent is Zendesk's annual-billing price; billed monthly, Suite Team is $69 per agent, or $690/mo for ten. And if full two-way sync is the point, ClickUp stops being free: Zendesk Sync needs Business Plus or higher, a legacy tier ClickUp's current pricing page no longer lists for new workspaces, so confirm what your Workspace would actually pay before budgeting. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=clickup&b=zendesk&seats=10)
 
-Sources (checked Dec 22, 2026): [ClickUp help: Zendesk integration ↗](https://help.clickup.com/hc/en-us/articles/6304890522135-Zendesk-integration) · [ClickUp help: Zendesk Sync integration ↗](https://help.clickup.com/hc/en-us/articles/29232565939991-Zendesk-Sync-integration) · [Zendesk Marketplace: ClickUp ↗](https://www.zendesk.com/marketplace/apps/support/232924/clickup/)
+Sources and terms verified Dec 22, 2026: [ClickUp help: Zendesk integration ↗](https://help.clickup.com/hc/en-us/articles/6304890522135-Zendesk-integration) · [ClickUp help: Zendesk Sync integration ↗](https://help.clickup.com/hc/en-us/articles/29232565939991-Zendesk-Sync-integration) · [Zendesk Marketplace: ClickUp ↗](https://www.zendesk.com/marketplace/apps/support/232924/clickup/)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Pipedrive and Mailchimp
 
-**Does Pipedrive integrate with Mailchimp?** Yes, Pipedrive and Mailchimp sync contacts natively, in one direction or both, and Mailchimp email engagement can be recorded on the Pipedrive contact. But the integration has changed: Pipedrive states its older flow-based Mailchimp sync will be sunset and is not available to new users. New users get the current Outfunnel by Pipedrive integration, available on Growth and above; existing users can migrate with one click.
+Yes, Pipedrive and Mailchimp sync contacts natively, in one direction or both, and Mailchimp email engagement can be recorded on the Pipedrive contact. But the integration has changed: Pipedrive states its older flow-based Mailchimp sync will be sunset and is not available to new users. New users get the current Outfunnel by Pipedrive integration, available on Growth and above; existing users can migrate with one click.
 
 [Setup guide: Pipedrive: Mailchimp sync (legacy flows) ↗](https://support.pipedrive.com/en/article/pipedrive-integration-mailchimp-sync)
 
@@ -38,15 +38,15 @@ Diagram: how Pipedrive and Mailchimp connect, a native app. Drawn from the facts
 
 Steps follow [Pipedrive's setup guide ↗](https://support.pipedrive.com/en/article/pipedrive-integration-mailchimp-sync), read Dec 19, 2026.
 
-### What syncs between Pipedrive and Mailchimp, and its limits
+### What syncs and where the limits apply
 
 Contacts sync one-way or two-way as configured, deduplicated by email address — if several contacts share an email, the oldest is linked. A fair-use cap applies to synced data, and the Mailchimp API supports regular segments only, not advanced segments. Syncing "All contacts" from Mailchimp includes subscribed, unsubscribed and cleaned contacts but not archived ones; from a segment or tag, only subscribed contacts sync. During the initial sync, manually unsubscribed and archived Mailchimp contacts are resubscribed unless removed from the source segment; bounced and opted-out contacts are not. When a contact stops matching the rules, updates stop but the contact is not deleted. Some fields are read-only and sync one way only, and option values must exist in both apps before mapping. Engagement sync checks every 2 hours (or via Sync now), records only the first unique URL click per email per contact, and manual Mailchimp unsubscribes are not recorded in Pipedrive. Setup defaults to your company's shared space, where admins and permitted users can create connections; a shared space holds one Mailchimp account.
 
 ### What it costs to connect Pipedrive and Mailchimp
 
-Pipedrive's current Outfunnel by Pipedrive sync requires Pipedrive Growth or above; with Mailchimp Free the 10-seat total is $390/mo, with no separate connector fee. The older flow-based Mailchimp sync is being sunset and is not available to new users, so the previous Lite-based $140/mo total no longer describes a new setup. Model your own team size in the [Pipedrive + Mailchimp integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=mailchimp&seats=10).
+Pipedrive's current Outfunnel by Pipedrive sync requires Pipedrive Growth or above; with Mailchimp Free the 10-seat total is $390/mo, with no separate connector fee. The older flow-based Mailchimp sync is being sunset and is not available to new users, so the previous Lite-based $140/mo total no longer describes a new setup. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=mailchimp&seats=10)
 
-Sources (checked Dec 19, 2026): [Pipedrive: Mailchimp sync (legacy flows) ↗](https://support.pipedrive.com/en/article/pipedrive-integration-mailchimp-sync) · [Pipedrive: Outfunnel sync for Mailchimp ↗](https://support.pipedrive.com/article/outfunnel-sync-pipedrive-mailchimp)
+Sources and terms verified Dec 19, 2026: [Pipedrive: Mailchimp sync (legacy flows) ↗](https://support.pipedrive.com/en/article/pipedrive-integration-mailchimp-sync) · [Pipedrive: Outfunnel sync for Mailchimp ↗](https://support.pipedrive.com/article/outfunnel-sync-pipedrive-mailchimp)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -154,7 +154,7 @@ More integrations for the same two tools, each with its connection type and what
 - [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/): Native, $405.00 a month for 10 seats
 - [Pipedrive + Intercom](https://stackcostmatrix.com/stack/pipedrive-and-intercom/): Native, $430.00 a month for 10 seats
 - [Pipedrive + Zendesk](https://stackcostmatrix.com/stack/pipedrive-and-zendesk/): Native, $690.00 a month for 10 seats
-- [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/): Middleware, $1,295.00 a month for 10 seats
+- [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/): Middleware, $1,275.00 a month for 10 seats
 - [HubSpot + Mailchimp](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/): Native, $0.00 a month for 10 seats
 - [Intercom + Mailchimp](https://stackcostmatrix.com/stack/intercom-and-mailchimp/): Native, $290.00 a month for 10 seats
 

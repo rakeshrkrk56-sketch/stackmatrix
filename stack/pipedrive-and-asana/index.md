@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Pipedrive and Asana
 
-**Does Pipedrive integrate with Asana?** Yes. Install the Asana integration from Pipedrive's Marketplace and create a rule: when a deal is won, lost, or moved to a chosen stage, Pipedrive creates a task or project in Asana with the deal details you select. It is explicitly one-directional, Pipedrive to Asana, and supports one rule per admin user. This page models it as native on Pipedrive Lite plus Asana Starter, though neither vendor page we checked states those plan minimums.
+Yes. Install the Asana integration from Pipedrive's Marketplace and create a rule: when a deal is won, lost, or moved to a chosen stage, Pipedrive creates a task or project in Asana with the deal details you select. It is explicitly one-directional, Pipedrive to Asana, and supports one rule per admin user. This page models it as native on Pipedrive Lite plus Asana Starter, though neither vendor page we checked states those plan minimums.
 
 [Setup guide: Pipedrive: Asana integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-asana)
 
@@ -40,15 +40,15 @@ Diagram: how Pipedrive and Asana connect, a native app. Drawn from the facts on 
 
 Steps follow [Pipedrive's setup guide ↗](https://support.pipedrive.com/en/article/pipedrive-integration-asana), read Dec 19, 2026.
 
-### What syncs between Pipedrive and Asana, and its limits
+### What syncs and where the limits apply
 
 Only the fields you toggle on travel with the deal — deal title is always included, and you can add deal value, contact details of a person or organisation, pinned notes, and attachments — and nothing flows back from Asana to Pipedrive: Pipedrive states plainly that the integration is one-directional. Each admin user gets one rule; a company with several Pipedrive admins can run several concurrent rules, one per admin. Beyond the basic rule, Pipedrive offers four Asana automation templates (add tasks when moving deals, hand over won deals, offboard lost deals, warm new leads), but the Automations feature itself requires Pipedrive Growth or higher, so template-based flows are not available on Lite. Asana's own app page describes the same behaviour and notes the integration is built by a third-party developer from Asana's perspective, with support via Pipedrive. Asana's page says "create a project/task for every new deal/lead", but Pipedrive's documented triggers for the basic rule are won, lost or moved; new-lead creation appears only in the Growth-gated automation templates.
 
 ### What it costs to connect Pipedrive and Asana
 
-This page models Pipedrive Lite with Asana Starter: $274.90/mo for 10 seats, with no connector fee. Neither vendor states a plan minimum for the basic rule, so both floors are this page's model rather than vendor-confirmed requirements; Pipedrive's Asana automation templates do need Pipedrive Growth or higher. Model your own team size in the [Pipedrive + Asana integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=asana&seats=10).
+This page models Pipedrive Lite with Asana Starter: $274.90/mo for 10 seats, with no connector fee. Neither vendor states a plan minimum for the basic rule, so both floors are this page's model rather than vendor-confirmed requirements; Pipedrive's Asana automation templates do need Pipedrive Growth or higher. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=asana&seats=10)
 
-Sources (checked Dec 19, 2026): [Pipedrive: Asana integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-asana) · [Asana: Pipedrive app ↗](https://asana.com/apps/pipedrive)
+Sources and terms verified Dec 19, 2026: [Pipedrive: Asana integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-asana) · [Asana: Pipedrive app ↗](https://asana.com/apps/pipedrive)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -151,7 +151,7 @@ More integrations for the same two tools, each with its connection type and what
 
 - [Pipedrive + QuickBooks Online](https://stackcostmatrix.com/stack/pipedrive-and-quickbooks/): Native, $178.00 a month for 10 seats
 - [Pipedrive + Calendly](https://stackcostmatrix.com/stack/pipedrive-and-calendly/): Native, $260.00 a month for 10 seats
-- [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/): Middleware, $193.00 a month for 10 seats
+- [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/): Middleware, $197.00 a month for 10 seats
 - [Asana + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/asana-and-salesforce/): Native, $1,554.90 a month for 10 seats
 - [HubSpot + Asana](https://stackcostmatrix.com/stack/hubspot-and-asana/): Native, $634.90 a month for 10 seats
 - [Asana + ActiveCampaign](https://stackcostmatrix.com/stack/asana-and-activecampaign/): Middleware, $160.49 a month for 10 seats

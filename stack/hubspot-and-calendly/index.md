@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect HubSpot and Calendly
 
-**Does HubSpot integrate with Calendly?** Yes — Calendly's HubSpot integration pushes bookings into HubSpot: a new invitee becomes a contact, meetings log as activities on the contact timeline, and reschedules and cancellations update the activity, with canceled meetings prefixed [Canceled]. It works on any HubSpot plan, including Free. The upgrade trigger is routing: sending HubSpot form submissions to the right rep's booking page needs Calendly Teams or Enterprise, so budget for Teams if form routing is the point of connecting the two, rather than simply logging booked meetings against contacts after they are scheduled.
+Yes — Calendly's HubSpot integration pushes bookings into HubSpot: a new invitee becomes a contact, meetings log as activities on the contact timeline, and reschedules and cancellations update the activity, with canceled meetings prefixed [Canceled]. It works on any HubSpot plan, including Free. The upgrade trigger is routing: sending HubSpot form submissions to the right rep's booking page needs Calendly Teams or Enterprise, so budget for Teams if form routing is the point of connecting the two, rather than simply logging booked meetings against contacts after they are scheduled.
 
 [Setup guide: Calendly Help: Calendly and HubSpot ↗](https://marketing-dev.calendly.com/help/calendly-hubspot)
 
@@ -36,15 +36,15 @@ Diagram: how HubSpot and Calendly connect, a native app. Drawn from the facts on
 
 Steps follow [Calendly Help's setup guide ↗](https://marketing-dev.calendly.com/help/calendly-hubspot), read Dec 20, 2026.
 
-### What syncs between HubSpot and Calendly, and its limits
+### What syncs and where the limits apply
 
 The core flow is one-way, Calendly → HubSpot: contact creation with name and email for new invitees, a meeting activity with name, owner, duration and attendee count, and custom question responses under the contact's Activity tab. An optional setting pushes meeting status to the HubSpot meeting outcome field. Teams routing is a separate flow in the other direction, HubSpot form → Calendly, sending a form submission to the right rep's booking page based on answers or email domain, which is why it sits behind the higher Calendly tier.
 
 ### What it costs to connect HubSpot and Calendly
 
-This page models HubSpot Free with Calendly Standard: $120/mo for 10 seats, with no connector fee, and Calendly Standard at $12/seat on monthly billing checks out. That covers the core booking sync only. If you need HubSpot-form routing, Calendly Teams is $20/seat monthly, or $200/mo for 10 seats, so do not budget Standard for a routing use case. Calendly also sells Standard Plus and Teams Plus tiers now; the Standard and Teams minimums are unchanged. Model your own team size in the [HubSpot + Calendly integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=calendly&seats=10).
+This page models HubSpot Free with Calendly Standard: $120/mo for 10 seats, with no connector fee, and Calendly Standard at $12/seat on monthly billing checks out. That covers the core booking sync only. If you need HubSpot-form routing, Calendly Teams is $20/seat monthly, or $200/mo for 10 seats, so do not budget Standard for a routing use case. Calendly also sells Standard Plus and Teams Plus tiers now; the Standard and Teams minimums are unchanged. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=calendly&seats=10)
 
-Sources (checked Dec 20, 2026): [Calendly Help: Calendly and HubSpot ↗](https://marketing-dev.calendly.com/help/calendly-hubspot) · [Calendly: HubSpot integration ↗](https://calendly.com/blog/integration-hubspot) · [Calendly Help: Choose the right Calendly plan for your team ↗](https://calendly.com/help/choose-the-right-calendly-plan-for-your-team.html)
+Sources and terms verified Dec 20, 2026: [Calendly Help: Calendly and HubSpot ↗](https://marketing-dev.calendly.com/help/calendly-hubspot) · [Calendly: HubSpot integration ↗](https://calendly.com/blog/integration-hubspot) · [Calendly Help: Choose the right Calendly plan for your team ↗](https://calendly.com/help/choose-the-right-calendly-plan-for-your-team.html)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
