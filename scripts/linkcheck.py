@@ -63,13 +63,16 @@ def main():
         m = re.search(r'<nav aria-label="Site".*?</nav>', read(f), re.S)
         if m: navs[m.group(0)] += 1
     if len(navs) != 1: bad.append(f"the footer's guide list has {len(navs)} versions: {sorted(navs.values(), reverse=True)}")
-    # 7. outbound footer links (directory badges and the like) must not pass ranking credit
+    # 7. outbound footer links (directory badges and the like) must not pass ranking credit.
+    # Sole exception, owner decision Dec 24, 2026: the Startup Fame badge is dofollow (its free
+    # verification bot rejected nofollow); every other outbound footer link still needs nofollow/sponsored.
     for f in glob.glob("*.html") + glob.glob("*/index.html") + glob.glob("stack/*/index.html"):
         s = read(f); i = s.find("</main>")
         if i < 0: continue
         for m in re.finditer(r'<a\b([^>]*)>', s[i:]):
             h = re.search(r'href="(https?://[^"]+)"', m.group(1))
             if not h or h.group(1).startswith(SITE): continue
+            if h.group(1).startswith("https://startupfa.me/s/stackcostmatrix"): continue
             rel = (re.search(r'rel="([^"]*)"', m.group(1)) or [None, ""])[1].split()
             if not {"nofollow", "sponsored"} & set(rel): bad.append(f"{f}: footer link to {h.group(1)} has no nofollow or sponsored")
     for b_ in bad[:25]: print("  ", b_)

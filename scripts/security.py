@@ -17,7 +17,7 @@ import base64, glob, hashlib, re, sys
 
 IMG_HOSTS = ["https://startupfa.me", "https://fazier.com", "https://cdn-b.saashub.com"]  # footer badges
 ANALYTICS = "https://analytics.ahrefs.com"   # Ahrefs Web Analytics: its script and the events it posts (analytics29.py)
-SKIP = {"googlefec91e27bb84e108.html"}  # Search Console verification file: leave byte-for-byte
+SKIP = {"googlefec91e27bb84e108.html", "google0a02c9b49f3e4aad.html"}  # Search Console verification file: leave byte-for-byte
 
 def pages():
     fs = glob.glob("*.html") + glob.glob("*/index.html") + glob.glob("*/*/index.html") + glob.glob("go/*.html")

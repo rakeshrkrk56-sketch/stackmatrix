@@ -19,7 +19,7 @@ import glob, re, sys
 
 TAG = '<script src="https://analytics.ahrefs.com/analytics.js" data-key="8emwxZxCWT//O4L8q35m/w" async></script>'
 TAG_RE = re.compile(r'<script src="https://analytics\.ahrefs\.com/analytics\.js"[^>]*></script>')
-SKIP = {"googlefec91e27bb84e108.html"}   # Search Console verification file, left byte for byte (as in security.py)
+SKIP = {"googlefec91e27bb84e108.html", "google0a02c9b49f3e4aad.html"}   # Search Console verification file, left byte for byte (as in security.py)
 
 LINK = 'rel="noopener" class="font-medium text-indigo-600 underline"'
 WHAT = ("Very little. StackCostMatrix is a static informational website. There are no accounts, forms or sign-ups, and we don&#39;t "
