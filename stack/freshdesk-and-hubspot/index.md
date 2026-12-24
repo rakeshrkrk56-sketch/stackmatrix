@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Freshdesk and HubSpot
 
-**Does Freshdesk integrate with HubSpot?** HubSpot builds its own Freshdesk app, and it is a genuine two-way sync: companies, contacts and tickets move between Freshdesk and HubSpot in both directions, with default field mappings out of the box and a historical sync of your existing records when you switch it on. There is no connector fee and no middleware to babysit. The catch is customisation: the default mappings are free, but changing them or creating your own needs a paid Data Hub subscription (Starter or Professional). If the default fields cover what your team needs — usually, seeing a customer's open tickets next to their CRM record — the integration itself costs nothing on top of the two subscriptions. That makes this one of the cheaper genuine two-way syncs to run, provided the default field set matches how your team works.
+HubSpot builds its own Freshdesk app, and it is a genuine two-way sync: companies, contacts and tickets move between Freshdesk and HubSpot in both directions, with default field mappings out of the box and a historical sync of your existing records when you switch it on. There is no connector fee and no middleware to babysit. The catch is customisation: the default mappings are free, but changing them or creating your own needs a paid Data Hub subscription (Starter or Professional). If the default fields cover what your team needs — usually, seeing a customer's open tickets next to their CRM record — the integration itself costs nothing on top of the two subscriptions. That makes this one of the cheaper genuine two-way syncs to run, provided the default field set matches how your team works.
 
 [Setup guide: HubSpot Marketplace: Freshdesk Data Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/freshdesk-data-sync)
 
@@ -38,15 +38,15 @@ Diagram: how Freshdesk and HubSpot connect, a native app. Drawn from the facts o
 
 Steps follow [HubSpot Knowledge Base's setup guide ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync), read Dec 22, 2026.
 
-### What syncs between Freshdesk and HubSpot, and its limits
+### What syncs and where the limits apply
 
 Companies, contacts and tickets, matched on identifiers such as email for contacts and name or domain for companies, then kept current: HubSpot checks its side for changes every five minutes and the connected app signals changes by webhook, so "real time" in the listing means minutes, not seconds. Filters only limit which records sync initially — once a record has synced, it keeps syncing through its mapped fields even if you later narrow the filter. Saving changes to a sync restarts the initial sync. The real limit is the mapping gate: on a free HubSpot account you get HubSpot's default field mappings only, so any Freshdesk custom field your team relies on will not appear in HubSpot until you pay for Data Hub. HubSpot also does not name a minimum Freshdesk plan for the app, so confirm your Freshdesk tier supports it before you build reporting on top.
 
 ### What it costs to connect Freshdesk and HubSpot
 
-The modelled 10-seat stack is $230/mo, all of it Freshdesk Growth at $23 per agent billed monthly ($19 billed annually, or $190/mo for ten), with HubSpot Free at $0 and no connector fee. If you need custom field mappings, add Data Hub Starter — and check the price at checkout, because HubSpot's own pages currently disagree about it, quoting everything from $9 to $20 per seat. Model your own team size in the [Freshdesk + HubSpot integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=freshdesk&b=hubspot&seats=10).
+The modelled 10-seat stack is $230/mo, all of it Freshdesk Growth at $23 per agent billed monthly ($19 billed annually, or $190/mo for ten), with HubSpot Free at $0 and no connector fee. If you need custom field mappings, add Data Hub Starter — and check the price at checkout, because HubSpot's own pages currently disagree about it, quoting everything from $9 to $20 per seat. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=freshdesk&b=hubspot&seats=10)
 
-Sources (checked Dec 22, 2026): [HubSpot Marketplace: Freshdesk Data Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/freshdesk-data-sync) · [HubSpot Knowledge Base: HubSpot data sync ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync)
+Sources and terms verified Dec 22, 2026: [HubSpot Marketplace: Freshdesk Data Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/freshdesk-data-sync) · [HubSpot Knowledge Base: HubSpot data sync ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

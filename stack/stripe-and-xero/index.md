@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Stripe and Xero
 
-**Does Stripe integrate with Xero?** Yes, Stripe is a built-in payment service in Xero: customers pay Xero invoices online by card, Apple Pay or Google Pay, and the payment, fee and payout come back into Xero for reconciliation. There is no setup or monthly connector fee, but every successful charge carries a per-transaction processing fee — 2.9% + $0.30 for US domestic cards on Xero's US App Store listing. This is an invoice-payments connection, not a general sync of Stripe customers, products or subscriptions into Xero.
+Yes, Stripe is a built-in payment service in Xero: customers pay Xero invoices online by card, Apple Pay or Google Pay, and the payment, fee and payout come back into Xero for reconciliation. There is no setup or monthly connector fee, but every successful charge carries a per-transaction processing fee — 2.9% + $0.30 for US domestic cards on Xero's US App Store listing. This is an invoice-payments connection, not a general sync of Stripe customers, products or subscriptions into Xero.
 
 [Setup guide: Xero: Connect Stripe to Xero ↗](https://central.xero.com/0/article/Stripe-AU)
 
@@ -35,15 +35,15 @@ Diagram: how Stripe and Xero connect, a native app. Drawn from the facts on this
 
 Steps follow [Xero's setup guide ↗](https://central.xero.com/0/article/Stripe-AU), read Dec 19, 2026.
 
-### What syncs between Stripe and Xero, and its limits
+### What syncs and where the limits apply
 
 The invoice goes out with a pay-online option; when the customer pays, the transaction data flows into Xero and Xero matches the single bank statement line for the Stripe payout against the individual Stripe payments and fees, so reconciliation is usually accepting the suggested match. Xero's listing puts standard payout times at 2–3 business days, with the first payout taking 7–10. Fees are only automated when payment is made through Stripe as a payment service on a Xero online invoice. A payout line that includes a refund, a chargeback or a payment completed outside Xero only partially matches: refunds and chargebacks must be entered manually as credit notes, outside payments entered by hand, and the fee entered manually. If the Stripe payment account and the Xero payment account are in different currencies, the fees may not match on the invoice.
 
 ### What it costs to connect Stripe and Xero
 
-This page models Stripe Standard ($0/mo; you pay per transaction instead) and Xero Early, for a 10-seat total of $27/mo — but that total excludes the 2.9% + $0.30 per-charge processing fee, which is the real cost of this connection and scales with invoice volume, not seats. Model your own team size in the [Stripe + Xero integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=stripe&b=xero&seats=10).
+This page models Stripe Standard ($0/mo; you pay per transaction instead) and Xero Early, for a 10-seat total of $27/mo — but that total excludes the 2.9% + $0.30 per-charge processing fee, which is the real cost of this connection and scales with invoice volume, not seats. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=stripe&b=xero&seats=10)
 
-Sources (checked Dec 19, 2026): [Xero: Connect Stripe to Xero ↗](https://central.xero.com/0/article/Stripe-AU) · [Xero: Reconcile Stripe payments ↗](https://central.xero.com/0/article/Reconcile-Stripe-payments) · [Xero App Store: Stripe ↗](https://apps.xero.com/us/industry/professional-services/app/stripe)
+Sources and terms verified Dec 19, 2026: [Xero: Connect Stripe to Xero ↗](https://central.xero.com/0/article/Stripe-AU) · [Xero: Reconcile Stripe payments ↗](https://central.xero.com/0/article/Reconcile-Stripe-payments) · [Xero App Store: Stripe ↗](https://apps.xero.com/us/industry/professional-services/app/stripe)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -149,7 +149,7 @@ More integrations for the same two tools, each with its connection type and what
 - [Salesforce Sales Cloud + Stripe](https://stackcostmatrix.com/stack/salesforce-and-stripe/): Native, $1,250.00 a month for 10 seats
 - [HubSpot + Xero](https://stackcostmatrix.com/stack/hubspot-and-xero/): Native, $27.00 a month for 10 seats
 - [Xero + Airtable](https://stackcostmatrix.com/stack/xero-and-airtable/): Middleware, $37.59 a month for 10 seats
-- [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/): Middleware, $193.00 a month for 10 seats
+- [Pipedrive + Xero](https://stackcostmatrix.com/stack/pipedrive-and-xero/): Middleware, $197.00 a month for 10 seats
 
 Stripe + Xero is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 

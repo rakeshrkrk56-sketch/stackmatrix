@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Stripe and Slack
 
-**Does Stripe integrate with Slack?** Yes — Stripe builds its own app, Stripe Workflows for Slack, which posts Slack notifications when events happen in Stripe, such as payments, new subscriptions and disputes. It is one way, from Stripe to Slack, needs no middleware, and works with Slack's Free plan. You connect the workspace once, invite the Stripe bot to each channel that should receive notifications, then add a Send Slack Notification action to a Stripe workflow, choosing the channel and writing the message template for each event type you care about. Different workflows can route to different channels.
+Yes — Stripe builds its own app, Stripe Workflows for Slack, which posts Slack notifications when events happen in Stripe, such as payments, new subscriptions and disputes. It is one way, from Stripe to Slack, needs no middleware, and works with Slack's Free plan. You connect the workspace once, invite the Stripe bot to each channel that should receive notifications, then add a Send Slack Notification action to a Stripe workflow, choosing the channel and writing the message template for each event type you care about. Different workflows can route to different channels.
 
 [Setup guide: Stripe docs: Stripe Workflows for Slack ↗](https://docs.stripe.com/use-stripe-apps/stripe-workflows-slack)
 
@@ -36,15 +36,15 @@ Diagram: how Stripe and Slack connect, a native app. Drawn from the facts on thi
 
 Steps follow [Stripe docs's setup guide ↗](https://docs.stripe.com/use-stripe-apps/stripe-workflows-slack), read Dec 20, 2026.
 
-### What syncs between Stripe and Slack, and its limits
+### What syncs and where the limits apply
 
 Notifications only: a Stripe workflow trigger, such as a payment succeeding, runs the Send Slack Notification action and posts your templated message, with event variables inserted and an optional link back to the Stripe Dashboard, to the channel you picked. Nothing syncs back into Stripe, and the app can only post to channels the Stripe bot has been invited to, so a new channel needs its own invite. Mentions in templates need Slack member IDs, not display names, and Stripe recommends testing in a sandbox first.
 
 ### What it costs to connect Stripe and Slack
 
-This page models Stripe Standard at $0/mo plus Slack Free at $0 with no middleware, a $0/mo total and no incremental cost. That holds only within Stripe Workflows' included allowance of 10,000 steps a month; Stripe's pricing lists $0.018 per additional step, so high-volume setups pay usage fees on top. Stripe's per-transaction processing fees are excluded from the subscription total, as is any paid Slack plan bought for longer message history. Model your own team size in the [Stripe + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=stripe&b=slack&seats=10).
+This page models Stripe Standard at $0/mo plus Slack Free at $0 with no middleware, a $0/mo total and no incremental cost. That holds only within Stripe Workflows' included allowance of 10,000 steps a month; Stripe's pricing lists $0.018 per additional step, so high-volume setups pay usage fees on top. Stripe's per-transaction processing fees are excluded from the subscription total, as is any paid Slack plan bought for longer message history. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=stripe&b=slack&seats=10)
 
-Sources (checked Dec 20, 2026): [Stripe docs: Stripe Workflows for Slack ↗](https://docs.stripe.com/use-stripe-apps/stripe-workflows-slack) · [Stripe App Marketplace: Slack Workflows ↗](https://marketplace.stripe.com/apps/slack-workflows) · [Stripe: Pricing ↗](https://stripe.com:80/pricing) · [Slack: Pricing ↗](https://slack.com/intl/en-in/pricing)
+Sources and terms verified Dec 20, 2026: [Stripe docs: Stripe Workflows for Slack ↗](https://docs.stripe.com/use-stripe-apps/stripe-workflows-slack) · [Stripe App Marketplace: Slack Workflows ↗](https://marketplace.stripe.com/apps/slack-workflows) · [Stripe: Pricing ↗](https://stripe.com:80/pricing) · [Slack: Pricing ↗](https://slack.com/intl/en-in/pricing)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

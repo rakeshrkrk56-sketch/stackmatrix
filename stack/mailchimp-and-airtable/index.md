@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Mailchimp and Airtable
 
-**Does Mailchimp integrate with Airtable?** There is no native Airtable–Mailchimp sync from either vendor. The usual route is middleware: a Make scenario watches an Airtable table and adds or updates Mailchimp subscribers from its records, mapping the email address and any merge fields you choose. Mailchimp's directory also lists dedicated third-party sync apps such as Syncgrip and Unito. Each Make scenario runs one way, so keeping both tools in step in both directions means building a second scenario or paying for a sync app instead. The binding constraint is Airtable's API quota, explained below — that quota, not a vendor plan gate, is what drives the modelled cost on this page.
+There is no native Airtable–Mailchimp sync from either vendor. The usual route is middleware: a Make scenario watches an Airtable table and adds or updates Mailchimp subscribers from its records, mapping the email address and any merge fields you choose. Mailchimp's directory also lists dedicated third-party sync apps such as Syncgrip and Unito. Each Make scenario runs one way, so keeping both tools in step in both directions means building a second scenario or paying for a sync app instead. The binding constraint is Airtable's API quota, explained below — that quota, not a vendor plan gate, is what drives the modelled cost on this page.
 
 [Setup guide: Make: Airtable and Mailchimp integration ↗](https://www.make.com/integrations/airtable/mailchimp)
 
@@ -35,15 +35,15 @@ Diagram: how Mailchimp and Airtable connect, through Make Core, shown with the e
 
 Steps follow [Make's setup guide ↗](https://www.make.com/integrations/airtable/mailchimp), read Dec 20, 2026.
 
-### What syncs between Mailchimp and Airtable, and its limits
+### What syncs and where the limits apply
 
 Only the fields you map move, in the direction you build: a new or edited Airtable record, picked up via a Created Time or Last Modified Time field, becomes a Mailchimp subscriber add or update. Unsubscribes and engagement do not flow back to Airtable without a second automation. Add a filter so only opted-in contacts with a non-empty email sync, and grant the Airtable connection access only to the bases the scenario needs. Deduplication beyond Mailchimp's subscriber matching is yours to design.
 
 ### What it costs to connect Mailchimp and Airtable
 
-This page models Mailchimp Essentials at $13/mo plus Airtable Team at $240/mo for 10 seats plus Make Core at $10.59/mo, a $263.59/mo total, with the same figure as incremental cost. Two assumptions sit inside it: no vendor page confirms Essentials is required — Mailchimp lists integrations as included on Free, whose real limit is the 250-contact cap — and Team is priced for 10 billable collaborators, which a 10-person team may not need. Model your own team size in the [Mailchimp + Airtable integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=mailchimp&b=airtable&seats=10).
+This page models Mailchimp Essentials at $13/mo plus Airtable Team at $240/mo for 10 seats plus Make Core at $10.59/mo, a $263.59/mo total, with the same figure as incremental cost. Two assumptions sit inside it: no vendor page confirms Essentials is required — Mailchimp lists integrations as included on Free, whose real limit is the 250-contact cap — and Team is priced for 10 billable collaborators, which a 10-person team may not need. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=mailchimp&b=airtable&seats=10)
 
-Sources (checked Dec 20, 2026): [Make: Airtable and Mailchimp integration ↗](https://www.make.com/integrations/airtable/mailchimp) · [Airtable: Managing API call limits ↗](https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable)
+Sources and terms verified Dec 20, 2026: [Make: Airtable and Mailchimp integration ↗](https://www.make.com/integrations/airtable/mailchimp) · [Airtable: Managing API call limits ↗](https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Pipedrive and Salesforce Sales Cloud
 
-**Does Pipedrive integrate with Salesforce Sales Cloud?** No native integration: neither Pipedrive nor Salesforce builds a connector for the other. Make, or a similar middleware tool, bridges both APIs — for example, a new Pipedrive deal or person creates a Salesforce lead, contact or opportunity. Each scenario runs one way, so keeping both CRMs in step needs one scenario per direction, plus your own deduplication and stage mapping. The expensive part is not Make; it is Salesforce API access, which the modelled Salesforce tier only gets through a paid add-on that is easy to miss when comparing the two CRMs.
+No native integration: neither Pipedrive nor Salesforce builds a connector for the other. Make, or a similar middleware tool, bridges both APIs — for example, a new Pipedrive deal or person creates a Salesforce lead, contact or opportunity. Each scenario runs one way, so keeping both CRMs in step needs one scenario per direction, plus your own deduplication and stage mapping. The expensive part is not Make; it is Salesforce API access, which the modelled Salesforce tier only gets through a paid add-on that is easy to miss when comparing the two CRMs.
 
 [Setup guide: Make: Salesforce and Pipedrive integration ↗](https://www.make.com/integrations/salesforce/pipedrive)
 
@@ -35,15 +35,15 @@ Diagram: how Pipedrive and Salesforce Sales Cloud connect, through Make Core, sh
 
 Steps follow [Make's setup guide ↗](https://www.make.com/integrations/salesforce/pipedrive), read Dec 20, 2026.
 
-### What syncs between Pipedrive and Salesforce Sales Cloud, and its limits
+### What syncs and where the limits apply
 
 Whatever you map moves: persons and contacts, organizations and accounts, deals and opportunities, leads and activities can all be carried across by a scenario. There is no automatic two-way sync, conflict resolution or stage mapping — you design the trigger, the action, the field mapping and the search step that updates an existing record instead of duplicating it. Pipedrive API rate limits rise with plan, and Make usage billing grows with volume, so a busy two-CRM setup costs more than the base Make plan.
 
 ### What it costs to connect Pipedrive and Salesforce Sales Cloud
 
-This page models Pipedrive Lite with Salesforce Professional through Make Core: $1,400.59/mo for 10 seats. The real hidden cost is the Salesforce API add-on, $25/user/mo or $250/mo at 10 users, buried inside the $1,250 Salesforce line — the $10.59 incremental figure is only Make. Billing bases are mixed: Pipedrive Lite at $14/seat and Salesforce at $100/user are annual-billing prices, not monthly, and Salesforce now calls the tier Pro Suite. Model your own team size in the [Pipedrive + Salesforce Sales Cloud integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=salesforce&seats=10).
+This page models Pipedrive Lite with Salesforce Professional through Make Core: $1,400.59/mo for 10 seats. The real hidden cost is the Salesforce API add-on, $25/user/mo or $250/mo at 10 users, buried inside the $1,250 Salesforce line — the $10.59 incremental figure is only Make. Billing bases are mixed: Pipedrive Lite at $14/seat and Salesforce at $100/user are annual-billing prices, not monthly, and Salesforce now calls the tier Pro Suite. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=salesforce&seats=10)
 
-Sources (checked Dec 20, 2026): [Make: Salesforce and Pipedrive integration ↗](https://www.make.com/integrations/salesforce/pipedrive) · [Salesforce: Sales Cloud pricing ↗](https://www.salesforce.com/sales/cloud/?bc=SOC&d=cta-body-promo-8)
+Sources and terms verified Dec 20, 2026: [Make: Salesforce and Pipedrive integration ↗](https://www.make.com/integrations/salesforce/pipedrive) · [Salesforce: Sales Cloud pricing ↗](https://www.salesforce.com/sales/cloud/?bc=SOC&d=cta-body-promo-8)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -151,7 +151,7 @@ More integrations for the same two tools, each with its connection type and what
 - [ActiveCampaign + Pipedrive](https://stackcostmatrix.com/stack/activecampaign-and-pipedrive/): Native, $405.00 a month for 10 seats
 - [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/): Native, $390.00 a month for 10 seats
 - [HubSpot + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/hubspot-and-salesforce/): Native, $1,750.00 a month for 10 seats
-- [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/): Middleware, $1,295.00 a month for 10 seats
+- [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/): Middleware, $1,275.00 a month for 10 seats
 - [Intercom + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/intercom-and-salesforce/): Native, $2,240.00 a month for 10 seats
 
 Pipedrive + Salesforce Sales Cloud is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.

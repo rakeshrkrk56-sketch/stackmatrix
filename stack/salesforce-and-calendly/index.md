@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Salesforce Sales Cloud and Calendly
 
-**Does Salesforce Sales Cloud integrate with Calendly?** Yes. Calendly builds a native Salesforce package. As invitees book, cancel or reschedule, it creates and updates Salesforce records, leads and events by default, or any object if you customize it. It also stores routing-form responses and sends each user's Calendly links to their Salesforce user for email merge fields. The gates are the catch: it needs Calendly Teams or higher and Salesforce Enterprise edition or higher, so both tools force an upgrade before the native route works at all, which is why this pair carries one of the larger hidden costs on the site.
+Yes. Calendly builds a native Salesforce package. As invitees book, cancel or reschedule, it creates and updates Salesforce records, leads and events by default, or any object if you customize it. It also stores routing-form responses and sends each user's Calendly links to their Salesforce user for email merge fields. The gates are the catch: it needs Calendly Teams or higher and Salesforce Enterprise edition or higher, so both tools force an upgrade before the native route works at all, which is why this pair carries one of the larger hidden costs on the site.
 
 [Setup guide: Calendly Help: How to integrate Calendly with Salesforce ↗](https://calendly.com/help/how-to-integrate-calendly-with-salesforce)
 
@@ -36,15 +36,15 @@ Diagram: how Salesforce Sales Cloud and Calendly connect, a native app. Drawn fr
 
 Steps follow [Calendly Help's setup guide ↗](https://calendly.com/help/how-to-integrate-calendly-with-salesforce), read Dec 20, 2026.
 
-### What syncs between Salesforce Sales Cloud and Calendly, and its limits
+### What syncs and where the limits apply
 
 Data flows one way, Calendly to Salesforce. Upcoming events appear in the record's open activities, canceled and rescheduled events are tracked per invitee, and the activity is reportable inside Salesforce. Routing-form responses are stored with the record, and each user's Calendly links are sent to their Salesforce user so they can be used as email merge fields. Nothing flows back from Salesforce to Calendly through this package; Salesforce-side edits do not change bookings, event types or availability in Calendly at all.
 
 ### What it costs to connect Salesforce Sales Cloud and Calendly
 
-This page models Salesforce Enterprise with Calendly Teams: $2,150/mo for 10 seats, with no connector fee, and a $900/mo hidden cost from the forced double upgrade. The cheaper Make alternative on this page assumes Calendly Standard, because the free plan was treated as having no webhooks. Calendly's developer docs now say webhooks and the Scheduling API are on all plans including Free, but whether Make's Calendly triggers work on Free is unverified, so that alternative is not repriced here. Model your own team size in the [Salesforce Sales Cloud + Calendly integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=calendly&seats=10).
+This page models Salesforce Enterprise with Calendly Teams: $2,150/mo for 10 seats, with no connector fee, and a $900/mo hidden cost from the forced double upgrade. The cheaper Make alternative on this page assumes Calendly Standard, because the free plan was treated as having no webhooks. Calendly's developer docs now say webhooks and the Scheduling API are on all plans including Free, but whether Make's Calendly triggers work on Free is unverified, so that alternative is not repriced here. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=calendly&seats=10)
 
-Sources (checked Dec 20, 2026): [Calendly Help: How to integrate Calendly with Salesforce ↗](https://calendly.com/help/how-to-integrate-calendly-with-salesforce) · [Calendly Help: How to install and test the Calendly package in your Salesforce sandbox ↗](https://calendly.com/help/how-to-install-and-test-the-calendly-package-in-your-salesforce-sandbox)
+Sources and terms verified Dec 20, 2026: [Calendly Help: How to integrate Calendly with Salesforce ↗](https://calendly.com/help/how-to-integrate-calendly-with-salesforce) · [Calendly Help: How to install and test the Calendly package in your Salesforce sandbox ↗](https://calendly.com/help/how-to-install-and-test-the-calendly-package-in-your-salesforce-sandbox)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

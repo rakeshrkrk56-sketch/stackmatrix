@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect ClickUp and ActiveCampaign
 
-**Does ClickUp integrate with ActiveCampaign?** No — there is no native ClickUp–ActiveCampaign connector. ActiveCampaign's app directory lists ClickUp as a middleware app: 'Sync ActiveCampaign and ClickUp to add task comments to new contacts and change deal stages with new tasks.' A connector such as Make or Zapier provides the link. With Make, one scenario watches ClickUp for new tasks and moves the matching ActiveCampaign deal to a new stage; another adds a ClickUp task comment when a contact is created. Each scenario runs one way, so 'bi-directional' means building both.
+No — there is no native ClickUp–ActiveCampaign connector. ActiveCampaign's app directory lists ClickUp as a middleware app: 'Sync ActiveCampaign and ClickUp to add task comments to new contacts and change deal stages with new tasks.' A connector such as Make or Zapier provides the link. With Make, one scenario watches ClickUp for new tasks and moves the matching ActiveCampaign deal to a new stage; another adds a ClickUp task comment when a contact is created. Each scenario runs one way, so 'bi-directional' means building both.
 
 [Setup guide: ActiveCampaign: ClickUp integration ↗](https://www.activecampaign.com/apps/clickup)
 
@@ -35,15 +35,15 @@ Diagram: how ClickUp and ActiveCampaign connect, through Make Core, shown with t
 
 Steps follow [ActiveCampaign's ClickUp listing's setup guide ↗](https://www.activecampaign.com/apps/clickup), read Dec 21, 2026.
 
-### What syncs between ClickUp and ActiveCampaign, and its limits
+### What syncs and where the limits apply
 
 Only the fields you map: task comments for new contacts, deal-stage changes from new tasks, or whatever trigger and action pair you build. Matching, deduplication and error handling are yours — you design how a ClickUp task finds its ActiveCampaign deal, for example with a shared ID or email field.
 
 ### What it costs to connect ClickUp and ActiveCampaign
 
-This page models ClickUp Free at $0, ActiveCampaign Starter at $15/mo and Make Core at $10.59/mo ($9 billed annually): $25.59/mo in total, a $10.59 incremental cost. ActiveCampaign prices by contacts, not seats: Starter at 1,000 contacts is $15/mo billed yearly or $19 month-to-month and includes one user, so '$15/mo for 10 seats' is a calculator convention, not how ActiveCampaign bills. Model your own team size in the [ClickUp + ActiveCampaign integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=clickup&b=activecampaign&seats=10).
+This page models ClickUp Free at $0, ActiveCampaign Starter at $15/mo and Make Core at $10.59/mo ($9 billed annually): $25.59/mo in total, a $10.59 incremental cost. ActiveCampaign prices by contacts, not seats: Starter at 1,000 contacts is $15/mo billed yearly or $19 month-to-month and includes one user, so '$15/mo for 10 seats' is a calculator convention, not how ActiveCampaign bills. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=clickup&b=activecampaign&seats=10)
 
-Sources (checked Dec 21, 2026): [ActiveCampaign: ClickUp integration ↗](https://www.activecampaign.com/apps/clickup) · [ActiveCampaign help: Getting started with the API ↗](https://help.activecampaign.com/hc/en-us/articles/207317590-Getting-started-with-the-API) · [Make: ClickUp + ActiveCampaign integrations ↗](https://www.make.com/integrations/clickup/activecampaign)
+Sources and terms verified Dec 21, 2026: [ActiveCampaign: ClickUp integration ↗](https://www.activecampaign.com/apps/clickup) · [ActiveCampaign help: Getting started with the API ↗](https://help.activecampaign.com/hc/en-us/articles/207317590-Getting-started-with-the-API) · [Make: ClickUp + ActiveCampaign integrations ↗](https://www.make.com/integrations/clickup/activecampaign)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

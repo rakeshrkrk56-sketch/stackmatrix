@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Notion and Calendly
 
-**Does Notion integrate with Calendly?** Two different things hide under this pair. Booking from Notion is native: Notion's own Calendly connection (Made by Notion) embeds a Calendly booking page in a Notion page. Logging bookings into a Notion database is not native — that needs middleware such as Make, with a Calendly trigger creating a Notion database item, one way per scenario, and that is the route this page models. There is also a newer Calendly MCP connection for Notion AI on Business/Enterprise plans, which lets Notion AI review event types, availability and scheduled events; it is not a database sync.
+Two different things hide under this pair. Booking from Notion is native: Notion's own Calendly connection (Made by Notion) embeds a Calendly booking page in a Notion page. Logging bookings into a Notion database is not native — that needs middleware such as Make, with a Calendly trigger creating a Notion database item, one way per scenario, and that is the route this page models. There is also a newer Calendly MCP connection for Notion AI on Business/Enterprise plans, which lets Notion AI review event types, availability and scheduled events; it is not a database sync.
 
 [Setup guide: Notion: Calendly integration ↗](https://www.notion.com/integrations/calendly)
 
@@ -36,15 +36,15 @@ Diagram: how Notion and Calendly connect, through Make Core, shown with the exam
 
 Steps follow [Make's Calendly and Notion documentation's setup guide ↗](https://apps.make.com/calendly), read Dec 21, 2026.
 
-### What syncs between Notion and Calendly, and its limits
+### What syncs and where the limits apply
 
 The embed syncs nothing — it is a booking window, and bookings still live in Calendly. The Make route syncs only the fields you map, Calendly to Notion, per scenario; cancellations arrive as their own trigger event, so updating or deleting the matching Notion row needs a second scenario or filter you build yourself.
 
 ### What it costs to connect Notion and Calendly
 
-This page models Notion Plus at $120/mo and Calendly Standard at $120/mo for 10 seats, plus Make Core at $10.59/mo ($9 billed annually): $250.59/mo in total, a $130.59 incremental cost. Treat both plan lines as modelled, not verified minimums, for the reasons above: if Calendly Free webhooks work in Make and Notion Free connections suffice, the same route could cost little more than the connector fee. The embed-only route needs no connector at all. Model your own team size in the [Notion + Calendly integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=notion&b=calendly&seats=10).
+This page models Notion Plus at $120/mo and Calendly Standard at $120/mo for 10 seats, plus Make Core at $10.59/mo ($9 billed annually): $250.59/mo in total, a $130.59 incremental cost. Treat both plan lines as modelled, not verified minimums, for the reasons above: if Calendly Free webhooks work in Make and Notion Free connections suffice, the same route could cost little more than the connector fee. The embed-only route needs no connector at all. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=notion&b=calendly&seats=10)
 
-Sources (checked Dec 21, 2026): [Notion: Calendly integration ↗](https://www.notion.com/integrations/calendly) · [Calendly help: Calendly API overview ↗](https://calendly.com/help/calendly-api-overview) · [Make: Calendly app documentation ↗](https://apps.make.com/calendly) · [Notion developers: Internal connections ↗](https://developers.notion.com/guides/connections-and-tokens/internal-connections)
+Sources and terms verified Dec 21, 2026: [Notion: Calendly integration ↗](https://www.notion.com/integrations/calendly) · [Calendly help: Calendly API overview ↗](https://calendly.com/help/calendly-api-overview) · [Make: Calendly app documentation ↗](https://apps.make.com/calendly) · [Notion developers: Internal connections ↗](https://developers.notion.com/guides/connections-and-tokens/internal-connections)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

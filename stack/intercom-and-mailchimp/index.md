@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Intercom and Mailchimp
 
-**Does Intercom integrate with Mailchimp?** Yes, but it is two separate Intercom-built apps doing two different jobs, not one sync. Mailchimp Subscribe captures new subscribers from the Messenger home or inside a conversation into a chosen Mailchimp list and shows existing subscribers' status in the inbox. Mailchimp Sync keeps unsubscribe status matched in both tools through a Mailchimp webhook. Install one or both depending on the job you need done; neither app continuously syncs Intercom user attributes into Mailchimp, so do not expect profile fields, tags or engagement data to stay matched between the two tools after sign-up.
+Yes, but it is two separate Intercom-built apps doing two different jobs, not one sync. Mailchimp Subscribe captures new subscribers from the Messenger home or inside a conversation into a chosen Mailchimp list and shows existing subscribers' status in the inbox. Mailchimp Sync keeps unsubscribe status matched in both tools through a Mailchimp webhook. Install one or both depending on the job you need done; neither app continuously syncs Intercom user attributes into Mailchimp, so do not expect profile fields, tags or engagement data to stay matched between the two tools after sign-up.
 
 [Setup guide: Intercom help: Mailchimp Subscribe app ↗](https://www.intercom.com/help/en/articles/1829462-mailchimp-subscribe-app-capture-new-subscribers)
 
@@ -36,15 +36,15 @@ Diagram: how Intercom and Mailchimp connect, a native app. Drawn from the facts 
 
 Steps follow [Intercom help's setup guide ↗](https://www.intercom.com/help/en/articles/1829462-mailchimp-subscribe-app-capture-new-subscribers), read Dec 20, 2026.
 
-### What syncs between Intercom and Mailchimp, and its limits
+### What syncs and where the limits apply
 
 Subscribe sends new email sign-ups into the chosen Mailchimp list, shows subscription status in the inbox (the app-store listing adds rating, open and click rates, sign-up and opt-in dates and tags, though field-level detail in the help article is partly unverified), and lets agents unsubscribe people from the inbox. Sync matches unsubscribes in both directions, but only for people who exist in both tools — it creates no Mailchimp record for someone not already there. A third app, Mailchimp Import, does one-off contact imports into Intercom and is not modelled here.
 
 ### What it costs to connect Intercom and Mailchimp
 
-This page models Intercom Essential ($290 for 10 seats) plus Mailchimp Free ($0): $290/mo, incremental $0, no connector fee. Two disclosures: Dec 2026 readings conflict on whether Intercom's $29/seat is the monthly or annual-billing list price, so $290 is a modelled total rather than a confirmed month-to-month price; and Mailchimp Free is contact-capped and unverified for the Sync webhook, so real lists — and possibly Sync itself — will pay Mailchimp separately. The Free requirement is kept until that is verified. Model your own team size in the [Intercom + Mailchimp integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=intercom&b=mailchimp&seats=10).
+The $290 example assumes a single Mailchimp user and no more than 250 contacts. Price a larger audience separately. Intercom Essential: new customers see $29 per seat monthly or $19 with annual billing. The comparison rates are $39 and $29 respectively. Check your renewal quote; Fin usage is extra. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=intercom&b=mailchimp&seats=10)
 
-Sources (checked Dec 20, 2026): [Intercom help: Mailchimp Subscribe app ↗](https://www.intercom.com/help/en/articles/1829462-mailchimp-subscribe-app-capture-new-subscribers) · [Intercom help: Sync unsubscribed users with the Mailchimp app ↗](https://www.intercom.com/help/en/articles/255-sync-unsubscribed-users-with-the-mailchimp-app) · [Mailchimp pricing ↗](https://mailchimp.com/pricing/)
+Sources and terms verified Dec 24, 2026; setup guide read again for the steps on Dec 20, 2026: [Intercom help: Mailchimp Subscribe app ↗](https://www.intercom.com/help/en/articles/1829462-mailchimp-subscribe-app-capture-new-subscribers) · [Intercom help: Sync unsubscribed users with the Mailchimp app ↗](https://www.intercom.com/help/en/articles/255-sync-unsubscribed-users-with-the-mailchimp-app) · [Mailchimp pricing ↗](https://mailchimp.com/pricing/) · [Intercom: new customer pricing ↗](https://www.intercom.com/pricing)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -149,7 +149,7 @@ More integrations for the same two tools, each with its connection type and what
 - [Slack + Intercom](https://stackcostmatrix.com/stack/slack-and-intercom/): Native, $290.00 a month for 10 seats
 - [Intercom + Calendly](https://stackcostmatrix.com/stack/intercom-and-calendly/): Native, $290.00 a month for 10 seats
 - [Mailchimp + Slack](https://stackcostmatrix.com/stack/mailchimp-and-slack/): Native, $0.00 a month for 10 seats
-- [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/): Middleware, $1,295.00 a month for 10 seats
+- [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/): Middleware, $1,275.00 a month for 10 seats
 - [Mailchimp + Calendly](https://stackcostmatrix.com/stack/mailchimp-and-calendly/): Native, $120.00 a month for 10 seats
 
 Intercom + Mailchimp is also covered in the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.

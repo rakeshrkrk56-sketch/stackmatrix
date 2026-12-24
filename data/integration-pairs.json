@@ -2,7 +2,7 @@
  "name": "StackCostMatrix B2B SaaS Integration Cost Index",
  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
  "attribution": "StackCostMatrix, https://stackcostmatrix.com",
- "generated_from_live_site": "2026-11-03",
+ "generated_from_live_site": "2026-12-24",
  "notes": [
   "Plan prices are monthly-billing list prices in USD where the vendor publishes one; annual_billing_per_seat_usd_per_month is the vendor's annual-billing price, where published.",
   "Middleware and connector fees follow the same rule: middleware_monthly_usd is the monthly-billing price and middleware_annual_billing_usd_per_month the annual-billing price (Make Core's monthly price comes from third-party pricing reviews because make.com blocks automated checks).",
@@ -375,11 +375,12 @@
      "monthly_per_seat_usd": 29,
      "min_seats": 1,
      "api_access": true,
-     "annual_billing_per_seat_usd_per_month": 29,
+     "annual_billing_per_seat_usd_per_month": 19,
      "api_access_by_vendor_docs": "Yes",
      "api_access_note": "Paid workspaces",
      "developer_webhooks": "Yes",
-     "api_facts_checked": "2026-11-03"
+     "api_facts_checked": "2026-11-03",
+     "pricing_note": "Intercom Essential: new customers see $29 per seat monthly or $19 with annual billing. The comparison rates are $39 and $29 respectively. Check your renewal quote; Fin usage is extra."
     },
     "Advanced": {
      "monthly_base_usd": 0,
@@ -1067,7 +1068,8 @@
      "title": "Airtable: Managing API call limits",
      "url": "https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "airtable-and-stripe",
@@ -1101,7 +1103,8 @@
      "title": "Make: Stripe + Airtable integrations",
      "url": "https://www.make.com/integrations/stripe/airtable"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "asana-and-activecampaign",
@@ -1135,7 +1138,8 @@
      "title": "Make: ActiveCampaign app documentation",
      "url": "https://apps.make.com/activecampaign"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "asana-and-mailchimp",
@@ -1155,7 +1159,7 @@
    "ten_seat_monthly_cost_usd": 177.89,
    "verification": "Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 21, 2026",
    "last_reviewed": "2026-12-21",
-   "date_modified": "2026-12-21",
+   "date_modified": "2026-12-24",
    "sources": [
     {
      "title": "Asana Help Center: Deprecation of integrations",
@@ -1168,8 +1172,23 @@
     {
      "title": "Zapier help: Mailchimp on Zapier",
      "url": "https://help.zapier.com/hc/en-us/articles/8495967673485-How-to-get-started-with-Mailchimp-on-Zapier"
+    },
+    {
+     "title": "Asana: team sizes",
+     "url": "https://asana.com/pricing"
+    },
+    {
+     "title": "Mailchimp: free limits",
+     "url": "https://mailchimp.com/help/about-mailchimp-pricing-plans/"
+    },
+    {
+     "title": "Zapier: tasks and billing",
+     "url": "https://zapier.com/pricing"
     }
-   ]
+   ],
+   "connector": "Zapier Professional",
+   "pricing_note": "Paid example, not a minimum. Asana Personal supports two people; Mailchimp Free allows 250 contacts. Check whether a two-step Zap under 100 tasks a month fits the free plan.",
+   "plan_basis": "paid example, not a required minimum"
   },
   {
    "pair": "asana-and-notion",
@@ -1240,7 +1259,8 @@
      "title": "Zapier help: Asana on Zapier",
      "url": "https://help.zapier.com/hc/en-us/articles/8495914652045-How-to-get-started-with-Asana-on-Zapier"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "asana-and-salesforce",
@@ -1340,7 +1360,8 @@
      "title": "Make: ClickUp + ActiveCampaign integrations",
      "url": "https://www.make.com/integrations/clickup/activecampaign"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "clickup-and-notion",
@@ -1403,7 +1424,8 @@
      "title": "Make: ClickUp and Salesforce",
      "url": "https://www.make.com/integrations/clickup/salesforce"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "clickup-and-slack",
@@ -1470,7 +1492,8 @@
      "title": "ClickUp help: Trigger an Automation from an external app",
      "url": "https://help.clickup.com/hc/en-us/articles/42089754831895-Trigger-an-Automation-from-an-external-app"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "clickup-and-zendesk",
@@ -1533,7 +1556,8 @@
      "title": "ActiveCampaign developer docs: contact automation",
      "url": "https://developers.activecampaign.com/reference/create-new-contactautomation"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "freshdesk-and-hubspot",
@@ -1860,7 +1884,8 @@
      "title": "Make: Pipedrive",
      "url": "https://apps.make.com/pipedrive"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "hubspot-and-quickbooks",
@@ -2058,7 +2083,7 @@
    "ten_seat_monthly_cost_usd": 315.59,
    "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Make fee: $9 annual price Oct 17, 2026; $10.59 monthly price from third-party pricing reviews, Nov 3, 2026, as make.com blocks automated checks) · Setup steps: Dec 20, 2026",
    "last_reviewed": "2026-12-20",
-   "date_modified": "2026-12-20",
+   "date_modified": "2026-12-24",
    "sources": [
     {
      "title": "ActiveCampaign: Intercom integration",
@@ -2075,8 +2100,14 @@
     {
      "title": "Make: ActiveCampaign app",
      "url": "https://apps.make.com/activecampaign"
+    },
+    {
+     "title": "Intercom: new customer pricing",
+     "url": "https://www.intercom.com/pricing"
     }
-   ]
+   ],
+   "connector": "Make Core",
+   "pricing_note": "Intercom Essential: new customers see $29 per seat monthly or $19 with annual billing. The comparison rates are $39 and $29 respectively. Check your renewal quote; Fin usage is extra."
   },
   {
    "pair": "intercom-and-calendly",
@@ -2095,7 +2126,7 @@
    "ten_seat_monthly_cost_usd": 290,
    "verification": "Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 21, 2026",
    "last_reviewed": "2026-12-21",
-   "date_modified": "2026-12-21",
+   "date_modified": "2026-12-24",
    "sources": [
     {
      "title": "Calendly help: Calendly + Intercom",
@@ -2104,8 +2135,13 @@
     {
      "title": "Calendly: Intercom integration",
      "url": "https://calendly.com/integration/intercom"
+    },
+    {
+     "title": "Intercom: new customer pricing",
+     "url": "https://www.intercom.com/pricing"
     }
-   ]
+   ],
+   "pricing_note": "Intercom Essential: new customers see $29 per seat monthly or $19 with annual billing. The comparison rates are $39 and $29 respectively. Check your renewal quote; Fin usage is extra."
   },
   {
    "pair": "intercom-and-hubspot",
@@ -2124,7 +2160,7 @@
    "ten_seat_monthly_cost_usd": 290,
    "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026",
    "last_reviewed": "2026-12-19",
-   "date_modified": "2026-12-19",
+   "date_modified": "2026-12-24",
    "sources": [
     {
      "title": "Intercom: HubSpot app",
@@ -2137,8 +2173,13 @@
     {
      "title": "Intercom: Fin and Intercom plans explained",
      "url": "https://www.intercom.com/help/en/articles/18348339-fin-and-intercom-plans-explained"
+    },
+    {
+     "title": "Intercom: new customer pricing",
+     "url": "https://www.intercom.com/pricing"
     }
-   ]
+   ],
+   "pricing_note": "Intercom Essential: new customers see $29 per seat monthly or $19 with annual billing. The comparison rates are $39 and $29 respectively. Check your renewal quote; Fin usage is extra."
   },
   {
    "pair": "intercom-and-mailchimp",
@@ -2157,7 +2198,7 @@
    "ten_seat_monthly_cost_usd": 290,
    "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 20, 2026",
    "last_reviewed": "2026-12-20",
-   "date_modified": "2026-12-20",
+   "date_modified": "2026-12-24",
    "sources": [
     {
      "title": "Intercom help: Mailchimp Subscribe app",
@@ -2170,8 +2211,13 @@
     {
      "title": "Mailchimp pricing",
      "url": "https://mailchimp.com/pricing/"
+    },
+    {
+     "title": "Intercom: new customer pricing",
+     "url": "https://www.intercom.com/pricing"
     }
-   ]
+   ],
+   "pricing_note": "Intercom Essential: new customers see $29 per seat monthly or $19 with annual billing. The comparison rates are $39 and $29 respectively. Check your renewal quote; Fin usage is extra."
   },
   {
    "pair": "intercom-and-salesforce",
@@ -2219,7 +2265,7 @@
    "ten_seat_monthly_cost_usd": 290,
    "verification": "Integration requirements checked against official vendor docs · Dec 21, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 21, 2026",
    "last_reviewed": "2026-12-21",
-   "date_modified": "2026-12-21",
+   "date_modified": "2026-12-24",
    "sources": [
     {
      "title": "Intercom help: Stripe app",
@@ -2228,8 +2274,13 @@
     {
      "title": "Stripe Marketplace: Intercom",
      "url": "https://marketplace.stripe.com/apps/intercom"
+    },
+    {
+     "title": "Intercom: new customer pricing",
+     "url": "https://www.intercom.com/pricing"
     }
-   ]
+   ],
+   "pricing_note": "Intercom Essential: new customers see $29 per seat monthly or $19 with annual billing. The comparison rates are $39 and $29 respectively. Check your renewal quote; Fin usage is extra."
   },
   {
    "pair": "mailchimp-and-airtable",
@@ -2259,7 +2310,8 @@
      "title": "Airtable: Managing API call limits",
      "url": "https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "mailchimp-and-calendly",
@@ -2351,7 +2403,8 @@
      "title": "Make: ActiveCampaign integrations",
      "url": "https://www.make.com/integrations/activecampaign/monday"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "monday-and-mailchimp",
@@ -2414,7 +2467,8 @@
      "title": "Make: QuickBooks and monday.com integrations",
      "url": "https://www.make.com/integrations/quickbooks/monday"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "monday-and-slack",
@@ -2518,7 +2572,8 @@
      "title": "Notion developers: Internal connections",
      "url": "https://developers.notion.com/guides/connections-and-tokens/internal-connections"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "notion-and-stripe",
@@ -2548,7 +2603,8 @@
      "title": "Make: Notion app documentation",
      "url": "https://apps.make.com/notion"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "pipedrive-and-asana",
@@ -2586,18 +2642,17 @@
     "Pipedrive",
     "Calendly"
    ],
-   "connection_type": "middleware",
+   "connection_type": "native",
    "minimum_plans": {
     "Pipedrive": "Lite",
     "Calendly": "Standard"
    },
-   "middleware_monthly_usd": 10.59,
-   "middleware_annual_billing_usd_per_month": 9,
+   "middleware_monthly_usd": 0,
    "sync_direction": "1-way (Calendly → Pipedrive)",
    "ten_seat_monthly_cost_usd": 260,
    "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Dec 19, 2026",
    "last_reviewed": "2026-12-19",
-   "date_modified": "2026-12-19",
+   "date_modified": "2026-12-24",
    "sources": [
     {
      "title": "Pipedrive: Outfunnel sync for Calendly",
@@ -2615,7 +2670,8 @@
      "title": "Calendly: Outfunnel integration",
      "url": "https://calendly.com/integration/outfunnel"
     }
-   ]
+   ],
+   "pricing_note": "Outfunnel sync is included with Pipedrive Lite. Pipedrive’s setup guide specifies a Calendly Standard admin account for this route; the general Outfunnel listing also mentions Free."
   },
   {
    "pair": "pipedrive-and-intercom",
@@ -2634,7 +2690,7 @@
    "ten_seat_monthly_cost_usd": 430,
    "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Dec 20, 2026",
    "last_reviewed": "2026-12-20",
-   "date_modified": "2026-12-20",
+   "date_modified": "2026-12-24",
    "sources": [
     {
      "title": "Intercom help: Pipedrive app",
@@ -2647,8 +2703,13 @@
     {
      "title": "Pipedrive pricing",
      "url": "https://www.pipedrive.com/pricing"
+    },
+    {
+     "title": "Intercom: new customer pricing",
+     "url": "https://www.intercom.com/pricing"
     }
-   ]
+   ],
+   "pricing_note": "Intercom Essential: new customers see $29 per seat monthly or $19 with annual billing. The comparison rates are $39 and $29 respectively. Check your renewal quote; Fin usage is extra."
   },
   {
    "pair": "pipedrive-and-mailchimp",
@@ -2732,7 +2793,8 @@
      "title": "Salesforce: Sales Cloud pricing",
      "url": "https://www.salesforce.com/sales/cloud/?bc=SOC&d=cta-body-promo-8"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "pipedrive-and-slack",
@@ -2775,12 +2837,12 @@
     "Pipedrive": "Lite",
     "Xero": "Early"
    },
-   "middleware_monthly_usd": 10.59,
+   "middleware_monthly_usd": 30,
    "sync_direction": "1-way (Pipedrive → Xero)",
-   "ten_seat_monthly_cost_usd": 193,
+   "ten_seat_monthly_cost_usd": 197,
    "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Pipedrive prices: from an indexed copy of its pricing page) · Setup steps: Dec 19, 2026",
    "last_reviewed": "2026-12-19",
-   "date_modified": "2026-12-19",
+   "date_modified": "2026-12-24",
    "sources": [
     {
      "title": "Pipedrive Marketplace: Xero by Cloudify",
@@ -2793,9 +2855,15 @@
     {
      "title": "Cloudify docs: FAQs",
      "url": "https://docs.cloudify.biz/pipedrive/xero/get-the-most-out-of-the-app/faqs-frequently-asked-questions"
+    },
+    {
+     "title": "Xero: US plan limits",
+     "url": "https://www.xero.com/us/pricing-plans/"
     }
    ],
-   "middleware_annual_billing_usd_per_month": 9
+   "middleware_annual_billing_usd_per_month": 26,
+   "connector": "Cloudify Starter",
+   "pricing_note": "Cloudify Starter includes 100 invoice syncs per month after a one-time 30-sync trial. Xero Early has a separate 20-invoice limit. Cloudify lists a 15% annual-billing discount; its published annual rate is $26 a month."
   },
   {
    "pair": "pipedrive-and-zendesk",
@@ -2887,7 +2955,8 @@
      "title": "Slack Marketplace: QuickBooks Online Accountant",
      "url": "https://slack.com/marketplace/A51K8PPNX-quickbooks-online-accountant"
     }
-   ]
+   ],
+   "connector": "Zapier Professional"
   },
   {
    "pair": "salesforce-and-airtable",
@@ -2950,31 +3019,42 @@
     "Salesforce Sales Cloud",
     "Mailchimp"
    ],
-   "connection_type": "native",
+   "connection_type": "middleware",
    "minimum_plans": {
     "Salesforce Sales Cloud": "Professional",
-    "Mailchimp": "Standard"
+    "Mailchimp": "Free"
    },
-   "middleware_monthly_usd": 0,
+   "middleware_monthly_usd": 25,
    "sync_direction": "2-way",
-   "ten_seat_monthly_cost_usd": 1295,
+   "ten_seat_monthly_cost_usd": 1275,
    "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 (Salesforce prices: Oct 17, 2026) · Setup steps: Dec 19, 2026",
    "last_reviewed": "2026-12-19",
-   "date_modified": "2026-12-19",
+   "date_modified": "2026-12-24",
    "sources": [
     {
-     "title": "Mailchimp: Connect Mailchimp for Salesforce",
+     "title": "Beaufort 12: supported plans and setup",
+     "url": "https://www.beaufort12.com/mailchimp/support/setup-guide"
+    },
+    {
+     "title": "Beaufort 12: audience pricing",
+     "url": "https://www.beaufort12.com/mailchimp/pricing"
+    },
+    {
+     "title": "Mailchimp: plan limits",
+     "url": "https://mailchimp.com/help/about-mailchimp-pricing-plans/"
+    },
+    {
+     "title": "Mailchimp: legacy installations",
      "url": "https://mailchimp.com/help/connect-mailchimp-for-salesforce/"
     },
     {
-     "title": "Mailchimp: About Mailchimp for Salesforce",
-     "url": "https://mailchimp.com/help/about-mailchimp-for-salesforce/"
-    },
-    {
-     "title": "Mailchimp integrations directory: Salesforce",
-     "url": "https://mailchimp.com/integrations/salesforce/"
+     "title": "Salesforce: API access by edition",
+     "url": "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-compatible-editions.html"
     }
-   ]
+   ],
+   "connector": "Beaufort 12",
+   "middleware_annual_billing_usd_per_month": 25,
+   "pricing_note": "Beaufort 12 starts at $25 per Salesforce org for up to 10,000 active audience members. Mailchimp Free allows one user and 250 contacts. Confirm your Salesforce API entitlement before buying."
   },
   {
    "pair": "salesforce-and-quickbooks",
@@ -3004,7 +3084,8 @@
      "title": "Salesforce developers: Supported editions",
      "url": "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-compatible-editions.html"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "salesforce-and-slack",
@@ -3104,7 +3185,8 @@
      "title": "Xero App Store: TwoCanConnect",
      "url": "https://apps.xero.com/us/app/twocanconnect"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "salesforce-and-zendesk",
@@ -3218,7 +3300,7 @@
    "ten_seat_monthly_cost_usd": 290,
    "verification": "Integration requirements checked against official vendor docs · Dec 19, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 19, 2026",
    "last_reviewed": "2026-12-19",
-   "date_modified": "2026-12-19",
+   "date_modified": "2026-12-24",
    "sources": [
     {
      "title": "Intercom: Connect your Slack channel",
@@ -3227,8 +3309,13 @@
     {
      "title": "Intercom: Fin and Intercom plans explained",
      "url": "https://www.intercom.com/help/en/articles/18348339-fin-and-intercom-plans-explained"
+    },
+    {
+     "title": "Intercom: new customer pricing",
+     "url": "https://www.intercom.com/pricing"
     }
-   ]
+   ],
+   "pricing_note": "Intercom Essential: new customers see $29 per seat monthly or $19 with annual billing. The comparison rates are $39 and $29 respectively. Check your renewal quote; Fin usage is extra."
   },
   {
    "pair": "slack-and-notion",
@@ -3339,7 +3426,7 @@
    "ten_seat_monthly_cost_usd": 15,
    "verification": "Integration requirements checked against official vendor docs · Dec 20, 2026 · Prices checked · Dec 2, 2026 · Setup steps: Dec 20, 2026",
    "last_reviewed": "2026-12-20",
-   "date_modified": "2026-12-20",
+   "date_modified": "2026-12-24",
    "sources": [
     {
      "title": "Mailchimp help: Connect or disconnect Mailchimp for Stripe",
@@ -3353,7 +3440,9 @@
      "title": "Stripe App Marketplace: Mailchimp",
      "url": "https://marketplace.stripe.com/apps/mailchimp"
     }
-   ]
+   ],
+   "connector": "Data Mapper for Mailchimp",
+   "pricing_note": "Starter syncs customers. For purchase history, Data Mapper Pro starts at $30 a month. Stripe transaction fees are separate."
   },
   {
    "pair": "stripe-and-quickbooks",
@@ -3383,7 +3472,8 @@
      "title": "Make: Stripe + QuickBooks integrations",
      "url": "https://www.make.com/integrations/stripe/quickbooks"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "stripe-and-slack",
@@ -3483,7 +3573,8 @@
      "title": "Make: Xero app documentation",
      "url": "https://apps.make.com/xero"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "xero-and-airtable",
@@ -3517,7 +3608,8 @@
      "title": "Make: Airtable",
      "url": "https://apps.make.com/airtable"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "xero-and-asana",
@@ -3547,7 +3639,8 @@
      "title": "Make: Asana app documentation",
      "url": "https://apps.make.com/asana"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "xero-and-calendly",
@@ -3577,7 +3670,8 @@
      "title": "Calendly help: Calendly + Zapier",
      "url": "https://marketing-dev.calendly.com/help/calendly-zapier"
     }
-   ]
+   ],
+   "connector": "Zapier Professional"
   },
   {
    "pair": "xero-and-slack",
@@ -3615,7 +3709,8 @@
      "title": "Make: Xero app",
      "url": "https://apps.make.com/xero"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "xero-and-zendesk",
@@ -3645,7 +3740,8 @@
      "title": "Make: Xero app documentation",
      "url": "https://apps.make.com/xero"
     }
-   ]
+   ],
+   "connector": "Make Core"
   },
   {
    "pair": "zendesk-and-airtable",
@@ -3733,7 +3829,8 @@
      "title": "Notion help: Link previews",
      "url": "https://www.notion.com/en-GB/help/link-previews"
     }
-   ]
+   ],
+   "connector": "Zapier Professional"
   },
   {
    "pair": "zendesk-and-stripe",
@@ -3767,7 +3864,8 @@
      "title": "Zendesk Marketplace: Stripe by Canadesk",
      "url": "https://www.zendesk.com/in/marketplace/apps/support/1294043/stripe-by-canadesk/"
     }
-   ]
+   ],
+   "connector": "Make Core"
   }
  ]
 }

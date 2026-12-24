@@ -1,6 +1,6 @@
-# Pipedrive + Calendly Integration (2026): How It Works, Setup & True Cost
+# Pipedrive and Calendly: booking sync and plan costs
 
-> How the Pipedrive + Calendly integration works, how to set it up, and the plans it needs: Pipedrive Lite + Calendly Standard, $260/mo for 10 seats.
+> Pipedrive and Calendly: booking sync and plan costs. Ten-seat example: $260/month. See the plan limits, setup steps and connector fee before you buy.
 
 Source page: https://stackcostmatrix.com/stack/pipedrive-and-calendly/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Pipedrive and Calendly
 
-**Does Pipedrive integrate with Calendly?** Yes, and you no longer need third-party middleware for this pair. Pipedrive's own help centre documents a built-in sync powered by "Outfunnel by Pipedrive": Calendly meetings are recorded in Pipedrive as contacts, leads, deals, activities or notes. It is available on all Pipedrive plans from Lite onwards, needs a Calendly admin on Standard or higher, and Outfunnel's help centre states it is included in your Pipedrive plan with no separate subscription. Data flows one way, Calendly to Pipedrive.
+Yes, and you no longer need third-party middleware for this pair. Pipedrive's own help centre documents a built-in sync powered by "Outfunnel by Pipedrive": Calendly meetings are recorded in Pipedrive as contacts, leads, deals, activities or notes. It is available on all Pipedrive plans from Lite onwards, needs a Calendly admin on Standard or higher, and Outfunnel's help centre states it is included in your Pipedrive plan with no separate subscription. Data flows one way, Calendly to Pipedrive.
 
 [Setup guide: Pipedrive: Outfunnel sync for Calendly ↗](https://support.pipedrive.com/en/article/outfunnel-sync-pipedrive-calendly)
 
@@ -36,15 +36,15 @@ Diagram: how Pipedrive and Calendly connect, a native app. Drawn from the facts 
 
 Steps follow [Pipedrive's setup guide ↗](https://support.pipedrive.com/en/article/outfunnel-sync-pipedrive-calendly), read Dec 19, 2026.
 
-### What syncs between Pipedrive and Calendly, and its limits
+### What syncs and where the limits apply
 
 New contacts are added automatically, custom fields can be mapped for filtering, and meeting activities are recorded against the contact; updates link to existing records when a match is found. Ownership rules: a new contact and its activity go to the Calendly meeting owner; for an existing contact the owner does not change but the activity goes to the meeting owner; if the owner's email matches no Pipedrive user, assignment falls back to the contact owner, then to whoever authenticated Calendly. Rescheduled and cancelled meetings do not update the activity in Pipedrive. A fair-use cap applies: on Lite, up to 500 active contacts per month for leads and form submissions (Growth and above: 25,000), and a contact counts once per month however often it updates. Outfunnel says that from Q1 2027 you may be asked to upgrade or buy an add-on if you exceed the cap. A shared space holds one Calendly account; connect a second via your personal space.
 
 ### What it costs to connect Pipedrive and Calendly
 
-This page models Pipedrive Lite with Calendly Standard: $260/mo for 10 seats, with no connector fee, because Outfunnel's help centre states the sync is included in your Pipedrive plan with no separate subscription. That replaces the Make middleware route this page previously priced at $270.59/mo. Model your own team size in the [Pipedrive + Calendly integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=calendly&seats=10).
+Ten Pipedrive Lite seats at the annual rate ($140 a month) and ten monthly Calendly Standard seats ($120) total $260. No separate Make or Zapier subscription is needed. The general Calendly listing mentions Free, but Pipedrive’s instructions for this sync specify Standard or above. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=calendly&seats=10)
 
-Sources (checked Dec 19, 2026): [Pipedrive: Outfunnel sync for Calendly ↗](https://support.pipedrive.com/en/article/outfunnel-sync-pipedrive-calendly) · [Outfunnel: How much does Outfunnel cost? ↗](https://support.outfunnel.com/en/articles/9662003-how-much-does-outfunnel-cost) · [Pipedrive Marketplace: Calendly Sync ↗](https://www.pipedrive.com/en/marketplace/app/calendly-sync/0356741bcb89ba03) · [Calendly: Outfunnel integration ↗](https://calendly.com/integration/outfunnel)
+Sources and terms verified Dec 24, 2026; setup guide read again for the steps on Dec 19, 2026: [Pipedrive: Outfunnel sync for Calendly ↗](https://support.pipedrive.com/en/article/outfunnel-sync-pipedrive-calendly) · [Outfunnel: How much does Outfunnel cost? ↗](https://support.outfunnel.com/en/articles/9662003-how-much-does-outfunnel-cost) · [Pipedrive Marketplace: Calendly Sync ↗](https://www.pipedrive.com/en/marketplace/app/calendly-sync/0356741bcb89ba03) · [Calendly: Outfunnel integration ↗](https://calendly.com/integration/outfunnel)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

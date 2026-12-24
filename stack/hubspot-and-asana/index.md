@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect HubSpot and Asana
 
-**Does HubSpot integrate with Asana?** Yes, natively, but it is a one-way task-creation bridge, not a data sync. HubSpot's Asana app adds a "Create an Asana task" workflow action: when a HubSpot record meets your workflow trigger, for example a deal or ticket closes, HubSpot creates a follow-up task in Asana. Nothing flows back from Asana into HubSpot, and there is no contact, deal or task synchronisation.
+Yes, natively, but it is a one-way task-creation bridge, not a data sync. HubSpot's Asana app adds a "Create an Asana task" workflow action: when a HubSpot record meets your workflow trigger, for example a deal or ticket closes, HubSpot creates a follow-up task in Asana. Nothing flows back from Asana into HubSpot, and there is no contact, deal or task synchronisation.
 
 [Setup guide: HubSpot: Create Asana tasks with workflows ↗](https://knowledge.hubspot.com/workflows/create-asana-tasks-with-workflows)
 
@@ -34,15 +34,15 @@ Diagram: how HubSpot and Asana connect, a native app. Drawn from the facts on th
 
 Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/workflows/create-asana-tasks-with-workflows), read Dec 19, 2026.
 
-### What syncs between HubSpot and Asana, and its limits
+### What syncs and where the limits apply
 
 Only task creation syncs, HubSpot to Asana, through the workflow action; HubSpot's marketplace listing describes the shared data simply as Tasks and Workflows. The Asana user who authorises the connection is added as a collaborator on every task the workflow creates, and that user must be a collaborator on an Asana project for the project to appear in HubSpot. Private Asana projects do not appear in HubSpot at all.
 
 ### What it costs to connect HubSpot and Asana
 
-The native Asana action runs inside HubSpot workflows, which need HubSpot Professional — cheapest as Smart CRM Professional at $50/seat/mo — so this page models HubSpot Professional with Asana Starter: $634.90/mo for 10 seats, with no connector fee. Tasks only flow one way, from HubSpot to Asana. Model your own team size in the [HubSpot + Asana integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=asana&seats=10).
+The native Asana action runs inside HubSpot workflows, which need HubSpot Professional — cheapest as Smart CRM Professional at $50/seat/mo — so this page models HubSpot Professional with Asana Starter: $634.90/mo for 10 seats, with no connector fee. Tasks only flow one way, from HubSpot to Asana. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=asana&seats=10)
 
-Sources (checked Dec 19, 2026): [HubSpot: Create Asana tasks with workflows ↗](https://knowledge.hubspot.com/workflows/create-asana-tasks-with-workflows) · [HubSpot Marketplace: Asana ↗](https://ecosystem.hubspot.com/marketplace/listing/asana)
+Sources and terms verified Dec 19, 2026: [HubSpot: Create Asana tasks with workflows ↗](https://knowledge.hubspot.com/workflows/create-asana-tasks-with-workflows) · [HubSpot Marketplace: Asana ↗](https://ecosystem.hubspot.com/marketplace/listing/asana)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

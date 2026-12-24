@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Xero and Slack
 
-**Does Xero integrate with Slack?** There is no native Xero–Slack app from either vendor. Xero's App Store lists third-party Slack apps such as Approveit, which handles approvals from Slack, but the general-purpose route modelled here is middleware: a Make scenario watches Xero — for example, for new or updated invoices — and posts a message to a Slack channel with the contact, amount due, due date and status. Each scenario runs one way, so sending anything back from Slack into Xero needs a second scenario. Slack's Free plan is enough for the modelled route, subject to its app and history limits below.
+There is no native Xero–Slack app from either vendor. Xero's App Store lists third-party Slack apps such as Approveit, which handles approvals from Slack, but the general-purpose route modelled here is middleware: a Make scenario watches Xero — for example, for new or updated invoices — and posts a message to a Slack channel with the contact, amount due, due date and status. Each scenario runs one way, so sending anything back from Slack into Xero needs a second scenario. Slack's Free plan is enough for the modelled route, subject to its app and history limits below.
 
 [Setup guide: Xero App Store: Approveit ↗](https://apps.xero.com/id/collection/purchase-order-management-software/app/approveit)
 
@@ -35,15 +35,15 @@ Diagram: how Xero and Slack connect, through Make Core, shown with the example a
 
 Steps follow [Make's setup guide ↗](https://apps.make.com/xero), read Dec 20, 2026.
 
-### What syncs between Xero and Slack, and its limits
+### What syncs and where the limits apply
 
 Only what you build moves: one Xero trigger event, such as an invoice being created or updated, runs one Slack action, typically posting a templated message to a channel you choose. You map the invoice fields into the message yourself, and nothing syncs back into Xero automatically. Make's Slack guide notes, per this site's earlier reading, that Slack Watch modules only work with user connections, and a workspace owner can block apps that are not in the Slack Marketplace — Make is not listed there, so an owner may need to allow the connection first.
 
 ### What it costs to connect Xero and Slack
 
-This page models Xero Early at $27/mo plus Slack Free at $0 plus Make Core at $10.59/mo, a total of $37.59/mo, with the $10.59 Make fee as the incremental cost. Xero's pages confirm Early is usually $27/mo in USD, with a promotional price currently shown; the list price is the basis used here. Third-party Xero App Store apps such as Approveit are priced separately and are not in this total. Model your own team size in the [Xero + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=xero&b=slack&seats=10).
+This page models Xero Early at $27/mo plus Slack Free at $0 plus Make Core at $10.59/mo, a total of $37.59/mo, with the $10.59 Make fee as the incremental cost. Xero's pages confirm Early is usually $27/mo in USD, with a promotional price currently shown; the list price is the basis used here. Third-party Xero App Store apps such as Approveit are priced separately and are not in this total. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=xero&b=slack&seats=10)
 
-Sources (checked Dec 20, 2026): [Xero App Store: Approveit ↗](https://apps.xero.com/id/collection/purchase-order-management-software/app/approveit) · [Xero: Accounting software features ↗](https://www.xero.com/us/accounting-software/all-features/) · [Slack: Pricing ↗](https://slack.com/intl/en-in/pricing) · [Make: Xero app ↗](https://apps.make.com/xero)
+Sources and terms verified Dec 20, 2026: [Xero App Store: Approveit ↗](https://apps.xero.com/id/collection/purchase-order-management-software/app/approveit) · [Xero: Accounting software features ↗](https://www.xero.com/us/accounting-software/all-features/) · [Slack: Pricing ↗](https://slack.com/intl/en-in/pricing) · [Make: Xero app ↗](https://apps.make.com/xero)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

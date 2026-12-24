@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect HubSpot and ClickUp
 
-**Does HubSpot integrate with ClickUp?** Yes. ClickUp builds a native HubSpot integration, but it runs on automations rather than a continuous field-level sync. A HubSpot deal can create a ClickUp Space, Folder, List or task, including from a template, and ClickUp Automations can create or update HubSpot contacts, companies, deals, tickets, line items and products when a task changes. Each direction is a rule you build, so both directions are buildable, one automation at a time. This page models HubSpot Free with ClickUp Core, but the plan gates behind that model are not fully verified, as explained below.
+Yes. ClickUp builds a native HubSpot integration, but it runs on automations rather than a continuous field-level sync. A HubSpot deal can create a ClickUp Space, Folder, List or task, including from a template, and ClickUp Automations can create or update HubSpot contacts, companies, deals, tickets, line items and products when a task changes. Each direction is a rule you build, so both directions are buildable, one automation at a time. This page models HubSpot Free with ClickUp Core, but the plan gates behind that model are not fully verified, as explained below.
 
 [Setup guide: ClickUp help: HubSpot integration ↗](https://help.clickup.com/hc/en-us/articles/7925934313111-HubSpot-integration)
 
@@ -36,15 +36,15 @@ Diagram: how HubSpot and ClickUp connect, a native app. Drawn from the facts on 
 
 Steps follow [ClickUp help's setup guide ↗](https://help.clickup.com/hc/en-us/articles/7925934313111-HubSpot-integration), read Dec 20, 2026.
 
-### What syncs between HubSpot and ClickUp, and its limits
+### What syncs and where the limits apply
 
 HubSpot triggers include a new deal creating a task or subtask, and deal, ticket, company, contact or product property changes updating a linked task, for example its status, assignee, due date, custom field or comments. In the other direction, ClickUp triggers such as status, priority, due date, assignee, task created, time tracked or custom field changes create or update HubSpot objects. Nothing mirrors automatically: link records deliberately, by pairing an object-created trigger with a create action, so later property changes have a linked item to update.
 
 ### What it costs to connect HubSpot and ClickUp
 
-This page models HubSpot Free with ClickUp Core: $120/mo for 10 seats, with no connector fee. That model is unverified on both sides. ClickUp's Automations limits table says Automations integrations need Business or above, which would be $250/mo for 10 seats on monthly billing, and HubSpot's deal-based workflow route may need a Professional hub rather than Free. Neither gate was confirmed for this integration, so the total is kept as modelled, not presented as settled. Model your own team size in the [HubSpot + ClickUp integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=clickup&seats=10).
+This page models HubSpot Free with ClickUp Core: $120/mo for 10 seats, with no connector fee. That model is unverified on both sides. ClickUp's Automations limits table says Automations integrations need Business or above, which would be $250/mo for 10 seats on monthly billing, and HubSpot's deal-based workflow route may need a Professional hub rather than Free. Neither gate was confirmed for this integration, so the total is kept as modelled, not presented as settled. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=clickup&seats=10)
 
-Sources (checked Dec 20, 2026): [ClickUp help: HubSpot integration ↗](https://help.clickup.com/hc/en-us/articles/7925934313111-HubSpot-integration) · [ClickUp help: Automations feature availability and limits ↗](https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits)
+Sources and terms verified Dec 20, 2026: [ClickUp help: HubSpot integration ↗](https://help.clickup.com/hc/en-us/articles/7925934313111-HubSpot-integration) · [ClickUp help: Automations feature availability and limits ↗](https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

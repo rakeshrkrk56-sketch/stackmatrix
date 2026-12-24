@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Slack and Notion
 
-**Does Slack integrate with Notion?** Yes, Notion integrates with Slack natively, with no connector fee. A Notion database automation, button or database button can send a Slack notification to a channel you choose, and from Slack you can send messages into Notion databases or create Notion tasks. Note that the full native integration works in both directions, even though the automation notifications on their own only flow from Notion to Slack.
+Yes, Notion integrates with Slack natively, with no connector fee. A Notion database automation, button or database button can send a Slack notification to a channel you choose, and from Slack you can send messages into Notion databases or create Notion tasks. Note that the full native integration works in both directions, even though the automation notifications on their own only flow from Notion to Slack.
 
 [Setup guide: Notion: Connect Slack to Notion ↗](https://www.notion.com/en-GB/help/slack)
 
@@ -38,15 +38,15 @@ Diagram: how Slack and Notion connect, a native app. Drawn from the facts on thi
 
 Steps follow [Notion's setup guide ↗](https://www.notion.com/en-GB/help/slack), read Dec 19, 2026.
 
-### What syncs between Slack and Notion, and its limits
+### What syncs and where the limits apply
 
 Database automations send one Slack notification action per automation when a page is added or a property is edited; automations cannot be triggered by other automations, and edits grouped within about three seconds are evaluated together. Slack messages sent to Notion become database pages or tasks, but the /notion create and /notion task commands only work at channel level, not inside Slack threads. Connecting is per user: one person connecting does not turn it on for everyone, and each user connects Slack individually to use the features. Only users with edit access to a page can set up Notion notifications to Slack, and editing a Slack notification action requires edit access to the connected Slack account. There is no central place to see all database notification workflows in a workspace. On Slack's Free plan, the app counts toward the 10 app installation limit.
 
 ### What it costs to connect Slack and Notion
 
-Notion database automations, including Slack notification automations, are only available on paid plans; Free Plan users cannot create them and Slack notification actions will not run on the Free Plan. That means Notion Plus with Slack Free, a 10-seat total of $120/mo and no connector fee. Model your own team size in the [Slack + Notion integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=slack&b=notion&seats=10).
+Notion database automations, including Slack notification automations, are only available on paid plans; Free Plan users cannot create them and Slack notification actions will not run on the Free Plan. That means Notion Plus with Slack Free, a 10-seat total of $120/mo and no connector fee. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=slack&b=notion&seats=10)
 
-Sources (checked Dec 19, 2026): [Notion: Connect Slack to Notion ↗](https://www.notion.com/en-GB/help/slack) · [Notion: Database automations ↗](https://www.notion.com/en-gb/help/database-automations) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
+Sources and terms verified Dec 19, 2026: [Notion: Connect Slack to Notion ↗](https://www.notion.com/en-GB/help/slack) · [Notion: Database automations ↗](https://www.notion.com/en-gb/help/database-automations) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

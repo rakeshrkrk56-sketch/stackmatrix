@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Salesforce Sales Cloud and Stripe
 
-**Does Salesforce Sales Cloud integrate with Stripe?** Yes. Stripe's own app for Salesforce Platform, installed from AppExchange, connects the two natively. It is an integration builder, not a fixed sync: Stripe Billing data such as customers, invoices, subscriptions, charges, products, prices and payment methods can sync into Salesforce custom objects in real time via webhooks or on a schedule, and Salesforce Flow or Apex can call Stripe actions, for example creating a subscription when an Order activates. Installing the package alone syncs nothing; you still have to configure what flows, in which direction, and on what trigger, before any billing data moves between the two systems.
+Yes. Stripe's own app for Salesforce Platform, installed from AppExchange, connects the two natively. It is an integration builder, not a fixed sync: Stripe Billing data such as customers, invoices, subscriptions, charges, products, prices and payment methods can sync into Salesforce custom objects in real time via webhooks or on a schedule, and Salesforce Flow or Apex can call Stripe actions, for example creating a subscription when an Order activates. Installing the package alone syncs nothing; you still have to configure what flows, in which direction, and on what trigger, before any billing data moves between the two systems.
 
 [Setup guide: Stripe docs: Stripe app for Salesforce installation guide ↗](https://docs.stripe.com/use-stripe-apps/stripe-app-for-salesforce/installation-guide?locale=en-GB)
 
@@ -36,15 +36,15 @@ Diagram: how Salesforce Sales Cloud and Stripe connect, a native app. Drawn from
 
 Steps follow [Stripe docs's setup guide ↗](https://docs.stripe.com/use-stripe-apps/stripe-app-for-salesforce/installation-guide?locale=en-GB), read Dec 20, 2026.
 
-### What syncs between Salesforce Sales Cloud and Stripe, and its limits
+### What syncs and where the limits apply
 
 Billing Sync runs one way, Stripe to Salesforce, creating and updating records. Default mappings include Account to Customer, PricebookEntry to Price, and Contract or Order to Subscription or Schedule; mappings are extendable, custom-field mapping is currently Invoice-only, and scheduled sync is all objects or none. The reverse direction, Salesforce to Stripe, happens only through flows or templates you build or extend, such as opportunity, quote or order to subscription. So the pair is two-way capable, but the out-of-the-box billing sync itself is one-way.
 
 ### What it costs to connect Salesforce Sales Cloud and Stripe
 
-This page models Salesforce Professional, including the $25/user/mo Web Services API add-on, with Stripe Standard: $1,250/mo for 10 seats, with no connector fee and no monthly Stripe plan fee. The incremental cost shows $0 only because Professional plus the add-on is treated as the cheapest API plan; the jump from Starter is still real. Whether Professional is actually sufficient for Stripe's package is unverified, so treat the total as modelled until the edition requirement is confirmed. Model your own team size in the [Salesforce Sales Cloud + Stripe integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=stripe&seats=10).
+This page models Salesforce Professional, including the $25/user/mo Web Services API add-on, with Stripe Standard: $1,250/mo for 10 seats, with no connector fee and no monthly Stripe plan fee. The incremental cost shows $0 only because Professional plus the add-on is treated as the cheapest API plan; the jump from Starter is still real. Whether Professional is actually sufficient for Stripe's package is unverified, so treat the total as modelled until the edition requirement is confirmed. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=stripe&seats=10)
 
-Sources (checked Dec 20, 2026): [Stripe docs: Stripe app for Salesforce installation guide ↗](https://docs.stripe.com/use-stripe-apps/stripe-app-for-salesforce/installation-guide?locale=en-GB) · [Stripe docs: Stripe app for Salesforce configuration ↗](https://docs.stripe.com/use-stripe-apps/stripe-app-for-salesforce/configuration?locale=en-GB) · [Stripe docs: Stripe app for Salesforce overview ↗](https://docs.stripe.com/use-stripe-apps/stripe-app-for-salesforce/overview?locale=en-GB)
+Sources and terms verified Dec 20, 2026: [Stripe docs: Stripe app for Salesforce installation guide ↗](https://docs.stripe.com/use-stripe-apps/stripe-app-for-salesforce/installation-guide?locale=en-GB) · [Stripe docs: Stripe app for Salesforce configuration ↗](https://docs.stripe.com/use-stripe-apps/stripe-app-for-salesforce/configuration?locale=en-GB) · [Stripe docs: Stripe app for Salesforce overview ↗](https://docs.stripe.com/use-stripe-apps/stripe-app-for-salesforce/overview?locale=en-GB)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

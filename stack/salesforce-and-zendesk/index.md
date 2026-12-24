@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Salesforce Sales Cloud and Zendesk
 
-**Does Salesforce Sales Cloud integrate with Zendesk?** Yes. Zendesk builds the Salesforce integration and you configure it in Zendesk Admin Center. Salesforce accounts become Zendesk organizations and contacts or leads become Zendesk users, while Zendesk tickets sync back into Salesforce as Cases. Each object syncs one way.
+Yes. Zendesk builds the Salesforce integration and you configure it in Zendesk Admin Center. Salesforce accounts become Zendesk organizations and contacts or leads become Zendesk users, while Zendesk tickets sync back into Salesforce as Cases. Each object syncs one way.
 
 [Setup guide: Zendesk: Setting up the Zendesk for Salesforce integration ↗](https://support.zendesk.com/hc/en-us/articles/4408821555482-Setting-up-the-Zendesk-for-Salesforce-integration?page=2)
 
@@ -35,15 +35,15 @@ Diagram: how Salesforce Sales Cloud and Zendesk connect, a native app. Drawn fro
 
 Steps follow [Zendesk's setup guide ↗](https://support.zendesk.com/hc/en-us/articles/4408821555482-Setting-up-the-Zendesk-for-Salesforce-integration?page=2), read Dec 19, 2026.
 
-### What syncs between Salesforce Sales Cloud and Zendesk, and its limits
+### What syncs and where the limits apply
 
 Data sync is one-way, Salesforce → Zendesk: organizations and users are created and updated when Salesforce accounts, contacts, or leads are created or a mapped field changes, and changes made in Zendesk are not reflected back in Salesforce. It works between one Salesforce organization and one Zendesk account, consumes Salesforce streaming API governor limits, and sync filters are capped at three ALL and three ANY conditions. Ticket sync is one-way the other way, Zendesk → Salesforce Cases, using standard field mappings plus optional custom mappings. Ticket attachments do not sync, closed tickets do not sync, and ticket comments are not synced to a Case field (Ticket View can display them). If the admin who connected the integration is downgraded, it stops working until another admin reconnects it.
 
 ### What it costs to connect Salesforce Sales Cloud and Zendesk
 
-Minimum plans on this page: Salesforce Professional plus the API add-on ($125/seat/mo in the site data) and Zendesk Suite Team ($55/seat/mo). For 10 seats the total is $1,800/mo, with no connector fee. The trap is the API add-on: Professional alone is not enough, while Enterprise includes API access. Model your own team size in the [Salesforce Sales Cloud + Zendesk integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=zendesk&seats=10).
+Minimum plans on this page: Salesforce Professional plus the API add-on ($125/seat/mo in the site data) and Zendesk Suite Team ($55/seat/mo). For 10 seats the total is $1,800/mo, with no connector fee. The trap is the API add-on: Professional alone is not enough, while Enterprise includes API access. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=zendesk&seats=10)
 
-Sources (checked Dec 19, 2026): [Zendesk: Setting up the Zendesk for Salesforce integration ↗](https://support.zendesk.com/hc/en-us/articles/4408821555482-Setting-up-the-Zendesk-for-Salesforce-integration?page=2) · [Zendesk: Configuring data sync from Salesforce to Zendesk ↗](https://support.zendesk.com/hc/en-us/articles/4408828539290-Configuring-data-sync-from-Salesforce-to-Zendesk) · [Zendesk: Setting up ticket sync from Zendesk to Salesforce ↗](https://support.zendesk.com/hc/en-us/articles/4408828449050-Setting-up-ticket-sync-from-Zendesk-to-Salesforce)
+Sources and terms verified Dec 19, 2026: [Zendesk: Setting up the Zendesk for Salesforce integration ↗](https://support.zendesk.com/hc/en-us/articles/4408821555482-Setting-up-the-Zendesk-for-Salesforce-integration?page=2) · [Zendesk: Configuring data sync from Salesforce to Zendesk ↗](https://support.zendesk.com/hc/en-us/articles/4408828539290-Configuring-data-sync-from-Salesforce-to-Zendesk) · [Zendesk: Setting up ticket sync from Zendesk to Salesforce ↗](https://support.zendesk.com/hc/en-us/articles/4408828449050-Setting-up-ticket-sync-from-Zendesk-to-Salesforce)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

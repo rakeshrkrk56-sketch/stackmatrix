@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Slack and Intercom
 
-**Does Slack integrate with Intercom?** Yes. Intercom's native Slack channel integration turns messages in connected Slack channels, including private Slack Connect channels, into Intercom Inbox conversations, and replies from Fin or teammates post back into the same Slack thread. Slack integration is included on every Intercom plan, including Essential. Each channel is set as conversational or notification-only.
+Yes. Intercom's native Slack channel integration turns messages in connected Slack channels, including private Slack Connect channels, into Intercom Inbox conversations, and replies from Fin or teammates post back into the same Slack thread. Slack integration is included on every Intercom plan, including Essential. Each channel is set as conversational or notification-only.
 
 [Setup guide: Intercom: Connect your Slack channel ↗](https://www.intercom.com/help/en/articles/11534476-connect-your-slack-channel)
 
@@ -36,15 +36,15 @@ Diagram: how Slack and Intercom connect, a native app. Drawn from the facts on t
 
 Steps follow [Intercom's setup guide ↗](https://www.intercom.com/help/en/articles/11534476-connect-your-slack-channel), read Dec 19, 2026.
 
-### What syncs between Slack and Intercom, and its limits
+### What syncs and where the limits apply
 
 Customer Slack messages create Inbox conversations, and Fin and teammate replies post back to the same thread with name and avatar, with threads mirroring attachments and rich formatting. Teammates can authenticate their own Slack account, which needs the Can manage workspace data permission, to reply as themselves. Bot replies in connected channels do not sync to Intercom by default, although support can enable bot-reply syncing. Slack canvases can sync into Knowledge for Fin and Copilot. By default only one Intercom workspace can be the conversational workspace per Slack team; multi-workspace mode, a self-serve toggle, lets channels be claimed by different Intercom workspaces, claimable only by workspace admins. Broadcasts to Slack channels and ticket creation and management from Slack are also supported.
 
 ### What it costs to connect Slack and Intercom
 
-Intercom's plan table confirms Slack integration is included on Essential, now $29/seat/mo on monthly billing ($19/seat/mo on annual billing), so with Slack Free the corrected 10-seat total is $290/mo, with no connector fee. This replaces the earlier $390/mo total, which was based on Intercom's old $39/seat Essential price. Fin per-outcome charges, from $0.99 each, are extra if Fin answers in Slack and are not included in the $290 total. Intercom names no minimum Slack plan in the text checked, so this page models Slack Free. Model your own team size in the [Slack + Intercom integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=slack&b=intercom&seats=10).
+Ten Essential seats with Slack Free cost $290 a month on the offer. For automatic notifications about new conversations, budget for Advanced instead. Intercom Essential: new customers see $29 per seat monthly or $19 with annual billing. The comparison rates are $39 and $29 respectively. Check your renewal quote; Fin usage is extra. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=slack&b=intercom&seats=10)
 
-Sources (checked Dec 19, 2026): [Intercom: Connect your Slack channel ↗](https://www.intercom.com/help/en/articles/11534476-connect-your-slack-channel) · [Intercom: Fin and Intercom plans explained ↗](https://www.intercom.com/help/en/articles/18348339-fin-and-intercom-plans-explained)
+Sources and terms verified Dec 24, 2026; setup guide read again for the steps on Dec 19, 2026: [Intercom: Connect your Slack channel ↗](https://www.intercom.com/help/en/articles/11534476-connect-your-slack-channel) · [Intercom: Fin and Intercom plans explained ↗](https://www.intercom.com/help/en/articles/18348339-fin-and-intercom-plans-explained) · [Intercom: new customer pricing ↗](https://www.intercom.com/pricing)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

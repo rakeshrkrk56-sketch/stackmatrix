@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect HubSpot and Notion
 
-**Does HubSpot integrate with Notion?** Yes — HubSpot builds a Notion data-sync app. It links a Notion database to a HubSpot object and can sync two-way (HubSpot ↔ Notion) or one-way in either direction. The catch is the plan gate: HubSpot's Marketplace listing states that activating a sync with Notion requires Data Hub Starter, and that the app requires a paid Data Hub Starter subscription. So this is not a free-tier connection, even though HubSpot data sync generally exists on free tools for other apps. The listing also requires a Notion subscription, without naming a tier.
+Yes — HubSpot builds a Notion data-sync app. It links a Notion database to a HubSpot object and can sync two-way (HubSpot ↔ Notion) or one-way in either direction. The catch is the plan gate: HubSpot's Marketplace listing states that activating a sync with Notion requires Data Hub Starter, and that the app requires a paid Data Hub Starter subscription. So this is not a free-tier connection, even though HubSpot data sync generally exists on free tools for other apps. The listing also requires a Notion subscription, without naming a tier.
 
 [Setup guide: HubSpot Marketplace: Notion data sync ↗](https://ecosystem.hubspot.com/marketplace/listing/notion-data-sync)
 
@@ -36,15 +36,15 @@ Diagram: how HubSpot and Notion connect, a native app. Drawn from the facts on t
 
 Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync), read Dec 20, 2026.
 
-### What syncs between HubSpot and Notion, and its limits
+### What syncs and where the limits apply
 
 The listing names HubSpot contacts, companies, deals, tickets, calls, orders, tasks, invoices, notes, products and custom objects against records in a Notion database. Existing records sync when the sync is turned on, then updates sync as they happen; HubSpot checks for changes every five minutes on its side. Matching uses identifiers such as email for contacts and name or domain for companies. This syncs database rows and properties; whether Notion page body content syncs was not verified from the listing, so do not count on page notes moving across.
 
 ### What it costs to connect HubSpot and Notion
 
-This page models HubSpot Starter with Notion Plus: $320/mo for 10 seats ($200 + $120), with no connector fee. Treat the HubSpot line as unverified: the required product is Data Hub Starter specifically, and HubSpot's own pricing pages have shown that SKU at figures other than the $20/seat modelled here, so the $200 HubSpot line and the $200 incremental cost need re-verification against Data Hub Starter before relying on them. Notion Plus at $12/seat monthly checks out. Model your own team size in the [HubSpot + Notion integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=notion&seats=10).
+This page models HubSpot Starter with Notion Plus: $320/mo for 10 seats ($200 + $120), with no connector fee. Treat the HubSpot line as unverified: the required product is Data Hub Starter specifically, and HubSpot's own pricing pages have shown that SKU at figures other than the $20/seat modelled here, so the $200 HubSpot line and the $200 incremental cost need re-verification against Data Hub Starter before relying on them. Notion Plus at $12/seat monthly checks out. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=notion&seats=10)
 
-Sources (checked Dec 20, 2026): [HubSpot Marketplace: Notion data sync ↗](https://ecosystem.hubspot.com/marketplace/listing/notion-data-sync) · [HubSpot: Connect and use HubSpot data sync ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync) · [HubSpot: Data Hub pricing ↗](https://www.hubspot.com/pricing/data)
+Sources and terms verified Dec 20, 2026: [HubSpot Marketplace: Notion data sync ↗](https://ecosystem.hubspot.com/marketplace/listing/notion-data-sync) · [HubSpot: Connect and use HubSpot data sync ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync) · [HubSpot: Data Hub pricing ↗](https://www.hubspot.com/pricing/data)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

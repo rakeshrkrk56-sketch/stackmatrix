@@ -11,9 +11,8 @@ TOOL_TIERS34 = {
  "intercom": [{"tier_name": "Essential", "base": 0, "perSeat": 29, "annualPerSeat": 19, "minSeats": 1, "api": None},
               {"tier_name": "Advanced", "base": 0, "perSeat": 99, "annualPerSeat": 85, "minSeats": 1, "api": None}],
 }
-# Connector fees that are not Make: Beaufort 12 from $25/mo/org; Cloudify Starter $26/mo billed annually
-# (monthly-billing price not published in the research, so both fields carry the annual rate, disclosed in copy).
-MW34 = {"salesforce-and-mailchimp": (25, 25), "pipedrive-and-xero": (26, 26)}
+# Cloudify docs: Starter $30/mo monthly, $26/mo billed annually (checked 2026-12-24)
+MW34 = {"salesforce-and-mailchimp": (25, 25), "pipedrive-and-xero": (30, 26)}
 FLOW34 = {"pipedrive-and-calendly": [("calendly", "pipedrive", "bookings create or update people, deals and activities")]}
 VIA34 = {"salesforce-and-mailchimp": None}
 

@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect HubSpot and Airtable
 
-**Does HubSpot integrate with Airtable?** Yes, but with a catch. HubSpot builds and certifies an Airtable app for its Data Sync engine that can sync records two-way in near real time with custom field mappings and historical backfill, but activating the sync requires a paid Data Hub Starter subscription. You can install the app and try field mappings without it; the sync will not turn on. A separate one-way alternative is HubSpot Workflows, which can create Airtable rows from HubSpot triggers, with no flow back from Airtable.
+Yes, but with a catch. HubSpot builds and certifies an Airtable app for its Data Sync engine that can sync records two-way in near real time with custom field mappings and historical backfill, but activating the sync requires a paid Data Hub Starter subscription. You can install the app and try field mappings without it; the sync will not turn on. A separate one-way alternative is HubSpot Workflows, which can create Airtable rows from HubSpot triggers, with no flow back from Airtable.
 
 [Setup guide: HubSpot Marketplace: Airtable Data Sync app ↗](https://ecosystem.hubspot.com/marketplace/apps/airtable-data-sync4)
 
@@ -37,15 +37,15 @@ Diagram: how HubSpot and Airtable connect, a native app. Drawn from the facts on
 
 Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync), read Dec 19, 2026.
 
-### What syncs between HubSpot and Airtable, and its limits
+### What syncs and where the limits apply
 
 Airtable's help page describes two use cases, contacts and companies, while HubSpot's marketplace listing shows a wider shared-data table (contacts, companies, products, calls, email activities, meetings, notes, tasks, tickets, plus deals, invoices and orders), so object coverage appears to have expanded beyond Airtable's documentation. Matching is by email for contacts and name/domain for companies; duplicate identifiers mean only the first record syncs. Filters only limit the initial sync; once a record is synced it keeps syncing. Deleted records can be resynced or restored from the sync health view, and after the initial sync, records sync within about 10 minutes of a change.
 
 ### What it costs to connect HubSpot and Airtable
 
-This page models HubSpot Starter with Airtable Free at $200/mo for 10 seats, but that $200 does not include the required paid Data Hub Starter subscription, so the true cost of a working two-way sync is higher and the sync will not activate without Data Hub Starter. The Data Hub Starter price was not verified for this page, so no corrected total is shown. Model your own team size in the [HubSpot + Airtable integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=airtable&seats=10).
+This page models HubSpot Starter with Airtable Free at $200/mo for 10 seats, but that $200 does not include the required paid Data Hub Starter subscription, so the true cost of a working two-way sync is higher and the sync will not activate without Data Hub Starter. The Data Hub Starter price was not verified for this page, so no corrected total is shown. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=airtable&seats=10)
 
-Sources (checked Dec 19, 2026): [HubSpot Marketplace: Airtable Data Sync app ↗](https://ecosystem.hubspot.com/marketplace/apps/airtable-data-sync4) · [Airtable: Integrating HubSpot with Airtable ↗](https://support.airtable.com/docs/integrating-hubspot-with-airtable) · [HubSpot: Connect and use HubSpot Data Sync ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync) · [HubSpot: Data Sync authentication ↗](https://knowledge.hubspot.com/integrations/data-sync-authentication) · [Airtable: Managing API call limits ↗](https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable)
+Sources and terms verified Dec 19, 2026: [HubSpot Marketplace: Airtable Data Sync app ↗](https://ecosystem.hubspot.com/marketplace/apps/airtable-data-sync4) · [Airtable: Integrating HubSpot with Airtable ↗](https://support.airtable.com/docs/integrating-hubspot-with-airtable) · [HubSpot: Connect and use HubSpot Data Sync ↗](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync) · [HubSpot: Data Sync authentication ↗](https://knowledge.hubspot.com/integrations/data-sync-authentication) · [Airtable: Managing API call limits ↗](https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect ClickUp and Slack
 
-**Does ClickUp integrate with Slack?** Yes. ClickUp's native Slack integration works on every ClickUp plan, including Free, with no middleware fee. It is two-way in effect: ClickUp activity posts into Slack channels, and tasks can be created or commented on from Slack. A ClickUp Workspace connects to only one Slack workspace at a time.
+Yes. ClickUp's native Slack integration works on every ClickUp plan, including Free, with no middleware fee. It is two-way in effect: ClickUp activity posts into Slack channels, and tasks can be created or commented on from Slack. A ClickUp Workspace connects to only one Slack workspace at a time.
 
 [Setup guide: ClickUp: Intro to the integration with Slack ↗](https://help.clickup.com/hc/en-us/articles/6304922742295-Intro-to-the-integration-with-Slack)
 
@@ -35,15 +35,15 @@ Diagram: how ClickUp and Slack connect, a native app. Drawn from the facts on th
 
 Steps follow [ClickUp's setup guide ↗](https://help.clickup.com/hc/en-us/articles/6304922742295-Intro-to-the-integration-with-Slack), read Dec 19, 2026.
 
-### What syncs between ClickUp and Slack, and its limits
+### What syncs and where the limits apply
 
 ClickUp Spaces, Folders, Subfolders and Lists can sync activity to Slack channels; personal connections support public and private channels, while Workspace connections support public channels only. From Slack you can create ClickUp tasks, add a Slack message as a task comment, and see previews of task and Doc links, although private-task links posted in a channel are visible to everyone in it. Guests and limited members cannot use the integration. ClickUp Brain in Slack is a paid-plan feature, so the free route excludes it. Connected Search can index selected public channels back up to one year, with indexing taking up to 24 hours, and new Slack channels may take about 5 minutes to appear in ClickUp.
 
 ### What it costs to connect ClickUp and Slack
 
-ClickUp confirms the Slack integration is available on every ClickUp plan, and the Slack Marketplace listing confirms it is free for all ClickUp plans including Free Forever, so this page models ClickUp Free with Slack Free: $0/mo for 10 seats, with no connector fee. ClickUp's docs do not state a minimum Slack plan, so Slack Free rests on the absence of a stated requirement rather than an explicit vendor guarantee. ClickUp Brain in Slack is a paid-plan feature and is excluded from this total. Model your own team size in the [ClickUp + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=clickup&b=slack&seats=10).
+ClickUp confirms the Slack integration is available on every ClickUp plan, and the Slack Marketplace listing confirms it is free for all ClickUp plans including Free Forever, so this page models ClickUp Free with Slack Free: $0/mo for 10 seats, with no connector fee. ClickUp's docs do not state a minimum Slack plan, so Slack Free rests on the absence of a stated requirement rather than an explicit vendor guarantee. ClickUp Brain in Slack is a paid-plan feature and is excluded from this total. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=clickup&b=slack&seats=10)
 
-Sources (checked Dec 19, 2026): [ClickUp: Intro to the integration with Slack ↗](https://help.clickup.com/hc/en-us/articles/6304922742295-Intro-to-the-integration-with-Slack) · [ClickUp: Connect an app ↗](https://help.clickup.com/hc/en-us/articles/31096074478359-Connect-an-app) · [ClickUp: Sync ClickUp activity with Slack channels ↗](https://help.clickup.com/hc/en-us/articles/6304985978903-Sync-ClickUp-activity-with-Slack-channels)
+Sources and terms verified Dec 19, 2026: [ClickUp: Intro to the integration with Slack ↗](https://help.clickup.com/hc/en-us/articles/6304922742295-Intro-to-the-integration-with-Slack) · [ClickUp: Connect an app ↗](https://help.clickup.com/hc/en-us/articles/31096074478359-Connect-an-app) · [ClickUp: Sync ClickUp activity with Slack channels ↗](https://help.clickup.com/hc/en-us/articles/6304985978903-Sync-ClickUp-activity-with-Slack-channels)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Salesforce Sales Cloud and Slack
 
-**Does Salesforce Sales Cloud integrate with Slack?** Yes, native — but there are two layers, and which one you need decides the price. The Salesforce–Slack org connection (Salesforce channels, record search, view and edit, notifications) is available on all Slack plans including Free, for Salesforce standard editions and above. The older Sales Cloud for Slack app (pipeline view, sales and feed channels, record management) still requires Salesforce Enterprise, Performance, Unlimited or Developer edition. Teams that mainly want deal channels, record previews and change notifications are in layer one; teams that want reps living in a Slack pipeline view are in layer two, and only layer two carries the edition gate this page prices.
+Yes, native — but there are two layers, and which one you need decides the price. The Salesforce–Slack org connection (Salesforce channels, record search, view and edit, notifications) is available on all Slack plans including Free, for Salesforce standard editions and above. The older Sales Cloud for Slack app (pipeline view, sales and feed channels, record management) still requires Salesforce Enterprise, Performance, Unlimited or Developer edition. Teams that mainly want deal channels, record previews and change notifications are in layer one; teams that want reps living in a Slack pipeline view are in layer two, and only layer two carries the edition gate this page prices.
 
 [Setup guide: Slack help: Connect Salesforce and Slack ↗](https://slack.com/help/articles/30754346665747-Connect-Salesforce-and-Slack)
 
@@ -35,15 +35,15 @@ Diagram: how Salesforce Sales Cloud and Slack connect, a native app. Drawn from 
 
 Steps follow [Slack help's setup guide ↗](https://slack.com/help/articles/30754346665747-Connect-Salesforce-and-Slack), read Dec 21, 2026.
 
-### What syncs between Salesforce Sales Cloud and Slack, and its limits
+### What syncs and where the limits apply
 
 Salesforce stays the system of record: members search, view and edit records (accounts, opportunities, cases, leads) in Slack under their Salesforce permissions, discuss them in record-linked Salesforce channels, and get notifications; edits in Slack reflect in Salesforce — genuinely two-way for record data, not a field sync. The Sales Cloud for Slack app adds pipeline, sales channels and feed channels such as #deals-to-watch and #deals-won.
 
 ### What it costs to connect Salesforce Sales Cloud and Slack
 
-This page models Salesforce Enterprise at $1,950/mo plus Slack Pro at $87.50/mo for 10 seats: $2,037.50/mo in total, a $787.50 incremental cost. Treat that as the modelled cost of the Sales Cloud for Slack app layer, not a verified minimum for connecting the tools: the org connection works on Slack Free with standard Salesforce editions, and Core at $195 a user billed annually includes Slack Business+, so adding Slack Pro on top may double-charge Slack. Confirm which layer you need before budgeting the Enterprise upgrade. Model your own team size in the [Salesforce Sales Cloud + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=slack&seats=10).
+This page models Salesforce Enterprise at $1,950/mo plus Slack Pro at $87.50/mo for 10 seats: $2,037.50/mo in total, a $787.50 incremental cost. Treat that as the modelled cost of the Sales Cloud for Slack app layer, not a verified minimum for connecting the tools: the org connection works on Slack Free with standard Salesforce editions, and Core at $195 a user billed annually includes Slack Business+, so adding Slack Pro on top may double-charge Slack. Confirm which layer you need before budgeting the Enterprise upgrade. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=slack&seats=10)
 
-Sources (checked Dec 21, 2026): [Slack help: Connect Salesforce and Slack ↗](https://slack.com/help/articles/30754346665747-Connect-Salesforce-and-Slack) · [Salesforce help: Sales Cloud for Slack ↗](https://help.salesforce.com/s/articleView?id=slack_apps_sell_faster_and_smarter_using_scfs_parent.htm&language=en_US&type=5) · [Salesforce: Sales pricing ↗](https://www.salesforce.com/sales/pricing/)
+Sources and terms verified Dec 21, 2026: [Slack help: Connect Salesforce and Slack ↗](https://slack.com/help/articles/30754346665747-Connect-Salesforce-and-Slack) · [Salesforce help: Sales Cloud for Slack ↗](https://help.salesforce.com/s/articleView?id=slack_apps_sell_faster_and_smarter_using_scfs_parent.htm&language=en_US&type=5) · [Salesforce: Sales pricing ↗](https://www.salesforce.com/sales/pricing/)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect HubSpot and Salesforce Sales Cloud
 
-**Does HubSpot integrate with Salesforce Sales Cloud?** Yes — HubSpot builds its own Salesforce connector, and it is a genuine two-way sync: contacts, companies, deals, activities and other supported data move between both CRMs based on your settings. The trap is the plan gate. Salesforce integration appears on HubSpot's Smart CRM Professional and Enterprise tiers — not Starter, and not the free CRM — with limits of 500 field mappings per object, 10,000 Salesforce owners and one Salesforce account at a time. On the Salesforce side you need an edition with API access, or Salesforce Professional; Group Edition is not supported.
+Yes — HubSpot builds its own Salesforce connector, and it is a genuine two-way sync: contacts, companies, deals, activities and other supported data move between both CRMs based on your settings. The trap is the plan gate. Salesforce integration appears on HubSpot's Smart CRM Professional and Enterprise tiers — not Starter, and not the free CRM — with limits of 500 field mappings per object, 10,000 Salesforce owners and one Salesforce account at a time. On the Salesforce side you need an edition with API access, or Salesforce Professional; Group Edition is not supported.
 
 [Setup guide: HubSpot Knowledge Base: Install the HubSpot-Salesforce integration ↗](https://knowledge.hubspot.com/salesforce/install-the-hubspot-salesforce-integration)
 
@@ -35,15 +35,15 @@ Diagram: how HubSpot and Salesforce Sales Cloud connect, a native app. Drawn fro
 
 Steps follow [HubSpot Knowledge Base's setup guide ↗](https://knowledge.hubspot.com/salesforce/install-the-hubspot-salesforce-integration), read Dec 21, 2026.
 
-### What syncs between HubSpot and Salesforce Sales Cloud, and its limits
+### What syncs and where the limits apply
 
 Leads and contacts sync to HubSpot contacts, accounts to companies, opportunities to deals, plus tasks and cases-to-tickets. Records do not sync automatically just because you installed the app — import your Salesforce records into HubSpot, or let them sync gradually as automatic sync triggers fire. The Salesforce user who connects the integration matters, because their permissions decide what HubSpot can do in Salesforce: HubSpot requires a system administrator with API Enabled, View Setup and Configuration, Modify All on the objects you sync, Download AppExchange Packages and Customize Application, plus Modify Metadata for the Embed window and deal sync, and the Task Type field set to Visible. You also need Account Access permissions in HubSpot.
 
 ### What it costs to connect HubSpot and Salesforce Sales Cloud
 
-This page models HubSpot Professional at $500/mo for 10 seats (Smart CRM Professional at $50 a seat, $45 on annual billing) plus Salesforce at $1,250/mo including the $25-per-user Web Services API add-on on the $100 tier: $1,750/mo in total, a $500 incremental cost. Treat the Salesforce line as modelled, not verified: Salesforce now names its $100 tier Pro Suite (Core at $195 is the Professional Edition successor), while HubSpot still says Salesforce Professional/Enterprise is required, so whether Pro Suite plus the API add-on satisfies HubSpot is unverified — if Core is required, the total becomes $2,450/mo. Ask Salesforce before paying the add-on. Model your own team size in the [HubSpot + Salesforce Sales Cloud integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=salesforce&seats=10).
+This page models HubSpot Professional at $500/mo for 10 seats (Smart CRM Professional at $50 a seat, $45 on annual billing) plus Salesforce at $1,250/mo including the $25-per-user Web Services API add-on on the $100 tier: $1,750/mo in total, a $500 incremental cost. Treat the Salesforce line as modelled, not verified: Salesforce now names its $100 tier Pro Suite (Core at $195 is the Professional Edition successor), while HubSpot still says Salesforce Professional/Enterprise is required, so whether Pro Suite plus the API add-on satisfies HubSpot is unverified — if Core is required, the total becomes $2,450/mo. Ask Salesforce before paying the add-on. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=salesforce&seats=10)
 
-Sources (checked Dec 21, 2026): [HubSpot Knowledge Base: Install the HubSpot-Salesforce integration ↗](https://knowledge.hubspot.com/salesforce/install-the-hubspot-salesforce-integration) · [HubSpot Marketplace: Salesforce ↗](https://ecosystem.hubspot.com/marketplace/apps/salesforce)
+Sources and terms verified Dec 21, 2026: [HubSpot Knowledge Base: Install the HubSpot-Salesforce integration ↗](https://knowledge.hubspot.com/salesforce/install-the-hubspot-salesforce-integration) · [HubSpot Marketplace: Salesforce ↗](https://ecosystem.hubspot.com/marketplace/apps/salesforce)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -153,7 +153,7 @@ More integrations for the same two tools, each with its connection type and what
 - [Freshdesk + HubSpot](https://stackcostmatrix.com/stack/freshdesk-and-hubspot/): Native, $230.00 a month for 10 seats
 - [Pipedrive + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/pipedrive-and-salesforce/): Middleware, $1,400.59 a month for 10 seats
 - [Salesforce Sales Cloud + Stripe](https://stackcostmatrix.com/stack/salesforce-and-stripe/): Native, $1,250.00 a month for 10 seats
-- [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/): Middleware, $1,295.00 a month for 10 seats
+- [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/): Middleware, $1,275.00 a month for 10 seats
 
 HubSpot + Salesforce Sales Cloud is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.
 

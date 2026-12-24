@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Asana and Salesforce Sales Cloud
 
-**Does Asana integrate with Salesforce Sales Cloud?** Yes, natively — inside Asana, not Salesforce. The supported route is the Salesforce app in Asana, built on Asana Rules: a Salesforce record being created or updated triggers Asana actions such as creating a task and keeping its fields in sync. It is available on Asana Advanced, Enterprise and Enterprise+. The legacy Asana app on Salesforce AppExchange is deprecated and unsupported, so do not install that.
+Yes, natively — inside Asana, not Salesforce. The supported route is the Salesforce app in Asana, built on Asana Rules: a Salesforce record being created or updated triggers Asana actions such as creating a task and keeping its fields in sync. It is available on Asana Advanced, Enterprise and Enterprise+. The legacy Asana app on Salesforce AppExchange is deprecated and unsupported, so do not install that.
 
 [Setup guide: Asana: Salesforce app ↗](https://asana.com/apps/salesforce)
 
@@ -35,15 +35,15 @@ Diagram: how Asana and Salesforce Sales Cloud connect, a native app. Drawn from 
 
 Steps follow [Asana help's setup guide ↗](https://help.asana.com/s/article/salesforce-in-asana-rules), read Dec 19, 2026.
 
-### What syncs between Asana and Salesforce Sales Cloud, and its limits
+### What syncs and where the limits apply
 
 Direction is Salesforce to Asana: record events create or update tasks, add comments or collaborators, and mapped fields stay updated when Salesforce changes. Field mapping is 1-to-1, and concatenated text-plus-variable values do not update. Supported variable types include string, textarea and picklist, date and datetime, currency, integer, long, percent and rich textarea; single- and multi-select custom fields are not supported in field syncing. Linking a Salesforce record to a task requires OAuth authorisation plus access to that record, data moves via the Salesforce API, and there is no Asana-to-Salesforce write-back in this integration.
 
 ### What it costs to connect Asana and Salesforce Sales Cloud
 
-This page models Asana Advanced with Salesforce Professional, a 10-seat total of $1,554.90/mo with no connector fee. Asana Advanced as the minimum is confirmed on Asana's app page; the Salesforce Professional assumption is not — Asana's pages name no minimum Salesforce edition, so treat the total as modelled, not verified as sufficient, until the Salesforce-side edition and API requirements are checked. Model your own team size in the [Asana + Salesforce Sales Cloud integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=salesforce&seats=10).
+This page models Asana Advanced with Salesforce Professional, a 10-seat total of $1,554.90/mo with no connector fee. Asana Advanced as the minimum is confirmed on Asana's app page; the Salesforce Professional assumption is not — Asana's pages name no minimum Salesforce edition, so treat the total as modelled, not verified as sufficient, until the Salesforce-side edition and API requirements are checked. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=salesforce&seats=10)
 
-Sources (checked Dec 19, 2026): [Asana: Salesforce app ↗](https://asana.com/apps/salesforce) · [Asana help: Salesforce in Asana Rules ↗](https://help.asana.com/s/article/salesforce-in-asana-rules)
+Sources and terms verified Dec 19, 2026: [Asana: Salesforce app ↗](https://asana.com/apps/salesforce) · [Asana help: Salesforce in Asana Rules ↗](https://help.asana.com/s/article/salesforce-in-asana-rules)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

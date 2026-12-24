@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Asana and Slack
 
-**Does Asana integrate with Slack?** Yes, Asana integrates with Slack natively through the Asana for Slack app, with no connector fee. From Slack you can turn messages into Asana tasks, create tasks with /asana commands, and act on tasks from notifications; from Asana, linked projects and rules post updates back into Slack channels. It is 2-way, but it is not a full sync: Slack conversations are not mirrored into Asana, only the messages you turn into tasks or comments.
+Yes, Asana integrates with Slack natively through the Asana for Slack app, with no connector fee. From Slack you can turn messages into Asana tasks, create tasks with /asana commands, and act on tasks from notifications; from Asana, linked projects and rules post updates back into Slack channels. It is 2-way, but it is not a full sync: Slack conversations are not mirrored into Asana, only the messages you turn into tasks or comments.
 
 [Setup guide: Asana help: Slack and Asana ↗](https://help.asana.com/s/article/slack-and-asana)
 
@@ -36,15 +36,15 @@ Diagram: how Asana and Slack connect, a native app. Drawn from the facts on this
 
 Steps follow [Asana help's setup guide ↗](https://help.asana.com/s/article/slack-and-asana), read Dec 19, 2026.
 
-### What syncs between Asana and Slack, and its limits
+### What syncs and where the limits apply
 
 Tasks created from Slack link back to the original conversation. Pasting an Asana task or project link into Slack unfurls into an actionable card, but non-members of a private project cannot edit through it, and channel members may see link previews of shared tasks. Personal notifications cover assignment, completion, due-date changes and comments, and are not sent while you are active in Asana. Rules can read Slack messages and thread replies to create or update tasks — that is how two-way comment sync is set up. Smart chat in Slack needs both a paid Asana plan and a paid Slack plan, so it is not part of a Slack Free setup. On Slack's Free plan, the app counts toward the 10 app installation limit.
 
 ### What it costs to connect Asana and Slack
 
-Asana's Personal plan includes integrations including Slack, but it is limited to 2 seats per project and team, and Asana rules — including Slack rule actions — start on the Starter plan. For a 10-seat team the minimum is therefore Asana Starter with Slack Free, a total of $134.90/mo with no connector fee. Model your own team size in the [Asana + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=slack&seats=10).
+Asana's Personal plan includes integrations including Slack, but it is limited to 2 seats per project and team, and Asana rules — including Slack rule actions — start on the Starter plan. For a 10-seat team the minimum is therefore Asana Starter with Slack Free, a total of $134.90/mo with no connector fee. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=slack&seats=10)
 
-Sources (checked Dec 19, 2026): [Asana help: Slack and Asana ↗](https://help.asana.com/s/article/slack-and-asana) · [Asana help: Personal plan details ↗](https://help.asana.com/s/article/asana-personal-plan-details) · [Asana help: Rules, integrations and widgets ↗](https://help.asana.com/s/article/rules-integrations-and-widgets) · [https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
+Sources and terms verified Dec 19, 2026: [Asana help: Slack and Asana ↗](https://help.asana.com/s/article/slack-and-asana) · [Asana help: Personal plan details ↗](https://help.asana.com/s/article/asana-personal-plan-details) · [Asana help: Rules, integrations and widgets ↗](https://help.asana.com/s/article/rules-integrations-and-widgets) · [https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

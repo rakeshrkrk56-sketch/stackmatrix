@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Pipedrive and Intercom
 
-**Does Pipedrive integrate with Intercom?** Yes. Intercom's own Pipedrive app lets you create a Pipedrive deal from a lead's or user's profile while you chat, view deal details in the Intercom inbox, and sync later conversations into Pipedrive. It is free on Pipedrive's Marketplace (price $0) and can be installed from either the Intercom App Store or the Pipedrive Marketplace. It is not a true two-way sync, though: writes go from Intercom to Pipedrive, and what comes back is display-only deal information in the inbox, not Pipedrive edits updating Intercom records or keeping the two tools' fields continuously matched in both directions.
+Yes. Intercom's own Pipedrive app lets you create a Pipedrive deal from a lead's or user's profile while you chat, view deal details in the Intercom inbox, and sync later conversations into Pipedrive. It is free on Pipedrive's Marketplace (price $0) and can be installed from either the Intercom App Store or the Pipedrive Marketplace. It is not a true two-way sync, though: writes go from Intercom to Pipedrive, and what comes back is display-only deal information in the inbox, not Pipedrive edits updating Intercom records or keeping the two tools' fields continuously matched in both directions.
 
 [Setup guide: Intercom help: Pipedrive app ↗](https://www.intercom.com/help/en/articles/2535853-pipedrive-app)
 
@@ -35,15 +35,15 @@ Diagram: how Pipedrive and Intercom connect, a native app. Drawn from the facts 
 
 Steps follow [Intercom help's setup guide ↗](https://www.intercom.com/help/en/articles/2535853-pipedrive-app), read Dec 20, 2026.
 
-### What syncs between Pipedrive and Intercom, and its limits
+### What syncs and where the limits apply
 
 Deal creation sends the lead's name and email only, always into the first stage of your default pipeline — there is no pipeline or stage picker and no deal value — and if the lead is not yet a Pipedrive person, one is created. Conversations sync only if the Intercom user exists in Pipedrive with a matching email, and only conversations after connection, with no backfill; a deal is not required for conversation sync. Hovering the lead's Pipedrive profile in the inbox shows the deal name, stage and status.
 
 ### What it costs to connect Pipedrive and Intercom
 
-This page models Pipedrive Lite ($140 for 10 seats) plus Intercom Essential ($290 for 10 seats): $430/mo, incremental $0, no middleware, and the app itself is $0. Billing basis conflicts with the page label: Lite $14/seat is an annual-billing rate (monthly billing $24/seat, which alone would add $100/mo), and Dec 2026 readings conflict on whether Intercom's $29/seat is monthly or annual-billing list, so $430 is an annual-billing-style modelled total, not a confirmed month-to-month price. Model your own team size in the [Pipedrive + Intercom integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=intercom&seats=10).
+Ten Pipedrive Lite seats at the annual rate ($140 per month) plus ten monthly Essential seats ($290) come to $430. There is no separate connector fee in this example. Intercom Essential: new customers see $29 per seat monthly or $19 with annual billing. The comparison rates are $39 and $29 respectively. Check your renewal quote; Fin usage is extra. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=intercom&seats=10)
 
-Sources (checked Dec 20, 2026): [Intercom help: Pipedrive app ↗](https://www.intercom.com/help/en/articles/2535853-pipedrive-app) · [Pipedrive Marketplace: Intercom ↗](https://www.pipedrive.com/marketplace/app/intercom/dc268663d92c527d) · [Pipedrive pricing ↗](https://www.pipedrive.com/pricing)
+Sources and terms verified Dec 24, 2026; setup guide read again for the steps on Dec 20, 2026: [Intercom help: Pipedrive app ↗](https://www.intercom.com/help/en/articles/2535853-pipedrive-app) · [Pipedrive Marketplace: Intercom ↗](https://www.pipedrive.com/marketplace/app/intercom/dc268663d92c527d) · [Pipedrive pricing ↗](https://www.pipedrive.com/pricing) · [Intercom: new customer pricing ↗](https://www.intercom.com/pricing)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Asana and Notion
 
-**Does Asana integrate with Notion?** Yes, but in two distinct ways, and neither matches a simple "sync". Pasting an Asana link into Notion gives a live link preview of the task that updates as Asana changes. A real database sync of Asana projects and tasks now runs through Notion Workers, one-way from Asana into Notion, on Notion's Business and Enterprise plans — the older built-in synced database stopped updating on 30 October 2026. Nothing you edit in Notion is written back to Asana.
+Yes, but in two distinct ways, and neither matches a simple "sync". Pasting an Asana link into Notion gives a live link preview of the task that updates as Asana changes. A real database sync of Asana projects and tasks now runs through Notion Workers, one-way from Asana into Notion, on Notion's Business and Enterprise plans — the older built-in synced database stopped updating on 30 October 2026. Nothing you edit in Notion is written back to Asana.
 
 [Setup guide: Notion: Connect Asana to Notion ↗](https://www.notion.com/en-gb/help/connect-asana)
 
@@ -37,15 +37,15 @@ Diagram: how Asana and Notion connect, a native app. Drawn from the facts on thi
 
 Steps follow [Notion's setup guide ↗](https://www.notion.com/en-gb/help/connect-asana), read Dec 19, 2026.
 
-### What syncs between Asana and Notion, and its limits
+### What syncs and where the limits apply
 
 The Worker sync creates two related databases: Projects (names, completion and archive status, owners, teams, dates, notes, Asana links) and Tasks (names, completion, assignees, project relations, sections, dates, notes, task types, Asana links). It runs hourly by default; schedules from every 5 minutes to every 7 days, or manual-only, can be requested. Notes are limited to 2,000 characters, and the guide does not include comments, attachments or arbitrary Asana custom fields. Each refresh replaces what is in the database, so removing a project from the configuration can remove its page and tasks, including Notion-only information on them. Notion permissions, not Asana project permissions, control who sees the imported records.
 
 ### What it costs to connect Asana and Notion
 
-Database sync now sits on Notion Business or Enterprise, not Plus: the legacy synced databases stopped updating on October 30, 2026, and the replacement Notion Workers sync needs Business or Enterprise. With Asana Starter the 10-seat total is $374.90/mo. Workers are free during beta on Business and Enterprise; afterwards they consume Notion credits (typical rate $0.0023 per run, so an hourly sync is roughly $1.66/mo), which is not included in the total. Model your own team size in the [Asana + Notion integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=notion&seats=10).
+Database sync now sits on Notion Business or Enterprise, not Plus: the legacy synced databases stopped updating on October 30, 2026, and the replacement Notion Workers sync needs Business or Enterprise. With Asana Starter the 10-seat total is $374.90/mo. Workers are free during beta on Business and Enterprise; afterwards they consume Notion credits (typical rate $0.0023 per run, so an hourly sync is roughly $1.66/mo), which is not included in the total. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=notion&seats=10)
 
-Sources (checked Dec 19, 2026): [Notion: Connect Asana to Notion ↗](https://www.notion.com/en-gb/help/connect-asana) · [Notion: Synced databases (legacy) ↗](https://www.notion.com/help/synced-databases-legacy) · [Notion: Link previews ↗](https://www.notion.com/en-gb/help/link-previews) · [Notion: Pricing for Workers ↗](https://www.notion.com/en-gb/help/understand-pricing-for-workers)
+Sources and terms verified Dec 19, 2026: [Notion: Connect Asana to Notion ↗](https://www.notion.com/en-gb/help/connect-asana) · [Notion: Synced databases (legacy) ↗](https://www.notion.com/help/synced-databases-legacy) · [Notion: Link previews ↗](https://www.notion.com/en-gb/help/link-previews) · [Notion: Pricing for Workers ↗](https://www.notion.com/en-gb/help/understand-pricing-for-workers)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

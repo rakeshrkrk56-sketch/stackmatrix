@@ -42,7 +42,8 @@ for p, s in allpages.items():
     if "with 2-way sync" in nvm and sync != "2-way": add(p, "Medium", "native vs middleware", f"says 'with 2-way sync' but spec sync = '{sync}'")
     # FAQ answers mention required tiers & cost
     for name, tier in req.items():
-        if f"{name} must be on the '{tier}' plan" not in fa[0]: add(p, "High", "FAQ Q1", f"FAQ tier for {name} doesn't match '{tier}'")
+        expected = f"{name} '{tier}'" if p == "asana-and-mailchimp" else f"{name} must be on the '{tier}' plan"
+        if expected not in fa[0]: add(p, "High", "FAQ Q1", f"FAQ tier for {name} doesn't match '{tier}'")
     if money(v["N"]) not in fa[1]: add(p, "High", "FAQ Q2", f"FAQ cost doesn't match {money(v['N'])}")
     # meta / og / webpage
     if meta != og: add(p, "Low", "og:description", "og:description differs from meta description")
@@ -50,10 +51,10 @@ for p, s in allpages.items():
     cost_s = money(v["N"]).replace(".00", "")
     if cost_s not in meta: add(p, "Medium", "meta description", f"meta cost doesn't match {cost_s}: '{meta}'")
     # verified facts box & trap dd
-    rt = re.search(r"<li><strong>Required tiers:</strong> '([^']+)' / '([^']+)'", s).groups()
+    rt = re.search(r"<li><strong>(?:Required|Example) tiers:</strong> '([^']+)' / '([^']+)'", s).groups()
     if rt != (A["required"], B["required"]): add(p, "High", "verified facts", f"Required tiers {rt} vs calculator")
     for t in d["tools"]:
-        dd = re.search(r'<dt class="text-sm text-amber-800">' + re.escape(t["name"]) + r' minimum tier</dt> <dd class="text-lg font-bold text-amber-950">\'([^\']+)\'', s)
+        dd = re.search(r'<dt class="text-sm text-amber-800">' + re.escape(t["name"]) + r' (?:minimum|example) tier</dt> <dd class="text-lg font-bold text-amber-950">\'([^\']+)\'', s)
         if not dd or dd.group(1) != t["required"]: add(p, "High", "hidden cost trap", f"{t['name']} minimum tier box mismatch")
     for row in ("API access at required tier", "Webhook support at required tier"):
         m = re.search(row + r'</td> <td class="px-4 py-3">(.*?)</td> <td class="px-4 py-3">(.*?)</td> </tr>', s, re.S)

@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Intercom and Stripe
 
-**Does Intercom integrate with Stripe?** Yes — Intercom's own Stripe app puts billing data inside the inbox: agents see a customer's Stripe details, active subscriptions and three most recent payments next to the conversation, and Stripe attributes such as subscription plan, account balance and delinquency are imported onto Intercom users as custom data for segmentation. Fin AI Agent can also access that Stripe data. It is mostly a Stripe-to-Intercom flow with a few write-backs — you can create or look up Stripe customers from Intercom — rather than a full two-way sync of both systems.
+Yes — Intercom's own Stripe app puts billing data inside the inbox: agents see a customer's Stripe details, active subscriptions and three most recent payments next to the conversation, and Stripe attributes such as subscription plan, account balance and delinquency are imported onto Intercom users as custom data for segmentation. Fin AI Agent can also access that Stripe data. It is mostly a Stripe-to-Intercom flow with a few write-backs — you can create or look up Stripe customers from Intercom — rather than a full two-way sync of both systems.
 
 [Setup guide: Intercom help: Stripe app ↗](https://www.intercom.com/help/en/articles/1829591-stripe-app)
 
@@ -35,15 +35,15 @@ Diagram: how Intercom and Stripe connect, a native app. Drawn from the facts on 
 
 Steps follow [Intercom help's setup guide ↗](https://www.intercom.com/help/en/articles/1829591-stripe-app), read Dec 21, 2026.
 
-### What syncs between Intercom and Stripe, and its limits
+### What syncs and where the limits apply
 
 Stripe customer data is imported into Intercom and kept in sync as it changes; Stripe's marketplace listing says key details like subscription status, card expiry, delinquency and balance are stored as custom attributes, with invoice and subscription events syncing instantly. The inbox view shows the three most recent payments, not full payment history.
 
 ### What it costs to connect Intercom and Stripe
 
-This page models Intercom Essential at $290/mo for 10 seats plus Stripe Standard at $0: $290/mo in total, $0 incremental, with no connector fee modelled. Treat that as modelled, not settled: Intercom's own pages disagree on whether $29 a seat is the annual or monthly Essential price — its pricing FAQs give $39 a seat billed monthly, which would make the total $390/mo — and the 'Paid app' label above is unresolved. Fin outcomes at $0.99 each and Stripe transaction fees sit outside this total either way. Model your own team size in the [Intercom + Stripe integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=intercom&b=stripe&seats=10).
+The $290 example covers ten Intercom seats. Stripe charges by transaction, so a $0 subscription line does not mean free payment processing. Intercom Essential: new customers see $29 per seat monthly or $19 with annual billing. The comparison rates are $39 and $29 respectively. Check your renewal quote; Fin usage is extra. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=intercom&b=stripe&seats=10)
 
-Sources (checked Dec 21, 2026): [Intercom help: Stripe app ↗](https://www.intercom.com/help/en/articles/1829591-stripe-app) · [Stripe Marketplace: Intercom ↗](https://marketplace.stripe.com/apps/intercom)
+Sources and terms verified Dec 24, 2026; setup guide read again for the steps on Dec 21, 2026: [Intercom help: Stripe app ↗](https://www.intercom.com/help/en/articles/1829591-stripe-app) · [Stripe Marketplace: Intercom ↗](https://marketplace.stripe.com/apps/intercom) · [Intercom: new customer pricing ↗](https://www.intercom.com/pricing)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

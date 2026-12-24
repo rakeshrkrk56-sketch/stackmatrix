@@ -45,7 +45,8 @@ header a span{font-family:var(--font-display);font-weight:700;font-size:1.4rem}
 .scm-nav a{display:inline-block;padding:12px 2px;min-width:44px;text-align:center}
 .scm-nav a:hover{text-decoration:underline;text-underline-offset:.3em}
 @media (min-width:640px){.scm-nav{gap:18px}}
-@media (max-width:479px){header .justify-between:has(.scm-nav){flex-wrap:wrap}.scm-nav{width:100%;justify-content:space-between}}
+@media (max-width:390px){.scm-cta{padding:12px 10px}.scm-jump{max-width:100%;min-width:0}}
+@media (max-width:589px){header .justify-between:has(.scm-nav){flex-wrap:wrap}.scm-nav{width:100%;justify-content:space-between;gap:0;font-size:.84rem}}
 .scm-nav .scm-wide{display:none}
 .scm-sep{display:none}
 @media (min-width:640px){.scm-nav .scm-wide,.scm-sep{display:inline}.scm-nav .scm-narrow{display:none}}
@@ -62,7 +63,7 @@ header a span{font-family:var(--font-display);font-weight:700;font-size:1.4rem}
 output{display:block}
 .scm-steps{margin-top:.5rem;padding-left:1.5rem;list-style:decimal}
 .scm-steps li{margin-top:.5rem;line-height:1.625;color:var(--color-slate-700)}
-.scm-cta{display:inline-block;border-radius:4px;background:var(--ink);color:#fff;font-weight:700;font-size:.95rem;padding:12px 18px;text-decoration:none}
+.scm-cta{display:inline-block;max-width:100%;overflow-wrap:anywhere;border-radius:4px;background:var(--ink);color:#fff;font-weight:700;font-size:.95rem;padding:12px 18px;text-decoration:none}
 .scm-cta:hover{background:#0d1730}
 .scm-fig{display:block;width:100%;max-width:560px;height:auto;border-radius:4px;border:1px solid var(--rule)}
 .scm-chart{display:block;width:100%;max-width:480px;height:auto;font-family:inherit}
@@ -131,7 +132,7 @@ PRELOAD = ('<link rel="preload" href="/fonts/barlow-400.woff2" as="font" type="f
            '<link rel="preload" href="/fonts/barlow-semi-condensed-600.woff2" as="font" type="font/woff2" crossorigin>')
 OLD_NAV = '<nav class="flex items-center gap-4 text-sm font-medium text-slate-600"> <a href="/" class="hover:text-indigo-600">All pairs</a> </nav>'
 NEW_NAV = ('<nav class="scm-nav" aria-label="Main"> <a href="/#tools" class="scm-wide">Integrations by tool</a> <a href="/#tools" class="scm-narrow">Tools</a> '
-           '<a href="/#pairs" class="scm-wide">All pairs</a> <a href="/#pairs" class="scm-narrow">Pairs</a> <a href="/integration-tax-2026/">Research</a> <a href="/about/">About</a> </nav>')
+           '<a href="/#pairs" class="scm-wide">All pairs</a> <a href="/#pairs" class="scm-narrow">Pairs</a> <a href="/integration-cost-calculator/">Calculator</a> <a href="/integration-tax-2026/">Research</a> <a href="/about/">About</a> </nav>')
 SEP_OLD = '<span class="text-slate-300" aria-hidden="true">|</span>'
 SEP_NEW = '<span class="text-slate-300 scm-sep" aria-hidden="true">|</span>'
 

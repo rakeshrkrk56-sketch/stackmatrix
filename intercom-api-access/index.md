@@ -17,7 +17,7 @@ Which Intercom plans include API access and webhooks?
 
 | Plan | Price | API access | API limit | Webhooks | Webhook automation action |
 | --- | --- | --- | --- | --- | --- |
-| Essential | $29/seat/mo ($29 billed annually) | Yes Paid workspaces | Not published per plan | Yes | — |
+| Essential | $29/seat/mo ($19 billed annually) | Yes Paid workspaces | Not published per plan | Yes | — |
 | Advanced | $99/seat/mo ($85 billed annually) | Yes Paid workspaces | Not published per plan | Yes | — |
 
 Prices are monthly-billing list prices from this site's calculators.

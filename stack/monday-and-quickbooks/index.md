@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Monday.com and QuickBooks Online
 
-**Does Monday.com integrate with QuickBooks Online?** There are two routes. Via Make, the route costed on this page, you build a trigger-to-action scenario, for example a monday.com item event creating a QuickBooks customer, invoice or bill, on monday.com Standard plus QuickBooks Simple Start plus a Make plan. But monday.com also has its own native QuickBooks integration, gated to the Ultimate plan, which sends customers from monday.com to QuickBooks and brings invoices and products and services back into monday.com.
+There are two routes. Via Make, the route costed on this page, you build a trigger-to-action scenario, for example a monday.com item event creating a QuickBooks customer, invoice or bill, on monday.com Standard plus QuickBooks Simple Start plus a Make plan. But monday.com also has its own native QuickBooks integration, gated to the Ultimate plan, which sends customers from monday.com to QuickBooks and brings invoices and products and services back into monday.com.
 
 [Setup guide: monday.com: QuickBooks Integration ↗](https://support.monday.com/hc/en-us/articles/25274611229330-QuickBooks-Integration)
 
@@ -37,15 +37,15 @@ Diagram: how Monday.com and QuickBooks Online connect, through Make Core, shown 
 
 Steps follow [monday.com's setup guide ↗](https://support.monday.com/hc/en-us/articles/25274611229330-QuickBooks-Integration), read Dec 19, 2026.
 
-### What syncs between Monday.com and QuickBooks Online, and its limits
+### What syncs and where the limits apply
 
 Native sync is split-direction, not full two-way: monday.com to QuickBooks carries Customer fields only (display name required; title, bill-to email, phone, company, open balance, billing address, city, postal code and country/state optional), while QuickBooks to monday.com carries Invoice fields (balance, currency, customer, discount, document number, shareable link, private note, total and tax) and Product/Service fields (description, name, price, quantity on hand, SKU and type). Supported monday.com column types outbound are text, date, email, numbers, status, long text and item ID; formula, phone, connect boards, link, files, dropdown, location, tags and timeline columns are not supported. Make scenarios can do things the native route cannot, such as creating invoices from board items, but only what you explicitly build, one trigger-to-action flow at a time.
 
 ### What it costs to connect Monday.com and QuickBooks Online
 
-This page models the Make route: monday.com Standard plus QuickBooks Simple Start plus Make at $10.59/mo, a 10-seat total of $188.59/mo including the connector fee. The alternative is monday.com's native QuickBooks integration on the Ultimate plan, with no Make fee; that route is not the one priced here, so compare the Ultimate upgrade against the Standard-plus-Make total before choosing. Make's page did not verify the $10.59 tier's credit allowance or the plan eligibility of the two apps, so treat the Make fee as the modelled connector cost. Model your own team size in the [Monday.com + QuickBooks Online integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=monday&b=quickbooks&seats=10).
+This page models the Make route: monday.com Standard plus QuickBooks Simple Start plus Make at $10.59/mo, a 10-seat total of $188.59/mo including the connector fee. The alternative is monday.com's native QuickBooks integration on the Ultimate plan, with no Make fee; that route is not the one priced here, so compare the Ultimate upgrade against the Standard-plus-Make total before choosing. Make's page did not verify the $10.59 tier's credit allowance or the plan eligibility of the two apps, so treat the Make fee as the modelled connector cost. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=monday&b=quickbooks&seats=10)
 
-Sources (checked Dec 19, 2026): [monday.com: QuickBooks Integration ↗](https://support.monday.com/hc/en-us/articles/25274611229330-QuickBooks-Integration) · [Make: QuickBooks and monday.com integrations ↗](https://www.make.com/integrations/quickbooks/monday)
+Sources and terms verified Dec 19, 2026: [monday.com: QuickBooks Integration ↗](https://support.monday.com/hc/en-us/articles/25274611229330-QuickBooks-Integration) · [Make: QuickBooks and monday.com integrations ↗](https://www.make.com/integrations/quickbooks/monday)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

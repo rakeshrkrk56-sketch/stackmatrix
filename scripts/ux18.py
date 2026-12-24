@@ -129,7 +129,7 @@ def guide_figures():
 def main():
     n = guide_figures()
     for f in sorted(set(glob.glob("*/index.html") + glob.glob("stack/*/index.html"))):
-        if f in SKIP or f.startswith(("site/", "scripts/", "go/")): continue
+        if f == "integration-cost-calculator/index.html" or f in SKIP or f.startswith(("site/", "scripts/", "go/")): continue
         s0 = open(f, encoding="utf-8").read()
         if "<main" not in s0: continue
         s = ANCHOR_RE.sub("", NAV_RE.sub("", s0))

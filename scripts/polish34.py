@@ -38,7 +38,7 @@ for pair in COPY34:
 f = "data/integration-pairs.json"; s0 = open(f, encoding="utf-8").read(); D = json.loads(s0)
 ic = D["tools"]["intercom"]["plans"]["Essential"]
 ic["monthly_per_seat_usd"] = 29
-if "annual_per_seat_usd" in ic: ic["annual_per_seat_usd"] = 19
+ic["annual_billing_per_seat_usd_per_month"] = 19
 for p in D["pairs"]:
     pair = p["pair"]
     if pair not in COPY34:

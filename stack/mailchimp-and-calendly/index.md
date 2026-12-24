@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Mailchimp and Calendly
 
-**Does Mailchimp integrate with Calendly?** Yes — Calendly and Mailchimp connect natively, with no Zapier or Make in the middle and no connector fee. When someone books, Calendly adds the invitee to a Mailchimp audience you choose, applies tags if you set them, and posts booked, canceled and rescheduled events to the contact's Mailchimp activity feed. The catch is the plan gate on the Calendly side: you need a paid Calendly account with admin access, while Mailchimp can be free or paid, with manager-level access or higher. Data flows one way, from Calendly into Mailchimp.
+Yes — Calendly and Mailchimp connect natively, with no Zapier or Make in the middle and no connector fee. When someone books, Calendly adds the invitee to a Mailchimp audience you choose, applies tags if you set them, and posts booked, canceled and rescheduled events to the contact's Mailchimp activity feed. The catch is the plan gate on the Calendly side: you need a paid Calendly account with admin access, while Mailchimp can be free or paid, with manager-level access or higher. Data flows one way, from Calendly into Mailchimp.
 
 [Setup guide: Calendly help: Calendly + Mailchimp ↗](https://calendly.com/help/calendly-mailchimp)
 
@@ -36,15 +36,15 @@ Diagram: how Mailchimp and Calendly connect, a native app. Drawn from the facts 
 
 Steps follow [Calendly help's setup guide ↗](https://calendly.com/help/calendly-mailchimp), read Dec 21, 2026.
 
-### What syncs between Mailchimp and Calendly, and its limits
+### What syncs and where the limits apply
 
 Each rule covers one event type and one audience: invitees who book that event join that audience with your tags, and Calendly sends three activity-feed events — Booked-calendly-meeting, Canceled-calendly-meeting and Rescheduled-calendly-meeting — which you can use for behavioral targeting, campaign segments or triggering an automated email. Nothing flows back into Calendly, and bookings for event types without a rule do not reach Mailchimp.
 
 ### What it costs to connect Mailchimp and Calendly
 
-This page models Mailchimp Free at $0 plus Calendly Standard at $120/mo for 10 seats ($12 a seat billed monthly, $10 billed annually): $120/mo in total, and because the integration needs a paid Calendly plan, that $120 is also the incremental cost over Calendly Free. Annual billing drops the modelled total to $100/mo. Model your own team size in the [Mailchimp + Calendly integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=mailchimp&b=calendly&seats=10).
+This page models Mailchimp Free at $0 plus Calendly Standard at $120/mo for 10 seats ($12 a seat billed monthly, $10 billed annually): $120/mo in total, and because the integration needs a paid Calendly plan, that $120 is also the incremental cost over Calendly Free. Annual billing drops the modelled total to $100/mo. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=mailchimp&b=calendly&seats=10)
 
-Sources (checked Dec 21, 2026): [Calendly help: Calendly + Mailchimp ↗](https://calendly.com/help/calendly-mailchimp) · [Mailchimp: Calendly integration ↗](https://mailchimp.com/integrations/calendly-new/)
+Sources and terms verified Dec 21, 2026: [Calendly help: Calendly + Mailchimp ↗](https://calendly.com/help/calendly-mailchimp) · [Mailchimp: Calendly integration ↗](https://mailchimp.com/integrations/calendly-new/)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

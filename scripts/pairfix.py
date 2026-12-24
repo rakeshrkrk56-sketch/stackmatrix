@@ -7,6 +7,7 @@ Usage (run from repo root):
 import re, json, glob, html, sys, os
 sys.path.insert(0, os.path.dirname(__file__))
 from model import compute, render_tco, render_nvm, money, cheapest_api, cheapest_mw, mw_raised, tiers, cost as tier_cost, MAKE_MONTHLY, svg_bars, svg_flow
+import pairdata40 as review
 from pairdata import PAIRS, COPY
 from pairdata2 import PAIRS2, COPY2
 PAIRS.update(PAIRS2); COPY.update(COPY2)
@@ -157,6 +158,7 @@ MODIFIED.update({_p: DATE36 for _p in COPY36})
 from pairdata37 import COPY37, PAIRS37, DATE37   # 2026-12-22: how-to-connect final batch (10 pages, 90/90) + disclosure repairs
 PAIRS.update(PAIRS37); COPY.update(COPY37)
 MODIFIED.update({_p: DATE37 for _p in COPY37})
+review.revise(PAIRS, COPY, MODIFIED)
 TOOL_TIERS.update(TOOL_TIERS34)
 MW7.pop("pipedrive-and-calendly", None)   # native Outfunnel sync now; no Make fee
 MW7.update(MW34)
@@ -215,7 +217,6 @@ def build_facts():
     if ("xero", "Growing") in facts: facts.setdefault(("xero", "Established"), facts[("xero", "Growing")])
     return facts
 
-CONNECTOR = {10.59: "Make Core", 29.99: "Zapier Professional", 15: "Data Mapper for Mailchimp", 25: "Beaufort 12", 26: "Cloudify Starter"}
 def m0(x): return money(x).replace(".00", "")
 
 def upgrades(d):
@@ -233,10 +234,12 @@ def trap_label(v):
 def trap_text(v, d):
     """The trap box's own sentence: the specific extra cost, instead of repeating the lede."""
     A, B = v["na"], v["nb"]
+    if A == "Asana" and B == "Mailchimp":
+        return "The extra $42.99 covers Mailchimp Essentials and Zapier Professional in this example. Neither is a universal requirement. Check subscriber count, action count and whether your Zap needs more than two steps."
     ups = upgrades(d)
     upt = "; ".join(f"{n} needs '{req}', {m0(x)}/mo more than '{ch}', its cheapest plan with API access" for n, req, ch, x in ups)
     if not v["native"]:
-        conn = CONNECTOR.get(v["mw"], "a connector")
+        conn = d["middlewareLabel"]
         out = f"The hidden cost here is the connector: there's no native {A} + {B} app, so you pay for {conn} ({m0(v['mw'])}/mo) on top of both tools."
         if ups: out += f" On top of that, {upt}."
     elif ups:
@@ -268,10 +271,10 @@ def nvm_table(v, d, sync="2-way"):
         rows.append((f"Make Core on {mw_plans(d, True)}", chp + " + Make", money(v["MP"]), "1-way per scenario"))
         rows.append((f"Zapier Professional on {mw_plans(d, True)}", chp + " + Zapier", money(v["MP"] - MAKE_MONTHLY + 29.99), "1-way per Zap"))
     else:
-        conn = CONNECTOR.get(v["mw"], "Connector")
+        conn = d["middlewareLabel"]
         alt, altfee = ("Zapier Professional", 29.99) if v["mw"] != 29.99 else ("Make Core", MAKE_MONTHLY)
         plans = f"{html.escape(A)} &#39;{v['ta']}&#39; + {html.escape(B)} &#39;{v['tb']}&#39;"
-        rows.append((f"{conn} (modeled here)", plans, money(v["N"]), "1-way per automation"))
+        rows.append((f"{conn} (modeled here)", plans, money(v["N"]), sync if sync=="2-way" else "1-way per automation"))
         rows.append((f"{alt} instead", plans, money(v["N"] - v["mw"] + altfee), "1-way per automation"))
     body = "".join(f'<tr class="border-t border-slate-100"> <td class="px-4 py-3 font-medium">{r[0]}</td> {TD_}{r[1]}</td> {TD_}{r[2]}</td> {TD_}{r[3]}</td> </tr>' for r in rows)
     cols = ["#16223f", "#0e7490", "#b45309"]   # native (ink), Make, Zapier
@@ -292,7 +295,7 @@ def meta_desc(v, d=None):
     up = m0(v["UP"])
     for nA, nB in ((A, B), (SHORT.get(A, A), SHORT.get(B, B))):
         if not v["native"]:
-            fact = f"no native app, so the {CONNECTOR.get(v['mw'], 'connector')} fee is the extra cost."
+            fact = f"no native app, so the {d['middlewareLabel']} fee is the extra cost."
             opts = [f"{nA} + {nB} runs via middleware (+{mw}/mo) on {nA} {ta} and {nB} {tb}: {cost}/mo for 10 seats; {fact}",
                     f"{nA} + {nB} runs via middleware (+{mw}/mo) on {nA} {ta} and {nB} {tb}: {cost}/mo for 10 seats."]
         elif v["UP"] > 0.004:
@@ -317,6 +320,11 @@ def meta_desc_top(v):
 
 def faq_answers(v, d):
     A, B, ta, tb = v["na"], v["nb"], v["ta"], v["tb"]
+    if A == "Asana" and B == "Mailchimp":
+        return (f"The example uses {A} '{ta}' and {B} '{tb}'. Zapier also accepts free accounts. Asana Personal supports two people; Mailchimp Free supports one user and 250 contacts.",
+                f"For ten Asana users the paid example costs {money(v['N'])} a month. A smaller workflow can cost less.",
+                "A two-step Zap on the Free plan can handle up to 100 tasks per month, subject to app and action eligibility. Professional starts at $29.99 billed monthly.",
+                "Do I have to pay for Zapier?")
     ups = upgrades(d)
     why = (" " + " ".join(f"{n}'s cheapest plan with API access is '{ch}', so '{req}' is a {m0(x)}/mo upgrade at 10 seats." for n, req, ch, x in ups)) if ups else f" Those are each tool's cheapest plan with API access ({A} '{ta}' at {m0(v['ca'])}/mo and {B} '{tb}' at {m0(v['cb'])}/mo for 10 seats), so the integration doesn't force an upgrade."
     q3 = f"Is the {A} + {B} integration native, and would Make or Zapier be cheaper?" if v["native"] else f"Why does {A} + {B} need middleware, and what does it cost?"
@@ -326,7 +334,7 @@ def faq_answers(v, d):
         return (f"To unlock the native integration, {A} must be on the '{ta}' plan or higher and {B} must be on the '{tb}' plan or higher." + why,
                 f"At 10 seats with the required tiers ({A} '{ta}' + {B} '{tb}'), the stack costs {money(v['N'])} per month.",
                 f"The {A} + {B} connection is native — no third-party middleware subscription is required." + alt, q3)
-    conn = CONNECTOR.get(v["mw"], "a connector")
+    conn = d["middlewareLabel"]
     return (f"To unlock the integration, {A} must be on the '{ta}' plan or higher and {B} must be on the '{tb}' plan or higher." + why,
             f"At 10 seats with the required tiers ({A} '{ta}' + {B} '{tb}' + {money(v['mw'])}/month middleware), the stack costs {money(v['N'])} per month.",
             f"The {A} + {B} connection runs through middleware: neither vendor offers a native app for this pair, so this page models {conn} at {money(v['mw'])} per month on top of both tools. Sync is one-way (a trigger in one tool runs an action in the other).", q3)
@@ -384,7 +392,7 @@ def flow_figure(v, d, pair, sync):
         svg = svg_flow(box[top], box[bot], label, flows=rows, link=link)
         how = "a native app"
     else:
-        via = VIA20[pair]; conn = CONNECTOR.get(d["middleware"], "Middleware"); fee = f"{money(d['middleware'])}/mo"
+        via = VIA20[pair]; conn = d["middlewareLabel"]; fee = f"{money(d['middleware'])}/mo"
         mid = (conn, f"connector · {fee} · runs the automation")
         if via and via[-1] == "sync":   # a sync app in the middle: no trigger/action wording
             top = via[0]; assert top in box, (pair, via); bot = B["slug"] if top == A["slug"] else A["slug"]; check(top, bot)
@@ -443,6 +451,13 @@ def render_page(s, pair, d, summary, sync, facts, date_modified=None, copy=None,
     else:
         title = next(t for t in (f"{a_} + {b_} Integration Cost (2026): Plans & Setup", f"{a_} + {b_} Integration Cost (2026)") if len(t) <= 60)
         h1 = f"{A} + {B} Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees"
+    if pair in review.NOTES:
+        h1 = {review.XERO: "Pipedrive to Xero: what it costs to create invoices",
+              review.SALES: "Salesforce and Mailchimp: setup and Beaufort 12 fees",
+              review.ASANA: "Asana and Mailchimp: free vs paid Zapier workflows",
+              review.CAL: "Pipedrive and Calendly: booking sync and plan costs",
+              review.STRIPE: "Stripe and Mailchimp: customer sync vs purchase history"}[pair]
+        title = h1
     s = sub1(r"(<title>).*?(</title>)", lambda m: m.group(1) + html.escape(title, quote=False) + m.group(2), s, what="title")
     s = sub1(r'(<meta property="og:title" content=")[^"]*(")', lambda m: m.group(1) + html.escape(title, quote=True) + m.group(2), s, what="og:title")
     s = sub1(r'(<h1 class="text-3xl font-bold tracking-tight sm:text-4xl">).*?(</h1>)', lambda m: m.group(1) + html.escape(h1, quote=False) + m.group(2), s, what="h1")
@@ -465,13 +480,17 @@ def render_page(s, pair, d, summary, sync, facts, date_modified=None, copy=None,
     s = sub1(r'(aria-label="Default 10-seat TCO summary">.*?<p class="mt-2 text-sm leading-relaxed text-indigo-950">).*?(</p> </aside>)', lambda m: m.group(1) + render_tco(v, tco_b, *(["the cheapest tiers it can use, with " + " and ".join(f"{n} on \'{p}\'" for n, p, _ in mw_raised(d))] if mw_raised(d) else [])) + sf_addon_note(v, d) + m.group(2), s, what="tco")
     s = sub1(r'(aria-label="Native versus middleware"> <h2 class="text-xl font-bold">.*?</h2>).*?(</section>)', lambda m: m.group(1) + render_nvm(v, nvm_b, sync2) + nvm_table(v, d, sync) + pair_figure(v, d, pair) + m.group(2), s, what="nvm")
     # verified facts
-    s = sub1(r"(<li><strong>Required tiers:</strong> ).*?( — the minimum plans)", lambda m: m.group(1) + f"'{ta}' / '{tb}'" + m.group(2), s, what="facts")
+    s = sub1(r"(<li><strong>(?:Required|Example) tiers:</strong> ).*?( — (?:the minimum plans|a paid example))", lambda m: m.group(1) + f"'{ta}' / '{tb}'" + m.group(2), s, what="facts")
     s = sub1(r"(<li><strong>Native app availability:</strong>).*?(</li>)", lambda m: m.group(1) + (" Native app available in vendor marketplace." if v["native"] else " No native app — connected via middleware.") + m.group(2), s, what="avail")
     # hidden cost trap
     req = f"Requires {A} on the &#39;{ta}&#39; plan or higher — Requires {B} on the &#39;{tb}&#39; plan or higher" + ("." if v["native"] else f" — Plus {money(v['mw'])}/month middleware on top of both tools.")
+    if pair == review.ASANA:
+        req = "Example only: Asana Starter, Mailchimp Essentials and Zapier Professional."
+        s = s.replace('Required tiers:</strong>', 'Example tiers:</strong>').replace('the minimum plans this integration needs.', 'a paid example, not a minimum.').replace(' minimum tier</dt>', ' example tier</dt>')
+        s = s.replace('Minimum plan on each tool that this integration needs.', 'Use the paid workflow in this example.').replace('Include required integration tier','Include paid example tiers')
     s = sub1(r'(aria-label="Hidden Cost Trap">.*?<p class="mt-3 font-medium text-amber-950">).*?(</p>)', lambda m: m.group(1) + req + m.group(2), s, what="requires")
     for name, tier in ((A, ta), (B, tb)):
-        s = sub1(r'(<dt class="text-sm text-amber-800">' + re.escape(name) + r' minimum tier</dt> <dd class="text-lg font-bold text-amber-950">).*?(</dd>)', lambda m, tier=tier: m.group(1) + f"'{tier}'" + m.group(2), s, what="dd " + name)
+        s = sub1(r'(<dt class="text-sm text-amber-800">' + re.escape(name) + r' (?:minimum|example) tier</dt> <dd class="text-lg font-bold text-amber-950">).*?(</dd>)', lambda m, tier=tier: m.group(1) + f"'{tier}'" + m.group(2), s, what="dd " + name)
     s = sub1(r'(<dt class="text-sm text-amber-800">Middleware fee</dt> <dd class="text-lg font-bold text-amber-950">).*?(</dd>)', lambda m: m.group(1) + (" None " if v["native"] else f" {money(v['mw'])}/mo ") + m.group(2), s, what="fee")
     s = sub1(r'(aria-label="Hidden Cost Trap"> <h2 class="flex items-center gap-2 text-xl font-bold text-amber-900"> <span[^>]*>!</span>\n)[^<\n]*(\n</h2>)', lambda m: m.group(1) + trap_label(v) + m.group(2), s, what="trap label")
     s = sub1(r'(<p class="mt-4 text-sm leading-relaxed text-amber-900">).*?(<section class="mt-10" aria-label="Specification matrix">)', lambda m: m.group(1) + esc(trap_text(v, d)) + trap_tail(v, pair, cta) + m.group(2), s, what="trap tail")
@@ -501,6 +520,9 @@ def render_page(s, pair, d, summary, sync, facts, date_modified=None, copy=None,
     if q4q:
         h, q, mid, old, post = blocks[3]
         s = s.replace(h + q + mid + old + post, h + esc(q4q) + mid + esc(q4) + post, 1)
+    md = html.escape(meta_desc_top(v) if setup_led(v, copy) else meta_desc(v, d), quote=True)
+    if pair in review.NOTES:
+        md = html.escape(f"{h1}. Ten-seat example: {m0(v['N'])}/month. See the plan limits, setup steps and connector fee before you buy.", quote=True)
     def faqfix(m):
         o = json.loads(m.group(1))
         if o.get("@type") == "FAQPage":
@@ -509,12 +531,11 @@ def render_page(s, pair, d, summary, sync, facts, date_modified=None, copy=None,
             if q4q: o["mainEntity"][3]["name"] = q4q; o["mainEntity"][3]["acceptedAnswer"]["text"] = q4
         if o.get("@type") == "WebPage":
             o["name"] = h1
-            o["description"] = meta_desc_top(v) if setup_led(v, copy) else meta_desc(v, d)
+            o["description"] = html.unescape(md)
             if date_modified: o["dateModified"] = date_modified
         return '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False, separators=(",", ":")) + "</script>"
     s = re.sub(r'<script type="application/ld\+json">(.*?)</script>', faqfix, s, flags=re.S)
     # meta + og descriptions
-    md = html.escape(meta_desc_top(v) if setup_led(v, copy) else meta_desc(v, d), quote=True)
     s = sub1(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + md + m.group(2), s, what="meta")
     s = sub1(r'(<meta property="og:description" content=")[^"]*(")', lambda m: m.group(1) + md + m.group(2), s, what="og")
     # pair-specific copy section, above the calculator: answer, how it works, numbered setup steps, limits, setup-guide button
@@ -526,7 +547,7 @@ def render_page(s, pair, d, summary, sync, facts, date_modified=None, copy=None,
             parts = [f'<h2 class="text-xl font-bold">How to connect {html.escape(A)} and {html.escape(B)}</h2> ']
         else:
             parts = [f'<h2 class="text-xl font-bold">How the {html.escape(A)} + {html.escape(B)} integration works</h2> ']
-        if copy.get("answer"): parts.append(f'{P_}<strong>Does {html.escape(A)} integrate with {html.escape(B)}?</strong> {esc(copy["answer"])}</p> ')
+        if copy.get("answer"): parts.append(f'{P_}{esc(copy["answer"])}</p> ')
         if not article: parts.append(f'{P_}{esc(copy["how"])}</p> ')
         cta_html = ""
         if copy["sources"]:
@@ -543,23 +564,27 @@ def render_page(s, pair, d, summary, sync, facts, date_modified=None, copy=None,
                 parts.append(f'<p class="mt-2 text-xs text-slate-500">Steps follow <a href="{html.escape(su, quote=True)}" rel="noopener" class="underline hover:text-indigo-600">'
                              f'{html.escape(sl)}&#39;s setup guide ↗</a>, read {copy["setup_checked"]}.</p> ')
         if article:
-            parts.append(f'<h3 class="mt-6 font-semibold text-slate-900">What syncs between {html.escape(A)} and {html.escape(B)}, and its limits</h3> ')
+            parts.append(f'<h3 class="mt-6 font-semibold text-slate-900">What syncs and where the limits apply</h3> ')
             parts.append(f'{P_}{esc(copy["how"])}</p> ')
             if copy.get("note"):
                 a_slug, b_slug = d["tools"][0]["slug"], d["tools"][1]["slug"]
                 parts.append(f'<h3 class="mt-6 font-semibold text-slate-900">What it costs to connect {html.escape(A)} and {html.escape(B)}</h3> ')
-                parts.append(f'{P_}{esc(copy["note"])} Model your own team size in the '
+                parts.append(f'{P_}{esc(copy["note"])} '
                              f'<a href="/integration-cost-calculator/?a={a_slug}&amp;b={b_slug}&amp;seats=10" class="font-medium text-indigo-600 hover:underline">'
-                             f'{html.escape(A)} + {html.escape(B)} integration cost calculator</a>.</p> ')
+                             f'Calculate the cost for your team →</a></p> ')
         else:
             parts.append(f'{P_}<strong>Limitations:</strong> {esc(copy["limits"])}</p> ')
             if copy.get("note"): parts.append(f'{P_}<strong>Before you budget:</strong> {esc(copy["note"])}</p> ')
         if not early: parts.append(cta_html)
         chk = copy.get("checked", "Nov 3, 2026")
-        if copy.get("setup_checked") and copy["setup_checked"] != chk:   # two dates on one line: say which is which
-            chk += (f"; {copy['setup_src'][0]}&#39;s guides for the steps read on {copy['setup_checked']}" if copy.get("setup_new")
-                    else f"; setup guide read again for the steps on {copy['setup_checked']}")
-        parts.append(f'<p class="mt-3 text-xs text-slate-500">Sources (checked {chk}): {src}</p> ')
+        if chk[:3].isdigit():
+            chk = f"{chk[5:7]}/{chk[8:10]}/{chk[:4]}"
+        if copy.get("setup_checked") and copy["setup_checked"] != chk:
+            step_date = copy["setup_checked"]
+            if step_date[:3].isdigit(): step_date = f"{step_date[5:7]}/{step_date[8:10]}/{step_date[:4]}"
+            chk += (f"; {copy['setup_src'][0]}&#39;s guides for the steps read on {step_date}" if copy.get("setup_new")
+                    else f"; setup guide read again for the steps on {step_date}")
+        parts.append(f'<p class="mt-3 text-xs text-slate-500">Sources and terms verified {chk}: {src}</p> ')
         sec = (' <section class="mt-10 rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8" aria-label="How the integration works" id="how-it-works"> '
                + "".join(parts) + '</section>')
         s = re.sub(r' <section class="mt-10 rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8" aria-label="How the integration works"[^>]*>.*?</section>', "", s, flags=re.S)
@@ -655,6 +680,10 @@ def main(mode):
             if fix["native"]: d["middleware"], d["middlewareLabel"] = 0, "No middleware required"
             else: d["middleware"], d["middlewareLabel"] = (fix.get("mw") or d["middleware"] or 9), "Middleware"
             if p in MW7: d["middleware"], d["middlewareAnnual"] = MW7[p]
+            if d["middleware"]:
+                d["middlewareLabel"] = review.CONNECTORS.get(p, "Make Core")
+            else:
+                d.pop("middlewareAnnual", None)
             summ, sync = fix["summary"], fix["sync"]
         for t in d["tools"]:   # Nov 17, 2026: start from the free plan when it has API access, as the report does (pairdata26.py)
             if t["slug"] in FREE_API and not any(x["tier_name"] == "Free" for x in t["tiers"]):

@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Asana and QuickBooks Online
 
-**Does Asana integrate with QuickBooks Online?** No — there is no native Asana–QuickBooks Online integration built by either vendor. Asana's own app directory surfaces only third-party connectors for QuickBooks, and Asana Community answers state plainly: 'There's no official integration, but you could consider tools like Make and Zapier.' So the working route is middleware: a Make scenario watches Asana tasks and creates the QuickBooks record, or the reverse in a separate scenario. Nothing syncs until you build that scenario and map the fields yourself.
+No — there is no native Asana–QuickBooks Online integration built by either vendor. Asana's own app directory surfaces only third-party connectors for QuickBooks, and Asana Community answers state plainly: 'There's no official integration, but you could consider tools like Make and Zapier.' So the working route is middleware: a Make scenario watches Asana tasks and creates the QuickBooks record, or the reverse in a separate scenario. Nothing syncs until you build that scenario and map the fields yourself.
 
 [Setup guide: Asana: App directory (connectors) ↗](https://asana.com/apps?category=connectors)
 
@@ -35,15 +35,15 @@ Diagram: how Asana and QuickBooks Online connect, through Make Core, shown with 
 
 Steps follow [Make's Asana + QuickBooks integrations's setup guide ↗](https://www.make.com/integrations/asana/quickbooks), read Dec 21, 2026.
 
-### What syncs between Asana and QuickBooks Online, and its limits
+### What syncs and where the limits apply
 
 Only what your scenario maps: task name, assignee, dates and custom-field values can become invoice customer, items and amounts. A common pattern is creating a QuickBooks invoice when a task reaches a 'Ready to bill' section; the reverse pattern — an Asana task when a QuickBooks invoice becomes overdue — needs its own scenario with QuickBooks as the trigger. If the customer on the task does not already exist in QuickBooks, your scenario must create or match it; Make will not guess.
 
 ### What it costs to connect Asana and QuickBooks Online
 
-This page models Asana Starter at $134.90/mo for 10 seats, QuickBooks Online Simple Start at $38/mo and Make Core at $10.59/mo ($9 billed annually): $183.49/mo in total, a $10.59 incremental cost. Treat the Asana Starter minimum as modelled, not verified: Zapier's Asana help needs only an active Asana account, free Personal included, and no Asana or Make page found states Starter is required for the Watch Tasks module, so the forced-upgrade reading is unconfirmed. QuickBooks is priced per company, not per seat. Model your own team size in the [Asana + QuickBooks Online integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=quickbooks&seats=10).
+This page models Asana Starter at $134.90/mo for 10 seats, QuickBooks Online Simple Start at $38/mo and Make Core at $10.59/mo ($9 billed annually): $183.49/mo in total, a $10.59 incremental cost. Treat the Asana Starter minimum as modelled, not verified: Zapier's Asana help needs only an active Asana account, free Personal included, and no Asana or Make page found states Starter is required for the Watch Tasks module, so the forced-upgrade reading is unconfirmed. QuickBooks is priced per company, not per seat. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=quickbooks&seats=10)
 
-Sources (checked Dec 21, 2026): [Asana: App directory (connectors) ↗](https://asana.com/apps?category=connectors) · [Make: Asana + QuickBooks integrations ↗](https://www.make.com/integrations/asana/quickbooks) · [Zapier help: Asana on Zapier ↗](https://help.zapier.com/hc/en-us/articles/8495914652045-How-to-get-started-with-Asana-on-Zapier)
+Sources and terms verified Dec 21, 2026: [Asana: App directory (connectors) ↗](https://asana.com/apps?category=connectors) · [Make: Asana + QuickBooks integrations ↗](https://www.make.com/integrations/asana/quickbooks) · [Zapier help: Asana on Zapier ↗](https://help.zapier.com/hc/en-us/articles/8495914652045-How-to-get-started-with-Asana-on-Zapier)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

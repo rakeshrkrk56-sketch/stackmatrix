@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect HubSpot and Monday.com
 
-**Does HubSpot integrate with Monday.com?** Yes. monday.com's own HubSpot integration syncs HubSpot contacts, companies and deals into monday.com boards, one-way from HubSpot to monday.com. It needs monday.com Standard, Pro or Enterprise and a HubSpot Super Admin to set up. A separate HubSpot-built Data Sync app offers two-way sync, but it requires HubSpot Data Hub Starter or above to activate, so it is not the free route modelled here.
+Yes. monday.com's own HubSpot integration syncs HubSpot contacts, companies and deals into monday.com boards, one-way from HubSpot to monday.com. It needs monday.com Standard, Pro or Enterprise and a HubSpot Super Admin to set up. A separate HubSpot-built Data Sync app offers two-way sync, but it requires HubSpot Data Hub Starter or above to activate, so it is not the free route modelled here.
 
 [Setup guide: monday.com: HubSpot Integration ↗](https://support.monday.com/hc/en-us/articles/360010254440-HubSpot-Integration)
 
@@ -36,15 +36,15 @@ Diagram: how HubSpot and Monday.com connect, a native app. Drawn from the facts 
 
 Steps follow [monday.com's setup guide ↗](https://support.monday.com/hc/en-us/articles/360010254440-HubSpot-Integration), read Dec 19, 2026.
 
-### What syncs between HubSpot and Monday.com, and its limits
+### What syncs and where the limits apply
 
 Changes to non-custom (default) HubSpot fields are reflected in monday.com. Full-sync fields are narrow: for companies, domain name and name; for deals, deal name, pipeline, deal stage, amount, close date and deal owner (mapped as the owner ID, not the name); for contacts, email, first name, last name, contact owner and job title. All fields, including custom fields, can be mapped onto a new monday.com item, but ongoing sync occurs only for non-custom fields. monday.com recommends no more than one HubSpot template per board (extra templates can go on other boards), connecting the same HubSpot portal to multiple monday.com users or accounts is not supported, and the integration is not available on monday.com's AU server.
 
 ### What it costs to connect HubSpot and Monday.com
 
-This page models HubSpot Free with monday.com Standard: $140/mo for 10 seats, with no connector fee. monday.com's Standard minimum is verified in monday.com's own help article; neither that article nor the monday.com-built Marketplace listing states a minimum HubSpot plan, so HubSpot Free is the modelled assumption rather than a vendor-confirmed minimum. The separate two-way HubSpot Data Sync app requires Data Hub Starter or above and is not the route priced here. Model your own team size in the [HubSpot + Monday.com integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=monday&seats=10).
+This page models HubSpot Free with monday.com Standard: $140/mo for 10 seats, with no connector fee. monday.com's Standard minimum is verified in monday.com's own help article; neither that article nor the monday.com-built Marketplace listing states a minimum HubSpot plan, so HubSpot Free is the modelled assumption rather than a vendor-confirmed minimum. The separate two-way HubSpot Data Sync app requires Data Hub Starter or above and is not the route priced here. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=monday&seats=10)
 
-Sources (checked Dec 19, 2026): [monday.com: HubSpot Integration ↗](https://support.monday.com/hc/en-us/articles/360010254440-HubSpot-Integration) · [HubSpot Marketplace: monday.com ↗](https://ecosystem.hubspot.com/marketplace/listing/monday-com-203938) · [HubSpot Marketplace: monday.com Data Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/mondaycom-data-sync)
+Sources and terms verified Dec 19, 2026: [monday.com: HubSpot Integration ↗](https://support.monday.com/hc/en-us/articles/360010254440-HubSpot-Integration) · [HubSpot Marketplace: monday.com ↗](https://ecosystem.hubspot.com/marketplace/listing/monday-com-203938) · [HubSpot Marketplace: monday.com Data Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/mondaycom-data-sync)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

@@ -11,6 +11,9 @@ step "Pair renderer self-test (re-renders every pair page; must reproduce it exa
 python3 scripts/pairfix.py selftest | tee "$OUT/selftest.txt"
 grep -q "selftest mismatches: 0 " "$OUT/selftest.txt" || fail=1
 
+step "Pricing and connector exports"
+python3 scripts/check_pricing.py || fail=1
+
 step "Consistency audit (calculator data vs every place a page states it)"
 python3 scripts/consistency.py | tail -1 | tee "$OUT/consistency.txt"
 grep -q "issues: 0 " "$OUT/consistency.txt" || fail=1
@@ -74,6 +77,9 @@ python3 -m http.server 8765 >/dev/null 2>&1 & SRV=$!
 sleep 1
 node scripts/check7.js "$PWD/$OUT/expected.json" | tee "$OUT/calc.txt"
 grep -q "mismatches 0 js errors 0" "$OUT/calc.txt" || fail=1
+
+step "Standalone calculator, billing, inputs and exports"
+node scripts/check_calculator.js "$PWD/$OUT/expected.json" || fail=1
 
 step "Every page in a real browser: nothing blocked by the security policy, no JS errors"
 node scripts/cspcheck.js $(python3 -c "import sys;sys.path.insert(0,'scripts');import security;print(' '.join(f for f in security.pages() if not f.startswith('go/')))") | tail -5; [ "${PIPESTATUS[0]}" -eq 0 ] || fail=1

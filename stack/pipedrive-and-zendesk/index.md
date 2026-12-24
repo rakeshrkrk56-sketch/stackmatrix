@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Pipedrive and Zendesk
 
-**Does Pipedrive integrate with Zendesk?** Yes. Pipedrive builds a Zendesk Support integration that gives each team a window into the other tool: sales sees a person's Zendesk tickets inside Pipedrive, and support agents see that person's Pipedrive deals beside the ticket in Zendesk. Pipedrive calls the sync two-way and contextual — records are matched by email address and displayed, not copied or overwritten. You can also create a Zendesk ticket from Pipedrive and a Pipedrive deal from Zendesk.
+Yes. Pipedrive builds a Zendesk Support integration that gives each team a window into the other tool: sales sees a person's Zendesk tickets inside Pipedrive, and support agents see that person's Pipedrive deals beside the ticket in Zendesk. Pipedrive calls the sync two-way and contextual — records are matched by email address and displayed, not copied or overwritten. You can also create a Zendesk ticket from Pipedrive and a Pipedrive deal from Zendesk.
 
 [Setup guide: Pipedrive: Zendesk integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-zendesk)
 
@@ -35,15 +35,15 @@ Diagram: how Pipedrive and Zendesk connect, a native app. Drawn from the facts o
 
 Steps follow [Pipedrive's setup guide ↗](https://support.pipedrive.com/en/article/pipedrive-integration-zendesk), read Dec 19, 2026.
 
-### What syncs between Pipedrive and Zendesk, and its limits
+### What syncs and where the limits apply
 
 In Pipedrive, a Zendesk panel in the detail view of deals, people and organizations lists up to 20 tickets with subject, status, requester, priority and last update; clicking the subject opens the ticket in Zendesk, and Create in Zendesk opens a new ticket from the deal view (a comment is required, a subject optional). In Zendesk, the Pipedrive sidebar on each ticket shows the requester's deals — title, status, value and currency, creation date — and Add deal creates a deal, automatically creating the contact if none exists. Matching is by the person's email address: if the Zendesk requester's email does not match a Pipedrive contact, nothing shows, and adding the requester as a deal participant is Pipedrive's fix for a ticket missing from a deal. Editing still happens in the owning tool — open the ticket in Zendesk to update it, the deal in Pipedrive to change it. Only users who have the integration installed see the Zendesk panel in Pipedrive.
 
 ### What it costs to connect Pipedrive and Zendesk
 
-This page models Pipedrive Lite and Zendesk Suite Team at $690/mo for 10 seats, with no connector fee. Neither vendor's article names a required plan, so those tiers are the cheapest this site prices for each tool rather than verified minimums — if you already pay for both tools, connecting them adds nothing. Model your own team size in the [Pipedrive + Zendesk integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=zendesk&seats=10).
+This page models Pipedrive Lite and Zendesk Suite Team at $690/mo for 10 seats, with no connector fee. Neither vendor's article names a required plan, so those tiers are the cheapest this site prices for each tool rather than verified minimums — if you already pay for both tools, connecting them adds nothing. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=pipedrive&b=zendesk&seats=10)
 
-Sources (checked Dec 19, 2026): [Pipedrive: Zendesk integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-zendesk) · [Pipedrive: Zendesk FAQ ↗](https://support.pipedrive.com/en/article/zendesk-integration-faq)
+Sources and terms verified Dec 19, 2026: [Pipedrive: Zendesk integration ↗](https://support.pipedrive.com/en/article/pipedrive-integration-zendesk) · [Pipedrive: Zendesk FAQ ↗](https://support.pipedrive.com/en/article/zendesk-integration-faq)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

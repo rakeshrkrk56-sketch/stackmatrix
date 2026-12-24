@@ -124,14 +124,14 @@ def main():
     L += ["", "## Integration pairs", ""]
     for p in pairs:
         plans = " + ".join(f"{k} {v}" for k, v in p["minimum_plans"].items())
-        L.append(f"- [{' + '.join(p['tools'])}]({p['url']}): {p['connection_type']}, needs {plans}, ${p['ten_seat_monthly_cost_usd']:,}/mo for 10 seats")
+        L.append(f"- [{' + '.join(p['tools'])}]({p['url']}): {p['connection_type']}, models {plans}, ${p['ten_seat_monthly_cost_usd']:,}/mo for 10 seats" + (". " + p["pricing_note"] if p.get("pricing_note") else ""))
     L += ["", "## About", "", f"- [About, methodology and changelog]({SITE}/about/)", "- Corrections: admin@stackcostmatrix.com", ""]
     open("llms.txt", "w", encoding="utf-8").write("\n".join(L))
 
     # llms-full.txt: pair table + key pages in Markdown
     F = ["# StackCostMatrix: full text for LLMs", "", f"Source: {SITE} · Editor: Rakesh Kumar · Licence: CC BY 4.0 (credit StackCostMatrix and link to {SITE})", "",
-         "## Every integration pair (10 seats, monthly-billing list prices)", "",
-         "| Integration | Connection | Minimum plans | Connector $/mo | Total $/mo | Sync | Checked | Page |", "|---|---|---|---|---|---|---|---|"]
+         "## Every integration pair (10 seats, monthly estimates; see individual guides for billing terms)", "",
+         "| Integration | Connection | Modeled plans | Connector $/mo | Total $/mo | Sync | Checked | Page |", "|---|---|---|---|---|---|---|---|"]
     for p in pairs:
         plans = "; ".join(f"{k}: {v}" for k, v in p["minimum_plans"].items())
         F.append(f"| {' + '.join(p['tools'])} | {p['connection_type']} | {plans} | {p['middleware_monthly_usd']} | {p['ten_seat_monthly_cost_usd']} | {p['sync_direction']} | {p.get('last_reviewed', p.get('date_modified', ''))} | {p['url']} |")

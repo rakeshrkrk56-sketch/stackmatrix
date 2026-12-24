@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Xero and Asana
 
-**Does Xero integrate with Asana?** There is no native Xero–Asana integration. Xero's App Store lists workflow builders — Make, Zapier, Appy Pie Connect and others — rather than an Asana app, so a connector sits in the middle whichever route you pick; this page models Make Core. The useful flow is one-way, from accounting into project management: when an invoice appears in Xero, create an Asana task to follow it up, chase payment or start the work it pays for. Nothing in Asana writes back to Xero in that scenario — completing the task does not mark the invoice paid. Budget for Asana Starter if your team is bigger than two people, because Asana's free Personal plan covers only one or two users; that is a team-size cost, not an integration gate.
+There is no native Xero–Asana integration. Xero's App Store lists workflow builders — Make, Zapier, Appy Pie Connect and others — rather than an Asana app, so a connector sits in the middle whichever route you pick; this page models Make Core. The useful flow is one-way, from accounting into project management: when an invoice appears in Xero, create an Asana task to follow it up, chase payment or start the work it pays for. Nothing in Asana writes back to Xero in that scenario — completing the task does not mark the invoice paid. Budget for Asana Starter if your team is bigger than two people, because Asana's free Personal plan covers only one or two users; that is a team-size cost, not an integration gate.
 
 [Setup guide: Make: Xero app documentation ↗](https://apps.make.com/xero)
 
@@ -35,15 +35,15 @@ Diagram: how Xero and Asana connect, through Make Core, shown with the example a
 
 Steps follow [Make's Xero documentation's setup guide ↗](https://apps.make.com/xero), read Dec 22, 2026.
 
-### What syncs between Xero and Asana, and its limits
+### What syncs and where the limits apply
 
 Only what your scenario creates: one task per invoice the trigger catches, with the fields you mapped. Whether Watch Invoices fires on invoice creation, on updates, or both — and therefore whether "task when an invoice is paid" works directly or needs a filter on invoice status — is unverified on Make's extracted page, which lists the module name and permissions only; test it before promising a paid-invoice trigger. The bigger limit is Xero Early itself: 20 invoices and 5 bills a month. Send more than that and you need Growing at $59/mo whether or not you integrate anything. Make bills by credits (roughly one per module run; Core includes 10,000 a month), so invoice volume drives connector cost past the base plan.
 
 ### What it costs to connect Xero and Asana
 
-The modelled 10-seat stack is $172.49/mo: Xero Early $27, Asana Starter $134.90 ($13.49 a seat billed monthly; $10.99 billed annually, so $109.90) and Make Core $10.59 ($9 billed annually). If Early's invoice cap pushes you to Growing, the same stack is $204.49/mo. The integration itself adds the $10.59 connector fee if you already pay for both tools — and a low invoice volume might fit Make's free 1,000-credit tier, which the model does not assume. Model your own team size in the [Xero + Asana integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=xero&b=asana&seats=10).
+The modelled 10-seat stack is $172.49/mo: Xero Early $27, Asana Starter $134.90 ($13.49 a seat billed monthly; $10.99 billed annually, so $109.90) and Make Core $10.59 ($9 billed annually). If Early's invoice cap pushes you to Growing, the same stack is $204.49/mo. The integration itself adds the $10.59 connector fee if you already pay for both tools — and a low invoice volume might fit Make's free 1,000-credit tier, which the model does not assume. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=xero&b=asana&seats=10)
 
-Sources (checked Dec 22, 2026): [Make: Xero app documentation ↗](https://apps.make.com/xero) · [Make: Asana app documentation ↗](https://apps.make.com/asana)
+Sources and terms verified Dec 22, 2026: [Make: Xero app documentation ↗](https://apps.make.com/xero) · [Make: Asana app documentation ↗](https://apps.make.com/asana)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

@@ -1,6 +1,6 @@
-# Stripe + Mailchimp Integration Cost (2026): True Price, Minimum Plan & Hidden API Fees
+# Stripe and Mailchimp: customer sync vs purchase history
 
-> How the Stripe + Mailchimp integration works, how to set it up, and the plans it needs: Stripe Standard + Mailchimp Free, $15/mo for 10 seats.
+> Stripe and Mailchimp: customer sync vs purchase history. Ten-seat example: $15/month. See the plan limits, setup steps and connector fee before you buy.
 
 Source page: https://stackcostmatrix.com/stack/stripe-and-mailchimp/  
 Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (credit StackCostMatrix and link to https://stackcostmatrix.com)
@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Stripe and Mailchimp
 
-**Does Stripe integrate with Mailchimp?** Mailchimp's Stripe connection runs through Data Mapper for Mailchimp, a paid third-party app installed from the Stripe App Marketplace; there is no free native connector. It syncs Stripe customers into a Mailchimp audience you choose, one way, from Stripe to Mailchimp. The entry Starter plan at $15/mo covers customers plus charge, invoice and quote event tagging. Syncing purchase data, for purchase-based segments and journeys, needs Data Mapper Pro at $30/mo, so the cheapest tier does not buy everything Mailchimp's help article describes. Nothing flows back into Stripe, so check the tier against your segment and journey needs before paying.
+Mailchimp's Stripe connection runs through Data Mapper for Mailchimp, a paid third-party app installed from the Stripe App Marketplace; there is no free native connector. It syncs Stripe customers into a Mailchimp audience you choose, one way, from Stripe to Mailchimp. The entry Starter plan at $15/mo covers customers plus charge, invoice and quote event tagging. Syncing purchase data, for purchase-based segments and journeys, needs Data Mapper Pro at $30/mo, so the cheapest tier does not buy everything Mailchimp's help article describes. Nothing flows back into Stripe, so check the tier against your segment and journey needs before paying.
 
 [Setup guide: Mailchimp help: Connect or disconnect Mailchimp for Stripe ↗](https://mailchimp.com/help/connect-disconnect-mailchimp-stripe)
 
@@ -36,15 +36,15 @@ Diagram: how Stripe and Mailchimp connect, through Data Mapper for Mailchimp. Dr
 
 Steps follow [Mailchimp help's setup guide ↗](https://mailchimp.com/help/connect-disconnect-mailchimp-stripe), read Dec 20, 2026.
 
-### What syncs between Stripe and Mailchimp, and its limits
+### What syncs and where the limits apply
 
 Starter syncs Stripe customers automatically into the chosen audience, applying the marketing permission you select — Double opt-in, Transactional (non-subscribed) or Subscribed — and tags or fires Mailchimp events on charges, invoices and quotes. Pro adds purchase sync into a Mailchimp store, purchase-history segmentation and journeys triggered by live purchase data; Ultimate adds fully customisable events and tags and Stripe Workflows actions. Purchase sync needs products created in Stripe and a Mailchimp store. Email is the required customer field; the rest are optional.
 
 ### What it costs to connect Stripe and Mailchimp
 
-This page models Stripe Standard at $0/mo plus Mailchimp Free at $0 plus Data Mapper Starter at $15/mo billed monthly, a $15/mo total that is also the incremental cost. That buys customer sync and event tagging, not purchase sync: Data Mapper Pro is $30/mo, or $25.50/mo billed annually, and Starter is $12.75/mo billed annually. Stripe's per-transaction fees are excluded, as is any paid Mailchimp plan once the audience passes 250 contacts. Model your own team size in the [Stripe + Mailchimp integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=stripe&b=mailchimp&seats=10).
+For names and email addresses, Starter costs $15 monthly, or $153 a year at the regular annual rate. If you want to email buyers based on what they bought, budget for Pro ($30 monthly). A successful customer sync alone does not import purchase history. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=stripe&b=mailchimp&seats=10)
 
-Sources (checked Dec 20, 2026): [Mailchimp help: Connect or disconnect Mailchimp for Stripe ↗](https://mailchimp.com/help/connect-disconnect-mailchimp-stripe) · [Data Mapper for Mailchimp: Pricing ↗](https://data-mapper-for-mailchimp.thisdot.co/pricing) · [Stripe App Marketplace: Mailchimp ↗](https://marketplace.stripe.com/apps/mailchimp)
+Sources and terms verified Dec 24, 2026; setup guide read again for the steps on Dec 20, 2026: [Mailchimp help: Connect or disconnect Mailchimp for Stripe ↗](https://mailchimp.com/help/connect-disconnect-mailchimp-stripe) · [Data Mapper for Mailchimp: Pricing ↗](https://data-mapper-for-mailchimp.thisdot.co/pricing) · [Stripe App Marketplace: Mailchimp ↗](https://marketplace.stripe.com/apps/mailchimp)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -58,7 +58,7 @@ Stripe 'Standard' ($0.00/mo) + Mailchimp 'Free' ($0.00/mo)
 
 ## Native vs middleware for Stripe + Mailchimp
 
-There's no native Stripe + Mailchimp connector, so a connector such as Make or Zapier is the integration rather than an alternative. Each automation runs one way (a trigger in one tool, an action in the other), and the connector's bill grows with the number of tasks or operations you run.
+Compare the records you need. Data Mapper Starter handles customers, while a campaign based on order history needs purchase data.
 
 Chart: Stripe + Mailchimp: monthly cost for 10 seats by route: Data Mapper for Mailchimp (modeled here) $15.00; Zapier Professional instead $29.99
 

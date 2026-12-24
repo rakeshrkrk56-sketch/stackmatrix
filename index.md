@@ -17,7 +17,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 - [Salesforce Sales Cloud + Stripe: $1,250 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/salesforce-and-stripe/)
 - [Mailchimp + Slack: $0 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/mailchimp-and-slack/)
 - [HubSpot + Mailchimp: $0 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/hubspot-and-mailchimp/)
-- [Salesforce Sales Cloud + Mailchimp: $1,295 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/)
+- [Salesforce Sales Cloud + Mailchimp: $1,275 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/)
 - [Stripe + Mailchimp: $15 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/stripe-and-mailchimp/)
 - [Pipedrive + Slack: $390 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/pipedrive-and-slack/)
 - [HubSpot + Pipedrive: $151 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/hubspot-and-pipedrive/)
@@ -49,7 +49,7 @@ Publisher: StackCostMatrix · Editor: Rakesh Kumar · Data licence: CC BY 4.0 (c
 - [HubSpot + Xero: $27 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/hubspot-and-xero/)
 - [Salesforce Sales Cloud + Xero: $1,288 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/salesforce-and-xero/)
 - [Stripe + Xero: $27 a month for 10 seats, no extra cost to connect](https://stackcostmatrix.com/stack/stripe-and-xero/)
-- [Pipedrive + Xero: $193 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/pipedrive-and-xero/)
+- [Pipedrive + Xero: $197 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/pipedrive-and-xero/)
 - [Xero + Zendesk: $588 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/xero-and-zendesk/)
 - [Xero + ActiveCampaign: $53 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/xero-and-activecampaign/)
 - [Xero + Asana: $172 a month for 10 seats, including a cost the pricing pages don't show up front](https://stackcostmatrix.com/stack/xero-and-asana/)
@@ -110,7 +110,7 @@ Deep-dive cost matrices for the most-searched B2B ecosystems.
 
 [### The Integration Tax 2026
 
-Original research: 54 of 90 popular integrations add a hidden monthly cost, usually $120–$264 a month when a plan upgrade is forced. Updated Dec 19, 2026 with the integration cost calculator; covers all 90 pairs in the index.
+Original research: 54 of 90 popular integrations add a hidden monthly cost. Modeled upgrades cost $123–$441/mo; Asana + Mailchimp is a paid example, not a mandatory upgrade. Updated Dec 24, 2026 with revised connector fees; covers all 90 pairs in the index.
 
 Read the research →](https://stackcostmatrix.com/integration-tax-2026/) [### HubSpot integration costs
 
@@ -130,8 +130,8 @@ Read the guide →](https://stackcostmatrix.com/crm-integration-pricing-guide/)
 
 It depends which of three bills you mean. Connecting two tools you already pay for is often free: 36 of the 90 integrations in our 2026 report add no cost at all. When there is a cost, it's one of these.
 
-1. **A plan upgrade.** The integration only works on a higher plan of one of the tools. That's 94% of the extra cost in this index, typically $120–$264 a month for 10 seats when an upgrade is forced.
-2. **A connector fee.** There's no native app, so you pay for a service such as Make or Zapier: $10.59–$29.99 a month at list price.
+1. **A plan upgrade.** The integration only works on a higher plan of one of the tools. 26 modeled upgrade paths sit above the API baseline, plus one separate paid example. Middle half of the modeled upgrade paths costs $123–$441 a month for 10 seats; read the methodology for which requirements are confirmed.
+2. **A connector fee.** There's no native app, so you pay for a service such as Make or Zapier: $10.59–$30.00 a month at list price.
 3. **Building it yourself.** A custom integration written against both APIs. This index doesn't measure that; the report says why and quotes one outside estimate.
 
 [SaaS integration costs explained: The Integration Tax 2026 →](https://stackcostmatrix.com/integration-tax-2026/) [Price your pair with the integration cost calculator →](https://stackcostmatrix.com/integration-cost-calculator/)
@@ -218,7 +218,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/pipedrive-and
 
  Middleware
 
-Pipedrive's own Xero integration is no longer available; the Xero app in Pipedrive's…
+A won deal can become a draft invoice in Xero. Cloudify Starter costs $30 a month after…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/pipedrive-and-xero/)[### Pipedrive + Calendly
 
@@ -272,7 +272,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/salesforce-an
 
  Middleware
 
-Mailchimp's native Salesforce app is legacy-only for integrations set up before 1 May…
+Beaufort 12 connects Salesforce to every Mailchimp plan, including Free. The connector…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/)[### Salesforce Sales Cloud + Zendesk
 
@@ -380,7 +380,7 @@ See true cost & setup guide →](https://stackcostmatrix.com/stack/asana-and-sla
 
  Middleware
 
-Asana's native Mailchimp integration was deprecated on April 15, 2026, so Zapier…
+You can connect free Asana and Mailchimp accounts through Zapier. The $177.89 monthly…
 
 See true cost & setup guide →](https://stackcostmatrix.com/stack/asana-and-mailchimp/)[### Asana + QuickBooks Online
 
@@ -723,7 +723,7 @@ plans. Below are the hidden-cost patterns we see most often.
 
 What are hidden API tier costs?
 
-Hidden API tier costs are the extra subscription fees you pay because an integration only works on a higher plan of one of the tools. In our 2026 research, 54 of 90 popular integrations add a hidden monthly cost, and forced plan upgrades make up 94% of it: typically $120–$264 a month for a 10-person team when an upgrade is forced, against $10.59–$29.99 for a connector such as Make or Zapier. The full figures are in The Integration Tax 2026 report on this site.
+Hidden API tier costs are the extra subscription fees you pay because an integration only works on a higher plan of one of the tools. In our 2026 research, 54 of 90 popular integrations have an extra modeled cost, including one optional paid example. Plan upgrades and assumptions make up 94% of the total: typically $123–$441 a month for a 10-person team when an upgrade is forced, against $10.59–$30.00 for a connector such as Make or Zapier. The full figures are in The Integration Tax 2026 report on this site.
 
   What is a webhook paywall?
 

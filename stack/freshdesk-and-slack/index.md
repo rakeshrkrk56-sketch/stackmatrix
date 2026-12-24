@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Freshdesk and Slack
 
-**Does Freshdesk integrate with Slack?** Yes. Install the Freshdesk app in Slack: ticket notifications land in mapped Slack channels, agents can create and update tickets without leaving Slack, and thread replies sync back to Freshdesk as private notes — a genuinely two-way setup. The catch is on the Freshdesk side: the installer needs Freshdesk admin privileges and a Freshdesk plan with API access, which this page models as Freshdesk Growth with Slack Free.
+Yes. Install the Freshdesk app in Slack: ticket notifications land in mapped Slack channels, agents can create and update tickets without leaving Slack, and thread replies sync back to Freshdesk as private notes — a genuinely two-way setup. The catch is on the Freshdesk side: the installer needs Freshdesk admin privileges and a Freshdesk plan with API access, which this page models as Freshdesk Growth with Slack Free.
 
 [Setup guide: Freshdesk: Simplifying collaboration using the latest Slack app ↗](https://support.freshdesk.com/support/solutions/articles/50000001687-simplifying-collaboration-using-the-latest-slack-app)
 
@@ -36,15 +36,15 @@ Diagram: how Freshdesk and Slack connect, a native app. Drawn from the facts on 
 
 Steps follow [Freshdesk's setup guide ↗](https://support.freshdesk.com/support/solutions/articles/50000001687-simplifying-collaboration-using-the-latest-slack-app), read Dec 19, 2026.
 
-### What syncs between Freshdesk and Slack, and its limits
+### What syncs and where the limits apply
 
 Mapped channels receive notifications on new tickets and ticket updates. Agents click Collaborate to pull other Slack members (who do not need Freshdesk accounts) into a ticket thread; replies in that thread are added to Freshdesk as a private note with a link back to the Slack thread. In the other direction, a reply or private note in Freshdesk sends a notification to the mapped Slack channel, but notes and replies from Freshdesk to Slack are truncated to 250 characters, and inline images and attachments sync as links. Agents can quick-update agent, group, status and priority from Slack with the Update button, create tickets from messages, shortcuts or the search bar, and see their open and pending tickets on the app home tab. There is no limit on how many Slack members can collaborate on a ticket.
 
 ### What it costs to connect Freshdesk and Slack
 
-This page models Freshdesk Growth with Slack Free: $230/mo for 10 seats, with no connector fee. Growth is supported by Freshdesk's own API rate-limit table (Free gets 0 API calls per minute, Growth 100); Slack's listing states no Slack plan requirement, so the Free floor on the Slack side is not vendor-confirmed. Model your own team size in the [Freshdesk + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=freshdesk&b=slack&seats=10).
+This page models Freshdesk Growth with Slack Free: $230/mo for 10 seats, with no connector fee. Growth is supported by Freshdesk's own API rate-limit table (Free gets 0 API calls per minute, Growth 100); Slack's listing states no Slack plan requirement, so the Free floor on the Slack side is not vendor-confirmed. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=freshdesk&b=slack&seats=10)
 
-Sources (checked Dec 19, 2026): [Freshdesk: Simplifying collaboration using the latest Slack app ↗](https://support.freshdesk.com/support/solutions/articles/50000001687-simplifying-collaboration-using-the-latest-slack-app) · [Freshdesk: What are the rate limits for the API calls to Freshdesk? ↗](https://support.freshdesk.com/support/solutions/articles/225439-what-are-the-rate-limits-for-the-api-calls-to-freshdesk) · [Slack Marketplace: Freshdesk ↗](https://slack.com/marketplace/AV2AU01M2)
+Sources and terms verified Dec 19, 2026: [Freshdesk: Simplifying collaboration using the latest Slack app ↗](https://support.freshdesk.com/support/solutions/articles/50000001687-simplifying-collaboration-using-the-latest-slack-app) · [Freshdesk: What are the rate limits for the API calls to Freshdesk? ↗](https://support.freshdesk.com/support/solutions/articles/225439-what-are-the-rate-limits-for-the-api-calls-to-freshdesk) · [Slack Marketplace: Freshdesk ↗](https://slack.com/marketplace/AV2AU01M2)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

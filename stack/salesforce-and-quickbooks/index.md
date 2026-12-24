@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Salesforce Sales Cloud and QuickBooks Online
 
-**Does Salesforce Sales Cloud integrate with QuickBooks Online?** There is no native Salesforce-built or Intuit-built connector that syncs these two in the route this page models. The connection runs through middleware — here, Make. A Make scenario watches Salesforce for an event you choose and then creates or updates a record in QuickBooks Online, for example a new Salesforce account becoming a QuickBooks customer.
+There is no native Salesforce-built or Intuit-built connector that syncs these two in the route this page models. The connection runs through middleware — here, Make. A Make scenario watches Salesforce for an event you choose and then creates or updates a record in QuickBooks Online, for example a new Salesforce account becoming a QuickBooks customer.
 
 [Setup guide: Make: Salesforce + QuickBooks integrations ↗](https://www.make.com/integrations/salesforce/quickbooks)
 
@@ -35,15 +35,15 @@ Diagram: how Salesforce Sales Cloud and QuickBooks Online connect, through Make 
 
 Steps follow [Make's setup guide ↗](https://www.make.com/integrations/salesforce/quickbooks), read Dec 19, 2026.
 
-### What syncs between Salesforce Sales Cloud and QuickBooks Online, and its limits
+### What syncs and where the limits apply
 
 Each scenario runs one way, trigger → action; the reverse direction (for example new QuickBooks customers becoming Salesforce contacts, another Make template) needs its own scenario. What syncs is only what you build: there is no automatic two-way alignment of customers, products, invoices, and payments like a native accounting sync provides, and duplicate handling, field mapping, and error checking are yours to configure. Dedicated AppExchange apps exist as an alternative route and are priced separately; they are not included in this page's total.
 
 ### What it costs to connect Salesforce Sales Cloud and QuickBooks Online
 
-Minimum plans on this page: Salesforce Professional plus the API add-on ($100 + $25 per seat/mo in the site data), QuickBooks Online Simple Start ($38/mo), and Make Core ($10.59/mo). For 10 seats the total is $1,298.59/mo. The hidden cost here is the connector itself plus the Salesforce API add-on: Enterprise includes API access, Professional does not. Model your own team size in the [Salesforce Sales Cloud + QuickBooks Online integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=quickbooks&seats=10).
+Minimum plans on this page: Salesforce Professional plus the API add-on ($100 + $25 per seat/mo in the site data), QuickBooks Online Simple Start ($38/mo), and Make Core ($10.59/mo). For 10 seats the total is $1,298.59/mo. The hidden cost here is the connector itself plus the Salesforce API add-on: Enterprise includes API access, Professional does not. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=salesforce&b=quickbooks&seats=10)
 
-Sources (checked Dec 19, 2026): [Make: Salesforce + QuickBooks integrations ↗](https://www.make.com/integrations/salesforce/quickbooks) · [Salesforce developers: Supported editions ↗](https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-compatible-editions.html)
+Sources and terms verified Dec 19, 2026: [Make: Salesforce + QuickBooks integrations ↗](https://www.make.com/integrations/salesforce/quickbooks) · [Salesforce developers: Supported editions ↗](https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest-compatible-editions.html)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
