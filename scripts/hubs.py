@@ -53,7 +53,8 @@ def load_pairs():
             for t, c in zip(d["tools"], m.groups()): cells.setdefault(t["slug"], [None, None])[idx] = parse_cell(c)
         sync = re.search(r'Data sync direction</td> <td class="px-4 py-3" colspan="2">(.*?)</td>', s, re.S).group(1).strip()
         mw = d["middleware"]; conn = None
-        if mw: conn = {10.59: "Make Core", 29.99: "Zapier Professional", 15: "Data Mapper for Mailchimp"}.get(mw, "Middleware")
+        if mw: conn = d["middlewareLabel"]
+        if slug == "asana-and-mailchimp": status = "partial: Mailchimp upgrade unconfirmed"
         chk = re.search(r"· ((?:Oct|Nov|Dec|Jan) \d{1,2}, 20\d\d)", by)
         pairs.append(dict(slug=slug, d=d, v=v, status=status, cells=cells, sync=sync, conn=conn, checked=chk.group(1) if chk else "Nov 3, 2026"))
     return pairs

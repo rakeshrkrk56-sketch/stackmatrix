@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Asana and ActiveCampaign
 
-**Does Asana integrate with ActiveCampaign?** For background automation — a deal event in ActiveCampaign creating work in Asana — there is no first-party sync; use middleware such as Make. ActiveCampaign's app listing says the pairing aligns contacts and deal activity with Asana. Separately, ActiveCampaign now offers an Asana connector inside Active Intelligence on all plans: you prompt it to review, create and update Asana tasks from ActiveCampaign. ActiveCampaign itself distinguishes connectors (prompt-driven) from integrations (background sync), so the connector does not replace a Make scenario.
+For background automation — a deal event in ActiveCampaign creating work in Asana — there is no first-party sync; use middleware such as Make. ActiveCampaign's app listing says the pairing aligns contacts and deal activity with Asana. Separately, ActiveCampaign now offers an Asana connector inside Active Intelligence on all plans: you prompt it to review, create and update Asana tasks from ActiveCampaign. ActiveCampaign itself distinguishes connectors (prompt-driven) from integrations (background sync), so the connector does not replace a Make scenario.
 
 [Setup guide: ActiveCampaign: Asana integration ↗](https://www.activecampaign.com/apps/asana)
 
@@ -35,15 +35,15 @@ Diagram: how Asana and ActiveCampaign connect, through Make Core, shown with the
 
 Steps follow [Make's ActiveCampaign documentation's setup guide ↗](https://apps.make.com/activecampaign), read Dec 21, 2026.
 
-### What syncs between Asana and ActiveCampaign, and its limits
+### What syncs and where the limits apply
 
 Only what you map, one way per scenario: deal or contact data into an Asana task. Make's Watch Deals trigger fires when a deal is created; no Make stage-change trigger was verified, so a 'deal moves stage, create task' flow is not the documented example. Nothing flows back to ActiveCampaign — task completion and comments included — unless you build the reverse scenario. The Active Intelligence connector can read Asana tasks and take actions when prompted, but runs nothing in the background.
 
 ### What it costs to connect Asana and ActiveCampaign
 
-This page models Asana Starter at $134.90/mo for 10 seats ($13.49 a seat billed monthly), ActiveCampaign Starter at $15/mo and Make Core at $10.59/mo ($9 billed annually): $160.49/mo in total, a $10.59 incremental cost. The ActiveCampaign line is not a 10-seat price: Starter includes one user seat (one extra purchasable) and is priced by contacts — $15 is the 1,000-contact annual-billing price, $19 billed monthly — so a larger ActiveCampaign team or list costs more than modelled. Model your own team size in the [Asana + ActiveCampaign integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=activecampaign&seats=10).
+This page models Asana Starter at $134.90/mo for 10 seats ($13.49 a seat billed monthly), ActiveCampaign Starter at $15/mo and Make Core at $10.59/mo ($9 billed annually): $160.49/mo in total, a $10.59 incremental cost. The ActiveCampaign line is not a 10-seat price: Starter includes one user seat (one extra purchasable) and is priced by contacts — $15 is the 1,000-contact annual-billing price, $19 billed monthly — so a larger ActiveCampaign team or list costs more than modelled. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=asana&b=activecampaign&seats=10)
 
-Sources (checked Dec 21, 2026): [ActiveCampaign: Asana integration ↗](https://www.activecampaign.com/apps/asana) · [ActiveCampaign help: Active Intelligence Connectors ↗](https://help.activecampaign.com/hc/en-us/articles/25856462262428-Active-Intelligence-Connectors) · [Make: ActiveCampaign app documentation ↗](https://apps.make.com/activecampaign)
+Sources and terms verified Dec 21, 2026: [ActiveCampaign: Asana integration ↗](https://www.activecampaign.com/apps/asana) · [ActiveCampaign help: Active Intelligence Connectors ↗](https://help.activecampaign.com/hc/en-us/articles/25856462262428-Active-Intelligence-Connectors) · [Make: ActiveCampaign app documentation ↗](https://apps.make.com/activecampaign)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

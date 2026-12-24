@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Stripe and QuickBooks Online
 
-**Does Stripe integrate with QuickBooks Online?** Stripe does not build a general native QuickBooks Online sync. Stripe's own documentation says its QuickBooks Online integrations are 'Stripe Apps built by 3rd party developers' — chiefly QuickBooks Sync by Acodei, which synchronises sales transactions, fees, payouts, refunds, invoices, customers, products and taxes into QuickBooks, in real time per transaction or as a daily aggregate. Intuit's App Store likewise lists third-party Stripe sync apps and warns Intuit does not guarantee third-party functionality. The other documented route is middleware such as Make, which is what this page models. One nuance: Stripe Tax for QuickBooks Online, tax calculation on QuickBooks invoices, exists but Stripe lists it as private preview, and it is not a transactions sync.
+Stripe does not build a general native QuickBooks Online sync. Stripe's own documentation says its QuickBooks Online integrations are 'Stripe Apps built by 3rd party developers' — chiefly QuickBooks Sync by Acodei, which synchronises sales transactions, fees, payouts, refunds, invoices, customers, products and taxes into QuickBooks, in real time per transaction or as a daily aggregate. Intuit's App Store likewise lists third-party Stripe sync apps and warns Intuit does not guarantee third-party functionality. The other documented route is middleware such as Make, which is what this page models. One nuance: Stripe Tax for QuickBooks Online, tax calculation on QuickBooks invoices, exists but Stripe lists it as private preview, and it is not a transactions sync.
 
 [Setup guide: Stripe docs: Accounting integrations ↗](https://docs.stripe.com/stripe-apps/embedded-apps/accounting-integrations)
 
@@ -35,15 +35,15 @@ Diagram: how Stripe and QuickBooks Online connect, through Make Core, shown with
 
 Steps follow [Stripe documentation's setup guide ↗](https://docs.stripe.com/stripe-apps/embedded-apps/accounting-integrations), read Dec 21, 2026.
 
-### What syncs between Stripe and QuickBooks Online, and its limits
+### What syncs and where the limits apply
 
 Via Acodei, the documented sync set is broad: sales, fees, payouts, refunds, invoices, customers, products and taxes, plus off-Stripe transactions via Stripe's Invoices paid out-of-band API, after one-time QuickBooks authentication and account mapping for every object type. Via Make, only the records your scenario creates sync. Either way the flow is Stripe to QuickBooks; QuickBooks edits do not write back to Stripe.
 
 ### What it costs to connect Stripe and QuickBooks Online
 
-This page models Stripe Standard at $0, QuickBooks Online Simple Start at $38/mo and Make Core at $10.59/mo ($9 billed annually): $48.59/mo in total for 10 seats, a $10.59 incremental cost. Because Acodei has a free tier, the Make route may not be the cheapest for low volume — compare before committing. QuickBooks is priced per company, not per seat. Model your own team size in the [Stripe + QuickBooks Online integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=stripe&b=quickbooks&seats=10).
+This page models Stripe Standard at $0, QuickBooks Online Simple Start at $38/mo and Make Core at $10.59/mo ($9 billed annually): $48.59/mo in total for 10 seats, a $10.59 incremental cost. Because Acodei has a free tier, the Make route may not be the cheapest for low volume — compare before committing. QuickBooks is priced per company, not per seat. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=stripe&b=quickbooks&seats=10)
 
-Sources (checked Dec 21, 2026): [Stripe docs: Accounting integrations ↗](https://docs.stripe.com/stripe-apps/embedded-apps/accounting-integrations) · [Make: Stripe + QuickBooks integrations ↗](https://www.make.com/integrations/stripe/quickbooks)
+Sources and terms verified Dec 21, 2026: [Stripe docs: Accounting integrations ↗](https://docs.stripe.com/stripe-apps/embedded-apps/accounting-integrations) · [Make: Stripe + QuickBooks integrations ↗](https://www.make.com/integrations/stripe/quickbooks)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

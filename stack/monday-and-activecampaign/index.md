@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Monday.com and ActiveCampaign
 
-**Does Monday.com integrate with ActiveCampaign?** No — there is no native monday.com–ActiveCampaign sync to switch on. ActiveCampaign's own app listing describes one action: move items to a group in monday.com when a new contact is created in ActiveCampaign. That is a one-way automation, not a two-way sync of boards and contacts, so a connector such as Make (modelled here) or Zapier runs it. Budget for monday.com Standard, because monday's automations and integrations start on Standard, not Basic, plus a paid ActiveCampaign plan and the connector fee.
+No — there is no native monday.com–ActiveCampaign sync to switch on. ActiveCampaign's own app listing describes one action: move items to a group in monday.com when a new contact is created in ActiveCampaign. That is a one-way automation, not a two-way sync of boards and contacts, so a connector such as Make (modelled here) or Zapier runs it. Budget for monday.com Standard, because monday's automations and integrations start on Standard, not Basic, plus a paid ActiveCampaign plan and the connector fee.
 
 [Setup guide: ActiveCampaign: monday.com integration ↗](https://www.activecampaign.com/apps/monday-integration)
 
@@ -35,15 +35,15 @@ Diagram: how Monday.com and ActiveCampaign connect, through Make Core, shown wit
 
 Steps follow [ActiveCampaign's monday.com listing's setup guide ↗](https://www.activecampaign.com/apps/monday-integration), read Dec 21, 2026.
 
-### What syncs between Monday.com and ActiveCampaign, and its limits
+### What syncs and where the limits apply
 
 Only what your scenario moves: a new ActiveCampaign contact triggers a monday.com item move (or creation, if you build that action instead). Nothing flows back from monday.com to ActiveCampaign in that scenario, and edits to existing contacts, deals or board items do not sync unless you build separate scenarios for them. Each scenario runs one way.
 
 ### What it costs to connect Monday.com and ActiveCampaign
 
-This page models monday.com Standard at $140/mo for 10 seats, ActiveCampaign Starter at $15/mo and Make Core at $10.59/mo ($9 billed annually): $165.59/mo in total, a $10.59 incremental cost. Treat the ActiveCampaign line as modelled, not per-seat: ActiveCampaign prices by contacts, and $15 is the annual-billing price at 1,000 contacts with one user ($19 billed monthly), so a bigger list or more users raises that line regardless of team size. Model your own team size in the [Monday.com + ActiveCampaign integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=monday&b=activecampaign&seats=10).
+This page models monday.com Standard at $140/mo for 10 seats, ActiveCampaign Starter at $15/mo and Make Core at $10.59/mo ($9 billed annually): $165.59/mo in total, a $10.59 incremental cost. Treat the ActiveCampaign line as modelled, not per-seat: ActiveCampaign prices by contacts, and $15 is the annual-billing price at 1,000 contacts with one user ($19 billed monthly), so a bigger list or more users raises that line regardless of team size. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=monday&b=activecampaign&seats=10)
 
-Sources (checked Dec 21, 2026): [ActiveCampaign: monday.com integration ↗](https://www.activecampaign.com/apps/monday-integration) · [Make: ActiveCampaign integrations ↗](https://www.make.com/integrations/activecampaign/monday)
+Sources and terms verified Dec 21, 2026: [ActiveCampaign: monday.com integration ↗](https://www.activecampaign.com/apps/monday-integration) · [Make: ActiveCampaign integrations ↗](https://www.make.com/integrations/activecampaign/monday)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

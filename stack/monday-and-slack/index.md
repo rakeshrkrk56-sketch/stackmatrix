@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Monday.com and Slack
 
-**Does Monday.com integrate with Slack?** Yes, Monday.com integrates with Slack natively, with no connector fee. Board activity can post to Slack channels or specific people, and from Slack your team can create Monday.com items and add updates to existing items. It is a 2-way connection, but it is template- and shortcut-based, not a full mirror of your boards inside Slack.
+Yes, Monday.com integrates with Slack natively, with no connector fee. Board activity can post to Slack channels or specific people, and from Slack your team can create Monday.com items and add updates to existing items. It is a 2-way connection, but it is template- and shortcut-based, not a full mirror of your boards inside Slack.
 
 [Setup guide: Monday.com: Slack integration ↗](https://support.monday.com/hc/en-us/articles/360002363999-Slack-integration)
 
@@ -37,15 +37,15 @@ Diagram: how Monday.com and Slack connect, a native app. Drawn from the facts on
 
 Steps follow [Monday.com's setup guide ↗](https://support.monday.com/hc/en-us/articles/360002363999-Slack-integration), read Dec 19, 2026.
 
-### What syncs between Monday.com and Slack, and its limits
+### What syncs and where the limits apply
 
 Notifications flow from Monday.com to Slack based on the templates you set up, such as a status changing to Done. Items and item updates flow back from Slack into Monday.com through the shortcuts. Only channels you have joined appear as notification options. With Slack shortcuts, one Slack workspace can connect to only one Monday.com account, although one Monday.com account can integrate with multiple Slack workspaces from the Monday.com side. Accounts whose data is stored in the EU have limited availability: Slack notifications in a user's profile and Monday.com shortcuts in Slack are not available to them. Mentioning the @monday.com agent in Slack is a separate feature and consumes Monday AI credits. On the Slack side, the Free plan allows up to 10 app installations, so this app uses one of those slots.
 
 ### What it costs to connect Monday.com and Slack
 
-Monday.com automations and integrations start on the Standard plan, which includes 250 integration actions a month; Pro raises that to 25,000. Slack can stay on its Free plan. For a 10-seat team that is $140/mo in total, with no connector fee. Monday.com's Slack help page says the integration is available on all plans, but its automations pricing article says Standard and up; this page prices Standard until Monday.com resolves the contradiction. Model your own team size in the [Monday.com + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=monday&b=slack&seats=10).
+Monday.com automations and integrations start on the Standard plan, which includes 250 integration actions a month; Pro raises that to 25,000. Slack can stay on its Free plan. For a 10-seat team that is $140/mo in total, with no connector fee. Monday.com's Slack help page says the integration is available on all plans, but its automations pricing article says Standard and up; this page prices Standard until Monday.com resolves the contradiction. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=monday&b=slack&seats=10)
 
-Sources (checked Dec 19, 2026): [Monday.com: Slack integration ↗](https://support.monday.com/hc/en-us/articles/360002363999-Slack-integration) · [Monday.com: Automations and integrations pricing ↗](https://support.monday.com/hc/en-us/articles/360002826680) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
+Sources and terms verified Dec 19, 2026: [Monday.com: Slack integration ↗](https://support.monday.com/hc/en-us/articles/360002363999-Slack-integration) · [Monday.com: Automations and integrations pricing ↗](https://support.monday.com/hc/en-us/articles/360002826680) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
