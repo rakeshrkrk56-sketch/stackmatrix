@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect HubSpot and Slack
 
-**Does HubSpot integrate with Slack?** Yes. The HubSpot app for Slack, built by HubSpot, sends HubSpot notifications into Slack and lets your team work with HubSpot records without leaving Slack — for example turning a Slack message into a HubSpot task, ticket or note, and using slash commands to search and share records. You must be an administrator of the Slack workspace to install it, and only one Slack workspace can be connected to HubSpot through this integration.
+Yes. The HubSpot app for Slack, built by HubSpot, sends HubSpot notifications into Slack and lets your team work with HubSpot records without leaving Slack — for example turning a Slack message into a HubSpot task, ticket or note, and using slash commands to search and share records. You must be an administrator of the Slack workspace to install it, and only one Slack workspace can be connected to HubSpot through this integration.
 
 [Setup guide: HubSpot: Connect HubSpot and Slack ↗](https://knowledge.hubspot.com/integrations/how-do-i-use-the-slack-integration)
 
@@ -37,15 +37,15 @@ Diagram: how HubSpot and Slack connect, a native app. Drawn from the facts on th
 
 Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/integrations/how-do-i-use-the-slack-integration), read Dec 19, 2026.
 
-### What syncs between HubSpot and Slack, and its limits
+### What syncs and where the limits apply
 
 This is a two-way working integration rather than a record sync: HubSpot notifications (such as reminders, mentions, form submissions and live chat) arrive in Slack, while Slack messages can become HubSpot tasks, tickets or notes and records can be viewed, created and updated from Slack. HubSpot requests access to public and private channel content to support live chat with website visitors, Slack member information to associate Slack actions with the correct HubSpot user, and uses reactions for live-chat message status. Only one Slack workspace connects per HubSpot account, although Slack Connect channels can be used in the integration. Notifications go to the Slack account your HubSpot user is mapped to, so unmapped or mismatched emails mean missed notifications. On Slack Free, the app counts toward the limit of 10 third-party or custom app installations, and free workspaces keep only 90 days of searchable message and file history. Turning on Slack's Approved Apps setting prevents non-administrators from removing the HubSpot app and disconnecting the integration unexpectedly.
 
 ### What it costs to connect HubSpot and Slack
 
-This connection runs on HubSpot Free plus Slack Free, $0/mo for 10 seats, and nothing in the vendor docs checked contradicts a free-tier setup. The practical ceiling is Slack Free's 10-app limit rather than a paywall on the connector itself. Model your own team size in the [HubSpot + Slack integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=slack&seats=10).
+This connection runs on HubSpot Free plus Slack Free, $0/mo for 10 seats, and nothing in the vendor docs checked contradicts a free-tier setup. The practical ceiling is Slack Free's 10-app limit rather than a paywall on the connector itself. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=slack&seats=10)
 
-Sources (checked Dec 19, 2026): [HubSpot: Connect HubSpot and Slack ↗](https://knowledge.hubspot.com/integrations/how-do-i-use-the-slack-integration) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
+Sources and terms verified Dec 19, 2026: [HubSpot: Connect HubSpot and Slack ↗](https://knowledge.hubspot.com/integrations/how-do-i-use-the-slack-integration) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Airtable and Stripe
 
-**Does Airtable integrate with Stripe?** No native integration exists. Airtable's own Stripe page says so plainly: 'Native or iPaaS: iPaaS only', subscription 'Free+', and it sends you to Zapier to set it up. The practical route is middleware — Make, modelled here, or Zapier — for example adding an Airtable record when a Stripe payment succeeds or a customer is created, so orders and customer lists update automatically. Each scenario or Zap runs one way; refunds, failed payments and the reverse direction each need their own automation.
+No native integration exists. Airtable's own Stripe page says so plainly: 'Native or iPaaS: iPaaS only', subscription 'Free+', and it sends you to Zapier to set it up. The practical route is middleware — Make, modelled here, or Zapier — for example adding an Airtable record when a Stripe payment succeeds or a customer is created, so orders and customer lists update automatically. Each scenario or Zap runs one way; refunds, failed payments and the reverse direction each need their own automation.
 
 [Setup guide: Airtable: Stripe integration ↗](https://www.airtable.com/integrations/stripe)
 
@@ -36,15 +36,15 @@ Diagram: how Airtable and Stripe connect, through Make Core, shown with the exam
 
 Steps follow [Airtable integrations's setup guide ↗](https://www.airtable.com/integrations/stripe), read Dec 21, 2026.
 
-### What syncs between Airtable and Stripe, and its limits
+### What syncs and where the limits apply
 
 Only what you map: Stripe event data into Airtable fields. Nothing flows back to Stripe unless you build a second scenario, and deduplication (search-then-create or update) is yours to design, because Stripe can deliver the same event more than once. Include the Stripe ID in a field so later automations can find the record again.
 
 ### What it costs to connect Airtable and Stripe
 
-This page models Airtable Team at $240/mo for 10 seats ($24 a seat billed monthly, $20 billed yearly), Stripe Standard at $0 and Make Core at $10.59/mo ($9 billed annually): $250.59/mo in total. Team is a volume and seat modelling choice, not a vendor requirement — Airtable lists the integration as Free+ — but because the calculator counts the forced Team upgrade, the incremental cost shown equals the full $250.59. At very low volume on Airtable Free, the same route could cost little more than the connector fee. Model your own team size in the [Airtable + Stripe integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=airtable&b=stripe&seats=10).
+This page models Airtable Team at $240/mo for 10 seats ($24 a seat billed monthly, $20 billed yearly), Stripe Standard at $0 and Make Core at $10.59/mo ($9 billed annually): $250.59/mo in total. Team is a volume and seat modelling choice, not a vendor requirement — Airtable lists the integration as Free+ — but because the calculator counts the forced Team upgrade, the incremental cost shown equals the full $250.59. At very low volume on Airtable Free, the same route could cost little more than the connector fee. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=airtable&b=stripe&seats=10)
 
-Sources (checked Dec 21, 2026): [Airtable: Stripe integration ↗](https://www.airtable.com/integrations/stripe) · [Airtable support: Managing API call limits ↗](https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable) · [Make: Stripe + Airtable integrations ↗](https://www.make.com/integrations/stripe/airtable)
+Sources and terms verified Dec 21, 2026: [Airtable: Stripe integration ↗](https://www.airtable.com/integrations/stripe) · [Airtable support: Managing API call limits ↗](https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable) · [Make: Stripe + Airtable integrations ↗](https://www.make.com/integrations/stripe/airtable)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

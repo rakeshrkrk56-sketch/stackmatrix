@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Stripe and Calendly
 
-**Does Stripe integrate with Calendly?** Yes — this one is native. Calendly builds its own Stripe integration: connect your Stripe account inside Calendly, turn on payment for an event type, and invitees pay when they book. Calendly lists the integration on its paid plans — Standard, Teams and Enterprise, plus legacy Professional — so the Free plan cannot take payments. There is no middleware fee; the cost is the Calendly seat price plus Stripe's normal processing fees.
+Yes — this one is native. Calendly builds its own Stripe integration: connect your Stripe account inside Calendly, turn on payment for an event type, and invitees pay when they book. Calendly lists the integration on its paid plans — Standard, Teams and Enterprise, plus legacy Professional — so the Free plan cannot take payments. There is no middleware fee; the cost is the Calendly seat price plus Stripe's normal processing fees.
 
 [Setup guide: Calendly help: Calendly + Stripe ↗](https://calendly.com/help/calendly-stripe)
 
@@ -37,15 +37,15 @@ Diagram: how Stripe and Calendly connect, a native app. Drawn from the facts on 
 
 Steps follow [Calendly help's setup guide ↗](https://calendly.com/help/calendly-stripe), read Dec 21, 2026.
 
-### What syncs between Stripe and Calendly, and its limits
+### What syncs and where the limits apply
 
 This is a payment-at-booking flow, not a data sync: the invitee pays, the booking confirms, and you can view the transaction link from the event's details on the Calendar page. Supported methods are major cards, Apple Pay, Google Pay, instant bank payments with Link, and Affirm and Klarna buy-now-pay-later where available — all on by default, managed afterwards in Stripe's payment-method settings.
 
 ### What it costs to connect Stripe and Calendly
 
-This page models Stripe Standard at $0 plus Calendly Standard at $120/mo for 10 seats ($12 a seat billed monthly): $120/mo in total, a $120 incremental cost over Calendly Free, before Stripe processing fees. Annual billing at $10 a seat drops the modelled total to $100/mo. Model your own team size in the [Stripe + Calendly integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=stripe&b=calendly&seats=10).
+This page models Stripe Standard at $0 plus Calendly Standard at $120/mo for 10 seats ($12 a seat billed monthly): $120/mo in total, a $120 incremental cost over Calendly Free, before Stripe processing fees. Annual billing at $10 a seat drops the modelled total to $100/mo. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=stripe&b=calendly&seats=10)
 
-Sources (checked Dec 21, 2026): [Calendly help: Calendly + Stripe ↗](https://calendly.com/help/calendly-stripe) · [Calendly blog: Stripe integration ↗](https://calendly.com/blog/stripe-integration.html)
+Sources and terms verified Dec 21, 2026: [Calendly help: Calendly + Stripe ↗](https://calendly.com/help/calendly-stripe) · [Calendly blog: Stripe integration ↗](https://calendly.com/blog/stripe-integration.html)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Slack and Zendesk
 
-**Does Slack integrate with Zendesk?** Yes, Slack integrates with Zendesk natively through Slack for Zendesk Support, an integration built by Zendesk, with no connector fee. Ticket events can notify Slack channels, and your team can create tickets, respond to approval requests and use side conversations from inside Slack. It connects one Zendesk account to one Slack workspace per installation.
+Yes, Slack integrates with Zendesk natively through Slack for Zendesk Support, an integration built by Zendesk, with no connector fee. Ticket events can notify Slack channels, and your team can create tickets, respond to approval requests and use side conversations from inside Slack. It connects one Zendesk account to one Slack workspace per installation.
 
 [Setup guide: Zendesk: Slack for Zendesk Support ↗](https://support.zendesk.com/hc/en-us/articles/4408833756698-Understanding-installing-and-configuring-the-Slack-for-Zendesk-Support-integration?page=3)
 
@@ -39,15 +39,15 @@ Diagram: how Slack and Zendesk connect, a native app. Drawn from the facts on th
 
 Steps follow [Zendesk's setup guide ↗](https://support.zendesk.com/hc/en-us/articles/4408833756698-Understanding-installing-and-configuring-the-Slack-for-Zendesk-Support-integration?page=3), read Dec 19, 2026.
 
-### What syncs between Slack and Zendesk, and its limits
+### What syncs and where the limits apply
 
 Ticket event notifications flow from Zendesk into the Slack channels your triggers specify. In the other direction, Slack users can create new Support tickets from Slack, agents can start and join Slack threads from a ticket through side conversations, and approvers can view and respond to approval requests in the connected workspace. Answer Bot for Slack is included and suggests help-center articles in selected channels. Each installation connects one Zendesk account to one Slack workspace; repeat the installation for every additional connection. The integration supports multi-workspace channels on Slack Enterprise Grid but not organization-shared channels, and approval requests work with only one Slack workspace. Zendesk recommends turning on Slack's Approve apps setting, because reinstalling the integration can otherwise break it. On Slack's Free plan, this app counts toward the 10 app installation limit.
 
 ### What it costs to connect Slack and Zendesk
 
-This connection runs on Slack Free and Zendesk Suite Team, for a 10-seat total of $550/mo with no connector fee. Model your own team size in the [Slack + Zendesk integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=slack&b=zendesk&seats=10).
+This connection runs on Slack Free and Zendesk Suite Team, for a 10-seat total of $550/mo with no connector fee. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=slack&b=zendesk&seats=10)
 
-Sources (checked Dec 19, 2026): [Zendesk: Slack for Zendesk Support ↗](https://support.zendesk.com/hc/en-us/articles/4408833756698-Understanding-installing-and-configuring-the-Slack-for-Zendesk-Support-integration?page=3) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
+Sources and terms verified Dec 19, 2026: [Zendesk: Slack for Zendesk Support ↗](https://support.zendesk.com/hc/en-us/articles/4408833756698-Understanding-installing-and-configuring-the-Slack-for-Zendesk-Support-integration?page=3) · [Slack: Free plan limits ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

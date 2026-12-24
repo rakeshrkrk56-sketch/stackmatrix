@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect ActiveCampaign and Stripe
 
-**Does ActiveCampaign integrate with Stripe?** Yes. ActiveCampaign's native Stripe integration syncs Stripe customer, order and subscription data into ActiveCampaign through Stripe webhooks, creating and updating contacts and unlocking automation triggers such as "Stripe event received" and "Makes a purchase." Data flows one way, Stripe to ActiveCampaign, and what you actually get depends on the resource you choose during setup. It is a different product from the newer Stripe connector for Active Intelligence, whose AI prompts act inside Stripe, so do not confuse the two while connecting accounts or following setup guides for the Plus-plan route modelled below.
+Yes. ActiveCampaign's native Stripe integration syncs Stripe customer, order and subscription data into ActiveCampaign through Stripe webhooks, creating and updating contacts and unlocking automation triggers such as "Stripe event received" and "Makes a purchase." Data flows one way, Stripe to ActiveCampaign, and what you actually get depends on the resource you choose during setup. It is a different product from the newer Stripe connector for Active Intelligence, whose AI prompts act inside Stripe, so do not confuse the two while connecting accounts or following setup guides for the Plus-plan route modelled below.
 
 [Setup guide: ActiveCampaign help: Integrate your Stripe account into ActiveCampaign ↗](https://help.activecampaign.com/hc/en-us/articles/360016037040-Integrate-your-Stripe-account-into-ActiveCampaign)
 
@@ -35,15 +35,15 @@ Diagram: how ActiveCampaign and Stripe connect, a native app. Drawn from the fac
 
 Steps follow [ActiveCampaign help's setup guide ↗](https://help.activecampaign.com/hc/en-us/articles/360016037040-Integrate-your-Stripe-account-into-ActiveCampaign), read Dec 20, 2026.
 
-### What syncs between ActiveCampaign and Stripe, and its limits
+### What syncs and where the limits apply
 
 Customer, Invoice, Charge, Checkout Session and Subscription events create and update contacts, tagged stripe-integration and stripe-integration-EVENT\_NAME. Only Checkout Session events create Orders and e-commerce customers; Subscription events create Recurring Payments, not orders, so choosing Customer at setup gives you contacts only. Stripe fields map to ActiveCampaign fields that already exist, email is required, the Stripe ID mapping is optional, and the customer name is split into first and last name. Pick Subscription for recurring-payment triggers and Checkout Session if you want orders created.
 
 ### What it costs to connect ActiveCampaign and Stripe
 
-This page models ActiveCampaign Plus ($49/mo) plus Stripe Standard ($0/mo): $49/mo in total, an incremental $34 over Starter, with no connector fee; Make and Zapier routes on cheaper plans would be $25.59 and $44.99/mo. The $49 Plus figure is an annual-billing rate for 1,000 contacts — monthly-billed Plus is $59 — so $49 is not the month-to-month price. Stripe's per-transaction fees are excluded from every total on this page. Model your own team size in the [ActiveCampaign + Stripe integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=activecampaign&b=stripe&seats=10).
+This page models ActiveCampaign Plus ($49/mo) plus Stripe Standard ($0/mo): $49/mo in total, an incremental $34 over Starter, with no connector fee; Make and Zapier routes on cheaper plans would be $25.59 and $44.99/mo. The $49 Plus figure is an annual-billing rate for 1,000 contacts — monthly-billed Plus is $59 — so $49 is not the month-to-month price. Stripe's per-transaction fees are excluded from every total on this page. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=activecampaign&b=stripe&seats=10)
 
-Sources (checked Dec 20, 2026): [ActiveCampaign help: Integrate your Stripe account into ActiveCampaign ↗](https://help.activecampaign.com/hc/en-us/articles/360016037040-Integrate-your-Stripe-account-into-ActiveCampaign) · [ActiveCampaign: Stripe integration (app directory) ↗](https://www.activecampaign.com/apps/stripe) · [ActiveCampaign pricing ↗](https://www.activecampaign.com/pricing)
+Sources and terms verified Dec 20, 2026: [ActiveCampaign help: Integrate your Stripe account into ActiveCampaign ↗](https://help.activecampaign.com/hc/en-us/articles/360016037040-Integrate-your-Stripe-account-into-ActiveCampaign) · [ActiveCampaign: Stripe integration (app directory) ↗](https://www.activecampaign.com/apps/stripe) · [ActiveCampaign pricing ↗](https://www.activecampaign.com/pricing)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
