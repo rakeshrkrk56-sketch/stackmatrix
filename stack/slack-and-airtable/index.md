@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Slack and Airtable
 
-**Does Slack integrate with Airtable?** Yes. Airtable's native Slack integration posts updates to a Slack channel whenever changes are made to a base, to specific records, or to specific views. It is one-way, Airtable to Slack, and it sends notifications rather than syncing records. Airtable lists it as available on all plan types, so it works on Airtable Free; on Slack's free version it counts toward the limit of 10 third-party or custom app installations.
+Yes. Airtable's native Slack integration posts updates to a Slack channel whenever changes are made to a base, to specific records, or to specific views. It is one-way, Airtable to Slack, and it sends notifications rather than syncing records. Airtable lists it as available on all plan types, so it works on Airtable Free; on Slack's free version it counts toward the limit of 10 third-party or custom app installations.
 
 [Setup guide: Airtable support: Base activity notifications in Slack ↗](https://support.airtable.com/docs/receiving-base-activity-notifications-in-slack)
 
@@ -37,15 +37,15 @@ Diagram: how Slack and Airtable connect, a native app. Drawn from the facts on t
 
 Steps follow [Airtable's setup guide ↗](https://support.airtable.com/docs/receiving-base-activity-notifications-in-slack), read Dec 19, 2026.
 
-### What syncs between Slack and Airtable, and its limits
+### What syncs and where the limits apply
 
 Only notifications flow, from Airtable into the chosen Slack channel; nothing is written back into Airtable through this integration, and Airtable states it uses a single Slack API scope, incoming-webhook, to post to the channel. Two trigger limits matter: a record entering a view for a non-user-initiated reason (for example a time-based filter) does not trigger a view notification, which affects automated time-based reminders; and for view-based rules, only changes to visible fields trigger notifications — changes to hidden fields do not. Your organisation's admins can block the integration in Airtable's admin panel, in which case an internal IT/admin team has to adjust the setting. Only the person who set up a rule can see, adjust or turn it off; if that user is removed from the base, the configuration becomes inaccessible from their account, and if they are re-added they may receive notifications that were not sent while they were away.
 
 ### What it costs to connect Slack and Airtable
 
-This is one of the genuinely free pairings: the native connector works on Slack Free and Airtable Free, so the 10-seat total is $0/mo and connecting them adds nothing to what you already pay — provided the Airtable app fits within Slack Free's 10-app limit. Model your own team size in the [Slack + Airtable integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=slack&b=airtable&seats=10).
+This is one of the genuinely free pairings: the native connector works on Slack Free and Airtable Free, so the 10-seat total is $0/mo and connecting them adds nothing to what you already pay — provided the Airtable app fits within Slack Free's 10-app limit. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=slack&b=airtable&seats=10)
 
-Sources (checked Dec 19, 2026): [Airtable support: Base activity notifications in Slack ↗](https://support.airtable.com/docs/receiving-base-activity-notifications-in-slack) · [https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
+Sources and terms verified Dec 19, 2026: [Airtable support: Base activity notifications in Slack ↗](https://support.airtable.com/docs/receiving-base-activity-notifications-in-slack) · [https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack ↗](https://slack.com/help/articles/27204752526611-Feature-limitations-on-the-free-version-of-Slack)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

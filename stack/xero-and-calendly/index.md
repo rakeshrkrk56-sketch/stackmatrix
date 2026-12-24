@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Xero and Calendly
 
-**Does Xero integrate with Calendly?** There is no native Calendly–Xero integration to switch on, so a connector sits in the middle: when someone books in Calendly, a Zap creates or updates the contact in Xero, or raises an invoice for the booking. Zapier's own Calendly–Xero page lists exactly those actions — Create Invoice, Create Bill and Create Contact — from an Invitee Created trigger. Two plan gates decide the price. On the Calendly side, Calendly's Zapier help requires a Standard plan or higher to use Zapier at all, even though Calendly's webhooks and API opened to every plan including Free in November 2026; Calendly notes some partner integrations, Zapier included, still require a paid plan. On the Xero side, Xero is a premium app on Zapier, so you need a paid Zapier plan, a paid Xero account, and Standard or Adviser permissions in Xero. The flow runs one way, from booking into accounting; nothing in Xero writes back to Calendly.
+There is no native Calendly–Xero integration to switch on, so a connector sits in the middle: when someone books in Calendly, a Zap creates or updates the contact in Xero, or raises an invoice for the booking. Zapier's own Calendly–Xero page lists exactly those actions — Create Invoice, Create Bill and Create Contact — from an Invitee Created trigger. Two plan gates decide the price. On the Calendly side, Calendly's Zapier help requires a Standard plan or higher to use Zapier at all, even though Calendly's webhooks and API opened to every plan including Free in November 2026; Calendly notes some partner integrations, Zapier included, still require a paid plan. On the Xero side, Xero is a premium app on Zapier, so you need a paid Zapier plan, a paid Xero account, and Standard or Adviser permissions in Xero. The flow runs one way, from booking into accounting; nothing in Xero writes back to Calendly.
 
 [Setup guide: Zapier: Calendly + Xero integrations ↗](https://zapier.com/apps/calendly/integrations/xero)
 
@@ -37,15 +37,15 @@ Diagram: how Xero and Calendly connect, through Zapier Professional, shown with 
 
 Steps follow [Zapier's Calendly–Xero page's setup guide ↗](https://zapier.com/apps/calendly/integrations/xero), read Dec 22, 2026.
 
-### What syncs between Xero and Calendly, and its limits
+### What syncs and where the limits apply
 
 Only what your Zap maps, in one direction: a new (or rescheduled) invitee becomes a Xero contact update or invoice. Cancellations, no-shows and event-type changes do nothing unless you build separate Zaps for them, and a reschedule firing the same Zap as a new booking can create a second invoice if you do not filter for it. The sharpest limit is Xero Early itself: 20 invoices and 5 bills a month, with approving an invoice counting toward the cap. If every booking creates an invoice and you take more than 20 bookings a month, Early runs out and Growing at $59/mo is the next step whether or not you integrate anything. Zapier also bills by tasks, so booking volume, not team size, drives the connector bill past the base plan, and Xero's API rate limits (60 calls a minute per tenant, per Zapier's Xero guide) cap how fast a burst of bookings can be written.
 
 ### What it costs to connect Xero and Calendly
 
-For a 10-seat team the modelled stack is $176.99/mo: Xero Early $27 (per organisation, not per seat), Calendly Standard $120 ($12 a seat billed monthly, $10 billed annually) and Zapier Professional $29.99 ($19.99 billed annually). Because the Zapier route forces Calendly Standard, $149.99 of that is incremental over Calendly Free plus the connector. If Early's invoice cap pushes you to Growing, the same stack is $208.99/mo. Model your own team size in the [Xero + Calendly integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=xero&b=calendly&seats=10).
+For a 10-seat team the modelled stack is $176.99/mo: Xero Early $27 (per organisation, not per seat), Calendly Standard $120 ($12 a seat billed monthly, $10 billed annually) and Zapier Professional $29.99 ($19.99 billed annually). Because the Zapier route forces Calendly Standard, $149.99 of that is incremental over Calendly Free plus the connector. If Early's invoice cap pushes you to Growing, the same stack is $208.99/mo. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=xero&b=calendly&seats=10)
 
-Sources (checked Dec 22, 2026): [Zapier: Calendly + Xero integrations ↗](https://zapier.com/apps/calendly/integrations/xero) · [Calendly help: Calendly + Zapier ↗](https://marketing-dev.calendly.com/help/calendly-zapier)
+Sources and terms verified Dec 22, 2026: [Zapier: Calendly + Xero integrations ↗](https://zapier.com/apps/calendly/integrations/xero) · [Calendly help: Calendly + Zapier ↗](https://marketing-dev.calendly.com/help/calendly-zapier)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

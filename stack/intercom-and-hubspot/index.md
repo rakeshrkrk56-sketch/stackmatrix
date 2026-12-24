@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Intercom and HubSpot
 
-**Does Intercom integrate with HubSpot?** Yes. Install Intercom's HubSpot app: it sends Intercom leads and their conversations into HubSpot as contacts and timeline activities, and surfaces HubSpot data (owner, lifecycle stage, deal status) inside the Intercom inbox. You need admin access in HubSpot, and data is written mainly one way, Intercom to HubSpot.
+Yes. Install Intercom's HubSpot app: it sends Intercom leads and their conversations into HubSpot as contacts and timeline activities, and surfaces HubSpot data (owner, lifecycle stage, deal status) inside the Intercom inbox. You need admin access in HubSpot, and data is written mainly one way, Intercom to HubSpot.
 
 [Setup guide: Intercom: HubSpot app ↗](https://www.intercom.com/help/en/articles/2128216-hubspot-app)
 
@@ -36,15 +36,15 @@ Diagram: how Intercom and HubSpot connect, a native app. Drawn from the facts on
 
 Steps follow [Intercom's setup guide ↗](https://www.intercom.com/help/en/articles/2128216-hubspot-app), read Dec 19, 2026.
 
-### What syncs between Intercom and HubSpot, and its limits
+### What syncs and where the limits apply
 
 Leads become HubSpot contacts, qualification details map to contact properties, and conversation transcripts appear as activities on the contact timeline. The Intercom owner becomes the HubSpot owner if that person exists in HubSpot; if there is no Intercom owner and you create the contact manually, you become the owner. HubSpot's marketplace listing also lists stage syncing to contact properties and status to deal properties. Timing matters: end-user replies sync in real time, but teammate replies only sync once the conversation is closed. Only one-on-one conversations show in HubSpot — emails sent in a Series are mass outbound and do not appear. Syncing Intercom conversation fields (such as the conversation rating updated date) to HubSpot is not available in the app; Intercom suggests Zapier or webhooks plus the HubSpot API for that. Uninstalling stops new syncing but deletes nothing in either app. HubSpot data is also displayed inside Intercom, so the one-way label describes the write direction, not everything you see.
 
 ### What it costs to connect Intercom and HubSpot
 
-Intercom's plan page lists Essential at $29/seat/mo on monthly billing, so this page models Intercom Essential with HubSpot Free: $290/mo for 10 seats, with no connector fee. That corrects the $390/mo this page previously showed. Neither vendor states the minimum plan on its side, so the Essential and Free floors are this page's model, not vendor-confirmed requirements. Model your own team size in the [Intercom + HubSpot integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=intercom&b=hubspot&seats=10).
+The $290 example uses HubSpot Free. Check whether your workflow needs paid HubSpot features before comparing that figure with your renewal. Intercom Essential: new customers see $29 per seat monthly or $19 with annual billing. The comparison rates are $39 and $29 respectively. Check your renewal quote; Fin usage is extra. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=intercom&b=hubspot&seats=10)
 
-Sources (checked Dec 19, 2026): [Intercom: HubSpot app ↗](https://www.intercom.com/help/en/articles/2128216-hubspot-app) · [HubSpot Marketplace: Intercom ↗](https://ecosystem.hubspot.com/marketplace/listing/intercom) · [Intercom: Fin and Intercom plans explained ↗](https://www.intercom.com/help/en/articles/18348339-fin-and-intercom-plans-explained)
+Sources and terms verified Dec 24, 2026; setup guide read again for the steps on Dec 19, 2026: [Intercom: HubSpot app ↗](https://www.intercom.com/help/en/articles/2128216-hubspot-app) · [HubSpot Marketplace: Intercom ↗](https://ecosystem.hubspot.com/marketplace/listing/intercom) · [Intercom: Fin and Intercom plans explained ↗](https://www.intercom.com/help/en/articles/18348339-fin-and-intercom-plans-explained) · [Intercom: new customer pricing ↗](https://www.intercom.com/pricing)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

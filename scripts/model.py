@@ -27,7 +27,7 @@ def mw_raised(d):
     return [(t["name"], cheapest_mw(t)["tier_name"], MW_FLOOR[t["slug"]][1]) for t in d["tools"]
             if cheapest_api(t) and cheapest_mw(t)["tier_name"] != cheapest_api(t)["tier_name"]]
 def compute(d):
-    v = {}
+    v = {"connector": d.get("middlewareLabel")}
     A, B = d["tools"]
     for k, t in (("a", A), ("b", B)):
         req = next(u for u in tiers(t) if u["tier_name"] == t["required"])
@@ -48,7 +48,13 @@ def render_tco(v, rule_b, tiers_phrase="the cheapest API-capable tiers"):
 def render_nvm(v, rule_b, sync2=True):
     """One sentence on the trade-off; the chart and the route table under it carry the numbers (2026-11-10)."""
     P = ' <p class="mt-3 leading-relaxed text-slate-700">\n'
-    if not v["native"]:
+    if v.get("connector") == "Beaufort 12":
+        p1 = "Beaufort 12 syncs in both directions. A one-way Zap is a different workflow, not a like-for-like replacement. Compare the audience limit with the number of automated actions you expect each month."
+    elif v.get("connector") == "Cloudify Starter":
+        p1 = "Compare draft invoices, not just the subscription fee. A Zap that creates a contact is not a replacement for the invoice workflow. Test line items and tax codes before switching."
+    elif v.get("connector") == "Data Mapper for Mailchimp":
+        p1 = "Compare the records you need. Data Mapper Starter handles customers, while a campaign based on order history needs purchase data."
+    elif not v["native"]:
         p1 = (f"There's no native {v['na']} + {v['nb']} connector, so a connector such as Make or Zapier is the integration rather than an alternative. "
               "Each automation runs one way (a trigger in one tool, an action in the other), and the connector's bill grows with the number of tasks or operations you run.")
     elif rule_b(v):

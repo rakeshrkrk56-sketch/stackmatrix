@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Monday.com and Zendesk
 
-**Does Monday.com integrate with Zendesk?** Yes — monday.com's native Zendesk integration turns Zendesk tickets into board items so product, engineering and sales can track support work, with filters on ticket type, status, priority and more, so escalations and feature requests can be triaged on the same board as the roadmap work they create. You must be a Zendesk admin on a Zendesk Team plan or higher (integrations are not supported on the Essential plan), and monday.com integrations start on the Standard plan.
+Yes — monday.com's native Zendesk integration turns Zendesk tickets into board items so product, engineering and sales can track support work, with filters on ticket type, status, priority and more, so escalations and feature requests can be triaged on the same board as the roadmap work they create. You must be a Zendesk admin on a Zendesk Team plan or higher (integrations are not supported on the Essential plan), and monday.com integrations start on the Standard plan.
 
 [Setup guide: monday.com support: Zendesk Integration ↗](https://support.monday.com/hc/en-us/articles/360001938339-Zendesk-Integration)
 
@@ -35,15 +35,15 @@ Diagram: how Monday.com and Zendesk connect, a native app. Drawn from the facts 
 
 Steps follow [monday.com support's setup guide ↗](https://support.monday.com/hc/en-us/articles/360001938339-Zendesk-Integration), read Dec 21, 2026.
 
-### What syncs between Monday.com and Zendesk, and its limits
+### What syncs and where the limits apply
 
 Supported Zendesk fields include created, updated and due dates, subject, description, status (static statuses only — custom statuses are unsupported), ticket type, priority, assignee and group IDs, tags, and text, dropdown, checkbox, integer and tagger fields. An integration column is added automatically to maintain the link between the ticket and the item, and existing tickets can be imported onto a 'Zendesk Tickets' board, with an automation template keeping future changes syncing.
 
 ### What it costs to connect Monday.com and Zendesk
 
-This page models monday.com Standard at $140/mo for 10 seats plus Zendesk Suite Team at $550/mo: $690/mo in total, $0 incremental. That total mixes billing bases — monday at its monthly rate ($14 a seat; $12 billed annually) and Zendesk at its annual rate ($55 an agent; $69 billed monthly) — so like-for-like it is $830/mo billed monthly or $670/mo billed annually. Budget on the basis you will actually pay, and watch the 250-action Standard cap. Model your own team size in the [Monday.com + Zendesk integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=monday&b=zendesk&seats=10).
+This page models monday.com Standard at $140/mo for 10 seats plus Zendesk Suite Team at $550/mo: $690/mo in total, $0 incremental. That total mixes billing bases — monday at its monthly rate ($14 a seat; $12 billed annually) and Zendesk at its annual rate ($55 an agent; $69 billed monthly) — so like-for-like it is $830/mo billed monthly or $670/mo billed annually. Budget on the basis you will actually pay, and watch the 250-action Standard cap. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=monday&b=zendesk&seats=10)
 
-Sources (checked Dec 21, 2026): [monday.com support: Zendesk Integration ↗](https://support.monday.com/hc/en-us/articles/360001938339-Zendesk-Integration) · [monday.com support: Import tickets from Zendesk ↗](https://support.monday.com/hc/en-us/articles/360018869500-How-to-import-tickets-from-Zendesk) · [Zendesk: Pricing ↗](https://www.zendesk.com/pricing/)
+Sources and terms verified Dec 21, 2026: [monday.com support: Zendesk Integration ↗](https://support.monday.com/hc/en-us/articles/360001938339-Zendesk-Integration) · [monday.com support: Import tickets from Zendesk ↗](https://support.monday.com/hc/en-us/articles/360018869500-How-to-import-tickets-from-Zendesk) · [Zendesk: Pricing ↗](https://www.zendesk.com/pricing/)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect HubSpot and Mailchimp
 
-**Does HubSpot integrate with Mailchimp?** Yes, HubSpot and Mailchimp connect natively, but there are two different HubSpot-built apps and they do different jobs. The Mailchimp Campaign Sync integration sends people who submit non-HubSpot forms into a Mailchimp list and shows Mailchimp email activity on HubSpot contact records. A separate Mailchimp Data Sync app syncs contacts one-way or two-way in the background, and HubSpot states that app requires Data Hub Starter or above.
+Yes, HubSpot and Mailchimp connect natively, but there are two different HubSpot-built apps and they do different jobs. The Mailchimp Campaign Sync integration sends people who submit non-HubSpot forms into a Mailchimp list and shows Mailchimp email activity on HubSpot contact records. A separate Mailchimp Data Sync app syncs contacts one-way or two-way in the background, and HubSpot states that app requires Data Hub Starter or above.
 
 [Setup guide: HubSpot: Use HubSpot's integration with Mailchimp ↗](https://knowledge.hubspot.com/forms/connect-non-hubspot-forms-to-mailchimp)
 
@@ -39,15 +39,15 @@ Diagram: how HubSpot and Mailchimp connect, a native app. Drawn from the facts o
 
 Steps follow [HubSpot's setup guide ↗](https://knowledge.hubspot.com/forms/connect-non-hubspot-forms-to-mailchimp), read Dec 19, 2026.
 
-### What syncs between HubSpot and Mailchimp, and its limits
+### What syncs and where the limits apply
 
 Contact sync in this integration is one-way, HubSpot to Mailchimp only, and only for people who submit a connected non-HubSpot form. HubSpot sends only the contact's first name, last name and email address. It will not retroactively add people who submitted the form before you connected Mailchimp and customised the form, and it cannot sync to a Mailchimp list that has required merge tags, because HubSpot sends no value for those tags. Auto-response emails are triggered only through Mailchimp's automation feature. In the other direction, email activity — sends, opens, clicks and bounces — can sync back to existing HubSpot contacts every 15 minutes, but only for campaigns sent no earlier than 30 days before connecting, with a non-empty subject and title, that are not part of an A/B test or a Customer Journey; historical activity covers only the previous month. If you need ongoing one- or two-way contact sync instead of form submissions, that is the separate Data Sync app, which does not sync groups, tags or email opens/clicks, and which requires Data Hub Starter or above.
 
 ### What it costs to connect HubSpot and Mailchimp
 
-The one-way Mailchimp Campaign Sync route modelled here runs on HubSpot Free and Mailchimp Free, so the 10-seat total is $0/mo with no connector fee. HubSpot's separate Mailchimp Data Sync app, which syncs contacts in the background one way or both ways, requires Data Hub Starter or above and is not the route priced here. Model your own team size in the [HubSpot + Mailchimp integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=mailchimp&seats=10).
+The one-way Mailchimp Campaign Sync route modelled here runs on HubSpot Free and Mailchimp Free, so the 10-seat total is $0/mo with no connector fee. HubSpot's separate Mailchimp Data Sync app, which syncs contacts in the background one way or both ways, requires Data Hub Starter or above and is not the route priced here. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=hubspot&b=mailchimp&seats=10)
 
-Sources (checked Dec 19, 2026): [HubSpot: Use HubSpot's integration with Mailchimp ↗](https://knowledge.hubspot.com/forms/connect-non-hubspot-forms-to-mailchimp) · [HubSpot Marketplace: Mailchimp Campaign Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/mailchimp-campaign-sync) · [HubSpot Marketplace: Mailchimp Data Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/mailchimp-data-sync)
+Sources and terms verified Dec 19, 2026: [HubSpot: Use HubSpot's integration with Mailchimp ↗](https://knowledge.hubspot.com/forms/connect-non-hubspot-forms-to-mailchimp) · [HubSpot Marketplace: Mailchimp Campaign Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/mailchimp-campaign-sync) · [HubSpot Marketplace: Mailchimp Data Sync ↗](https://ecosystem.hubspot.com/marketplace/listing/mailchimp-data-sync)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
@@ -152,7 +152,7 @@ More integrations for the same two tools, each with its connection type and what
 - [HubSpot + Salesforce Sales Cloud](https://stackcostmatrix.com/stack/hubspot-and-salesforce/): Native, $1,750.00 a month for 10 seats
 - [Intercom + HubSpot](https://stackcostmatrix.com/stack/intercom-and-hubspot/): Native, $290.00 a month for 10 seats
 - [Pipedrive + Mailchimp](https://stackcostmatrix.com/stack/pipedrive-and-mailchimp/): Native, $390.00 a month for 10 seats
-- [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/): Middleware, $1,295.00 a month for 10 seats
+- [Salesforce Sales Cloud + Mailchimp](https://stackcostmatrix.com/stack/salesforce-and-mailchimp/): Middleware, $1,275.00 a month for 10 seats
 - [Stripe + Mailchimp](https://stackcostmatrix.com/stack/stripe-and-mailchimp/): Middleware, $15.00 a month for 10 seats
 
 HubSpot + Mailchimp is also covered in the [CRM integration hidden-costs guide](https://stackcostmatrix.com/crm-integration-pricing-guide/), the guide to [which HubSpot integrations need Professional](https://stackcostmatrix.com/hubspot-professional-integrations/) and the [Integration Tax 2026 report](https://stackcostmatrix.com/integration-tax-2026/), which adds up the hidden costs of all 90 pairs.

@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect ActiveCampaign and Pipedrive
 
-**Does ActiveCampaign integrate with Pipedrive?** Yes — ActiveCampaign built a native Pipedrive integration, included on its Starter, Plus, Professional and Enterprise plans. But it is not a true two-way sync: it is two separate one-way options. One imports Pipedrive contacts into ActiveCampaign; the other is an automation action that creates or updates people in Pipedrive when a contact reaches it. Later Pipedrive edits do not flow back automatically. Pipedrive's own continuous two-way contact sync, Marketing sync by Outfunnel, is a different product and requires Pipedrive Premium or above, so do not budget this route as hands-off two-way sync.
+Yes — ActiveCampaign built a native Pipedrive integration, included on its Starter, Plus, Professional and Enterprise plans. But it is not a true two-way sync: it is two separate one-way options. One imports Pipedrive contacts into ActiveCampaign; the other is an automation action that creates or updates people in Pipedrive when a contact reaches it. Later Pipedrive edits do not flow back automatically. Pipedrive's own continuous two-way contact sync, Marketing sync by Outfunnel, is a different product and requires Pipedrive Premium or above, so do not budget this route as hands-off two-way sync.
 
 [Setup guide: ActiveCampaign help: Use the ActiveCampaign Pipedrive integration ↗](https://help.activecampaign.com/hc/en-us/articles/360013357320-Use-the-ActiveCampaign-Pipedrive-integration)
 
@@ -36,15 +36,15 @@ Diagram: how ActiveCampaign and Pipedrive connect, a native app. Drawn from the 
 
 Steps follow [ActiveCampaign help's setup guide ↗](https://help.activecampaign.com/hc/en-us/articles/360013357320-Use-the-ActiveCampaign-Pipedrive-integration), read Dec 20, 2026.
 
-### What syncs between ActiveCampaign and Pipedrive, and its limits
+### What syncs and where the limits apply
 
 Inbound, Pipedrive contacts import into ActiveCampaign under a filter you choose, tagged pipedrive-integration plus a filter-name tag, but they are not added to a list, and later edits, deletions or filter changes need a manual Restart rescan. Auto-import checks for new contacts every 30 minutes. Outbound, the Pipedrive – Create or update people automation action runs in real time, but only for contacts who reach that step. Only contact fields sync, standard and custom, and custom fields must already exist in ActiveCampaign; the integration creates none.
 
 ### What it costs to connect ActiveCampaign and Pipedrive
 
-This page models ActiveCampaign Starter at $15/mo plus Pipedrive Growth at $390/mo for 10 seats, a $405/mo total with a $250/mo incremental cost — but treat that as modelled, not verified. No vendor page states that Pipedrive Growth is required, so the $250 forced upgrade rests on this calculator's assumption. Both prices are also annual-billing rates, not monthly: month-to-month they are $19 and $49/seat, a $509/mo total. ActiveCampaign prices by contacts, not seats. Model your own team size in the [ActiveCampaign + Pipedrive integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=activecampaign&b=pipedrive&seats=10).
+This page models ActiveCampaign Starter at $15/mo plus Pipedrive Growth at $390/mo for 10 seats, a $405/mo total with a $250/mo incremental cost — but treat that as modelled, not verified. No vendor page states that Pipedrive Growth is required, so the $250 forced upgrade rests on this calculator's assumption. Both prices are also annual-billing rates, not monthly: month-to-month they are $19 and $49/seat, a $509/mo total. ActiveCampaign prices by contacts, not seats. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=activecampaign&b=pipedrive&seats=10)
 
-Sources (checked Dec 20, 2026): [ActiveCampaign help: Use the ActiveCampaign Pipedrive integration ↗](https://help.activecampaign.com/hc/en-us/articles/360013357320-Use-the-ActiveCampaign-Pipedrive-integration) · [ActiveCampaign: Pipedrive integration ↗](https://www.activecampaign.com/apps/pipedrive-integration) · [Pipedrive support: Outfunnel sync for ActiveCampaign ↗](https://support.pipedrive.com/en/article/outfunnel-sync-pipedrive-activecampaign)
+Sources and terms verified Dec 20, 2026: [ActiveCampaign help: Use the ActiveCampaign Pipedrive integration ↗](https://help.activecampaign.com/hc/en-us/articles/360013357320-Use-the-ActiveCampaign-Pipedrive-integration) · [ActiveCampaign: Pipedrive integration ↗](https://www.activecampaign.com/apps/pipedrive-integration) · [Pipedrive support: Outfunnel sync for ActiveCampaign ↗](https://support.pipedrive.com/en/article/outfunnel-sync-pipedrive-activecampaign)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 

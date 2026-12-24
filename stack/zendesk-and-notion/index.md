@@ -15,7 +15,7 @@ Edited by [Rakesh Kumar](https://stackcostmatrix.com/about/#editor), founder of 
 
 ## How to connect Zendesk and Notion
 
-**Does Zendesk integrate with Notion?** Two different connections hide under this pair. Referencing a ticket inside Notion is native: paste a Zendesk ticket link into a Notion page, choose Paste as: Preview, connect the app once, and Notion shows a live preview that updates as the ticket changes. But automatically logging tickets into a Notion database — the usual reason teams connect these tools — is not native and needs a connector such as Zapier (modelled here) or Make: a new Zendesk ticket triggers a new Notion database item, one way per Zap. The plan gates are softer than they look. Zapier's Notion guide accepts a free or paid Notion account; you need admin access to the pages or databases and must grant Zapier access to them. On the Zendesk side, Zapier requires administrator permissions, a Zendesk Team plan or higher, and a paid Zapier plan, because Zendesk is a premium Zapier app.
+Two different connections hide under this pair. Referencing a ticket inside Notion is native: paste a Zendesk ticket link into a Notion page, choose Paste as: Preview, connect the app once, and Notion shows a live preview that updates as the ticket changes. But automatically logging tickets into a Notion database — the usual reason teams connect these tools — is not native and needs a connector such as Zapier (modelled here) or Make: a new Zendesk ticket triggers a new Notion database item, one way per Zap. The plan gates are softer than they look. Zapier's Notion guide accepts a free or paid Notion account; you need admin access to the pages or databases and must grant Zapier access to them. On the Zendesk side, Zapier requires administrator permissions, a Zendesk Team plan or higher, and a paid Zapier plan, because Zendesk is a premium Zapier app.
 
 [Setup guide: Zapier: Notion + Zendesk integrations ↗](https://zapier.com/apps/notion/integrations/zendesk)
 
@@ -38,15 +38,15 @@ Diagram: how Zendesk and Notion connect, through Zapier Professional, shown with
 
 Steps follow [Zapier's Notion–Zendesk page's setup guide ↗](https://zapier.com/apps/notion/integrations/zendesk), read Dec 22, 2026.
 
-### What syncs between Zendesk and Notion, and its limits
+### What syncs and where the limits apply
 
 Only the fields you map, one way: ticket subject, status, priority, requester and similar metadata land as a Notion database row. The ticket conversation does not come with it, later ticket updates do not refresh the Notion row unless you build an update Zap, and editing the Notion row changes nothing in Zendesk. Zapier does not support some Notion property types (files/media, formulas, relations and rollups among them), and Notion rate-limits each connection to an average of three requests a second on most plans, so very high ticket volumes can queue. Every run counts toward your Zapier task allowance. If all you need is to reference tickets in docs, skip the connector entirely and use Notion's native link previews — they update live and cost nothing extra.
 
 ### What it costs to connect Zendesk and Notion
 
-The modelled 10-seat stack is $699.99/mo: Zendesk Suite Team $550, Notion Plus $120 and Zapier Professional $29.99 ($19.99 billed annually). Two of those lines deserve scrutiny before you budget them. Zendesk's $55 an agent is the annual-billing rate; billed monthly it is $69, taking the stack to $839.99/mo. And Notion Plus is not a requirement for this Zap — Zapier accepts free Notion accounts, so a team already on Notion Free could run the same flow for $120/mo less, provided an admin grants database access. Likewise, check whether Zendesk's cheaper Support Team plan satisfies Zapier's "Team plan or higher" requirement for your account. Model your own team size in the [Zendesk + Notion integration cost calculator](https://stackcostmatrix.com/integration-cost-calculator/?a=zendesk&b=notion&seats=10).
+The modelled 10-seat stack is $699.99/mo: Zendesk Suite Team $550, Notion Plus $120 and Zapier Professional $29.99 ($19.99 billed annually). Two of those lines deserve scrutiny before you budget them. Zendesk's $55 an agent is the annual-billing rate; billed monthly it is $69, taking the stack to $839.99/mo. And Notion Plus is not a requirement for this Zap — Zapier accepts free Notion accounts, so a team already on Notion Free could run the same flow for $120/mo less, provided an admin grants database access. Likewise, check whether Zendesk's cheaper Support Team plan satisfies Zapier's "Team plan or higher" requirement for your account. [Calculate the cost for your team →](https://stackcostmatrix.com/integration-cost-calculator/?a=zendesk&b=notion&seats=10)
 
-Sources (checked Dec 22, 2026): [Zapier: Notion + Zendesk integrations ↗](https://zapier.com/apps/notion/integrations/zendesk) · [Notion help: Link previews ↗](https://www.notion.com/en-GB/help/link-previews)
+Sources and terms verified Dec 22, 2026: [Zapier: Notion + Zendesk integrations ↗](https://zapier.com/apps/notion/integrations/zendesk) · [Notion help: Link previews ↗](https://www.notion.com/en-GB/help/link-previews)
 
 *Interactive cost calculator: open the web page to change team size, billing and add-ons.*
 
