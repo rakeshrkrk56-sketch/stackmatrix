@@ -189,13 +189,20 @@ def site_nav(n_pairs):
 # policy counts links given as part of such an arrangement as link schemes unless they carry rel="nofollow" or
 # "sponsored" (developers.google.com/search/docs/essentials/spam-policies, read Nov 17, 2026), so they get nofollow.
 # The owner chose this on Nov 17, 2026, knowing a directory may then drop its own link back.
+# Exception, owner decision Dec 24, 2026: the Startup Fame badge alone is dofollow, because Startup Fame's free
+# verification bot rejected the nofollow badge; he chose this knowing the link-scheme trade-off. The SaaSHub,
+# Twelve Tools and Fazier badges keep nofollow exactly as before.
 BADGE_RE = re.compile(r'<a href="(https://(?:www\.saashub\.com/|twelve\.tools|startupfa\.me/|fazier\.com)[^"]*)"([^>]*?) rel="([^"]*)"')
 def nofollow_badges(s):
     i = s.find("</main>")
     if i < 0: return s
     def fix(m):
         rel = m.group(3).split()
-        return f'<a href="{m.group(1)}"{m.group(2)} rel="{" ".join(rel if "nofollow" in rel else ["nofollow"] + rel)}"'
+        if "startupfa.me/" in m.group(1):
+            rel = [r for r in rel if r != "nofollow"]
+        elif "nofollow" not in rel:
+            rel = ["nofollow"] + rel
+        return f'<a href="{m.group(1)}"{m.group(2)} rel="{" ".join(rel)}"'
     return s[:i] + BADGE_RE.sub(fix, s[i:])
 
 
